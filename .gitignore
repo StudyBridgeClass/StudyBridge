@@ -1,0 +1,6 @@
+*.txt
+*-check
+*-snapshot*
+*.yml
+*.yaml
+sidebar-*.png

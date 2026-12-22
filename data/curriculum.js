@@ -1,0 +1,55 @@
+const curriculum = {
+  classes: [
+    {
+      id: 'class-1',
+      name: 'Class 1',
+      emoji: '🎒',
+      available: true,
+      subjects: [
+        {
+          id: 'english',
+          name: 'English',
+          emoji: '📘',
+          available: true,
+          units: [
+            { id: 'ch1', name: 'Ch 1: Two Little Hands', available: true, dataFile: 'data/class1-english-ch1.js', dataRef: 'class1EnglishCh1' },
+            { id: 'ch2', name: 'Ch 2: Greetings', available: true, dataFile: 'data/class1-english-ch2.js', dataRef: 'class1EnglishCh2' },
+            { id: 'ch3', name: 'Ch 3: Picture Time', available: true, dataFile: 'data/class1-english-ch3.js', dataRef: 'class1EnglishCh3' },
+            { id: 'ch4', name: 'Ch 4: The Cap-seller and the Monkeys', available: true, dataFile: 'data/class1-english-ch4.js', dataRef: 'class1EnglishCh4' },
+            { id: 'ch5', name: 'Ch 5: A Farm', available: true, dataFile: 'data/class1-english-ch5.js', dataRef: 'class1EnglishCh5' },
+            { id: 'ch6', name: 'Ch 6: Fun with Pictures', available: true, dataFile: 'data/class1-english-ch6.js', dataRef: 'class1EnglishCh6' },
+            { id: 'ch7', name: 'Ch 7: The Food We Eat', available: true, dataFile: 'data/class1-english-ch7.js', dataRef: 'class1EnglishCh7' },
+            { id: 'ch8', name: 'Ch 8: The Four Seasons', available: true, dataFile: 'data/class1-english-ch8.js', dataRef: 'class1EnglishCh8' },
+            { id: 'ch9', name: 'Ch 9: Anandi\'s Rainbow', available: true, dataFile: 'data/class1-english-ch9.js', dataRef: 'class1EnglishCh9' }
+          ],
+          tabs: [
+            { id: 'summary', label: '📖 Summary' },
+            { id: 'characters', label: '🎭 Characters' },
+            { id: 'mcqs', label: '✅ MCQs', badge: 'mcqs' },
+            { id: 'fillblanks', label: '✍️ Fill in the Blanks', badge: 'fillblanks' },
+            { id: 'truefalse', label: '✔️ True/False', badge: 'truefalse' },
+            { id: 'important', label: '❓ Important Questions' },
+            { id: 'wordmeanings', label: '📚 Word Meanings' },
+            { id: 'quickrevision', label: '⚡ Quick Revision' },
+            { id: 'mymistakes', label: '🎯 My Mistakes' }
+          ]
+        },
+        { id: 'maths', name: 'Maths', emoji: '📐', available: true,
+          units: [
+            { id: 'math-ch1', name: 'Ch 1: Finding the Furry Cat', dataFile: 'data/math-1-ch1.js', dataRef: 'mathClass1Ch1', available: true }
+          ],
+          tabs: ['learn','examples','visual','practice',{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes'] },
+        { id: 'evs', name: 'EVS', emoji: '🌱', available: false },
+        { id: 'hindi', name: 'Hindi', emoji: '🇮🇳', available: false }
+      ]
+    }
+  ],
+  getClass: function(id) { return this.classes.find(c => c.id === id); },
+  getSubject: function(classId, subjectId) { const cls = this.getClass(classId); return cls ? cls.subjects.find(s => s.id === subjectId) : null; },
+  getUnit: function(classId, subjectId, unitId) { const sub = this.getSubject(classId, subjectId); return sub ? sub.units.find(u => u.id === unitId) : null; },
+  isAvailable: function(classId, subjectId, unitId) { const unit = this.getUnit(classId, subjectId, unitId); return unit ? unit.available : false; }
+};
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = curriculum;
+}

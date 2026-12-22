@@ -1,0 +1,96 @@
+# Tasks
+
+- [x] Create `data/class1-english-unit1.js` with full content.
+- [x] Create `index.html` structure.
+- [x] Create `style.css` with theme variables and responsive layout.
+- [x] Create `app.js` with core logic, quiz handlers, and theme switching.
+- [x] Add horizontal tab bar with 9 tabs (Summary, Characters, MCQs, Fill in the Blanks, True/False, Important Questions, Word Meanings, Quick Revision, My Mistakes) - single visible section with smooth fade/slide animation.
+- [x] Subtle low-opacity repeating doodle background + centered white/theme card (max-width 900px, margin 24px auto, padding 24px, border-radius 16px, box-shadow) - 100% readable in Light, Dark, Sepia.
+- [x] Style tabs: flex-wrap, rounded pill buttons, active tab highlighted with accent color.
+- [x] Wire up MCQs: clickable options, correct=green, wrong=red, feedback box + explanation.
+- [x] Wire up Fill in the Blanks: typing input + Check button, empty input warning, case-insensitive UPPERCASE comparison, ✅/❌ feedback.
+- [x] Wire up True/False: clickable buttons, clear green/red feedback in all themes.
+- [x] My Mistakes: saves mistakes in localStorage with `sb_` prefix in real time.
+- [x] Settings drawer: gear icon opens smooth right-side slide-in drawer with Light/Dark/Sepia theme, Font Size Small/Medium/Large. "Reset My Answers" button with confirmation clears MCQ/Fill/TrueFalse/Mistakes from localStorage, keeps theme/font settings.
+- [x] Fix Settings icon to use `assets/gear.png`.
+- [x] Fix sidebar "Settings" button to open Settings drawer.
+- [x] Fix sidebar "Theme" button to open Theme selector.
+- [x] CSS variables for all colors - no hardcoded white boxes in dark mode.
+- [x] Validate with `node --check` commands.
+- [x] Process `assets/book-logo.png` to `assets/logo.png` (transparency).
+- [x] Redesigned the Gen-Z quote at the top of the StudyBridge Dashboard into a main attractive hero element: outlined box with accent border and accent-tinted background, larger bold italic multi-line text in `var(--accent)` color. Verified syntax with `node --check` and tested successfully.
+- [x] Left sidebar (collapsible/top bar on mobile): StudyBridge logo + name, Home/Search/My Progress & Mistakes nav, Theme switcher + Settings gear (existing drawer works), badge "100% Free · No Login · Works Offline".
+- [x] Dashboard hero banner: greeting "What do you want to study today?", instant Search input with dropdown results across Classes/Subjects/Units/keywords, "Continue Studying" button (shows only with sb_ progress), live progress summary from sb_ localStorage keys (MCQs answered / Fill-in-the-blanks / True/False / Mistakes).
+- [x] Class cards grid (3x2 desktop, 2 cols tablet, 1-2 mobile): Class 1 Available green accent clickable; Class 2-6 Coming Soon muted cards with friendly toast (NO fake chapters).
+- [x] Navigation hierarchy: Class 1 View (subject grid: English Available, Maths/EVS/Hindi Coming Soon) → English View (units list: Unit 1 Available with Start Studying + progress; other units Coming Soon) → Unit 1 opens EXISTING study tab interface (9 tabs all work).
+- [x] Breadcrumb / Back buttons at every level: Home > Class 1 > English > Unit 1 with smooth slide/fade transitions.
+- [x] Clean curriculum catalog `data/curriculum.js` defining Classes → Subjects → Units with ONLY Class 1 → English → Unit 1 available:true, everything else available:false Coming Soon; NO content generated for other classes/subjects/chapters.
+- [x] Keep data/class1-english-unit1.js intact and reused; existing sb_ localStorage prefix reused for progress/mistakes; no new non-sb_ keys.
+- [x] All colors via CSS variables for Light/Dark/Sepia; Sepia theme colors unchanged; no hardcoded white boxes in dark mode; cards friendly for young students (rounded corners, emoji icons, big click targets).
+- [x] Search empty-state "No results found — try Class 1 English" present.
+- [x] Removed duplicate sidebar expand toggle button and duplicate sidebar elements; ensured a single clean sidebar rail with centered icons and single toggle button when collapsed.
+- [x] Fixed study view tab bar layout (non-sticky normal flow with solid background, z-index, and proper top spacing so content cards and True/False questions never get covered or overlap).
+- [x] Fixed sidebar collapse/expand toggle button position and design (clean button with ◀/▶ icon, proper size and click target, not cramped next to logo).
+- [x] Validation: node --check app.js && node --check data/class1-english-unit1.js both pass; Playwright browser_snapshot verified study view rendering and tab layout without overlap.
+- [x] Fix the Search navigation bug ensuring sidebar stays visible when clicking Search (app.js: removed sidebar.classList.add('hidden-sidebar') from nav-item click handlers so sidebar remains visible in all views)
+- [x] Verify sidebar stays visible in all views (Home, Search, My Progress & Mistakes, Class/Subject/Unit, Study tabs)
+- [x] Confirm expand/collapse toggle works in every view
+- [x] Use Playwright browser_snapshot to verify: Click "Search" in sidebar -> sidebar still visible and search view opens; Click "Home"/"My Progress & Mistakes" -> verify sidebar stays visible
+- [x] Enhance getUnitProgress to return percent/answered/total breakdown and display in unit card as "X% complete · X of Y questions answered"
+- [x] Add per-tab progress badges in Study view showing answered/total (e.g., "MCQs 0/14") that update dynamically
+- [x] Inject "Continue where you left off" banner in Study view jumping to most recent activity tab via lastActiveTab from localStorage
+- [x] Enlarged dashboard quote box into a hero banner: padding 40px 32px, min-height 200px, text clamp(2.2rem, 4.5vw, 3rem) bold italic centered, accent border + accent-soft tinted bg, all via CSS variables; Light/Dark work, Sepia untouched. Syntax OK with `node --check` on app.js and data/class1-english-unit1.js.
+- [x] Dashboard hero is now a 2-column row: left ~60% green quote box (`.dashboard-hero-quote`), right ~35% "My Progress" placeholder card (`.dashboard-hero-progress`, card bg/border/radius via theme vars, no fake data); equal height via flex align-items: stretch; stacks under 768
+- [x] Fix blank English tabs: add getUnitRawData() window-then-eval resolver in app.js and subject guards in renderStudyView/renderStudyTab so all 9 English chapters render their 9 tabs and Maths still renders its own tabs; validated with node --check app.js and VM-in-context test confirming all 9 English units resolve with full data (10 MCQs, 10 fill, 10 true/false, 2–10 characters each, 8–10 word meanings, summary present); Math math-ch1 resolves with 8 MCQs, 10 fill, 5 true/False.
+- [x] px with quote on top. Placeholder is a future feature — personal record, test scores and history not yet implemented (placeholder only).
+- [x] Wire 5 images into Math Ch 1 Examples (Examples 1–4, train image shared by Examples 5–6); updated Examples 5–6 text/answers to match the train image (engine + 1 blue + red + 2 blue bogies); added `.example-image` CSS (max-width 220px, theme-safe) and `img` rendering in `app.js` renderMathExamples above the steps with lazy load + onerror hide. Validated with `node --check app.js` and `node --check data/math-1-ch1.js`. English chapters and other Math tabs untouched.
+- [x] Tab badges update dynamically from mcqAnswers/fillAnswers/tfAnswers objects
+- [x] Create `data/class1-english-unit2.js` with Unit 2 content (After a Bath & The Bubble, the Straw and the Shoe).
+- [x] Wire Unit 2 into `data/curriculum.js` (available:true under Class 1 English).
+- [x] Add `<script src="data/class1-english-unit2.js"></script>` to `index.html` after unit1.
+- [x] Update `app.js` unit loading to use window.unitData2 for Unit 2 and per-unit localStorage keys (sb_mcq_unit2_, sb_fb_unit2_, sb_tf_unit2_, sb_mistake_unit2_).
+- [x] Validate app.js, curriculum.js, class1-english-unit2.js with node --check
+- [x] Phase 4: Rewrite curriculum to list 9 chapters, new ch1 data file, remove old units, update index.html.
+- [x] Update app.js to dynamically load unit data (class1EnglishCh1, class1EnglishCh2) based on currentUnitId instead of hardcoding Ch 1.
+- [x] Update getUnitProgress to work for any unit by loading data dynamically
+- [x] Wire Ch 3 ("Picture Time") into the app: `app.js` loadUnitData loads `class1EnglishCh3`; per-chapter localStorage keys (sb_mcq_ch3_/sb_fb_ch3_/sb_tf_ch3_) keep Ch 3 separate from Ch 1 and Ch 2
+- [x] Wire Ch 4 ("The Cap-seller and the Monkeys") into the app: `app.js` loadUnitData loads `class1EnglishCh4`; per-chapter localStorage keys (sb_mcq_ch4_/sb_fb_ch4_/sb_tf_ch4_) keep Ch 4 separate from Ch 1, Ch 2, and Ch 3
+- [x] Wire Ch 5 ("A Farm") into the app: created `data/class1-english-ch5.js`; `data/curriculum.js` Ch 5 available:true; `index.html` loads `data/class1-english-ch5.js` after ch4; `app.js` loadUnitData and getUnitProgress load `class1EnglishCh5`; per-chapter localStorage keys (sb_ch5_mcq/sb_ch5_fill/sb_ch5_tf) keep Ch 5 separate from Ch 1–Ch 4
+- [x] Wire Ch 6 ("Fun with Pictures") into the app: created `data/class1-english-ch6.js`; `data/curriculum.js` Ch 6 available:true with dataFile data/class1-english-ch6.js; `index.html` loads `data/class1-english-ch6.js` after ch5; `app.js` loadUnitData and getUnitProgress load `class1EnglishCh6`; per-chapter localStorage keys (sb_mcq_ch6_/sb_fb_ch6_/sb_tf_ch6_/sb_mistake_ch6_) keep Ch 6 separate from Ch 1–Ch 5; Ch 1–Ch 5 untouched and validated intact
+- [x] Wire Ch 7 ("The Food We Eat") into the app: created `data/class1-english-ch7.js`; `data/curriculum.js` Ch 7 available:true with dataFile data/class1-english-ch7.js; `index.html` loads `data/class1-english-ch7.js` after ch6; `app.js` loadUnitData and getUnitProgress load `class1EnglishCh7`; per-chapter localStorage keys (sb_mcq_ch7_/sb_fb_ch7_/sb_tf_ch7_) keep Ch 7 separate from Ch 1–Ch 6; Ch 1–Ch 6 untouched and validated intact
+- [x] Wire Ch 8 ("The Four Seasons") into the app: `data/class1-english-ch8.js` created; `data/curriculum.js` Ch 8 set available:true with dataFile data/class1-english-ch8.js; `index.html` loads `data/class1-english-ch8.js` after ch7; `app.js` loadUnitData and getUnitProgress load `class1EnglishCh8`; per-chapter localStorage keys (sb_mcq_ch8_/sb_fb_ch8_/sb_tf_ch8_) keep Ch 8 separate from Ch 1–Ch 7; Ch 1–Ch 7 untouched and validated intact
+- [x] Wire Ch 9 ("Anandi's Rainbow") into the app: `data/class1-english-ch9.js` created; `data/curriculum.js` Ch 9 set available:true with dataFile data/class1-english-ch9.js; `index.html` loads `data/class1-english-ch9.js` after ch8; `app.js` loadUnitData and getUnitProgress load `class1EnglishCh9`; per-chapter localStorage keys (sb_mcq_ch9_/sb_fb_ch9_/sb_tf_ch9_) keep Ch 9 separate from Ch 1–Ch 8; Ch 1–Ch 8 untouched and validated intact
+- [x] Add Mathematics under Class 1 (available:true, empty units array) in data/curriculum.js; replace hardcoded loadUnitData/getUnitProgress if/else chains in app.js with dynamic window[unit.dataRef] lookup; add tabs array on English subject and render tab bar from currentSubject.tabs via buildTabNav in renderUnitView/renderStudyView; English keeps all 9 tabs, Math declares its own later; validated with node --check on both files.
+- [x] Rewrite Math Ch 1 "Learn" section: headings changed to "What this chapter teaches" / "Let's understand", position-word explanations + 9-word vocabulary (on, under, inside, outside, above, below, before, after, group) + recap added; `app.js` renderMathLearn renders vocab/recap and uses new headings
+- [x] Replace Math Ch 1 "Examples" with the 6 CBSE Ch 1 step-by-step examples (red ball on bed, cat on car, man under tree, cow outside house, before/after red bogie); each with Step 1/2/3
+- [x] Validate data/math-1-ch1.js and app.js with node --check
+- [x] Wire Class 1 Math Ch 1 ("Finding the Furry Cat") into the app: `data/curriculum.js` Maths units set to [{id: 'math-ch1', name: 'Ch 1: Finding the Furry Cat', dataFile: 'data/math-1-ch1.js', dataRef: 'mathClass1Ch1', available: true}] plus tabs array ['learn','examples','visual','practice','quiz','revision','mymistakes']; `index.html` loads `data/math-1-ch1.js` after ch9; `app.js` buildTabNav handles plain-string Math tabs via MATH_TAB_LABELS map; renderStudyTab switches to renderMathLearn/renderMathExamples/renderMathVisual/renderMathPractice/renderMathQuiz/renderMathRevision; Math uses separate localStorage keys (sb_math_practice_<unit>_, sb_math_quiz_<unit>_) and reuses addMistake; English 9-tab behavior unchanged; validated with node --check on app.js, data/curriculum.js, data/math-1-ch1.js.
+- [x] Update Math Ch 1 "Quiz" section in `data/math-1-ch1.js`: replaced the old 10 MCQs with 8 MCQs (each: question, 3 options, correct index, short explanation) covering position words, before/after, above/below, near/far; replaced the old 5 True/False statements with 5 statements each carrying answer + short explanation. Validated with `node --check data/math-1-ch1.js`.
+- [x] Update Math Ch 1 "Revision" section in `data/math-1-ch1.js`: rewrote `quickRevision` to 6 bullet points summarizing position words (on/under/inside/outside/above/below) and when to use each, before/after ordering, grouping/sorting similar things together, and a short recap. Validated with `node --check data/math-1-ch1.js`.
+- [x] Fix Ch 9 ("Anandi's Rainbow") True/False tab rendering in `app.js`: `renderTrueFalse` now emits plain `class="tf-btn"` on first render (no `.correct`/`.wrong`), and `handleTFClick` is the only place that adds `correct`/`wrong` after a user click. Verified `data/class1-english-ch9.js` trueFalse already has correct mixed answers (7 true / 3 false, not 5/5) incl. the three cited False items, so no data edit was needed. A VM harness on the shipped `renderTrueFalse` confirmed: with empty `tfAnswers` it emits 20 plain `tf-btn` buttons and 0 `.correct`/`.wrong`/disabled; with restored string answers it renders `.correct` on the answer-matching button, `.wrong` on a wrong pick, and disables both buttons of that item. Badge verified: `updateTabBadges` reads `Object.keys(tfAnswers).length` over `TAB_TOTALS.truefalse`, so a fresh chapter shows 0/10. `node --check` passes on app.js and data/class1-english-ch9.js.
+- [x] Fix blank English tabs: add getUnitRawData() window-then-eval resolver in app.js and subject guards in renderStudyView/renderStudyTab so all 9 English chapters render their 9 tabs and Maths still renders its own tabs; validated with node --check app.js and VM-in-context test confirming all 9 English units resolve with full data (10 MCQs, 10 fill, 10 true/false, 2–10 characters each, 8–10 word meanings, summary present); Math math-ch1 resolves with 8 MCQs, 10 fill, 5 true/False.
+- [x] px with quote on top. Placeholder is a future feature — personal record, test scores and history not yet implemented (placeholder only).
+- [x] Transform Math Chapter 1 "Visual" tab into a flashcard section with 5 items `{ image, text }` in `data/math-1-ch1.js`, `.visual-grid` rendering in `app.js`, and responsive grid CSS in `style.css`. Validated with `node --check`.
+- [x] Wire 5 images into Math Ch 1 Examples (Examples 1–4, train image shared by Examples 5–6); updated Examples 5–6 text/answers to match the train image (engine + 1 blue + red + 2 blue bogies); added `.example-image` CSS (max-width 220px, theme-safe) and `img` rendering in `app.js` renderMathExamples above the steps with lazy load + onerror hide. Validated with `node --check app.js` and `node --check data/math-1-ch1.js`. English chapters and other Math tabs untouched.
+- [x] Math Ch 1 "Visual" tab: wrapped key position words in asterisks in all 5 `visual` item texts in `data/math-1-ch1.js`, rendered via `escapeHtml` + `*word*` to `<span class="visual-highlight">$1</span>` swap in `app.js` renderMathVisual, and added `.visual-highlight { color: var(--accent-color); font-weight: 700; }` to `style.css`. Validated with `node --check app.js && node --check data/math-1-ch1.js`.
+- [x] Fix Math Practice Check logic in app.js.
+- [x] Fix "Reset My Answers" handler in app.js to clear both English and Math localStorage keys (all keys starting with `sb_` except settings like theme, font, sidebar collapsed, and last active tab), ensuring full reset of quizzes, practice, and mistakes across subjects.
+- [x] Class 1 Math Ch 1 "Finding the Furry Cat" (DONE)
+
+## Class 1 Mathematics — Chapters
+
+### Ch 1: Finding the Furry Cat (DONE)
+- [x] data/math-1-ch1.js created (Learn, Examples, Visual, Practice, Quiz, Revision)
+- [x] 5 images in assets/math/ch1/ (ball-on-bed, cat-on-car, man-under-tree, cow-outside-house, train-before-after — all .webp)
+- [x] Examples tab shows 6 cards with image + steps + answer badge
+- [x] Visual tab shows 5 big flashcards with *word* green highlighting via .visual-highlight
+- [x] Practice tab: type + Check works, empty warns, ✅/❌ feedback + locks input
+- [x] Quiz tab: MCQs only (True/False removed), click → feedback + explanation + badge updates
+- [x] Revision tab works
+- [x] Reset My Answers clears Math keys (sb_math_ch1_*) and re-renders UI
+- [x] normalizeUnitData preserves math fields (examples, visual, practice, quiz, revision)
+
+### Ch 2: What is Long? What is Round? (NEXT)
+- [ ] data/math-1-ch2.js
+- [ ] images in assets/math/ch2/
+- [ ] wire into curriculum.js, index.html, app.js

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBridge Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Left sidebar (collapsible / top bar on mobile) -->
+    <aside id="sidebar">
+        <div class="sidebar-header">
+            <img src="assets/logo.png" alt="Logo" width="32" height="32" class="sidebar-logo">
+            <div class="brand">
+                <h2>StudyBridge</h2>
+                <p class="tagline">100% Free · No Login · Works Offline</p>
+            </div>
+            <button type="button" id="sidebar-collapse-btn" class="sidebar-collapse-btn" aria-label="Collapse sidebar" title="Collapse sidebar">
+                ◀
+            </button>
+            <button type="button" id="sidebar-expand-btn-rail" class="sidebar-expand-btn-rail" aria-label="Expand sidebar" title="Expand sidebar">
+                ☰
+            </button>
+        </div>
+
+        <nav class="sidebar-nav" role="navigation" aria-label="Main navigation">
+            <button type="button" class="nav-item active" data-nav="home" aria-selected="true">
+                <span class="nav-icon">🏠</span> Home
+            </button>
+            <button type="button" class="nav-item" data-nav="search">
+                <span class="nav-icon">🔍</span> Search
+            </button>
+            <button type="button" class="nav-item" data-nav="mistakes">
+                <span class="nav-icon">🎯</span> My Progress & Mistakes
+            </button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <nav class="sidebar-settings">
+            <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+                <span class="theme-icon">🎨</span> Theme
+            </button>
+            <button type="button" id="settings-btn" aria-label="Settings">
+                <img src="assets/gear.png" alt="Settings" width="22" height="22"> Settings
+            </button>
+        </div>
+    </aside>
+
+    <!-- Mobile toggle -->
+    <button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-label="Open menu">
+        ☰
+    </button>
+
+    <!-- Main content area -->
+    <main id="main">
+        <!-- Breadcrumb -->
+        <nav id="breadcrumb" class="breadcrumb" aria-label="Breadcrumb" hidden>
+            <ol class="breadcrumb-list"></ol>
+        </nav>
+
+        <!-- Page title -->
+        <header id="page-header" class="page-header">
+            <div id="page-title" class="dashboard-hero-quote">
+                <em>"Rishtedaar aur CCTV camera mein koi farak nahi hota—dono ko bas is baat ki tension hai ki 'Beta aage kya kar raha hai?'"</em>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div id="content" class="content-area" role="main"></div>
+    </main>
+
+    <!-- Settings drawer (existing drawer must still work) -->
+    <aside id="settings-drawer" class="hidden" role="dialog" aria-label="Settings">
+        <div class="drawer-header">
+            <h2>Settings</h2>
+            <button id="close-drawer" aria-label="Close settings">&times;</button>
+        </div>
+        <div class="drawer-content">
+            <section class="setting-group">
+                <h3>Theme</h3>
+                <div class="setting-options">
+                    <button type="button" class="theme-btn" data-theme="light" aria-pressed="true">Light</button>
+                    <button type="button" class="theme-btn" data-theme="dark" aria-pressed="false">Dark</button>
+                    <button type="button" class="theme-btn" data-theme="sepia" aria-pressed="false">Sepia</button>
+                </div>
+            </section>
+            <section class="setting-group">
+                <h3>Font Size</h3>
+                <div class="setting-options">
+                    <button type="button" class="font-btn" data-font="small" aria-pressed="false">Small</button>
+                    <button type="button" class="font-btn" data-font="medium" aria-pressed="true">Medium</button>
+                    <button type="button" class="font-btn" data-font="large" aria-pressed="false">Large</button>
+                </div>
+            </section>
+            <section class="setting-group danger-zone">
+                <button id="reset-all-btn" class="danger-btn">Reset My Answers</button>
+                <p class="reset-note">Clears all quiz progress and mistakes. Keeps theme/font settings.</p>
+            </section>
+        </div>
+    </aside>
+
+    <div id="drawer-overlay" class="hidden" aria-hidden="true"></div>
+    <div id="mobile-overlay" class="mobile-overlay"></div>
+
+    <!-- Data: curriculum -->
+    <script src="data/curriculum.js"></script>
+    <!-- Data: unit content -->
+    <script src="data/class1-english-ch1.js"></script>
+    <script src="data/class1-english-ch2.js"></script>
+    <script src="data/class1-english-ch3.js"></script>
+    <script src="data/class1-english-ch4.js"></script>
+    <script src="data/class1-english-ch5.js"></script>
+    <script src="data/class1-english-ch6.js"></script>
+    <script src="data/class1-english-ch7.js"></script>
+    <script src="data/class1-english-ch8.js"></script>
+    <script src="data/class1-english-ch9.js"></script>
+    <script src="data/math-1-ch1.js"></script>
+    <!-- App logic -->
+    <script src="app.js"></script>
+
+    <footer class="app-footer">
+        Works offline · Save this page to your device.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,2083 @@
+document.addEventListener('DOMContentLoaded', () => {
+  // ============ DOM ELEMENTS ============
+  const sidebar = document.getElementById('sidebar');
+  const sidebarToggle = document.getElementById('sidebar-toggle');
+  const mobileOverlay = document.getElementById('mobile-overlay');
+  const main = document.getElementById('main');
+  const breadcrumbNav = document.getElementById('breadcrumb');
+  const breadcrumbList = breadcrumbNav.querySelector('.breadcrumb-list');
+  const pageTitleEl = document.getElementById('page-title');
+  const content = document.getElementById('content');
+
+  const settingsBtn = document.getElementById('settings-btn');
+  const settingsDrawer = document.getElementById('settings-drawer');
+  const closeDrawer = document.getElementById('close-drawer');
+  const drawerOverlay = document.getElementById('drawer-overlay');
+
+  const tabButtons = document.querySelectorAll('.tab-btn');
+  const themeButtons = document.querySelectorAll('.theme-btn');
+  const fontButtons = document.querySelectorAll('.font-btn');
+  const resetAllBtn = document.getElementById('reset-all-btn');
+  const themeToggle = document.getElementById('theme-toggle');
+
+  let data = {};
+
+  // Normalize unit data (unit-1 or unit-2) into the camelCase field names the
+  // rest of app.js expects (mcqs, fillInTheBlanks, trueFalse, summary, …).
+  // Unit 1 uses lowercase keys (mcqs, fillInTheBlanks, trueFalse, summary…);
+  // Unit 2 uses PascalCase/spaced keys (MCQs, "Fill in the Blanks", TrueFalse, Summary…).
+  // MCQ item fields also differ (q/correct vs question/answer), so normalize those too.
+  function normalizeUnitData(raw) {
+    if (!raw) return {};
+    const mcqs = (raw.mcqs || raw.MCQs || []).map(m => ({
+      q: m.q !== undefined ? m.q : m.question,
+      options: m.options || [],
+      correct: m.correct !== undefined ? m.correct : m.answer,
+      explanation: m.explanation || ''
+    }));
+    const fillInTheBlanks = (raw.fillInTheBlanks || raw['Fill in the Blanks'] || []).map(f => ({
+      q: f.q !== undefined ? f.q : f.question,
+      answer: f.answer || ''
+    }));
+    const trueFalse = (raw.trueFalse || raw.TrueFalse || []).map(t => ({
+      q: t.q !== undefined ? t.q : t.statement,
+      // Accept answer/answer_text: a boolean, or a boolean stored as the
+      // string "true"/"false" (or "yes"/"no") from data files or localStorage.
+      answer: (() => {
+        const rawAnswer = t.answer;
+        if (typeof rawAnswer === 'string') {
+          const v = rawAnswer.trim().toLowerCase();
+          if (v === 'true' || v === 'yes') return true;
+          if (v === 'false' || v === 'no') return false;
+        }
+        return rawAnswer === true || rawAnswer === 1;
+      })()
+    }));
+    const importantQuestions = (raw.importantQuestions || raw['Important Questions'] || []).map(i => ({
+      q: i.q !== undefined ? i.q : i.question,
+      a: i.a !== undefined ? i.a : i.answer
+    }));
+    return {
+      summary: raw.summary || raw.Summary || {},
+      characters: raw.characters || raw.Characters || [],
+      mcqs,
+      fillInTheBlanks,
+      trueFalse,
+      importantQuestions,
+      wordMeanings: raw.wordMeanings || raw['Word Meanings'] || [],
+      vocabulary: raw.vocabulary || raw['Vocabulary'] || [],
+      quickRevision: raw.quickRevision || raw['Quick Revision'] || [],
+      // Math fields
+      examples: raw.examples || [],
+      visual: raw.visual || []
+    };
+  }
+
+  // Default 9 English tabs; subjects can override via curriculum.js `tabs`.
+  const DEFAULT_TABS = [
+    { id: 'summary', label: '📖 Summary' },
+    { id: 'characters', label: '🎭 Characters' },
+    { id: 'mcqs', label: '✅ MCQs', badge: 'mcqs' },
+    { id: 'fillblanks', label: '✍️ Fill in the Blanks', badge: 'fillblanks' },
+    { id: 'truefalse', label: '✔️ True/False', badge: 'truefalse' },
+    { id: 'important', label: '❓ Important Questions' },
+    { id: 'wordmeanings', label: '📚 Word Meanings' },
+    { id: 'quickrevision', label: '⚡ Quick Revision' },
+    { id: 'mymistakes', label: '🎯 My Mistakes' }
+  ];
+
+  // Plain-string tab IDs used by Maths, mapped to human-friendly labels.
+  const MATH_TAB_LABELS = {
+    learn: 'Learn',
+    examples: 'Examples',
+    visual: 'Visual',
+    practice: 'Practice',
+    quiz: 'Quiz',
+    revision: 'Revision',
+    mymistakes: 'My Mistakes'
+  };
+
+  // Build the tab-bar HTML from a subject's tabs config (defaults to the 9 English tabs).
+  // Maths tabs are plain string IDs (e.g. 'learn'); English tabs are {id,label,badge} objects.
+  function buildTabNav(subject) {
+    const tabs = (subject && subject.tabs) || DEFAULT_TABS;
+    const active = currentTab || 'summary';
+    const items = tabs.map(tab => {
+      const tabId = typeof tab === 'string' ? tab : tab.id;
+      const label = typeof tab === 'string' ? (MATH_TAB_LABELS[tabId] || tabId) : tab.label;
+      const badgeEl = tab.badge ? ` <span class="tab-badge">0/${TAB_TOTALS[tab.badge] || 0}</span>` : '';
+      const isActive = tabId === active;
+      return `<button role="tab" data-tab="${escapeHtml(tabId)}" aria-selected="${isActive}" class="tab-btn${isActive ? ' active' : ''}">${escapeHtml(label)}${badgeEl}</button>`;
+    }).join('');
+    return `
+      <nav class="tab-bar" role="tablist" aria-label="Study sections">
+        ${items}
+      </nav>
+      <div class="container">
+        <main id="study-content" role="tabpanel"></main>
+      </div>
+    `;
+  }
+
+  // Tab IDs declared by the current subject (English: 9 {id,label} tabs; Maths: string IDs).
+  function getTabIds(sub) {
+    const tabs = (sub && sub.tabs) || DEFAULT_TABS;
+    return tabs.map(t => (typeof t === 'string' ? t : t.id));
+  }
+
+  // Resolve a unit's data object from its config dataRef. Math files attach the
+  // data to window, while English data files only declare a top-level const
+  // (global lexical scope, not a window property), so fall back to an indirect
+  // eval lookup. Returns {} when nothing is found so views load safely.
+  function getUnitRawData(unit) {
+    if (!unit || !unit.dataRef) return {};
+    if (window[unit.dataRef]) return window[unit.dataRef];
+    try {
+      const resolved = (0, eval)(unit.dataRef);
+      if (resolved) return resolved;
+    } catch (e) {
+      // Data not defined in this scope; fall through to the empty object.
+    }
+    return {};
+  }
+
+  // Load unit data based on current unit ID using the unit config's dataRef.
+  // Falls back to an empty object so subjects with no data (e.g. Maths) load safely.
+  function loadUnitData(unitId) {
+    const unit = curriculum.getUnit(currentClassId, currentSubjectId, unitId);
+    const raw = getUnitRawData(unit);
+
+    data = normalizeUnitData(raw);
+    TAB_TOTALS = {
+      mcqs: data.mcqs.length,
+      fillblanks: data.fillInTheBlanks.length,
+      truefalse: data.trueFalse.length,
+      quiz: data.mcqs.length
+    };
+  }
+
+  // Unit tag infix for per-unit localStorage keys (mistakes + per-tab resets).
+  function unitTag() {
+    return '_' + currentUnitId;
+  }
+
+  // Build a per-unit localStorage key
+  function lsKey(type, idx) {
+    return 'sb_' + type + '_' + currentUnitId + '_' + idx;
+  }
+
+  // ============ STATE ============
+  // Tab-specific question totals for progress badges (filled when a unit loads)
+  let TAB_TOTALS = {
+    mcqs: 0,
+    fillblanks: 0,
+    truefalse: 0
+  };
+
+  let currentLevel = 'home'; // 'home' | 'class' | 'subject' | 'unit' | 'study'
+  let currentClassId = null;
+  let currentSubjectId = null;
+  let currentUnitId = null;
+  let currentTab = 'summary';
+
+  let mcqAnswers = {};
+  let fillAnswers = {};
+  let tfAnswers = {};
+  let mistakes = [];
+  let mcqOrder = [];
+  let fillOrder = [];
+  let tfOrder = [];
+  let lastActiveTab = 'summary';
+
+  // Load State
+  function loadState(unitId) {
+    mcqAnswers = {};
+    fillAnswers = {};
+    tfAnswers = {};
+    mistakes = [];
+
+    // Use unit-specific localStorage keys
+    const tag = '_' + unitId;
+    const mcqPrefix = 'sb_mcq' + tag + '_';
+    const fbPrefix = 'sb_fb' + tag + '_';
+    const tfPrefix = 'sb_tf' + tag + '_';
+    const mistakePrefix = 'sb_mistake' + tag + '_';
+
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      const val = localStorage.getItem(key);
+      if (key.startsWith(mcqPrefix)) {
+        mcqAnswers[parseInt(key.slice(mcqPrefix.length), 10)] = parseInt(val, 10);
+      } else if (key.startsWith(fbPrefix)) {
+        fillAnswers[parseInt(key.slice(fbPrefix.length), 10)] = val;
+      } else if (key.startsWith(tfPrefix)) {
+        tfAnswers[parseInt(key.slice(tfPrefix.length), 10)] = val;
+      } else if (key.startsWith(mistakePrefix)) {
+        mistakes.push(JSON.parse(val));
+      }
+    }
+
+    // Load last active tab (shared across units)
+    lastActiveTab = localStorage.getItem('sb_last_tab') || 'summary';
+
+    // Load theme/font settings
+    const theme = localStorage.getItem('sb_theme') || 'light';
+    const font = localStorage.getItem('sb_font') || 'medium';
+
+    document.body.className = `${theme} font-${font}`;
+
+    themeButtons.forEach(btn => {
+      btn.setAttribute('aria-pressed', btn.dataset.theme === theme);
+    });
+    fontButtons.forEach(btn => {
+      btn.setAttribute('aria-pressed', btn.dataset.font === font);
+    });
+  }
+
+  // Save last active tab to localStorage
+  function saveLastTab(tabName) {
+    lastActiveTab = tabName;
+    localStorage.setItem('sb_last_tab', tabName);
+  }
+
+  function saveTheme(theme) {
+    localStorage.setItem('sb_theme', theme);
+    document.body.classList.remove('light', 'dark', 'sepia');
+    document.body.classList.add(theme);
+  }
+
+  function saveFont(font) {
+    localStorage.setItem('sb_font', font);
+    document.body.classList.remove('font-small', 'font-medium', 'font-large');
+    document.body.classList.add(`font-${font}`);
+  }
+
+  // ============ UTILITIES ============
+  function escapeHtml(text) {
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  }
+
+  function toast(message, duration = 2500) {
+    let toastEl = document.getElementById('sb-toast');
+    if (!toastEl) {
+      toastEl = document.createElement('div');
+      toastEl.id = 'sb-toast';
+      toastEl.className = 'toast-notification';
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    setTimeout(() => {
+      toastEl.classList.remove('show');
+    }, duration);
+  }
+
+  function shuffleArray(array) {
+    const shuffled = [...array];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return shuffled;
+  }
+
+  function initializeQuestionOrders() {
+    mcqOrder = shuffleArray(data.mcqs.map((_, i) => i));
+    fillOrder = shuffleArray(data.fillInTheBlanks.map((_, i) => i));
+    tfOrder = shuffleArray(data.trueFalse.map((_, i) => i));
+  }
+
+  function resetQuestionOrders() {
+    mcqOrder = shuffleArray(data.mcqs.map((_, i) => i));
+    fillOrder = shuffleArray(data.fillInTheBlanks.map((_, i) => i));
+    tfOrder = shuffleArray(data.trueFalse.map((_, i) => i));
+  }
+
+  // ============ LEVEL NAVIGATION ============
+  function getClassLabel(id) {
+    const cls = curriculum.getClass(id);
+    return cls ? cls.name : id;
+  }
+
+  function getSubjectLabel(classId, subjectId) {
+    const sub = curriculum.getSubject(classId, subjectId);
+    return sub ? sub.name : subjectId;
+  }
+
+  function getUnitLabel(classId, subjectId, unitId) {
+    const unit = curriculum.getUnit(classId, subjectId, unitId);
+    return unit ? unit.name : unitId;
+  }
+
+  function updateBreadcrumb() {
+    breadcrumbList.innerHTML = '';
+
+    const crumbs = [
+      { label: 'Home', nav: 'home' }
+    ];
+
+    if (currentClassId) {
+      crumbs.push({ label: getClassLabel(currentClassId), nav: `class:${currentClassId}` });
+    }
+    if (currentSubjectId) {
+      crumbs.push({ label: getSubjectLabel(currentClassId, currentSubjectId), nav: `subject:${currentSubjectId}` });
+    }
+    if (currentUnitId) {
+      crumbs.push({ label: getUnitLabel(currentClassId, currentSubjectId, currentUnitId), nav: `unit:${currentUnitId}` });
+    }
+    if (currentLevel === 'study') {
+      crumbs.push({ label: 'Study', nav: 'study' });
+    }
+
+    crumbs.forEach((crumb, idx) => {
+      const li = document.createElement('li');
+      const isLast = idx === crumbs.length - 1;
+      li.innerHTML = isLast
+        ? `<span>${escapeHtml(crumb.label)}</span>`
+        : `<button type="button" class="breadcrumb-link" data-nav="${crumb.nav}">${escapeHtml(crumb.label)}</button>`;
+      breadcrumbList.appendChild(li);
+    });
+
+    breadcrumbNav.hidden = currentLevel === 'home';
+
+    // Wire up breadcrumb clicks
+    breadcrumbList.querySelectorAll('.breadcrumb-link').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const nav = btn.dataset.nav;
+        if (nav === 'home') {
+          switchLevel('home');
+        } else if (nav.startsWith('class:')) {
+          switchLevel('class', nav.split(':')[1]);
+        } else if (nav.startsWith('subject:')) {
+          switchLevel('subject', currentClassId, nav.split(':')[1]);
+        } else if (nav.startsWith('unit:')) {
+          switchLevel('unit', currentClassId, currentSubjectId, nav.split(':')[1]);
+        }
+      });
+    });
+  }
+
+  function updatePageTitle() {
+    const pageHeader = document.getElementById('page-header');
+    if (currentLevel === 'home') {
+      pageHeader.style.display = '';
+      pageTitleEl.innerHTML = `
+        <div class="dashboard-hero-row">
+          <div class="dashboard-hero-quote">
+            <em>"Rishtedaar aur CCTV camera mein koi farak nahi hota—dono ko bas is baat ki tension hai ki 'Beta aage kya kar raha hai?'"</em>
+          </div>
+          <aside class="dashboard-hero-progress" aria-label="My progress placeholder">
+            <h3>My Progress</h3>
+            <p>Personal study record, test scores and history will appear here soon.</p>
+          </aside>
+        </div>
+      `;
+    } else {
+      // Non-home levels render their single heading (with the back button) inside
+      // .level-header. Clear the page-title area here to avoid a duplicate heading
+      // (the green-outlined box) appearing above the Back button.
+      pageHeader.style.display = 'none';
+      pageTitleEl.innerHTML = '';
+    }
+  }
+
+  function getTitleForLevel() {
+    if (currentLevel === 'class') return getClassLabel(currentClassId);
+    if (currentLevel === 'subject') return `${getClassLabel(currentClassId)} · ${getSubjectLabel(currentClassId, currentSubjectId)}`;
+    if (currentLevel === 'unit') return `${getClassLabel(currentClassId)} · ${getSubjectLabel(currentClassId, currentSubjectId)} · ${getUnitLabel(currentClassId, currentSubjectId, currentUnitId)}`;
+    if (currentLevel === 'study') return 'Studying · Unit 1';
+    return '';
+  }
+
+  function switchLevel(level, classId, subjectId, unitId) {
+    currentLevel = level;
+    currentClassId = classId || null;
+    currentSubjectId = subjectId || null;
+    currentUnitId = unitId || null;
+
+    // Load this unit's data and per-unit progress from localStorage
+    if (level === 'unit' || level === 'study') {
+      loadUnitData(currentUnitId || 'unit-1');
+      loadState(currentUnitId || 'unit-1');
+    }
+
+    updateBreadcrumb();
+    updatePageTitle();
+    renderCurrentLevel();
+  }
+
+  function goBack() {
+    if (currentLevel === 'study') {
+      switchLevel('unit', currentClassId, currentSubjectId, currentUnitId);
+    } else if (currentLevel === 'unit') {
+      switchLevel('subject', currentClassId, currentSubjectId);
+    } else if (currentLevel === 'subject') {
+      switchLevel('class', currentClassId);
+    } else {
+      switchLevel('home');
+    }
+  }
+
+  // ============ RENDERERS ============
+  function renderCurrentLevel() {
+    switch (currentLevel) {
+      case 'home': renderHome(); break;
+      case 'class': renderClassView(); break;
+      case 'subject': renderSubjectView(); break;
+      case 'unit': renderUnitView(); break;
+      case 'study': renderStudyView(); break;
+    }
+  }
+
+  // ---- Home / Dashboard ----
+  function getProgressStats() {
+    const mcqCount = Object.keys(mcqAnswers).length;
+    const fillCount = Object.keys(fillAnswers).length;
+    const tfCount = Object.keys(tfAnswers).length;
+    const mistakesCount = mistakes.length;
+    return { mcqCount, fillCount, tfCount, mistakesCount };
+  }
+
+  function hasProgress() {
+    return Object.keys(mcqAnswers).length > 0 ||
+           Object.keys(fillAnswers).length > 0 ||
+           Object.keys(tfAnswers).length > 0 ||
+           mistakes.length > 0;
+  }
+
+  function renderHome() {
+    const { mcqCount, fillCount, tfCount, mistakesCount } = getProgressStats();
+
+    content.innerHTML = `
+      <!-- Hero / Search banner -->
+      <div class="dashboard-hero">
+        <div class="search-wrapper">
+          <input type="search" id="search-input" placeholder="Search classes, subjects, units..." aria-label="Search curriculum">
+          <div class="search-results" id="search-results"></div>
+        </div>
+        ${hasProgress() ? `
+          <button type="button" id="continue-btn" class="continue-btn">
+            <span>▶</span> Continue Studying
+          </button>
+        ` : ''}
+        <div class="progress-summary">
+          <div class="progress-item">
+            <div class="label">MCQs answered</div>
+            <div class="value">${mcqCount}</div>
+          </div>
+          <div class="progress-item">
+            <div class="label">Fill-in-the-blanks</div>
+            <div class="value">${fillCount}</div>
+          </div>
+          <div class="progress-item">
+            <div class="label">True / False</div>
+            <div class="value">${tfCount}</div>
+          </div>
+          <div class="progress-item">
+            <div class="label">Mistakes</div>
+            <div class="value">${mistakesCount}</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Class cards -->
+      <div class="sections-title">📚 Classes</div>
+      <div class="class-grid" id="class-grid">
+        <!-- injected by JS -->
+      </div>
+    `;
+
+    // Render class cards
+    const classGrid = document.getElementById('class-grid');
+    classGrid.innerHTML = curriculum.classes.map(cls => `
+      <div class="class-card ${cls.available ? 'available' : 'coming-soon'}"
+        data-class="${cls.id}"
+        ${cls.available ? '' : 'disabled'}
+      >
+        <span class="card-emoji">${cls.emoji}</span>
+        <div class="card-info">
+          <div class="card-name">${escapeHtml(cls.name)}</div>
+          <div class="card-status">${cls.available ? 'Available' : 'Coming Soon'}</div>
+        </div>
+        <span class="card-arrow">▶</span>
+      </div>
+    `).join('');
+
+    classGrid.querySelectorAll('.class-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const clsId = card.dataset.class;
+        const cls = curriculum.getClass(clsId);
+        if (!cls.available) {
+          toast(`${cls.name} content is coming soon!`);
+          return;
+        }
+        switchLevel('class', clsId);
+      });
+    });
+
+    // Continue button — resumes at the last active tab
+    const continueBtn = document.getElementById('continue-btn');
+    if (continueBtn) {
+      continueBtn.addEventListener('click', () => {
+        switchLevel('unit', 'class-1', 'english', 'ch1');
+        setTimeout(() => {
+          currentTab = lastActiveTab;
+          renderStudyView();
+        }, 0);
+      });
+    }
+
+    // Search
+    const searchInput = document.getElementById('search-input');
+    const searchResults = document.getElementById('search-results');
+
+    function performSearch(query) {
+      const q = query.toLowerCase().trim();
+      searchResults.innerHTML = '';
+
+      if (!q) {
+        searchResults.classList.remove('show');
+        return;
+      }
+
+      const results = [];
+
+      // Search classes
+      curriculum.classes.forEach(cls => {
+        if (cls.name.toLowerCase().includes(q)) {
+          results.push({ type: 'class', id: cls.id, label: cls.name, emoji: cls.emoji, available: cls.available });
+        }
+      });
+
+      // Search subjects
+      curriculum.classes.forEach(cls => {
+        cls.subjects.forEach(sub => {
+          if (sub.name.toLowerCase().includes(q)) {
+            results.push({ type: 'subject', classId: cls.id, subjectId: sub.id, label: `${cls.name} · ${sub.name}`, emoji: sub.emoji, available: sub.available });
+          }
+        });
+      });
+
+      // Search units
+      curriculum.classes.forEach(cls => {
+        cls.subjects.forEach(sub => {
+          sub.units.forEach(unit => {
+            if (unit.name.toLowerCase().includes(q)) {
+              results.push({ type: 'unit', classId: cls.id, subjectId: sub.id, unitId: unit.id, label: `${cls.name} · ${sub.name} · ${unit.name}`, emoji: '📖', available: unit.available });
+            }
+          });
+        });
+      });
+
+      // Search keywords (happy, pigs, wolf, etc.)
+      const keywords = ['hands', 'poem', 'body', 'child', 'greetings', 'picture', 'monkeys', 'farm', 'food', 'seasons', 'rainbow'];
+      keywords.forEach(kw => {
+        if (q.includes(kw)) {
+          results.push({ type: 'unit', classId: 'class-1', subjectId: 'english', unitId: 'ch1', label: `Ch 1: Two Little Hands`, emoji: '📖', available: true });
+        }
+      });
+
+      // Deduplicate
+      const seen = new Set();
+      const unique = results.filter(r => {
+        const key = `${r.type}:${r.classId || ''}:${r.subjectId || ''}:${r.unitId || ''}:${r.id || ''}`;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+
+      if (unique.length === 0) {
+        searchResults.innerHTML = '<div class="search-empty">No results found — try "Class 1 English"</div>';
+        searchResults.classList.add('show');
+        return;
+      }
+
+      unique.forEach(r => {
+        const item = document.createElement('div');
+        item.className = 'search-item';
+        item.innerHTML = `
+          <span>${r.emoji}</span>
+          <div>
+            <div class="search-item-label">${escapeHtml(r.label)}</div>
+            ${r.available ? '<div class="search-item-status" style="color:var(--correct-color);font-size:0.72rem;text-transform:uppercase;">Available</div>' : '<div class="search-item-status" style="color:var(--wrong-color);font-size:0.72rem;text-transform:uppercase;">Coming Soon</div>'}
+          </div>
+        `;
+        item.addEventListener('click', () => {
+          searchResults.classList.remove('show');
+          searchInput.value = '';
+          if (r.type === 'class' && r.available) {
+            switchLevel('class', r.id);
+          } else if (r.type === 'subject' && r.available) {
+            switchLevel('subject', r.classId, r.subjectId);
+          } else if (r.type === 'unit' && r.available) {
+            switchLevel('unit', r.classId, r.subjectId, r.unitId);
+            setTimeout(() => {
+              currentTab = 'summary';
+              renderStudyView();
+            }, 0);
+          } else {
+            toast('This content is coming soon!');
+          }
+        });
+        searchResults.appendChild(item);
+      });
+
+      searchResults.classList.add('show');
+    }
+
+    searchInput.addEventListener('input', (e) => {
+      performSearch(e.target.value);
+    });
+
+    searchInput.addEventListener('focus', () => {
+      if (searchInput.value.trim()) performSearch(searchInput.value);
+    });
+
+    // Close search results when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!searchInput.contains(e.target) && !searchResults.contains(e.target)) {
+        searchResults.classList.remove('show');
+      }
+    });
+  }
+
+  // ---- Class View ----
+  function renderClassView() {
+    const cls = curriculum.getClass(currentClassId);
+    if (!cls) return;
+
+    content.innerHTML = `
+      <div class="level-view">
+        <div class="level-header">
+          <button type="button" class="back-btn" id="back-from-class">
+            <span class="back-icon">◀</span> Back
+          </button>
+          <div>
+            <h1>${escapeHtml(cls.name)}</h1>
+            <div class="level-subtitle">Choose a subject</div>
+          </div>
+        </div>
+        <div class="sections-title">📘 Subjects</div>
+        <div class="entity-grid" id="subject-grid"></div>
+      </div>
+    `;
+
+    document.getElementById('back-from-class').addEventListener('click', () => goBack());
+
+    const grid = document.getElementById('subject-grid');
+    grid.innerHTML = cls.subjects.map(sub => `
+      <div class="entity-card ${sub.available ? 'available' : 'coming-soon'}"
+        data-subject="${sub.id}"
+        ${sub.available ? '' : 'disabled'}
+      >
+        <span class="entity-emoji">${sub.emoji}</span>
+        <div class="entity-name">${escapeHtml(sub.name)}</div>
+        <div class="entity-status">${sub.available ? 'Available' : 'Coming Soon'}</div>
+        ${sub.available ? '<button type="button" class="start-btn">Open</button>' : ''}
+      </div>
+    `).join('');
+
+    grid.querySelectorAll('.entity-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const subId = card.dataset.subject;
+        const sub = cls.subjects.find(s => s.id === subId);
+        if (!sub.available) {
+          toast(`${sub.name} content is coming soon!`);
+          return;
+        }
+        switchLevel('subject', currentClassId, subId);
+      });
+    });
+  }
+
+  // ---- Subject View ----
+  function renderSubjectView() {
+    const cls = curriculum.getClass(currentClassId);
+    const sub = curriculum.getSubject(currentClassId, currentSubjectId);
+    if (!cls || !sub) return;
+
+    content.innerHTML = `
+      <div class="level-view">
+        <div class="level-header">
+          <button type="button" class="back-btn" id="back-from-subject">
+            <span class="back-icon">◀</span> Back
+          </button>
+          <div>
+            <h1>${escapeHtml(sub.name)}</h1>
+            <div class="level-subtitle">Choose a unit</div>
+          </div>
+        </div>
+        <div class="sections-title">📖 Units</div>
+        <div class="entity-grid" id="unit-grid"></div>
+      </div>
+    `;
+
+    document.getElementById('back-from-subject').addEventListener('click', () => goBack());
+
+    const grid = document.getElementById('unit-grid');
+    grid.innerHTML = sub.units.map(unit => {
+      const progress = getUnitProgress(unit.id);
+      return `
+        <div class="entity-card ${unit.available ? 'available' : 'coming-soon'}"
+          data-unit="${unit.id}"
+          ${unit.available ? '' : 'disabled'}
+        >
+          <span class="entity-emoji">${unit.id === 'unit-1' ? '📖' : '📕'}</span>
+          <div class="entity-name">${escapeHtml(unit.name)}</div>
+          <div class="entity-status">${unit.available ? 'Available' : 'Coming Soon'}</div>
+          ${unit.available ? `<button type="button" class="start-btn">Start Studying</button>` : ''}
+          ${unit.available && progress.percent > 0 ? `<div class="progress-badge">${progress.percent}% complete · ${progress.answered} of ${progress.total} questions answered</div>` : ''}
+        </div>
+      `;
+    }).join('');
+
+    grid.querySelectorAll('.entity-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const unitId = card.dataset.unit;
+        const unit = sub.units.find(u => u.id === unitId);
+        if (!unit.available) {
+          toast(`${unit.name} content is coming soon!`);
+          return;
+        }
+        switchLevel('unit', currentClassId, currentSubjectId, unitId);
+      });
+    });
+  }
+
+  function countLocalStorageKeys(prefix, excludePrefix) {
+    let n = 0;
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (!key || !key.startsWith(prefix)) continue;
+      if (excludePrefix && key.startsWith(excludePrefix)) continue;
+      n++;
+    }
+    return n;
+  }
+
+  function getUnitProgress(unitId) {
+    // Load unit data dynamically via the unit config's dataRef (works for any subject).
+    // Resolved through getUnitRawData so English data files (top-level consts only) load too.
+    const unit = curriculum.getUnit(currentClassId, currentSubjectId, unitId);
+    const raw = getUnitRawData(unit);
+
+    const total = (raw.mcqs || []).length
+      + (raw.fillInTheBlanks || []).length
+      + (raw.trueFalse || []).length;
+
+    // Use unit-specific localStorage keys
+    const mcqPrefix = 'sb_mcq_' + unitId + '_';
+    const fbPrefix = 'sb_fb_' + unitId + '_';
+    const tfPrefix = 'sb_tf_' + unitId + '_';
+
+    const mcqCount = countLocalStorageKeys(mcqPrefix);
+    const fillCount = countLocalStorageKeys(fbPrefix);
+    const tfCount = countLocalStorageKeys(tfPrefix);
+    const answered = mcqCount + fillCount + tfCount;
+
+    return {
+      percent: total > 0 ? Math.round((answered / total) * 100) : 0,
+      answered,
+      total
+    };
+  }
+
+  function getTabLabel(tabName) {
+    const labels = {
+      summary: 'Summary',
+      characters: 'Characters',
+      mcqs: 'MCQs',
+      fillblanks: 'Fill in the Blanks',
+      truefalse: 'True/False',
+      important: 'Important Questions',
+      wordmeanings: 'Word Meanings',
+      quickrevision: 'Quick Revision',
+      mymistakes: 'My Mistakes',
+      // Maths tab labels
+      learn: 'Learn',
+      examples: 'Examples',
+      visual: 'Visual',
+      practice: 'Practice',
+      quiz: 'Quiz',
+      revision: 'Revision'
+    };
+    return labels[tabName] || tabName;
+  }
+
+  // ---- Unit View ----
+  function renderUnitView() {
+    const cls = curriculum.getClass(currentClassId);
+    const sub = curriculum.getSubject(currentClassId, currentSubjectId);
+    const unit = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
+    if (!cls || !sub || !unit) return;
+
+    content.innerHTML = `
+      <div class="level-view unit-tabs-container">
+        <div class="level-header">
+          <button type="button" class="back-btn" id="back-from-unit">
+            <span class="back-icon">◀</span> Back
+          </button>
+          <div>
+            <h1>${escapeHtml(unit.name)}</h1>
+            <div class="level-subtitle">Pick a study section</div>
+          </div>
+        </div>
+        <div class="unit-content" id="unit-tabs"></div>
+      </div>
+    `;
+
+    document.getElementById('back-from-unit').addEventListener('click', () => goBack());
+
+    // Render the existing study tabs inside #unit-tabs
+    const unitTabs = document.getElementById('unit-tabs');
+    unitTabs.innerHTML = buildTabNav(sub);
+
+    // Default to the first tab of the subject's tab set ('summary' for English,
+    // 'learn' for Maths which uses plain string tab IDs).
+    currentTab = (sub.tabs && typeof sub.tabs[0] === 'string') ? sub.tabs[0] : 'summary';
+    initializeQuestionOrders();
+    renderStudyTab(currentTab);
+  }
+
+  // ---- Study View (reuses existing tab interface) ----
+  function renderStudyView() {
+    const cls = curriculum.getClass(currentClassId);
+    const sub = curriculum.getSubject(currentClassId, currentSubjectId);
+    const unit = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
+    if (!cls || !sub || !unit) return;
+
+    content.innerHTML = `
+      <div class="level-view unit-tabs-container">
+        <div class="level-header">
+          <button type="button" class="back-btn" id="back-from-study">
+            <span class="back-icon">◀</span> Back to Unit
+          </button>
+          <div>
+            <h1>${escapeHtml(unit.name)}</h1>
+            <div class="level-subtitle">Studying ${escapeHtml(unit.name)}</div>
+          </div>
+        </div>
+        <div class="unit-content" id="unit-tabs"></div>
+      </div>
+    `;
+
+    document.getElementById('back-from-study').addEventListener('click', () => goBack());
+
+    const unitTabs = document.getElementById('unit-tabs');
+    unitTabs.innerHTML = buildTabNav(sub);
+
+    const subTabIds = getTabIds(sub);
+    // lastActiveTab is shared across subjects, so only show the banner when the
+    // saved tab exists in the current subject.
+    const lastTabValid = subTabIds.indexOf(lastActiveTab) !== -1;
+
+    const container = unitTabs.querySelector('.container');
+    if (container && hasProgress() && lastTabValid && lastActiveTab !== 'summary') {
+      container.insertAdjacentHTML('afterbegin', `
+        <div class="continue-banner" role="alert">
+          <p>Continue where you left off — <strong>${getTabLabel(lastActiveTab)}</strong></p>
+          <button type="button" class="continue-banner-btn" id="continue-last-tab-btn">Jump to ${getTabLabel(lastActiveTab)}</button>
+        </div>
+      `);
+    }
+
+    const continueLastTabBtn = document.getElementById('continue-last-tab-btn');
+    if (continueLastTabBtn) {
+      continueLastTabBtn.addEventListener('click', () => {
+        renderStudyTab(lastActiveTab);
+      });
+    }
+
+    // Normalize the current tab to this subject's tab list so a stale value from
+    // another subject can never render foreign content.
+    if (!currentTab || subTabIds.indexOf(currentTab) === -1) {
+      currentTab = subTabIds[0] || 'summary';
+    }
+    initializeQuestionOrders();
+    renderStudyTab(currentTab);
+  }
+
+
+  function renderStudyTab(tabName) {
+    const sub = curriculum.getSubject(currentClassId, currentSubjectId);
+    const tabIds = getTabIds(sub);
+
+    // Only render tabs that belong to the current subject: a stale tab ID from
+    // another subject (for example a Maths 'learn' left in lastActiveTab while
+    // viewing an English chapter) must never reach the other subject's renderers.
+    if (tabIds.indexOf(tabName) === -1) {
+      tabName = tabIds[0] || 'summary';
+    }
+    currentTab = tabName;
+
+    const studyContent = document.getElementById('study-content');
+    if (!studyContent) return;
+
+    const tabBtns = document.querySelectorAll('#unit-tabs .tab-btn');
+    tabBtns.forEach(btn => {
+      const isActive = btn.dataset.tab === tabName;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-selected', isActive);
+    });
+
+    studyContent.style.animation = 'none';
+    studyContent.offsetHeight;
+    studyContent.style.animation = '';
+
+    switch (tabName) {
+      case 'summary': renderSummary(studyContent); break;
+      case 'characters': renderCharacters(studyContent); break;
+      case 'mcqs': renderMCQs(studyContent); break;
+      case 'fillblanks': renderFillBlanks(studyContent); break;
+      case 'truefalse': renderTrueFalse(studyContent); break;
+      case 'important': renderImportantQuestions(studyContent); break;
+      case 'wordmeanings': renderWordMeanings(studyContent); break;
+      case 'quickrevision': renderQuickRevision(studyContent); break;
+      case 'mymistakes': renderMyMistakes(studyContent); break;
+      // ---- Maths tabs (Class 1, Ch 1: Finding the Furry Cat) ----
+      case 'learn': renderMathLearn(studyContent); break;
+      case 'examples': renderMathExamples(studyContent); break;
+      case 'visual': renderMathVisual(studyContent); break;
+      case 'practice': renderMathPractice(studyContent); break;
+      case 'quiz': renderMathQuiz(studyContent); break;
+      case 'revision': renderMathRevision(studyContent); break;
+    }
+
+    tabBtns.forEach(btn => {
+      btn.removeEventListener('click', handleTabClick);
+      btn.addEventListener('click', handleTabClick);
+    });
+
+    updateTabBadges();
+  }
+
+  function handleTabClick(e) {
+    saveLastTab(e.target.dataset.tab);
+    renderStudyTab(e.target.dataset.tab);
+  }
+
+  function updateTabBadges() {
+    const mcqCount = Object.keys(mcqAnswers).length;
+    const fillCount = Object.keys(fillAnswers).length;
+    const tfCount = Object.keys(tfAnswers).length;
+    document.querySelectorAll('#unit-tabs .tab-btn').forEach(btn => {
+      const badge = btn.querySelector('.tab-badge');
+      if (!badge) return;
+      const tab = btn.dataset.tab;
+      if (tab === 'mcqs') badge.textContent = `${mcqCount}/${TAB_TOTALS.mcqs}`;
+      else if (tab === 'fillblanks') badge.textContent = `${fillCount}/${TAB_TOTALS.fillblanks}`;
+      else if (tab === 'truefalse') badge.textContent = `${tfCount}/${TAB_TOTALS.truefalse}`;
+      else if (tab === 'quiz') badge.textContent = `${Object.keys(mcqAnswers).length}/${TAB_TOTALS.mcqs}`;
+    });
+  }
+
+  // ============ EXISTING RENDER FUNCTIONS (adapted to target container) ============
+  function renderSummary(container) {
+    container.innerHTML = `
+      <h2>Summary</h2>
+      <div class="section-card">
+        <h3>Short Summary</h3>
+        <p class="summary-text">${escapeHtml(data.summary?.short || 'Summary not available.')}</p>
+      </div>
+      <div class="section-card">
+        <h3>Detailed Summary</h3>
+        <p class="summary-text">${escapeHtml(data.summary?.detailed || 'Detailed summary not available.')}</p>
+      </div>
+    `;
+  }
+
+  function renderCharacters(container) {
+    const characters = data.characters || [];
+    container.innerHTML = `
+      <h2>Characters</h2>
+      <div class="characters-grid">
+        ${characters.map(c => `
+          <div class="character-card">
+            <div class="name">${escapeHtml(c.name)}</div>
+            <div class="desc">${escapeHtml(c.description)}</div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  function renderMCQs(container) {
+    const mcqs = data.mcqs || [];
+    const order = mcqOrder.length > 0 ? mcqOrder : mcqs.map((_, i) => i);
+    container.innerHTML = `
+      <h2>MCQ Quiz</h2>
+      ${order.map((originalIndex, displayIndex) => {
+        const item = mcqs[originalIndex];
+        const userAnswer = mcqAnswers[originalIndex];
+        return `
+        <div class="quiz-item" id="mcq_${originalIndex}">
+          <p class="question">${displayIndex + 1}. ${escapeHtml(item.q)}</p>
+          <div class="quiz-options" data-index="${originalIndex}">
+            ${item.options.map((opt, optIndex) => `
+              <button type="button"
+                class="mcq-option${userAnswer === optIndex ? (optIndex === item.correct ? ' correct' : ' wrong') : ''}"
+                data-index="${optIndex}"
+                ${userAnswer !== undefined ? 'disabled' : ''}
+              >${escapeHtml(opt)}</button>
+            `).join('')}
+          </div>
+          ${userAnswer !== undefined ? `
+            <div class="feedback ${userAnswer === item.correct ? 'correct' : 'wrong'}">
+              ${userAnswer === item.correct ? '✅ Correct!' : '❌ Wrong'}
+              <br>Explanation: ${escapeHtml(item.explanation)}
+            </div>
+          ` : ''}
+        </div>
+        `;
+      }).join('')}
+      ${Object.keys(mcqAnswers).length > 0 ? `
+        <div class="reset-section">
+          <button type="button" id="reset-mcqs-btn" class="reset-btn">Reset My Answers</button>
+        </div>
+      ` : ''}
+    `;
+
+    container.querySelectorAll('.mcq-option:not(.answered)').forEach(btn => {
+      btn.addEventListener('click', handleMCQClick);
+    });
+
+    const resetMCQsBtn = document.getElementById('reset-mcqs-btn');
+    if (resetMCQsBtn) {
+      resetMCQsBtn.addEventListener('click', resetMCQs);
+    }
+  }
+
+  function handleMCQClick(e) {
+    const btn = e.target;
+    const optionIndex = parseInt(btn.dataset.index, 10);
+    const container = btn.closest('.quiz-options');
+    const questionIndex = parseInt(container.dataset.index, 10);
+    const item = data.mcqs[questionIndex];
+    const isCorrect = optionIndex === item.correct;
+
+    container.querySelectorAll('.mcq-option').forEach(b => {
+      b.classList.add('answered');
+      b.disabled = true;
+      const idx = parseInt(b.dataset.index, 10);
+      if (idx === item.correct) b.classList.add('correct');
+      if (idx === optionIndex && !isCorrect) b.classList.add('wrong');
+    });
+
+    mcqAnswers[questionIndex] = optionIndex;
+    localStorage.setItem(lsKey('mcq', questionIndex), optionIndex);
+
+    const feedback = document.createElement('div');
+    feedback.className = `feedback ${isCorrect ? 'correct' : 'wrong'}`;
+    feedback.innerHTML = `${isCorrect ? '✅ Correct!' : '❌ Wrong'}<br>Explanation: ${escapeHtml(item.explanation)}`;
+    container.parentElement.appendChild(feedback);
+
+    if (!isCorrect) {
+      addMistake('MCQ', item.q, item.options[optionIndex], item.options[item.correct], item.explanation);
+    }
+
+    saveLastTab('mcqs');
+    updateTabBadges();
+    renderMCQs(document.getElementById('study-content'));
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function renderFillBlanks(container) {
+    const fillBlanks = data.fillInTheBlanks || [];
+    const order = fillOrder.length > 0 ? fillOrder : fillBlanks.map((_, i) => i);
+    container.innerHTML = `
+      <h2>Fill in the Blanks</h2>
+      ${order.map((originalIndex, displayIndex) => {
+        const item = fillBlanks[originalIndex];
+        const userAnswer = fillAnswers[originalIndex];
+        const isAnswered = userAnswer !== undefined;
+        const isCorrect = isAnswered && userAnswer.toUpperCase() === item.answer.toUpperCase();
+        return `
+        <div class="fill-item" id="fb_${originalIndex}">
+          <p class="question">${displayIndex + 1}. ${escapeHtml(item.q)}</p>
+          <input type="text"
+            id="fb_input_${originalIndex}"
+            placeholder="Type your answer..."
+            value="${escapeHtml(userAnswer || '')}"
+            class="${isAnswered ? (isCorrect ? 'correct-input' : 'wrong-input') : ''}"
+            ${isCorrect ? 'readonly' : ''}
+          >
+          <div class="fill-actions">
+            <button type="button" class="check-btn" data-index="${originalIndex}" ${isCorrect ? 'disabled' : ''}>Check</button>
+          </div>
+          ${isAnswered ? `
+            <div class="fill-result ${isCorrect ? 'correct' : 'wrong'}">
+              ${isCorrect ? '✅ Correct' : `❌ Wrong. Correct: ${escapeHtml(item.answer.toUpperCase())}`}
+            </div>
+          ` : '<div class="fill-result" id="fb_res_' + originalIndex + '"></div>'}
+        </div>
+        `;
+      }).join('')}
+      ${Object.keys(fillAnswers).length > 0 ? `
+        <div class="reset-section">
+          <button type="button" id="reset-fillblanks-btn" class="reset-btn">Reset My Answers</button>
+        </div>
+      ` : ''}
+    `;
+
+    container.querySelectorAll('.check-btn').forEach(btn => {
+      btn.addEventListener('click', handleFillBlankCheck);
+    });
+
+    container.querySelectorAll('.fill-item input').forEach(input => {
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          const btn = input.parentElement.querySelector('.check-btn');
+          if (btn && !btn.disabled) btn.click();
+        }
+      });
+    });
+
+    const resetFillBlanksBtn = document.getElementById('reset-fillblanks-btn');
+    if (resetFillBlanksBtn) {
+      resetFillBlanksBtn.addEventListener('click', resetFillBlanks);
+    }
+  }
+
+  function handleFillBlankCheck(e) {
+    const btn = e.target;
+    const index = parseInt(btn.dataset.index, 10);
+    const input = document.getElementById(`fb_input_${index}`);
+    const result = document.getElementById(`fb_res_${index}`);
+    const item = data.fillInTheBlanks[index];
+    const userAnswer = input.value.trim().toUpperCase();
+    const correctAnswer = item.answer.toUpperCase();
+
+    if (!userAnswer) {
+      result.className = 'fill-result warning';
+      result.textContent = '⚠ Please enter an answer.';
+      input.focus();
+      return;
+    }
+
+    const isCorrect = userAnswer === correctAnswer;
+
+    fillAnswers[index] = input.value.trim();
+    localStorage.setItem(lsKey('fb', index), input.value.trim());
+
+    input.classList.remove('correct-input', 'wrong-input');
+    input.classList.add(isCorrect ? 'correct-input' : 'wrong-input');
+    if (isCorrect) input.readOnly = true;
+
+    btn.disabled = true;
+
+    result.className = `fill-result ${isCorrect ? 'correct' : 'wrong'}`;
+    result.textContent = isCorrect ? '✅ Correct' : `❌ Wrong. Correct: ${escapeHtml(correctAnswer)}`;
+
+    if (!isCorrect) {
+      addMistake('Fill in the Blanks', item.q, input.value.trim(), item.answer, `The correct answer is "${item.answer}".`);
+    }
+
+    saveLastTab('fillblanks');
+    updateTabBadges();
+    renderFillBlanks(document.getElementById('study-content'));
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function handlePracticeCheck(e) {
+    const btn = e.target;
+    const index = parseInt(btn.dataset.index, 10);
+    const input = document.getElementById(`practice_input_${index}`);
+    const result = document.getElementById(`practice_res_${index}`);
+    const item = data.fillInTheBlanks[index];
+    const userAnswer = input.value.trim().toLowerCase();
+    const correctAnswer = item.answer.trim().toLowerCase();
+
+    if (!userAnswer) {
+      result.className = 'practice-result warning';
+      result.textContent = '⚠ Please type an answer first.';
+      input.focus();
+      return;
+    }
+
+    const isCorrect = (userAnswer === correctAnswer) ||
+                      (userAnswer.replace(/s$/, '') === correctAnswer.replace(/s$/, ''));
+
+    const practiceKey = 'sb_math_practice_' + currentUnitId + '_' + index;
+    localStorage.setItem(practiceKey, input.value.trim());
+
+    if (isCorrect) {
+      input.classList.add('correct-input');
+      input.readOnly = true;
+      btn.disabled = true;
+      result.className = 'practice-result correct';
+      result.textContent = '✅ Correct!';
+    } else {
+      input.classList.add('wrong-input');
+      input.readOnly = true;
+      btn.disabled = true;
+      result.className = 'practice-result wrong';
+      result.textContent = `❌ Wrong. Correct answer: ${escapeHtml(item.answer)}`;
+    }
+
+    if (!isCorrect) {
+      addMistake('Practice', item.q, input.value.trim(), item.answer, `The correct answer is "${item.answer}".`);
+    }
+
+    saveLastTab('practice');
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function renderTrueFalse(container) {
+    const tf = data.trueFalse || [];
+    const order = tfOrder.length > 0 ? tfOrder : tf.map((_, i) => i);
+    // A button only ever shows feedback after the student has answered (or after a
+    // reload restored that answer). A brand-new session starts with no answer, so
+    // no green highlight is ever painted before the first click.
+    const tfButtonClass = (originalIndex, value) => {
+      const userAnswer = tfAnswers[originalIndex];
+      if (userAnswer === undefined) return 'tf-btn';
+      const userValue = userAnswer === 'true';
+      let cls = 'tf-btn answered';
+      if ((value === true) === tf[originalIndex].answer) cls += ' correct';
+      if ((value === true) === userValue && tf[originalIndex].answer !== userValue) cls += ' wrong';
+      return cls;
+    };
+    container.innerHTML = `
+      <h2>True / False</h2>
+      ${order.map((originalIndex, displayIndex) => {
+        const item = tf[originalIndex];
+        const answered = tfAnswers[originalIndex] !== undefined;
+        return `
+        <div class="tf-item" id="tf_${originalIndex}">
+          <p class="tf-question">${displayIndex + 1}. ${escapeHtml(item.q)}</p>
+          <div class="tf-buttons" data-index="${originalIndex}">
+            <button type="button"
+              class="${tfButtonClass(originalIndex, true)}"
+              data-value="true"
+              ${answered ? 'disabled' : ''}
+            >True</button>
+            <button type="button"
+              class="${tfButtonClass(originalIndex, false)}"
+              data-value="false"
+              ${answered ? 'disabled' : ''}
+            >False</button>
+          </div>
+        </div>
+        `;
+      }).join('')}
+      ${Object.keys(tfAnswers).length > 0 ? `
+        <div class="reset-section">
+          <button type="button" id="reset-truefalse-btn" class="reset-btn">Reset My Answers</button>
+        </div>
+      ` : ''}
+    `;
+
+    container.querySelectorAll('.tf-btn:not(.answered)').forEach(btn => {
+      btn.addEventListener('click', handleTFClick);
+    });
+
+    const resetTrueFalseBtn = document.getElementById('reset-truefalse-btn');
+    if (resetTrueFalseBtn) {
+      resetTrueFalseBtn.addEventListener('click', resetTrueFalse);
+    }
+  }
+
+  function handleTFClick(e) {
+    const btn = e.target;
+    const value = btn.dataset.value === 'true';
+    const container = btn.closest('.tf-buttons');
+    const index = parseInt(container.dataset.index, 10);
+    const item = data.trueFalse[index];
+    const isCorrect = value === item.answer;
+
+    container.querySelectorAll('.tf-btn').forEach(b => {
+      b.classList.add('answered');
+      b.disabled = true;
+      const v = b.dataset.value === 'true';
+      if (v === item.answer) b.classList.add('correct');
+      if (v === value && !isCorrect) b.classList.add('wrong');
+    });
+
+    tfAnswers[index] = value ? 'true' : 'false';
+    localStorage.setItem(lsKey('tf', index), value ? 'true' : 'false');
+
+    if (!isCorrect) {
+      addMistake('True/False', item.q, value ? 'True' : 'False', item.answer ? 'True' : 'False', `The statement is ${item.answer ? 'true' : 'false'}.`);
+    }
+
+    saveLastTab('truefalse');
+    updateTabBadges();
+    renderTrueFalse(document.getElementById('study-content'));
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function renderImportantQuestions(container) {
+    const items = data.importantQuestions || [];
+    container.innerHTML = `
+      <h2>Important Questions</h2>
+      <div class="important-list">
+        ${items.map(item => `
+          <div class="important-item">
+            <div class="q">${escapeHtml(item.q)}</div>
+            <div class="a">${escapeHtml(item.a)}</div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  function renderWordMeanings(container) {
+    const words = data.wordMeanings || [];
+    container.innerHTML = `
+      <h2>Word Meanings</h2>
+      <div class="word-meanings">
+        ${words.map(w => `
+          <div class="word-card">
+            <div class="word">${escapeHtml(w.word)}</div>
+            <div class="meaning">${escapeHtml(w.meaning)}</div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  function renderQuickRevision(container) {
+    const points = data.quickRevision || [];
+    container.innerHTML = `
+      <h2>Quick Revision</h2>
+      <ul class="revision-list">
+        ${points.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
+      </ul>
+    `;
+  }
+
+  // ---- Maths renderers (Class 1, Ch 1: Finding the Furry Cat) ----
+  function renderMathLearn(container) {
+    const vocabulary = data.vocabulary || [];
+    const recap = data.summary?.recap || '';
+    container.innerHTML = `
+      <h2>Learn</h2>
+      <div class="section-card">
+        <h3>What this chapter teaches</h3>
+        <p class="summary-text">${escapeHtml(data.summary?.short || 'Summary not available.')}</p>
+      </div>
+      <div class="section-card">
+        <h3>Let's understand</h3>
+        <p class="summary-text">${escapeHtml(data.summary?.detailed || 'Detailed summary not available.')}</p>
+      </div>
+      <div class="section-card">
+        <h3>Vocabulary</h3>
+        <div class="word-meanings">
+          ${vocabulary.map(w => `
+            <div class="word-card">
+              <div class="word">${escapeHtml(w.word)}</div>
+              <div class="meaning">${escapeHtml(w.meaning)}</div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+      ${recap ? `
+        <div class="section-card">
+          <h3>Recap</h3>
+          <p class="summary-text">${escapeHtml(recap)}</p>
+        </div>
+      ` : ''}
+    `;
+  }
+
+  function renderMathExamples(container) {
+    const examples = data.examples || [];
+    if (examples.length === 0) {
+      container.innerHTML = `
+        <h2>Examples</h2>
+        <div class="empty-state">
+          <p>📝 Content coming soon</p>
+          <p>Step-by-step examples for this chapter are being prepared.</p>
+        </div>
+      `;
+      return;
+    }
+    container.innerHTML = `
+      <h2>Examples</h2>
+      ${examples.map((ex, i) => `
+        <div class="example-card">
+          <div class="example-title"><strong>Example ${i + 1}: ${escapeHtml(ex.title)}</strong></div>
+          ${ex.image ? `<img src="${escapeHtml(ex.image)}" alt="Example ${i + 1} illustration" class="example-image" loading="lazy" onerror="this.style.display='none'">` : ''}
+          ${ex.steps && ex.steps.length ? `
+            <div class="example-steps-list">
+              ${ex.steps.map(step => `<div class="example-step">${escapeHtml(step)}</div>`).join('')}
+            </div>
+          ` : '<p class="empty-note">Steps coming soon.</p>'}
+          ${ex.answer ? `
+            <div class="example-answer">
+              <span class="answer-label">Answer:</span>
+              <span class="answer-value">${escapeHtml(ex.answer)}</span>
+            </div>
+          ` : ''}
+        </div>
+      `).join('')}
+    `;
+  }
+
+  function renderMathVisual(container) {
+    const visual = data.visual || [];
+    if (visual.length === 0) {
+      container.innerHTML = `
+        <h2>Visual</h2>
+        <div class="empty-state">
+          <p>🖼️ Content coming soon</p>
+          <p>Visual explanations for this chapter are being prepared.</p>
+        </div>
+      `;
+      return;
+    }
+    container.innerHTML = `
+      <h2>Visual</h2>
+      <div class="visual-grid">
+        ${visual.map(v => `
+          <div class="visual-card">
+            <img src="${v.image}" alt="Visual Aid" class="visual-image" onerror="this.style.display='none'">
+            <p class="visual-text">${escapeHtml(v.text).replace(/\*([^*]+)\*/g, '<span class="visual-highlight">$1</span>')}</p>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  function renderMathPractice(container) {
+    const items = data.fillInTheBlanks || [];
+    if (items.length === 0) {
+      container.innerHTML = `
+        <h2>Practice</h2>
+        <div class="empty-state">
+          <p>✏️ Content coming soon</p>
+          <p>Practice questions for this chapter are being prepared.</p>
+        </div>
+      `;
+      return;
+    }
+    container.innerHTML = `
+      <h2>Practice</h2>
+      ${items.map((item, i) => `
+        <div class="fill-item" id="practice_${i}">
+          <p class="question">${i + 1}. ${escapeHtml(item.q)}</p>
+          <input type="text"
+            id="practice_input_${i}"
+            placeholder="Type your answer..."
+            class="practice-input"
+          >
+          <div class="fill-actions">
+            <button type="button" class="check-btn" data-index="${i}">Check</button>
+          </div>
+          <div class="fill-result" id="practice_res_${i}"></div>
+        </div>
+      `).join('')}
+      <div class="reset-section">
+        <button type="button" id="reset-practice-btn" class="reset-btn">Reset My Answers</button>
+      </div>
+    `;
+
+    container.querySelectorAll('.check-btn').forEach(btn => {
+      btn.addEventListener('click', handlePracticeCheck);
+    });
+
+    container.querySelectorAll('.practice-input').forEach(input => {
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          const btn = input.parentElement.querySelector('.check-btn');
+          if (btn && !btn.disabled) btn.click();
+        }
+      });
+    });
+
+    const resetPracticeBtn = document.getElementById('reset-practice-btn');
+    if (resetPracticeBtn) {
+      resetPracticeBtn.addEventListener('click', resetPractice);
+    }
+  }
+
+  function resetPractice() {
+    if (!confirm('Reset all Practice answers? This will also clear related mistakes.')) return;
+
+    const prefix = 'sb_math_practice_' + currentUnitId + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key.startsWith(prefix)) {
+        localStorage.removeItem(key);
+      }
+    }
+
+    const mistakeKeysToRemove = [];
+    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key.startsWith(mistakePrefix)) {
+        const mistake = JSON.parse(localStorage.getItem(key));
+        if (mistake.type === 'Practice') {
+          mistakeKeysToRemove.push(key);
+        }
+      }
+    }
+    mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
+
+    renderMathPractice(document.getElementById('study-content'));
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function renderMathQuiz(container) {
+    const mcqs = data.mcqs || [];
+    container.innerHTML = `
+      <h2>Quiz</h2>
+      <div class="section-card">
+        <h3>Multiple Choice</h3>
+        ${mcqs.map((item, i) => {
+          const userAnswer = mcqAnswers[i];
+          const isAnswered = userAnswer !== undefined;
+          return `
+            <div class="quiz-item" id="math_mcq_${i}">
+              <p class="question">${i + 1}. ${escapeHtml(item.q)}</p>
+              <div class="quiz-options" data-index="${i}">
+                ${item.options.map((opt, optIndex) => `
+                  <button type="button"
+                    class="mcq-option ${isAnswered ? (optIndex === item.correct ? 'correct' : (userAnswer === optIndex ? 'wrong' : '')) : ''}"
+                    data-index="${optIndex}"
+                    ${isAnswered ? 'disabled' : ''}
+                  >${escapeHtml(opt)}</button>
+                `).join('')}
+              </div>
+              ${isAnswered ? `
+                <div class="fill-result ${userAnswer === item.correct ? 'correct' : 'wrong'}">
+                  ${userAnswer === item.correct ? '✅ Correct!' : '❌ Wrong'}
+                  <br>Explanation: ${escapeHtml(item.explanation)}
+                </div>
+              ` : `<div class="fill-result" id="math_mcq_fb_${i}"></div>`}
+            </div>
+          `;
+        }).join('')}
+      </div>
+      <div class="reset-section">
+        <button type="button" id="reset-quiz-btn" class="reset-btn">Reset My Answers</button>
+      </div>
+    `;
+
+    container.querySelectorAll('.mcq-option:not([disabled])').forEach(btn => {
+      btn.addEventListener('click', handleMathMCQClick);
+    });
+
+    const resetQuizBtn = document.getElementById('reset-quiz-btn');
+    if (resetQuizBtn) {
+      resetQuizBtn.addEventListener('click', resetQuiz);
+    }
+  }
+
+  function handleMathMCQClick(e) {
+    const btn = e.target;
+    const optionIndex = parseInt(btn.dataset.index, 10);
+    const container = btn.closest('.quiz-options');
+    const questionIndex = parseInt(container.dataset.index, 10);
+    const item = data.mcqs[questionIndex];
+    const isCorrect = optionIndex === item.correct;
+
+    mcqAnswers[questionIndex] = optionIndex;
+    const mcqKey = 'sb_math_quiz_' + currentUnitId + '_' + questionIndex;
+    localStorage.setItem(mcqKey, optionIndex);
+
+    if (!isCorrect) {
+      addMistake('Quiz', item.q, item.options[optionIndex], item.options[item.correct], item.explanation);
+    }
+
+    saveLastTab('quiz');
+    renderMathQuiz(document.getElementById('study-content'));
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function handleMathTFClick(e) {
+    const btn = e.target;
+    const value = btn.dataset.value === 'true';
+    const container = btn.closest('.tf-buttons');
+    const index = parseInt(container.dataset.index, 10);
+    const item = data.trueFalse[index];
+    const isCorrect = value === item.answer;
+
+    container.querySelectorAll('.tf-btn').forEach(b => {
+      b.disabled = true;
+      const v = b.dataset.value === 'true';
+      if (v === item.answer) b.classList.add('correct');
+      if (v === value && !isCorrect) b.classList.add('wrong');
+    });
+
+    const tfKey = 'sb_math_quiz_' + currentUnitId + '_' + index;
+    localStorage.setItem(tfKey, value ? 'true' : 'false');
+
+    const feedback = document.getElementById(`math_tf_fb_${index}`);
+    feedback.innerHTML = `${isCorrect ? '✅ Correct!' : '❌ Wrong'}<br>The statement is ${item.answer ? 'true' : 'false'}.`;
+    feedback.className = `fill-result ${isCorrect ? 'correct' : 'wrong'}`;
+
+    if (!isCorrect) {
+      addMistake('Quiz', item.q, value ? 'True' : 'False', item.answer ? 'True' : 'False', `The statement is ${item.answer ? 'true' : 'false'}.`);
+    }
+
+    saveLastTab('quiz');
+    renderMathQuiz(document.getElementById('study-content'));
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function resetQuiz() {
+    if (!confirm('Reset all Quiz answers? This will also clear related mistakes.')) return;
+
+    // Clear Math Quiz localStorage keys (both MCQ and True/False)
+    const quizPrefix = 'sb_math_quiz_' + currentUnitId + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key && key.startsWith(quizPrefix)) {
+        localStorage.removeItem(key);
+      }
+    }
+
+    // Remove Quiz mistakes
+    const mistakeKeysToRemove = [];
+    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key.startsWith(mistakePrefix)) {
+        const mistake = JSON.parse(localStorage.getItem(key));
+        if (mistake.type === 'Quiz') {
+          mistakeKeysToRemove.push(key);
+        }
+      }
+    }
+    mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
+
+    // Clear the global mcqAnswers object (used by the Math Quiz renderer)
+    mcqAnswers = {};
+    // Filter out Quiz mistakes from the global mistakes array
+    mistakes = mistakes.filter(m => m.type !== 'Quiz');
+
+    // Re-render the Math Quiz view to show questions without feedback
+    renderMathQuiz(document.getElementById('study-content'));
+    // Update tab badges to show 0/10
+    updateTabBadges();
+    // If on My Mistakes tab, re-render that too
+    if (currentTab === 'mymistakes') {
+      renderMyMistakes(document.getElementById('study-content'));
+    }
+  }
+
+  function renderMathRevision(container) {
+    const points = data.quickRevision || [];
+    container.innerHTML = `
+      <h2>Revision</h2>
+      <ul class="revision-list">
+        ${points.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
+      </ul>
+    `;
+  }
+
+  function renderMyMistakes(container) {
+    if (mistakes.length === 0) {
+      container.innerHTML = `
+        <h2>My Mistakes</h2>
+        <div class="mistakes-empty">
+          <p>🎉 No mistakes recorded yet!</p>
+          <p>Keep practicing — mistakes help you learn.</p>
+        </div>
+      `;
+      return;
+    }
+
+    container.innerHTML = `
+      <h2>My Mistakes (${mistakes.length})</h2>
+      <div class="mistakes-list">
+        ${mistakes.map((m, i) => `
+          <div class="mistake-card">
+            <div class="type">${escapeHtml(m.type)}</div>
+            <div class="question">${escapeHtml(m.question)}</div>
+            <div class="user-answer">Your answer: ${escapeHtml(m.userAnswer)}</div>
+            <div class="correct-answer">Correct: ${escapeHtml(m.correctAnswer)}</div>
+            <div class="explanation">${escapeHtml(m.explanation)}</div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  function addMistake(type, question, userAnswer, correctAnswer, explanation) {
+    const mistake = {
+      type,
+      question,
+      userAnswer,
+      correctAnswer,
+      explanation,
+      timestamp: Date.now()
+    };
+    mistakes.unshift(mistake);
+    if (mistakes.length > 50) mistakes.pop();
+
+    const mistakeKey = `sb_mistake${unitTag()}_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+    localStorage.setItem(mistakeKey, JSON.stringify(mistake));
+  }
+
+  function resetMCQs() {
+    if (!confirm('Reset all MCQ answers? This will also clear related mistakes and shuffle questions.')) return;
+
+    const mcqPrefix = 'sb_mcq' + unitTag() + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key.startsWith(mcqPrefix)) {
+        localStorage.removeItem(key);
+      }
+    }
+
+    const mistakeKeysToRemove = [];
+    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key.startsWith(mistakePrefix)) {
+        const mistake = JSON.parse(localStorage.getItem(key));
+        if (mistake.type === 'MCQ') {
+          mistakeKeysToRemove.push(key);
+        }
+      }
+    }
+    mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
+
+    mcqAnswers = {};
+    mistakes = mistakes.filter(m => m.type !== 'MCQ');
+    resetQuestionOrders();
+    renderMCQs(document.getElementById('study-content'));
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function resetFillBlanks() {
+    if (!confirm('Reset all Fill in the Blanks answers? This will also clear related mistakes and shuffle questions.')) return;
+
+    const fbPrefix = 'sb_fb' + unitTag() + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key.startsWith(fbPrefix)) {
+        localStorage.removeItem(key);
+      }
+    }
+
+    const mistakeKeysToRemove = [];
+    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key.startsWith(mistakePrefix)) {
+        const mistake = JSON.parse(localStorage.getItem(key));
+        if (mistake.type === 'Fill in the Blanks') {
+          mistakeKeysToRemove.push(key);
+        }
+      }
+    }
+    mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
+
+    fillAnswers = {};
+    mistakes = mistakes.filter(m => m.type !== 'Fill in the Blanks');
+    resetQuestionOrders();
+    renderFillBlanks(document.getElementById('study-content'));
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function resetTrueFalse() {
+    if (!confirm('Reset all True/False answers? This will also clear related mistakes and shuffle questions.')) return;
+
+    const tfPrefix = 'sb_tf' + unitTag() + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key.startsWith(tfPrefix)) {
+        localStorage.removeItem(key);
+      }
+    }
+
+    const mistakeKeysToRemove = [];
+    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key.startsWith(mistakePrefix)) {
+        const mistake = JSON.parse(localStorage.getItem(key));
+        if (mistake.type === 'True/False') {
+          mistakeKeysToRemove.push(key);
+        }
+      }
+    }
+    mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
+
+    tfAnswers = {};
+    mistakes = mistakes.filter(m => m.type !== 'True/False');
+    resetQuestionOrders();
+    renderTrueFalse(document.getElementById('study-content'));
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+  }
+
+  function resetAllAnswers() {
+    if (!confirm('Are you sure you want to reset all answers and mistakes across all chapters? This cannot be undone. Theme and font settings will be kept.')) {
+      return;
+    }
+
+    const keysToRemove = [];
+    const settingsKeys = ['sb_theme', 'sb_font', 'sb_sidebar_collapsed', 'sb_last_tab'];
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key && key.startsWith('sb_') && !settingsKeys.includes(key)) {
+        keysToRemove.push(key);
+      }
+    }
+    keysToRemove.forEach(key => localStorage.removeItem(key));
+
+    mcqAnswers = {};
+    fillAnswers = {};
+    tfAnswers = {};
+    mistakes = [];
+    resetQuestionOrders();
+    renderCurrentLevel();
+    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
+
+    closeSettingsDrawer();
+    toast('All answers and mistakes have been reset.');
+  }
+
+  // ============ SETTINGS DRAWER ============
+  const settingsBtnImg = settingsBtn.querySelector('img');
+
+  settingsBtn.addEventListener('click', () => {
+    settingsBtnImg.classList.add('spinning');
+    setTimeout(() => {
+      settingsBtnImg.classList.remove('spinning');
+    }, 300);
+
+    settingsDrawer.classList.remove('hidden');
+    settingsDrawer.classList.add('open');
+    drawerOverlay.classList.add('visible');
+    document.body.style.overflow = 'hidden';
+  });
+
+  function closeSettingsDrawer() {
+    settingsDrawer.classList.remove('open');
+    settingsDrawer.classList.add('hidden');
+    drawerOverlay.classList.remove('visible');
+    document.body.style.overflow = '';
+  }
+
+  closeDrawer.addEventListener('click', closeSettingsDrawer);
+  drawerOverlay.addEventListener('click', closeSettingsDrawer);
+
+  themeButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const theme = btn.dataset.theme;
+      themeButtons.forEach(b => b.setAttribute('aria-pressed', b === btn));
+      saveTheme(theme);
+    });
+  });
+
+  fontButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const font = btn.dataset.font;
+      fontButtons.forEach(b => b.setAttribute('aria-pressed', b === btn));
+      saveFont(font);
+    });
+  });
+
+  resetAllBtn.addEventListener('click', resetAllAnswers);
+
+  // Sidebar theme toggle - opens theme selector only
+  themeToggle.addEventListener('click', () => {
+    // Create a simple theme selector popup
+    const themeSelector = document.createElement('div');
+    themeSelector.id = 'theme-selector';
+    themeSelector.className = 'theme-selector-popup';
+    themeSelector.innerHTML = `
+      <div class="theme-selector-header">
+        <h3>Theme</h3>
+        <button class="close-selector">&times;</button>
+      </div>
+      <div class="theme-selector-options">
+        <button type="button" class="theme-btn" data-theme="light" aria-pressed="${document.body.classList.contains('light') ? 'true' : 'false'}">Light</button>
+        <button type="button" class="theme-btn" data-theme="dark" aria-pressed="${document.body.classList.contains('dark') ? 'true' : 'false'}">Dark</button>
+        <button type="button" class="theme-btn" data-theme="sepia" aria-pressed="${document.body.classList.contains('sepia') ? 'true' : 'false'}">Sepia</button>
+      </div>
+    `;
+
+    // Add styles for theme selector
+    if (!document.getElementById('theme-selector-styles')) {
+      const style = document.createElement('style');
+      style.id = 'theme-selector-styles';
+      style.textContent = `
+        .theme-selector-popup {
+          position: fixed;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          background-color: var(--card-bg);
+          border: 1px solid var(--border-color);
+          border-radius: 12px;
+          box-shadow: 0 8px 32px var(--shadow-strong);
+          z-index: 2000;
+          min-width: 200px;
+          animation: fadeIn 0.2s ease;
+        }
+        .theme-selector-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 12px 16px;
+          border-bottom: 1px solid var(--border-color);
+        }
+        .theme-selector-header h3 {
+          margin: 0;
+          font-size: 1rem;
+          font-weight: 600;
+        }
+        .close-selector {
+          background: none;
+          border: none;
+          font-size: 1.25rem;
+          cursor: pointer;
+          color: var(--text-color);
+          padding: 4px;
+          border-radius: 4px;
+          transition: background-color var(--transition-speed);
+        }
+        .close-selector:hover {
+          background-color: var(--border-color);
+        }
+        .theme-selector-options {
+          padding: 12px;
+        }
+        .theme-selector-options .theme-btn {
+          width: 100%;
+          margin-bottom: 8px;
+        }
+        .theme-selector-options .theme-btn:last-child {
+          margin-bottom: 0;
+        }
+      `;
+      document.head.appendChild(style);
+    }
+
+    document.body.appendChild(themeSelector);
+    document.body.style.overflow = 'hidden';
+
+    // Handle theme selection
+    themeSelector.querySelectorAll('.theme-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const theme = btn.dataset.theme;
+        themeButtons.forEach(b => b.setAttribute('aria-pressed', b.dataset.theme === theme));
+        saveTheme(theme);
+        themeSelector.remove();
+        document.body.style.overflow = '';
+      });
+    });
+
+    // Close button
+    themeSelector.querySelector('.close-selector').addEventListener('click', () => {
+      themeSelector.remove();
+      document.body.style.overflow = '';
+    });
+
+    // Close on outside click
+    const closeOnOutsideClick = (e) => {
+      if (!themeSelector.contains(e.target) && e.target !== themeToggle) {
+        themeSelector.remove();
+        document.body.style.overflow = '';
+        document.removeEventListener('click', closeOnOutsideClick);
+      }
+    };
+    setTimeout(() => {
+      document.addEventListener('click', closeOnOutsideClick);
+    }, 100);
+  });
+
+  // ============ SIDEBAR NAVIGATION ============
+  document.querySelectorAll('.nav-item').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const nav = btn.dataset.nav;
+      document.querySelectorAll('.nav-item').forEach(b => {
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-selected', b === btn);
+      });
+      if (nav === 'home') {
+        switchLevel('home');
+      } else if (nav === 'search') {
+        switchLevel('home');
+        setTimeout(() => {
+          document.getElementById('search-input').focus();
+        }, 100);
+      } else if (nav === 'mistakes') {
+        switchLevel('unit', 'class-1', 'english', 'unit-1');
+        setTimeout(() => {
+          currentTab = 'mymistakes';
+          renderStudyView();
+        }, 0);
+      }
+      // Note: sidebar stays visible for view navigation;
+      // mobile/hamburger menu handles its own close behavior separately
+    });
+  });
+
+  // Mobile toggle
+  sidebarToggle.addEventListener('click', () => {
+    sidebar.classList.toggle('hidden-sidebar');
+    mobileOverlay.classList.toggle('visible');
+  });
+
+  // Collapse / Expand Sidebar
+  const sidebarCollapseBtn = document.getElementById('sidebar-collapse-btn');
+  const sidebarExpandBtnRail = document.getElementById('sidebar-expand-btn-rail');
+
+  function applySidebarCollapsed(isCollapsed) {
+    if (isCollapsed) {
+      sidebar.classList.add('collapsed');
+      document.body.classList.add('sidebar-collapsed');
+      localStorage.setItem('sb_sidebar_collapsed', 'true');
+    } else {
+      sidebar.classList.remove('collapsed');
+      document.body.classList.remove('sidebar-collapsed');
+      localStorage.setItem('sb_sidebar_collapsed', 'false');
+    }
+  }
+
+  // Load saved sidebar state
+  const savedCollapsed = localStorage.getItem('sb_sidebar_collapsed') === 'true';
+  applySidebarCollapsed(savedCollapsed);
+
+  if (sidebarCollapseBtn) {
+    sidebarCollapseBtn.addEventListener('click', () => {
+      applySidebarCollapsed(true);
+    });
+  }
+
+  if (sidebarExpandBtnRail) {
+    sidebarExpandBtnRail.addEventListener('click', () => {
+      applySidebarCollapsed(false);
+    });
+  }
+
+  mobileOverlay.addEventListener('click', () => {
+    sidebar.classList.add('hidden-sidebar');
+    mobileOverlay.classList.remove('visible');
+  });
+
+  // Keyboard nav for tabs (existing study tabs)
+  const studyTabButtons = document.querySelectorAll('#unit-tabs .tab-btn');
+  studyTabButtons.forEach((btn, index) => {
+    btn.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        const nextIndex = index + (e.key === 'ArrowRight' ? 1 : -1);
+        const wrappedIndex = (nextIndex + studyTabButtons.length) % studyTabButtons.length;
+        studyTabButtons[wrappedIndex].focus();
+        studyTabButtons[wrappedIndex].click();
+      }
+    });
+  });
+
+  // Escape key to close drawer
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && settingsDrawer.classList.contains('open')) {
+      closeSettingsDrawer();
+    }
+  });
+
+  // ============ INIT ============
+  loadUnitData('ch1');
+  loadState('ch1');
+  switchLevel('home');
+});
