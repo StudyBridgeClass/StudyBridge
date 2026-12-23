@@ -2165,9 +2165,9 @@ body.sepia .toast-notification {
 
   .sidebar-toggle {
     display: block;
-    width: 32px;
-    height: 32px;
-    font-size: 1.2rem;
+    width: 32px !important;
+    height: 32px !important;
+    font-size: 1.2rem !important;
     top: 8px;
     left: 8px;
   }
@@ -2180,14 +2180,14 @@ body.sepia .toast-notification {
     overflow-x: auto;
     white-space: nowrap;
     -webkit-overflow-scrolling: touch;
-    padding: 6px 12px;
-    gap: 6px;
+    padding: 6px 12px !important;
+    gap: 6px !important;
     top: 58px;
   }
 
   .tab-btn {
-    padding: 6px 12px;
-    font-size: 0.85rem;
+    padding: 6px 12px !important;
+    font-size: 0.85rem !important;
   }
 
   .tf-buttons button {
@@ -2375,7 +2375,7 @@ body.sepia .toast-notification {
   }
 
   .logo-title h1 {
-    font-size: 1.2rem;
+    font-size: 1.2rem !important;
   }
 
   .tab-bar {
