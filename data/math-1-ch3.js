@@ -91,16 +91,16 @@ const mathClass1Ch3 = {
     { image: "assets/math/ch3/number-9.webp", text: "9 animals ate the mango. *NINE*" }
   ],
   fillInTheBlanks: [
-    { q: "How many suns are in the sky?", answer: "1" },
-    { q: "How many eyes do you have?", answer: "2" },
-    { q: "How many wheels does a tricycle have?", answer: "3" },
-    { q: "How many legs does a chair have?", answer: "4" },
-    { q: "5 and 1 more make ___.", answer: "6" },
-    { q: "What is the biggest number from 1 to 9?", answer: "9" },
-    { q: "How many fingers are on one hand?", answer: "5" },
-    { q: "2 and 1 more make ___.", answer: "3" },
-    { q: "3 and 1 more make ___.", answer: "4" },
-    { q: "4 and 1 more make ___.", answer: "5" }
+    { q: "How many suns are in the sky? (write a number: 1, 2, 3...)", answer: "1" },
+    { q: "How many eyes do you have? (write a number: 1, 2, 3...)", answer: "2" },
+    { q: "How many wheels does a tricycle have? (write a number: 1, 2, 3...)", answer: "3" },
+    { q: "How many legs does a chair have? (write a number: 1, 2, 3...)", answer: "4" },
+    { q: "5 and 1 more make ___. (write a number: 1, 2, 3...)", answer: "6" },
+    { q: "What is the biggest number from 1 to 9? (write a number: 1, 2, 3...)", answer: "9" },
+    { q: "How many fingers are on one hand? (write a number: 1, 2, 3...)", answer: "5" },
+    { q: "2 and 1 more make ___. (write a number: 1, 2, 3...)", answer: "3" },
+    { q: "3 and 1 more make ___. (write a number: 1, 2, 3...)", answer: "4" },
+    { q: "4 and 1 more make ___. (write a number: 1, 2, 3...)", answer: "5" }
   ],
   trueFalse: [
     { q: "1 and one more make 2.", answer: true, explanation: "Yes! Adding 1 to 1 gives 2." },

@@ -840,11 +840,20 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="level-subtitle">Pick a study section</div>
           </div>
         </div>
+        <button type="button" class="btn btn-start-practice" id="start-practice-btn">▶ Start Practice</button>
         <div class="unit-content" id="unit-tabs"></div>
       </div>
     `;
 
     document.getElementById('back-from-unit').addEventListener('click', () => goBack());
+
+    const startPracticeBtn = document.getElementById('start-practice-btn');
+    startPracticeBtn.addEventListener('click', () => {
+      const sub = curriculum.getSubject(currentClassId, currentSubjectId);
+      // Math: Practice tab; English: MCQs tab
+      const targetTab = (currentSubjectId === 'maths') ? 'practice' : 'mcqs';
+      renderStudyTab(targetTab);
+    });
 
     // Render the existing study tabs inside #unit-tabs
     const unitTabs = document.getElementById('unit-tabs');
@@ -875,11 +884,20 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="level-subtitle">Studying ${escapeHtml(unit.name)}</div>
           </div>
         </div>
+        <button type="button" class="btn btn-start-practice" id="start-practice-btn">▶ Start Practice</button>
         <div class="unit-content" id="unit-tabs"></div>
       </div>
     `;
 
     document.getElementById('back-from-study').addEventListener('click', () => goBack());
+
+    const startPracticeBtn = document.getElementById('start-practice-btn');
+    startPracticeBtn.addEventListener('click', () => {
+      const sub = curriculum.getSubject(currentClassId, currentSubjectId);
+      // Math: Practice tab; English: MCQs tab
+      const targetTab = (currentSubjectId === 'maths') ? 'practice' : 'mcqs';
+      renderStudyTab(targetTab);
+    });
 
     const unitTabs = document.getElementById('unit-tabs');
     unitTabs.innerHTML = buildTabNav(sub);
@@ -1196,14 +1214,21 @@ document.addEventListener('DOMContentLoaded', () => {
     if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
   }
 
+  const NUMBER_WORDS = { one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9', ten: '10' };
+  function mathAnswerKey(val) {
+    let v = (val || '').trim().toLowerCase().replace(/s$/, '');
+    if (NUMBER_WORDS[v]) v = NUMBER_WORDS[v];
+    return v;
+  }
+
   function handlePracticeCheck(e) {
     const btn = e.target;
     const index = parseInt(btn.dataset.index, 10);
     const input = document.getElementById(`practice_input_${index}`);
     const result = document.getElementById(`practice_res_${index}`);
     const item = data.fillInTheBlanks[index];
-    const userAnswer = input.value.trim().toLowerCase();
-    const correctAnswer = item.answer.trim().toLowerCase();
+    const userAnswer = mathAnswerKey(input.value);
+    const correctAnswer = mathAnswerKey(item.answer);
 
     if (!userAnswer) {
       result.className = 'practice-result warning';
@@ -1212,8 +1237,7 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    const isCorrect = (userAnswer === correctAnswer) ||
-                      (userAnswer.replace(/s$/, '') === correctAnswer.replace(/s$/, ''));
+    const isCorrect = userAnswer === correctAnswer;
 
     const ch = currentUnitId.replace('math-', '');
     const practiceKey = `sb_math_${ch}_practice_${index}`;
@@ -1477,8 +1501,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const practiceKey = `sb_math_${ch}_practice_${i}`;
         const savedValue = localStorage.getItem(practiceKey) || '';
         const isAnswered = savedValue !== '';
-        const isCorrect = isAnswered && ((savedValue.trim().toLowerCase() === item.answer.trim().toLowerCase()) ||
-                          (savedValue.trim().toLowerCase().replace(/s$/, '') === item.answer.trim().toLowerCase().replace(/s$/, '')));
+        const isCorrect = isAnswered && (mathAnswerKey(savedValue) === mathAnswerKey(item.answer));
 
         return `
         <div class="fill-item" id="practice_${i}">
