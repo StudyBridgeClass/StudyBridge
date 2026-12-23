@@ -36,7 +36,8 @@ const curriculum = {
         },
         { id: 'maths', name: 'Maths', emoji: '📐', available: true,
           units: [
-            { id: 'math-ch1', name: 'Ch 1: Finding the Furry Cat', dataFile: 'data/math-1-ch1.js', dataRef: 'mathClass1Ch1', available: true }
+            { id: 'math-ch1', name: 'Ch 1: Finding the Furry Cat', dataFile: 'data/math-1-ch1.js', dataRef: 'mathClass1Ch1', available: true },
+            { id: 'math-ch2', name: 'Ch 2: What is Long? What is Round?', dataFile: 'data/math-1-ch2.js', dataRef: 'mathClass1Ch2', available: true }
           ],
           tabs: ['learn','examples','visual','practice',{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes'] },
         { id: 'evs', name: 'EVS', emoji: '🌱', available: false },

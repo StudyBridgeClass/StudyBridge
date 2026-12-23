@@ -90,7 +90,9 @@
 - [x] Reset My Answers clears Math keys (sb_math_ch1_*) and re-renders UI
 - [x] normalizeUnitData preserves math fields (examples, visual, practice, quiz, revision)
 
-### Ch 2: What is Long? What is Round? (NEXT)
-- [ ] data/math-1-ch2.js
-- [ ] images in assets/math/ch2/
-- [ ] wire into curriculum.js, index.html, app.js
+### Ch 2: What is Long? What is Round? (DONE)
+- [x] data/math-1-ch2.js created (Learn, Examples, Visual, Practice, Quiz, Revision)
+- [x] 5 images in assets/math/ch2/ (long-pencil, long-bottle, round-ball, round-face, match-shapes — all .webp)
+- [x] Wired into curriculum.js, index.html, and app.js
+- [x] Validated with node --check
+- [x] Add proper mobile responsiveness in style.css and app.js for 320px+ phone screens (quote box, sidebar drawer, main content width 100%, class/subject/unit cards, horizontal scrolling tab bar, overflow-x hidden).

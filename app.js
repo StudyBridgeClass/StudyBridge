@@ -1683,7 +1683,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     container.innerHTML = `
-      <h2>My Mistakes (${mistakes.length})</h2>
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+        <h2 style="margin: 0;">My Mistakes (${mistakes.length})</h2>
+        <button type="button" id="clear-mistakes-btn" class="btn btn-clear-mistakes" style="background-color: var(--wrong-color); color: white; border: none; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.9rem; transition: opacity 0.2s;">Clear My Mistakes</button>
+      </div>
       <div class="mistakes-list">
         ${mistakes.map((m, i) => `
           <div class="mistake-card">
@@ -1696,6 +1699,25 @@ document.addEventListener('DOMContentLoaded', () => {
         `).join('')}
       </div>
     `;
+
+    const clearBtn = document.getElementById('clear-mistakes-btn');
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        if (!confirm('Clear all mistakes? This cannot be undone.')) return;
+        const mistakeKeysToRemove = [];
+        const mistakePrefix = 'sb_mistake' + unitTag() + '_';
+        for (let i = 0; i < localStorage.length; i++) {
+          const key = localStorage.key(i);
+          if (key && key.startsWith(mistakePrefix)) {
+            mistakeKeysToRemove.push(key);
+          }
+        }
+        mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
+        mistakes = [];
+        renderMyMistakes(container);
+        toast('Mistakes cleared.');
+      });
+    }
   }
 
   function addMistake(type, question, userAnswer, correctAnswer, explanation) {
@@ -2014,7 +2036,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Mobile toggle
   sidebarToggle.addEventListener('click', () => {
-    sidebar.classList.toggle('hidden-sidebar');
+    sidebar.classList.toggle('open');
     mobileOverlay.classList.toggle('visible');
   });
 
@@ -2051,7 +2073,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   mobileOverlay.addEventListener('click', () => {
-    sidebar.classList.add('hidden-sidebar');
+    sidebar.classList.remove('open');
     mobileOverlay.classList.remove('visible');
   });
 
