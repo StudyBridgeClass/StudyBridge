@@ -203,16 +203,32 @@ document.addEventListener('DOMContentLoaded', () => {
     const tfPrefix = 'sb_tf' + tag + '_';
     const mistakePrefix = 'sb_mistake' + tag + '_';
 
+    // Math support
+    const isMath = unitId.startsWith('math-');
+    const ch = isMath ? unitId.replace('math-', '') : null;
+    const mathQuizPrefix = isMath ? `sb_math_${ch}_quiz_` : null;
+    const mathPracticePrefix = isMath ? `sb_math_${ch}_practice_` : null;
+    const mathMistakePrefix = isMath ? `sb_math_${ch}_mistakes_` : null;
+    // Legacy math prefixes (for backward compatibility during transition)
+    const legacyMathQuizPrefix = isMath ? `sb_math_quiz_${unitId}_` : null;
+    const legacyMathPracticePrefix = isMath ? `sb_math_practice_${unitId}_` : null;
+
     for (let i = 0; i < localStorage.length; i++) {
       const key = localStorage.key(i);
       const val = localStorage.getItem(key);
       if (key.startsWith(mcqPrefix)) {
         mcqAnswers[parseInt(key.slice(mcqPrefix.length), 10)] = parseInt(val, 10);
+      } else if (mathQuizPrefix && (key.startsWith(mathQuizPrefix) || key.startsWith(legacyMathQuizPrefix))) {
+        const prefix = key.startsWith(mathQuizPrefix) ? mathQuizPrefix : legacyMathQuizPrefix;
+        mcqAnswers[parseInt(key.slice(prefix.length), 10)] = parseInt(val, 10);
       } else if (key.startsWith(fbPrefix)) {
         fillAnswers[parseInt(key.slice(fbPrefix.length), 10)] = val;
+      } else if (mathPracticePrefix && (key.startsWith(mathPracticePrefix) || key.startsWith(legacyMathPracticePrefix))) {
+        const prefix = key.startsWith(mathPracticePrefix) ? mathPracticePrefix : legacyMathPracticePrefix;
+        fillAnswers[parseInt(key.slice(prefix.length), 10)] = val;
       } else if (key.startsWith(tfPrefix)) {
         tfAnswers[parseInt(key.slice(tfPrefix.length), 10)] = val;
-      } else if (key.startsWith(mistakePrefix)) {
+      } else if (key.startsWith(mistakePrefix) || (mathMistakePrefix && key.startsWith(mathMistakePrefix))) {
         mistakes.push(JSON.parse(val));
       }
     }
@@ -1199,7 +1215,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const isCorrect = (userAnswer === correctAnswer) ||
                       (userAnswer.replace(/s$/, '') === correctAnswer.replace(/s$/, ''));
 
-    const practiceKey = 'sb_math_practice_' + currentUnitId + '_' + index;
+    const ch = currentUnitId.replace('math-', '');
+    const practiceKey = `sb_math_${ch}_practice_${index}`;
     localStorage.setItem(practiceKey, input.value.trim());
 
     if (isCorrect) {
@@ -1455,20 +1472,33 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     container.innerHTML = `
       <h2>Practice</h2>
-      ${items.map((item, i) => `
+      ${items.map((item, i) => {
+        const ch = currentUnitId.replace('math-', '');
+        const practiceKey = `sb_math_${ch}_practice_${i}`;
+        const savedValue = localStorage.getItem(practiceKey) || '';
+        const isAnswered = savedValue !== '';
+        const isCorrect = isAnswered && ((savedValue.trim().toLowerCase() === item.answer.trim().toLowerCase()) ||
+                          (savedValue.trim().toLowerCase().replace(/s$/, '') === item.answer.trim().toLowerCase().replace(/s$/, '')));
+
+        return `
         <div class="fill-item" id="practice_${i}">
           <p class="question">${i + 1}. ${escapeHtml(item.q)}</p>
           <input type="text"
             id="practice_input_${i}"
             placeholder="Type your answer..."
-            class="practice-input"
+            class="practice-input ${isAnswered ? (isCorrect ? 'correct-input' : 'wrong-input') : ''}"
+            value="${escapeHtml(savedValue)}"
+            ${isCorrect ? 'readonly' : ''}
           >
           <div class="fill-actions">
-            <button type="button" class="check-btn" data-index="${i}">Check</button>
+            <button type="button" class="check-btn" data-index="${i}" ${isCorrect ? 'disabled' : ''}>Check</button>
           </div>
-          <div class="fill-result" id="practice_res_${i}"></div>
+          <div class="fill-result ${isAnswered ? (isCorrect ? 'correct' : 'wrong') : ''}" id="practice_res_${i}">
+            ${isAnswered ? (isCorrect ? '✅ Correct!' : `❌ Wrong. Correct answer: ${escapeHtml(item.answer)}`) : ''}
+          </div>
         </div>
-      `).join('')}
+        `;
+      }).join('')}
       <div class="reset-section">
         <button type="button" id="reset-practice-btn" class="reset-btn">Reset My Answers</button>
       </div>
@@ -1496,19 +1526,23 @@ document.addEventListener('DOMContentLoaded', () => {
   function resetPractice() {
     if (!confirm('Reset all Practice answers? This will also clear related mistakes.')) return;
 
-    const prefix = 'sb_math_practice_' + currentUnitId + '_';
+    const ch = currentUnitId.replace('math-', '');
+    const prefix = `sb_math_${ch}_practice_`;
+    const legacyPrefix = 'sb_math_practice_' + currentUnitId + '_';
     for (let i = 0; i < localStorage.length; i++) {
       const key = localStorage.key(i);
-      if (key.startsWith(prefix)) {
+      if (key && (key.startsWith(prefix) || key.startsWith(legacyPrefix))) {
         localStorage.removeItem(key);
       }
     }
 
     const mistakeKeysToRemove = [];
-    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
+    const unitTagValue = unitTag();
+    const mistakePrefix = 'sb_mistake' + unitTagValue + '_';
+    const mathMistakePrefix = `sb_math_${ch}_mistakes_`;
     for (let i = 0; i < localStorage.length; i++) {
       const key = localStorage.key(i);
-      if (key.startsWith(mistakePrefix)) {
+      if (key.startsWith(mistakePrefix) || key.startsWith(mathMistakePrefix)) {
         const mistake = JSON.parse(localStorage.getItem(key));
         if (mistake.type === 'Practice') {
           mistakeKeysToRemove.push(key);
@@ -1517,6 +1551,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
 
+    fillAnswers = {}; // Clear memory too
     renderMathPractice(document.getElementById('study-content'));
     if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
   }
@@ -1576,7 +1611,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const isCorrect = optionIndex === item.correct;
 
     mcqAnswers[questionIndex] = optionIndex;
-    const mcqKey = 'sb_math_quiz_' + currentUnitId + '_' + questionIndex;
+    const ch = currentUnitId.replace('math-', '');
+    const mcqKey = `sb_math_${ch}_quiz_${questionIndex}`;
     localStorage.setItem(mcqKey, optionIndex);
 
     if (!isCorrect) {
@@ -1596,15 +1632,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const item = data.trueFalse[index];
     const isCorrect = value === item.answer;
 
+    mcqAnswers[index] = value ? 'true' : 'false';
+    const ch = currentUnitId.replace('math-', '');
+    const tfKey = `sb_math_${ch}_quiz_${index}`;
+    localStorage.setItem(tfKey, value ? 'true' : 'false');
+
     container.querySelectorAll('.tf-btn').forEach(b => {
       b.disabled = true;
       const v = b.dataset.value === 'true';
       if (v === item.answer) b.classList.add('correct');
       if (v === value && !isCorrect) b.classList.add('wrong');
     });
-
-    const tfKey = 'sb_math_quiz_' + currentUnitId + '_' + index;
-    localStorage.setItem(tfKey, value ? 'true' : 'false');
 
     const feedback = document.getElementById(`math_tf_fb_${index}`);
     feedback.innerHTML = `${isCorrect ? '✅ Correct!' : '❌ Wrong'}<br>The statement is ${item.answer ? 'true' : 'false'}.`;
@@ -1623,20 +1661,24 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!confirm('Reset all Quiz answers? This will also clear related mistakes.')) return;
 
     // Clear Math Quiz localStorage keys (both MCQ and True/False)
-    const quizPrefix = 'sb_math_quiz_' + currentUnitId + '_';
+    const ch = currentUnitId.replace('math-', '');
+    const quizPrefix = `sb_math_${ch}_quiz_`;
+    const legacyQuizPrefix = 'sb_math_quiz_' + currentUnitId + '_';
     for (let i = 0; i < localStorage.length; i++) {
       const key = localStorage.key(i);
-      if (key && key.startsWith(quizPrefix)) {
+      if (key && (key.startsWith(quizPrefix) || key.startsWith(legacyQuizPrefix))) {
         localStorage.removeItem(key);
       }
     }
 
     // Remove Quiz mistakes
     const mistakeKeysToRemove = [];
-    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
+    const unitTagValue = unitTag();
+    const mistakePrefix = 'sb_mistake' + unitTagValue + '_';
+    const mathMistakePrefix = `sb_math_${ch}_mistakes_`;
     for (let i = 0; i < localStorage.length; i++) {
       const key = localStorage.key(i);
-      if (key.startsWith(mistakePrefix)) {
+      if (key.startsWith(mistakePrefix) || key.startsWith(mathMistakePrefix)) {
         const mistake = JSON.parse(localStorage.getItem(key));
         if (mistake.type === 'Quiz') {
           mistakeKeysToRemove.push(key);
@@ -1705,10 +1747,14 @@ document.addEventListener('DOMContentLoaded', () => {
       clearBtn.addEventListener('click', () => {
         if (!confirm('Clear all mistakes? This cannot be undone.')) return;
         const mistakeKeysToRemove = [];
-        const mistakePrefix = 'sb_mistake' + unitTag() + '_';
+        const unitTagValue = unitTag();
+        const mistakePrefix = 'sb_mistake' + unitTagValue + '_';
+        const isMath = currentUnitId.startsWith('math-');
+        const mathMistakePrefix = isMath ? `sb_math_${currentUnitId.replace('math-', '')}_mistakes_` : null;
+
         for (let i = 0; i < localStorage.length; i++) {
           const key = localStorage.key(i);
-          if (key && key.startsWith(mistakePrefix)) {
+          if (key && (key.startsWith(mistakePrefix) || (mathMistakePrefix && key.startsWith(mathMistakePrefix)))) {
             mistakeKeysToRemove.push(key);
           }
         }
@@ -1732,7 +1778,13 @@ document.addEventListener('DOMContentLoaded', () => {
     mistakes.unshift(mistake);
     if (mistakes.length > 50) mistakes.pop();
 
-    const mistakeKey = `sb_mistake${unitTag()}_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+    let mistakeKey;
+    if (currentUnitId.startsWith('math-')) {
+      const ch = currentUnitId.replace('math-', '');
+      mistakeKey = `sb_math_${ch}_mistakes_${Date.now()}`;
+    } else {
+      mistakeKey = `sb_mistake${unitTag()}_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
+    }
     localStorage.setItem(mistakeKey, JSON.stringify(mistake));
   }
 

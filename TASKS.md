@@ -96,3 +96,11 @@
 - [x] Wired into curriculum.js, index.html, and app.js
 - [x] Validated with node --check
 - [x] Add proper mobile responsiveness in style.css and app.js for 320px+ phone screens (quote box, sidebar drawer, main content width 100%, class/subject/unit cards, horizontal scrolling tab bar, overflow-x hidden).
+
+### Ch 3: Mango Treat (DONE)
+- [x] Fix the visual section in data/math-1-ch3.js so it matches the 5 actual image files.
+- [x] Numbers 1-9 and 'one more' logic implemented
+- [x] 6 Examples + 5 Visual flashcards + 10 Practice + 8 MCQs + 6 Revision bullets
+- [x] Wired into curriculum.js, index.html, and app.js
+- [x] localStorage keys sb_math_ch3_quiz_/practice_/mistakes_ plus legacy fallback reads
+- [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch3.js
