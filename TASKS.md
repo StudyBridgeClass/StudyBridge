@@ -105,3 +105,4 @@
 - [x] localStorage keys sb_math_ch3_quiz_/practice_/mistakes_ plus legacy fallback reads
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch3.js
 - [x] Math Practice check accepts number words + digits; Ch 3 practice questions add "(write a number: 1, 2, 3...)" hint.
+- [x] Auto-collapse sidebar when Settings drawer opens and restore previous sidebar state when Settings drawer closes.

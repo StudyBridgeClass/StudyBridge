@@ -1933,12 +1933,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ============ SETTINGS DRAWER ============
   const settingsBtnImg = settingsBtn.querySelector('img');
+  let sidebarWasExpandedBeforeSettings = false;
 
   settingsBtn.addEventListener('click', () => {
     settingsBtnImg.classList.add('spinning');
     setTimeout(() => {
       settingsBtnImg.classList.remove('spinning');
     }, 300);
+
+    sidebarWasExpandedBeforeSettings = !sidebar.classList.contains('collapsed');
+    if (sidebarWasExpandedBeforeSettings) {
+      applySidebarCollapsed(true);
+    }
 
     settingsDrawer.classList.remove('hidden');
     settingsDrawer.classList.add('open');
@@ -1951,6 +1957,11 @@ document.addEventListener('DOMContentLoaded', () => {
     settingsDrawer.classList.add('hidden');
     drawerOverlay.classList.remove('visible');
     document.body.style.overflow = '';
+
+    if (sidebarWasExpandedBeforeSettings) {
+      applySidebarCollapsed(false);
+      sidebarWasExpandedBeforeSettings = false;
+    }
   }
 
   closeDrawer.addEventListener('click', closeSettingsDrawer);
