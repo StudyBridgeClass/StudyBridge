@@ -136,3 +136,9 @@
 - [x] localStorage keys sb_math_ch7_quiz_/practice_/mistakes_ auto-resolved via currentUnitId.replace('math-', '')
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch7.js
 - [x] Fix Example 6 image path in Math Ch 7 (pencil-ruler.webp -> long-short.webp)
+
+### Ch 8: Fun with Numbers (Numbers 21 to 99) (DONE)
+- [x] data/math-1-ch8.js created (Learn, Examples, Visual, Practice, Quiz, Revision)
+- [x] Wired into curriculum.js (math-ch8 unit, dataRef mathClass1Ch8) and index.html
+- [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch8.js
+- [x] Replace Ch 8 image placeholders with CSS place-value blocks (tens sticks + ones dots); updated `renderMathVisual` and `renderMathExamples` in `app.js` with `tens`/`ones` field support; added `.place-value-blocks` CSS in `style.css` (orange sticks, blue dots).

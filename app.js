@@ -1502,6 +1502,14 @@ document.addEventListener('DOMContentLoaded', () => {
               ${cells.join('')}
             </div>
           `;
+        } else if (ex.tens !== undefined && ex.ones !== undefined) {
+          // Render CSS place-value blocks
+          let blocks = '<div class="place-value-blocks">';
+          for (let t = 0; t < ex.tens; t++) blocks += '<div class="pv-tens-block"></div>';
+          if (ex.tens > 0 && ex.ones > 0) blocks += '<div class="pv-divider"></div>';
+          for (let o = 0; o < ex.ones; o++) blocks += '<div class="pv-ones-block"></div>';
+          blocks += '</div>';
+          exampleContent += blocks;
         } else if (ex.image) {
           // Render image (for Ch 1-3)
           exampleContent += `
@@ -1561,6 +1569,18 @@ document.addEventListener('DOMContentLoaded', () => {
                   ${cells.join('')}
                 </div>
                 <p class="visual-text">${escapeHtml(v.text).replace(/\*([^*]+)\*/g, '<span class="visual-highlight">$1</span>')}</p>
+              </div>
+            `;
+          } else if (v.tens !== undefined && v.ones !== undefined) {
+            let blocks = '<div class="place-value-blocks">';
+            for (let t = 0; t < v.tens; t++) blocks += '<div class="pv-tens-block"></div>';
+            if (v.tens > 0 && v.ones > 0) blocks += '<div class="pv-divider"></div>';
+            for (let o = 0; o < v.ones; o++) blocks += '<div class="pv-ones-block"></div>';
+            blocks += '</div>';
+            return `
+              <div class="visual-card">
+                ${blocks}
+                <p class="visual-text">${escapeHtml(v.text || '').replace(/\*([^*]+)\*/g, '<span class="visual-highlight">$1</span>')}</p>
               </div>
             `;
           } else if (v.image) {

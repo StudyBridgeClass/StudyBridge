@@ -2464,3 +2464,36 @@ body.sepia .toast-notification {
     gap: 12px;
   }
 }
+
+.place-value-blocks {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+.pv-tens-block {
+  width: 18px;
+  height: 70px;
+  background: var(--accent-color);
+  border-radius: 4px;
+}
+.pv-ones-block {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #3b82f6;
+}
+.pv-divider {
+  width: 2px;
+  height: 70px;
+  background: var(--border-color);
+  margin: 0 4px;
+}
+@media (max-width: 600px) {
+  .pv-tens-block { width: 14px; height: 56px; }
+  .pv-ones-block { width: 12px; height: 12px; }
+  .pv-divider { height: 56px; }
+}
