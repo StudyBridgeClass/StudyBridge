@@ -1490,7 +1490,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (ex.filled !== undefined && ex.empty !== undefined) {
           // Render CSS ten-frame
           const cells = [];
-          for (let j = 0; j < 10; j++) {
+          for (let j = 0; j < ex.filled + ex.empty && j < 20; j++) {
             if (j < ex.filled) {
               cells.push('<div class="cell filled"></div>');
             } else {
@@ -1548,7 +1548,7 @@ document.addEventListener('DOMContentLoaded', () => {
           if (v.filled !== undefined && v.empty !== undefined) {
             // Render CSS ten-frame
             const cells = [];
-            for (let i = 0; i < 10; i++) {
+            for (let i = 0; i < v.filled + v.empty && i < 20; i++) {
               if (i < v.filled) {
                 cells.push('<div class="cell filled"></div>');
               } else {

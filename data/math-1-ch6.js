@@ -70,11 +70,11 @@ const mathClass1Ch6 = {
     }
   ],
   visual: [
-    { text: "8 carrots + 6 carrots = *14* carrots in all" },
-    { text: "14 tomatoes - 6 tomatoes = *8* tomatoes left" },
-    { text: "12 potatoes in one group is *more* than 9" },
-    { text: "7 onions is *less* than 13" },
-    { text: "15 brinjals - 5 brinjals = *10* brinjals left" }
+    { filled: 14, empty: 6, text: "8 + 6 = *14* carrots in all" },
+    { filled: 8, empty: 12, text: "14 − 6 = *8* tomatoes left" },
+    { filled: 12, empty: 8, text: "12 potatoes is *more* than 9" },
+    { filled: 13, empty: 7, text: "7 onions is *less* than 13" },
+    { filled: 10, empty: 10, text: "15 − 5 = *10* brinjals left" }
   ],
   practice: [
     { question: "8 + 6 = ?", answer: "14" },
