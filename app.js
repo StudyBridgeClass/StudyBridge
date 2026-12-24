@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function buildTabNav(subject) {
     const tabs = (subject && subject.tabs) || DEFAULT_TABS;
     const active = currentTab || 'summary';
-    const isMathNoPractice = (currentUnitId === 'math-ch9' || currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-ch11' || (subject && subject.id === 'maths' && TAB_TOTALS.practice === 0));
+    const isMathNoPractice = (currentUnitId === 'math-ch9' || currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-ch11' || currentUnitId === 'math-1-ch12' || currentUnitId === 'math-ch12' || (subject && subject.id === 'maths' && TAB_TOTALS.practice === 0));
     const items = tabs.map(tab => {
       const tabId = typeof tab === 'string' ? tab : tab.id;
       // Hide Practice tab if current chapter is Math Ch 9 or Ch 10 (or empty practice data)
@@ -864,7 +864,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const unitData = getUnitRawData(unitConfig);
     const hasPracticeData = (unitData.practice && unitData.practice.length) || (unitData.fillInTheBlanks && unitData.fillInTheBlanks.length);
 
-    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-1-ch11' || !hasPracticeData) {
+    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-1-ch12' || !hasPracticeData) {
       startPracticeBtn.style.display = 'none';
     } else {
       startPracticeBtn.addEventListener('click', () => {
@@ -917,7 +917,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const unitData = getUnitRawData(unitConfig);
     const hasPracticeData = (unitData.practice && unitData.practice.length) || (unitData.fillInTheBlanks && unitData.fillInTheBlanks.length);
 
-    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-1-ch11' || !hasPracticeData) {
+    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-1-ch12' || !hasPracticeData) {
       startPracticeBtn.style.display = 'none';
     } else {
       startPracticeBtn.addEventListener('click', () => {
@@ -973,7 +973,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (tabIds.indexOf(tabName) === -1) {
       tabName = tabIds[0] || 'summary';
     }
-    const isMathNoPractice = (currentUnitId === 'math-ch9' || currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-ch11' || (sub && sub.id === 'maths' && TAB_TOTALS.practice === 0));
+    const isMathNoPractice = (currentUnitId === 'math-ch9' || currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-ch11' || currentUnitId === 'math-1-ch12' || currentUnitId === 'math-ch12' || (sub && sub.id === 'maths' && TAB_TOTALS.practice === 0));
     if (tabName === 'practice' && isMathNoPractice) {
       tabName = 'quiz';
     }

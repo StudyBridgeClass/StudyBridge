@@ -163,4 +163,11 @@
 - [x] Hidden Practice tab + Start Practice button for math-1-ch11 in app.js
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch11.js
 
-Pending: Ch 12–13.
+### Ch 12: How Much Can We Spend? (Money) (DONE)
+- [x] data/math-1-ch12.js created (Learn, Examples, Visual, Quiz, Revision; no practice key)
+- [x] Exposed as window.mathClass1Ch12
+- [x] Wired into curriculum.js (math-1-ch12 unit, dataRef mathClass1Ch12) and index.html
+- [x] Hidden Practice tab + Start Practice button for math-1-ch12 in app.js
+- [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch12.js
+
+Pending: Ch 13.
