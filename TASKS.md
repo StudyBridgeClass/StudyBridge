@@ -170,4 +170,9 @@
 - [x] Hidden Practice tab + Start Practice button for math-1-ch12 in app.js
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch12.js
 
-Pending: Ch 13.
+### Ch 13: So Many Toys (Data Handling) (DONE)
+- [x] data/math-1-ch13.js created (Learn, Examples, Visual, Quiz, Revision; no practice key)
+- [x] Wired into curriculum.js (math-1-ch13 unit, dataRef mathClass1Ch13) and index.html
+- [x] Hidden Practice tab + Start Practice button for math-1-ch13 in app.js
+- [x] Validated with node --check data/math-1-ch13.js && node --check data/curriculum.js && node --check data/app.js
+- [x] TASKS.md updated — Class 1 Math (Ch 1–13) complete.
