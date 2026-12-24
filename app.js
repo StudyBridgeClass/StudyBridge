@@ -106,12 +106,14 @@ document.addEventListener('DOMContentLoaded', () => {
   function buildTabNav(subject) {
     const tabs = (subject && subject.tabs) || DEFAULT_TABS;
     const active = currentTab || 'summary';
+    const isMathNoPractice = (currentUnitId === 'math-ch9' || currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-ch10' || (subject && subject.id === 'maths' && TAB_TOTALS.practice === 0));
     const items = tabs.map(tab => {
       const tabId = typeof tab === 'string' ? tab : tab.id;
-      // Hide Practice tab if current chapter is Math Ch 9 (or empty practice data)
-      if (tabId === 'practice' && currentUnitId === 'math-ch9') return '';
+      // Hide Practice tab if current chapter is Math Ch 9 or Ch 10 (or empty practice data)
+      if (tabId === 'practice' && isMathNoPractice) return '';
       const label = typeof tab === 'string' ? (MATH_TAB_LABELS[tabId] || tabId) : tab.label;
-      const badgeEl = tab.badge ? ` <span class="tab-badge">0/${TAB_TOTALS[tab.badge] || 0}</span>` : '';
+      const badgeName = typeof tab === 'string' ? ((tab === 'quiz' || tab === 'practice') ? tab : null) : tab.badge;
+      const badgeEl = badgeName ? ` <span class="tab-badge">0/${TAB_TOTALS[badgeName] || 0}</span>` : '';
       const isActive = tabId === active;
       return `<button role="tab" data-tab="${escapeHtml(tabId)}" aria-selected="${isActive}" class="tab-btn${isActive ? ' active' : ''}">${escapeHtml(label)}${badgeEl}</button>`;
     }).filter(s => s !== '').join('');
@@ -862,7 +864,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const unitData = getUnitRawData(unitConfig);
     const hasPracticeData = (unitData.practice && unitData.practice.length) || (unitData.fillInTheBlanks && unitData.fillInTheBlanks.length);
 
-    if (currentUnitId === 'math-1-ch9' || !hasPracticeData) {
+    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || !hasPracticeData) {
       startPracticeBtn.style.display = 'none';
     } else {
       startPracticeBtn.addEventListener('click', () => {
@@ -915,7 +917,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const unitData = getUnitRawData(unitConfig);
     const hasPracticeData = (unitData.practice && unitData.practice.length) || (unitData.fillInTheBlanks && unitData.fillInTheBlanks.length);
 
-    if (currentUnitId === 'math-1-ch9' || !hasPracticeData) {
+    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || !hasPracticeData) {
       startPracticeBtn.style.display = 'none';
     } else {
       startPracticeBtn.addEventListener('click', () => {
@@ -971,6 +973,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (tabIds.indexOf(tabName) === -1) {
       tabName = tabIds[0] || 'summary';
     }
+    const isMathNoPractice = (currentUnitId === 'math-ch9' || currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-ch10' || (sub && sub.id === 'maths' && TAB_TOTALS.practice === 0));
+    if (tabName === 'practice' && isMathNoPractice) {
+      tabName = 'quiz';
+    }
     currentTab = tabName;
 
     const studyContent = document.getElementById('study-content');
@@ -1015,8 +1021,11 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function handleTabClick(e) {
-    saveLastTab(e.target.dataset.tab);
-    renderStudyTab(e.target.dataset.tab);
+    const btn = e.target.closest('.tab-btn') || e.target;
+    const tabName = btn.dataset.tab;
+    if (!tabName) return;
+    saveLastTab(tabName);
+    renderStudyTab(tabName);
   }
 
   function updateTabBadges() {

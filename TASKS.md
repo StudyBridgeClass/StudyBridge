@@ -149,4 +149,11 @@
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch9.js
 - [x] Conditionally hide "Practice" tab for math-1-ch9 in app.js tab rendering logic.
 
-Pending: Ch 10–13.
+### Ch 10: How do I Spend my Day? (Time) (DONE)
+- [x] data/math-1-ch10.js created (Learn, Examples, Visual, Quiz, Revision; no practice key)
+- [x] Exposed as window.mathClass1Ch10 (module.exports fixed to match)
+- [x] Wired into curriculum.js (math-1-ch10 unit, dataRef mathClass1Ch10) and index.html
+- [x] Hidden Practice tab + Start Practice button for math-1-ch10 in app.js
+- [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch10.js
+
+Pending: Ch 11–13.
