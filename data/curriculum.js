@@ -51,8 +51,11 @@ const curriculum = {
             { id: 'math-1-ch13', name: 'Ch 13: So Many Toys (Data Handling)', dataFile: 'data/math-1-ch13.js', dataRef: 'mathClass1Ch13', available: true }
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes'] },
-        { id: 'evs', name: 'EVS', emoji: '🌱', available: false },
-        { id: 'hindi', name: 'Hindi', emoji: '🇮🇳', available: false }
+        { id: 'hindi', name: 'Hindi', emoji: '🇮🇳', available: true,
+          units: [
+            { id: 'hindi-1-ch1', name: 'Ch 1: मीना का परिवार', dataFile: 'data/hindi-1-ch1.js', dataRef: 'hindiClass1Ch1', available: true }
+          ],
+          tabs: ['learn','examples','visual','quiz','revision','mymistakes'] }
       ]
     }
   ],

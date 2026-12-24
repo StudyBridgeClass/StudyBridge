@@ -176,3 +176,12 @@
 - [x] Hidden Practice tab + Start Practice button for math-1-ch13 in app.js
 - [x] Validated with node --check data/math-1-ch13.js && node --check data/curriculum.js && node --check data/app.js
 - [x] TASKS.md updated — Class 1 Math (Ch 1–13) complete.
+
+## Class 1 Hindi — Chapters
+
+### Ch 1: मीना का परिवार (DONE)
+- [x] data/hindi-1-ch1.js created (Learn, Examples, Visual, Quiz, Revision; no practice key)
+- [x] Wired into curriculum.js (hindi-1-ch1 unit, dataRef hindiClass1Ch1, available: true, tabs learn/examples/visual/quiz/revision/mymistakes)
+- [x] Added <script src="data/hindi-1-ch1.js"></script> to index.html
+- [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Math Ch 10–13)
+- [x] Validated with node --check data/hindi-1-ch1.js && node --check data/curriculum.js && node --check app.js
