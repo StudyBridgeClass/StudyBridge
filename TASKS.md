@@ -128,3 +128,10 @@
 - [x] Wired into curriculum.js (math-ch6 unit, dataRef mathClass1Ch6) and index.html
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch6.js
 - [x] Upgraded CSS ten-frame renderer to 20 cells (4 rows × 5) and fixed Ch 6 visual array with filled/empty values
+
+### Ch 7: Lina's Family (Measurement) (DONE)
+- [x] data/math-1-ch7.js created (Learn, Examples, Visual, Practice, Quiz, Revision)
+- [x] Wired into curriculum.js (math-ch7 unit, dataRef mathClass1Ch7) and index.html
+- [x] app.js loads Ch 7 via existing dynamic window[dataRef] resolver (no app.js change needed)
+- [x] localStorage keys sb_math_ch7_quiz_/practice_/mistakes_ auto-resolved via currentUnitId.replace('math-', '')
+- [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch7.js
