@@ -45,7 +45,8 @@ const curriculum = {
             { id: 'math-ch7', name: 'Ch 7: Lina\'s Family', dataFile: 'data/math-1-ch7.js', dataRef: 'mathClass1Ch7', available: true },
             { id: 'math-ch8', name: 'Ch 8: Fun with Numbers', dataFile: 'data/math-1-ch8.js', dataRef: 'mathClass1Ch8', available: true },
             { id: 'math-ch9', name: 'Ch 9: Utsav (Patterns)', dataFile: 'data/math-1-ch9.js', dataRef: 'mathClass1Ch9', available: true },
-            { id: 'math-1-ch10', name: 'Ch 10: How do I Spend my Day? (Time)', dataFile: 'data/math-1-ch10.js', dataRef: 'mathClass1Ch10', available: true }
+            { id: 'math-1-ch10', name: 'Ch 10: How do I Spend my Day? (Time)', dataFile: 'data/math-1-ch10.js', dataRef: 'mathClass1Ch10', available: true },
+            { id: 'math-1-ch11', name: 'Ch 11: How Many Times? (Multiplication)', dataFile: 'data/math-1-ch11.js', dataRef: 'mathClass1Ch11', available: true }
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes'] },
         { id: 'evs', name: 'EVS', emoji: '🌱', available: false },

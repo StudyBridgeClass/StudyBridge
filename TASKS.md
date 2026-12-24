@@ -156,4 +156,11 @@
 - [x] Hidden Practice tab + Start Practice button for math-1-ch10 in app.js
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch10.js
 
-Pending: Ch 11–13.
+### Ch 11: How Many Times? (Multiplication) (DONE)
+- [x] data/math-1-ch11.js created (Learn, Examples, Visual, Quiz, Revision; no practice key)
+- [x] Exposed as window.mathClass1Ch11 (module.exports fixed to match)
+- [x] Wired into curriculum.js (math-1-ch11 unit, dataRef mathClass1Ch11) and index.html
+- [x] Hidden Practice tab + Start Practice button for math-1-ch11 in app.js
+- [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch11.js
+
+Pending: Ch 12–13.
