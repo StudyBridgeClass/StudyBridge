@@ -142,3 +142,10 @@
 - [x] Wired into curriculum.js (math-ch8 unit, dataRef mathClass1Ch8) and index.html
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch8.js
 - [x] Replace Ch 8 image placeholders with CSS place-value blocks (tens sticks + ones dots); updated `renderMathVisual` and `renderMathExamples` in `app.js` with `tens`/`ones` field support; added `.place-value-blocks` CSS in `style.css` (orange sticks, blue dots).
+
+### Ch 9: Utsav (Patterns) (DONE)
+- [x] data/math-1-ch9.js created (Learn, Examples, Visual, Practice, Quiz, Revision)
+- [x] Wired into curriculum.js (math-ch9 unit, dataRef mathClass1Ch9) and index.html
+- [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch9.js
+
+Pending: Ch 10–13.
