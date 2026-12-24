@@ -135,3 +135,4 @@
 - [x] app.js loads Ch 7 via existing dynamic window[dataRef] resolver (no app.js change needed)
 - [x] localStorage keys sb_math_ch7_quiz_/practice_/mistakes_ auto-resolved via currentUnitId.replace('math-', '')
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch7.js
+- [x] Fix Example 6 image path in Math Ch 7 (pencil-ruler.webp -> long-short.webp)

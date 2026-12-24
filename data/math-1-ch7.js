@@ -66,7 +66,7 @@ const mathClass1Ch7 = {
     },
     {
       title: "Which is shorter: a pencil or a ruler?",
-      image: "assets/math/ch7/pencil-ruler.webp",
+      image: "assets/math/ch7/long-short.webp",
       steps: [
         "Step 1: A pencil is short.",
         "Step 2: A ruler is longer than a pencil.",

@@ -1563,6 +1563,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 <p class="visual-text">${escapeHtml(v.text).replace(/\*([^*]+)\*/g, '<span class="visual-highlight">$1</span>')}</p>
               </div>
             `;
+          } else if (v.image) {
+            return `
+              <div class="visual-card">
+                <img src="${escapeHtml(v.image)}" alt="" class="visual-image" loading="lazy" onerror="this.style.display='none'">
+                <p class="visual-text">${escapeHtml(v.text || '').replace(/\*([^*]+)\*/g, '<span class="visual-highlight">$1</span>')}</p>
+              </div>
+            `;
           } else if (v.text) {
             // Render text-only flashcard (for Ch 6+ where numbers exceed 10)
             return `
