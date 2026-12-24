@@ -1238,40 +1238,6 @@ body.font-large { font-size: 18px; }
   margin-bottom: 0;
 }
 
-/* Toast Notification */
-.toast-notification {
-  position: fixed;
-  bottom: 24px;
-  left: 50%;
-  transform: translateX(-50%) translateY(100px);
-  background-color: var(--accent-color);
-  color: var(--btn-primary-text);
-  padding: 12px 24px;
-  border-radius: 8px;
-  font-size: 0.9rem;
-  font-weight: 500;
-  box-shadow: 0 4px 16px var(--shadow-strong);
-  z-index: 2000;
-  opacity: 0;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  pointer-events: none;
-}
-
-.toast-notification.show {
-  transform: translateX(-50%) translateY(0);
-  opacity: 1;
-}
-
-body.dark .toast-notification {
-  background-color: var(--accent-color);
-  color: var(--accent-contrast);
-}
-
-body.sepia .toast-notification {
-  background-color: var(--accent-color);
-  color: var(--btn-primary-text);
-}
-
 /* Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
