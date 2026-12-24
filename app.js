@@ -108,11 +108,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const active = currentTab || 'summary';
     const items = tabs.map(tab => {
       const tabId = typeof tab === 'string' ? tab : tab.id;
+      // Hide Practice tab if current chapter is Math Ch 9 (or empty practice data)
+      if (tabId === 'practice' && currentUnitId === 'math-ch9') return '';
       const label = typeof tab === 'string' ? (MATH_TAB_LABELS[tabId] || tabId) : tab.label;
       const badgeEl = tab.badge ? ` <span class="tab-badge">0/${TAB_TOTALS[tab.badge] || 0}</span>` : '';
       const isActive = tabId === active;
       return `<button role="tab" data-tab="${escapeHtml(tabId)}" aria-selected="${isActive}" class="tab-btn${isActive ? ' active' : ''}">${escapeHtml(label)}${badgeEl}</button>`;
-    }).join('');
+    }).filter(s => s !== '').join('');
     return `
       <nav class="tab-bar" role="tablist" aria-label="Study sections">
         ${items}

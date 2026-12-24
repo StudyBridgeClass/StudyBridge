@@ -147,5 +147,6 @@
 - [x] data/math-1-ch9.js created (Learn, Examples, Visual, Practice, Quiz, Revision)
 - [x] Wired into curriculum.js (math-ch9 unit, dataRef mathClass1Ch9) and index.html
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch9.js
+- [x] Conditionally hide "Practice" tab for math-1-ch9 in app.js tab rendering logic.
 
 Pending: Ch 10–13.

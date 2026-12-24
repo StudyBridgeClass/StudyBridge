@@ -68,16 +68,6 @@ const mathClass1Ch9 = {
     { text: "🔴🔴🔵🔴🔴🔵 (next is 🔴)" },
     { text: "A A B A A B (next is A)" }
   ],
-  practice: [
-    { question: "What comes next? 🔴🔵🔴🔵🔴", answer: "🔵" },
-    { question: "What comes next? A B A B A", answer: "B" },
-    { question: "What comes next? 🔺🔺🔵🔺🔺", answer: "🔵" },
-    { question: "What comes next? 1 2 1 2 1", answer: "2" },
-    { question: "What comes next? 🔴🔵🔴🔵🔴🔵", answer: "🔴" },
-    { question: "What comes next? A A B A A B", answer: "A" },
-    { question: "What comes next? 🔺🔵🔺🔵🔺🔵", answer: "🔺" },
-    { question: "What comes next? 1 2 1 2 1 2", answer: "1" }
-  ],
   quiz: [
     { question: "What is the next color in 🔴🔵🔴🔵🔴?", options: ["🔴", "🔵", "🔺", "1"], answer: "🔵", explanation: "The pattern is red then blue. After red comes blue." },
     { question: "What comes next in A B A B A?", options: ["A", "B", "C", "1"], answer: "B", explanation: "The pattern is A then B. After A comes B." },
