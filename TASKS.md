@@ -122,3 +122,8 @@
 - [x] app.js loads Ch 5 via existing dynamic window[dataRef] resolver (no app.js change needed)
 - [x] localStorage keys sb_math_ch5_quiz_/practice_/mistakes_ auto-resolved via currentUnitId.replace('math-', '')
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch5.js
+
+### Ch 6: Vegetable Farm (DONE)
+- [x] data/math-1-ch6.js created (Learn, Examples, Visual, Practice, Quiz, Revision)
+- [x] Wired into curriculum.js (math-ch6 unit, dataRef mathClass1Ch6) and index.html
+- [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch6.js
