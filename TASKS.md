@@ -115,3 +115,10 @@
 - [x] Math Practice check accepts number words + digits; Ch 3 practice questions add "(write a number: 1, 2, 3...)" hint.
 - [x] Auto-collapse sidebar when Settings drawer opens and restore previous sidebar state when Settings drawer closes.
 - [x] Math Practice question number styling: wrap in `.q-num` span with 10px right margin and accent color so Q1/Q2/Q3 don't visually merge with the question text; applies to all Math chapters via single renderer; English practice left unchanged.
+
+### Ch 5: How Many? (DONE)
+- [x] data/math-1-ch5.js created (Learn, Examples, Visual, Practice, Quiz, Revision)
+- [x] Wired into curriculum.js and index.html
+- [x] app.js loads Ch 5 via existing dynamic window[dataRef] resolver (no app.js change needed)
+- [x] localStorage keys sb_math_ch5_quiz_/practice_/mistakes_ auto-resolved via currentUnitId.replace('math-', '')
+- [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch5.js

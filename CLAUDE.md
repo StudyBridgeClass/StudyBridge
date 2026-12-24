@@ -45,3 +45,5 @@ Keep my existing CLAUDE.md content intact. Don't touch any other file.
 - After editing, reply "Done" and STOP.
 - If a task is unclear, ASK before editing — do not read files in a loop.
 - Max 3 file reads per task. If you need more, ask first.
+- Do NOT chase numeric targets (e.g. "200+ lines"). If a goal appears unreachable after 1 attempt, STOP and report what you found instead of looping.
+- If a fix is done, reply "Done" with a summary of what changed. Do not re-verify or keep looking for more.

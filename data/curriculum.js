@@ -39,7 +39,8 @@ const curriculum = {
             { id: 'math-ch1', name: 'Ch 1: Finding the Furry Cat', dataFile: 'data/math-1-ch1.js', dataRef: 'mathClass1Ch1', available: true },
             { id: 'math-ch2', name: 'Ch 2: What is Long? What is Round?', dataFile: 'data/math-1-ch2.js', dataRef: 'mathClass1Ch2', available: true },
             { id: 'math-ch3', name: 'Ch 3: Mango Treat', dataFile: 'data/math-1-ch3.js', dataRef: 'mathClass1Ch3', available: true },
-            { id: 'math-ch4', name: 'Ch 4: Making 10', dataFile: 'data/math-1-ch4.js', dataRef: 'mathClass1Ch4', available: true }
+            { id: 'math-ch4', name: 'Ch 4: Making 10', dataFile: 'data/math-1-ch4.js', dataRef: 'mathClass1Ch4', available: true },
+            { id: 'math-ch5', name: 'Ch 5: How Many?', dataFile: 'data/math-1-ch5.js', dataRef: 'mathClass1Ch5', available: true }
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes'] },
         { id: 'evs', name: 'EVS', emoji: '🌱', available: false },
