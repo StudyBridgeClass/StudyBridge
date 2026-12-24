@@ -601,6 +601,38 @@ h3 {
   padding: 10px 0;
 }
 
+/* ---- Ten-Frame CSS ---- */
+.ten-frame {
+  display: inline-grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  padding: 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  margin: 8px auto;
+}
+
+.ten-frame .cell {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);
+  background: transparent;
+}
+
+.ten-frame .cell.filled {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .ten-frame .cell {
+    width: 26px;
+    height: 26px;
+  }
+}
+
 .visual-card {
   display: flex;
   flex-direction: column;
@@ -816,6 +848,13 @@ body.sepia .feedback.warning {
   font-weight: 500;
   margin-bottom: 8px;
   display: inline;
+}
+
+.q-num {
+  display: inline-block;
+  margin-right: 10px;
+  font-weight: 700;
+  color: var(--accent-color);
 }
 
 .fill-item input {

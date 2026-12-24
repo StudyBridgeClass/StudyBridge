@@ -98,6 +98,14 @@
 - [x] Add proper mobile responsiveness in style.css and app.js for 320px+ phone screens (quote box, sidebar drawer, main content width 100%, class/subject/unit cards, horizontal scrolling tab bar, overflow-x hidden).
 
 ### Ch 3: Mango Treat (DONE)
+
+### Ch 4: Make 10 (DONE)
+- [x] data/math-1-ch4.js updated with Learn, Examples, Visual, Practice, Quiz, and Revision sections matching Ch 3 structure
+- [x] Validated with `node --check data/math-1-ch4.js`
+- [x] Update visual array to use CSS ten-frames instead of images (5 items with {filled, empty, text})
+- [x] Update examples to remove image paths and add filled/empty fields
+- [x] Add CSS ten-frame styling in style.css
+- [x] Update app.js Math Visual and Examples renderers to support both CSS ten-frames and images
 - [x] Add 'Start Practice' button to top of every chapter view (Unit View) in `app.js` and wire it to navigate to MCQs (English) or Practice (Maths).
 - [x] Numbers 1-9 and 'one more' logic implemented
 - [x] 6 Examples + 5 Visual flashcards + 10 Practice + 8 MCQs + 6 Revision bullets
@@ -106,3 +114,4 @@
 - [x] Validated with node --check app.js && node --check data/curriculum.js && node --check data/math-1-ch3.js
 - [x] Math Practice check accepts number words + digits; Ch 3 practice questions add "(write a number: 1, 2, 3...)" hint.
 - [x] Auto-collapse sidebar when Settings drawer opens and restore previous sidebar state when Settings drawer closes.
+- [x] Math Practice question number styling: wrap in `.q-num` span with 10px right margin and accent color so Q1/Q2/Q3 don't visually merge with the question text; applies to all Math chapters via single renderer; English practice left unchanged.

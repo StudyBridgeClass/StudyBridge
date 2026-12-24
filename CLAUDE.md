@@ -38,3 +38,10 @@ Keep my existing CLAUDE.md content intact. Don't touch any other file.
 - List changed files.
 - Tick finished task in TASKS.md.
 - Never leave the project broken.
+
+## No-loop rule (IMPORTANT)
+- Apply the fix in ONE edit. Do not re-read the same file twice.
+- Do not "verify by reading again". Only run node --check at the end.
+- After editing, reply "Done" and STOP.
+- If a task is unclear, ASK before editing — do not read files in a loop.
+- Max 3 file reads per task. If you need more, ask first.

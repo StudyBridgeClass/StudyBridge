@@ -69,7 +69,11 @@ document.addEventListener('DOMContentLoaded', () => {
       quickRevision: raw.quickRevision || raw['Quick Revision'] || [],
       // Math fields
       examples: raw.examples || [],
-      visual: raw.visual || []
+      visual: raw.visual || [],
+      learn: raw.learn || null,
+      practice: raw.practice || [],
+      quiz: raw.quiz || [],
+      revision: raw.revision || []
     };
   }
 
@@ -152,7 +156,8 @@ document.addEventListener('DOMContentLoaded', () => {
       mcqs: data.mcqs.length,
       fillblanks: data.fillInTheBlanks.length,
       truefalse: data.trueFalse.length,
-      quiz: data.mcqs.length
+      quiz: data.quiz && data.quiz.length ? data.quiz.length : (data.mcqs ? data.mcqs.length : 0),
+      practice: (data.practice && data.practice.length) ? data.practice.length : (data.fillInTheBlanks ? data.fillInTheBlanks.length : 0)
     };
   }
 
@@ -171,7 +176,9 @@ document.addEventListener('DOMContentLoaded', () => {
   let TAB_TOTALS = {
     mcqs: 0,
     fillblanks: 0,
-    truefalse: 0
+    truefalse: 0,
+    quiz: 0,
+    practice: 0
   };
 
   let currentLevel = 'home'; // 'home' | 'class' | 'subject' | 'unit' | 'study'
@@ -975,7 +982,7 @@ document.addEventListener('DOMContentLoaded', () => {
       case 'examples': renderMathExamples(studyContent); break;
       case 'visual': renderMathVisual(studyContent); break;
       case 'practice': renderMathPractice(studyContent); break;
-      case 'quiz': renderMathQuiz(studyContent); break;
+      case 'quiz': try { renderMathQuiz(studyContent); } catch (e) { console.error(e); studyContent.innerHTML = '<h2>Quiz</h2><div class="section-card"><p>Something went wrong — try again</p></div>'; } break;
       case 'revision': renderMathRevision(studyContent); break;
     }
 
@@ -1003,7 +1010,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (tab === 'mcqs') badge.textContent = `${mcqCount}/${TAB_TOTALS.mcqs}`;
       else if (tab === 'fillblanks') badge.textContent = `${fillCount}/${TAB_TOTALS.fillblanks}`;
       else if (tab === 'truefalse') badge.textContent = `${tfCount}/${TAB_TOTALS.truefalse}`;
-      else if (tab === 'quiz') badge.textContent = `${Object.keys(mcqAnswers).length}/${TAB_TOTALS.mcqs}`;
+      else if (tab === 'quiz') badge.textContent = `${Object.keys(mcqAnswers).length}/${TAB_TOTALS.quiz}`;
+      else if (tab === 'practice') badge.textContent = `${Object.keys(fillAnswers).length}/${TAB_TOTALS.practice}`;
     });
   }
 
@@ -1221,12 +1229,40 @@ document.addEventListener('DOMContentLoaded', () => {
     return v;
   }
 
+  // Math practice items: new chapters use `practice` ({question, answer}),
+  // older chapters use `fillInTheBlanks` ({q, answer}). Normalize to {q, answer}.
+  function mathPracticeItems() {
+    const raw = data.practice && data.practice.length ? data.practice : data.fillInTheBlanks;
+    return (raw || []).map(item => ({
+      q: item.q !== undefined ? item.q : item.question,
+      answer: item.answer || ''
+    }));
+  }
+
+  // Math quiz items: new chapters use `quiz` ({question, options, answer as VALUE}),
+  // older chapters use `mcqs` ({q, options, correct as OPTION INDEX}). Resolve the
+  // correct index from the answer value when the item doesn't carry `correct`.
+  function mathQuizItems() {
+    const raw = (data.quiz && data.quiz.length) ? data.quiz : ((data.mcqs && data.mcqs.length) ? data.mcqs : []);
+    return (raw || []).map(m => {
+      if (!m) return { q: '', options: [], correct: -1, explanation: '' };
+      const opts = Array.isArray(m.options) ? m.options : [];
+      return {
+        q: m.q !== undefined ? m.q : (m.question || ''),
+        options: opts,
+        correct: m.correct !== undefined ? m.correct : opts.indexOf(m.answer),
+        explanation: m.explanation || ''
+      };
+    });
+  }
+
   function handlePracticeCheck(e) {
     const btn = e.target;
     const index = parseInt(btn.dataset.index, 10);
     const input = document.getElementById(`practice_input_${index}`);
     const result = document.getElementById(`practice_res_${index}`);
-    const item = data.fillInTheBlanks[index];
+    const items = mathPracticeItems();
+    const item = items[index];
     const userAnswer = mathAnswerKey(input.value);
     const correctAnswer = mathAnswerKey(item.answer);
 
@@ -1242,6 +1278,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const ch = currentUnitId.replace('math-', '');
     const practiceKey = `sb_math_${ch}_practice_${index}`;
     localStorage.setItem(practiceKey, input.value.trim());
+    fillAnswers[index] = input.value.trim();
+    updateTabBadges();
 
     if (isCorrect) {
       input.classList.add('correct-input');
@@ -1390,18 +1428,24 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ---- Maths renderers (Class 1, Ch 1: Finding the Furry Cat) ----
+  // New chapters (Ch 4) use `learn` / `practice` / `quiz` / `revision`; older
+  // chapters (Ch 1-3) use `summary` / `fillInTheBlanks` / `mcqs` / `quickRevision`.
+  // Renderers below prefer the new keys and fall back to the legacy ones.
   function renderMathLearn(container) {
-    const vocabulary = data.vocabulary || [];
-    const recap = data.summary?.recap || '';
+    const learn = data.learn || null;
+    const vocabulary = learn ? (learn.vocabulary || []) : (data.vocabulary || []);
+    const recap = learn ? (learn.recap || '') : (data.summary?.recap || '');
+    const teaching = learn ? (learn.teaching || 'Summary not available.') : (data.summary?.short || 'Summary not available.');
+    const understand = learn ? (learn.understand || 'Detailed summary not available.') : (data.summary?.detailed || 'Detailed summary not available.');
     container.innerHTML = `
       <h2>Learn</h2>
       <div class="section-card">
         <h3>What this chapter teaches</h3>
-        <p class="summary-text">${escapeHtml(data.summary?.short || 'Summary not available.')}</p>
+        <p class="summary-text">${escapeHtml(teaching)}</p>
       </div>
       <div class="section-card">
         <h3>Let's understand</h3>
-        <p class="summary-text">${escapeHtml(data.summary?.detailed || 'Detailed summary not available.')}</p>
+        <p class="summary-text">${escapeHtml(understand)}</p>
       </div>
       <div class="section-card">
         <h3>Vocabulary</h3>
@@ -1437,10 +1481,35 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     container.innerHTML = `
       <h2>Examples</h2>
-      ${examples.map((ex, i) => `
-        <div class="example-card">
-          <div class="example-title"><strong>Example ${i + 1}: ${escapeHtml(ex.title)}</strong></div>
-          ${ex.image ? `<img src="${escapeHtml(ex.image)}" alt="Example ${i + 1} illustration" class="example-image" loading="lazy" onerror="this.style.display='none'">` : ''}
+      ${examples.map((ex, i) => {
+        let exampleContent = `
+          <div class="example-card">
+            <div class="example-title"><strong>Example ${i + 1}: ${escapeHtml(ex.title)}</strong></div>
+        `;
+
+        if (ex.filled !== undefined && ex.empty !== undefined) {
+          // Render CSS ten-frame
+          const cells = [];
+          for (let j = 0; j < 10; j++) {
+            if (j < ex.filled) {
+              cells.push('<div class="cell filled"></div>');
+            } else {
+              cells.push('<div class="cell"></div>');
+            }
+          }
+          exampleContent += `
+            <div class="ten-frame">
+              ${cells.join('')}
+            </div>
+          `;
+        } else if (ex.image) {
+          // Render image (for Ch 1-3)
+          exampleContent += `
+            <img src="${escapeHtml(ex.image)}" alt="Example ${i + 1} illustration" class="example-image" loading="lazy" onerror="this.style.display='none'">
+          `;
+        }
+
+        exampleContent += `
           ${ex.steps && ex.steps.length ? `
             <div class="example-steps-list">
               ${ex.steps.map(step => `<div class="example-step">${escapeHtml(step)}</div>`).join('')}
@@ -1453,7 +1522,10 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
           ` : ''}
         </div>
-      `).join('')}
+        `;
+
+        return exampleContent;
+      }).join('')}
     `;
   }
 
@@ -1472,18 +1544,41 @@ document.addEventListener('DOMContentLoaded', () => {
     container.innerHTML = `
       <h2>Visual</h2>
       <div class="visual-grid">
-        ${visual.map(v => `
-          <div class="visual-card">
-            <img src="${v.image}" alt="Visual Aid" class="visual-image" onerror="this.style.display='none'">
-            <p class="visual-text">${escapeHtml(v.text).replace(/\*([^*]+)\*/g, '<span class="visual-highlight">$1</span>')}</p>
-          </div>
-        `).join('')}
+        ${visual.map(v => {
+          if (v.filled !== undefined && v.empty !== undefined) {
+            // Render CSS ten-frame
+            const cells = [];
+            for (let i = 0; i < 10; i++) {
+              if (i < v.filled) {
+                cells.push('<div class="cell filled"></div>');
+              } else {
+                cells.push('<div class="cell"></div>');
+              }
+            }
+            return `
+              <div class="visual-card">
+                <div class="ten-frame">
+                  ${cells.join('')}
+                </div>
+                <p class="visual-text">${escapeHtml(v.text).replace(/\*([^*]+)\*/g, '<span class="visual-highlight">$1</span>')}</p>
+              </div>
+            `;
+          } else {
+            // Render image (for Ch 1-3)
+            return `
+              <div class="visual-card">
+                <img src="${v.image}" alt="Visual Aid" class="visual-image" onerror="this.style.display='none'">
+                <p class="visual-text">${escapeHtml(v.text).replace(/\*([^*]+)\*/g, '<span class="visual-highlight">$1</span>')}</p>
+              </div>
+            `;
+          }
+        }).join('')}
       </div>
     `;
   }
 
   function renderMathPractice(container) {
-    const items = data.fillInTheBlanks || [];
+    const items = mathPracticeItems();
     if (items.length === 0) {
       container.innerHTML = `
         <h2>Practice</h2>
@@ -1505,7 +1600,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         return `
         <div class="fill-item" id="practice_${i}">
-          <p class="question">${i + 1}. ${escapeHtml(item.q)}</p>
+          <p class="question"><span class="q-num">${i + 1}.</span>${escapeHtml(item.q)}</p>
           <input type="text"
             id="practice_input_${i}"
             placeholder="Type your answer..."
@@ -1575,53 +1670,83 @@ document.addEventListener('DOMContentLoaded', () => {
     mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
 
     fillAnswers = {}; // Clear memory too
+    mcqAnswers = {};
+    tfAnswers = {};
+    updateTabBadges();
     renderMathPractice(document.getElementById('study-content'));
     if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
   }
 
   function renderMathQuiz(container) {
-    const mcqs = data.mcqs || [];
-    container.innerHTML = `
-      <h2>Quiz</h2>
-      <div class="section-card">
-        <h3>Multiple Choice</h3>
-        ${mcqs.map((item, i) => {
-          const userAnswer = mcqAnswers[i];
-          const isAnswered = userAnswer !== undefined;
-          return `
-            <div class="quiz-item" id="math_mcq_${i}">
-              <p class="question">${i + 1}. ${escapeHtml(item.q)}</p>
-              <div class="quiz-options" data-index="${i}">
-                ${item.options.map((opt, optIndex) => `
-                  <button type="button"
-                    class="mcq-option ${isAnswered ? (optIndex === item.correct ? 'correct' : (userAnswer === optIndex ? 'wrong' : '')) : ''}"
-                    data-index="${optIndex}"
-                    ${isAnswered ? 'disabled' : ''}
-                  >${escapeHtml(opt)}</button>
-                `).join('')}
-              </div>
-              ${isAnswered ? `
-                <div class="fill-result ${userAnswer === item.correct ? 'correct' : 'wrong'}">
-                  ${userAnswer === item.correct ? '✅ Correct!' : '❌ Wrong'}
-                  <br>Explanation: ${escapeHtml(item.explanation)}
-                </div>
-              ` : `<div class="fill-result" id="math_mcq_fb_${i}"></div>`}
+    try {
+      const items = (mathQuizItems && mathQuizItems()) || [];
+      if (!items.length) {
+        container.innerHTML = `
+          <h2>Quiz</h2>
+          <div class="section-card">
+            <div class="empty-state">
+              <p>📝 Content coming soon</p>
+              <p>Quiz questions for this chapter are being prepared.</p>
             </div>
-          `;
-        }).join('')}
-      </div>
-      <div class="reset-section">
-        <button type="button" id="reset-quiz-btn" class="reset-btn">Reset My Answers</button>
-      </div>
-    `;
+          </div>
+        `;
+        return;
+      }
+      container.innerHTML = `
+        <h2>Quiz</h2>
+        <div class="section-card">
+          <h3>Multiple Choice</h3>
+          ${items.map((item, i) => {
+            try {
+              const q = item.q || item.question || '';
+              const opts = Array.isArray(item.options) ? item.options : [];
+              if (opts.length === 0) return '';
+              const correctIdx = typeof item.correct === 'number' ? item.correct : opts.indexOf(item.answer);
+              const explanation = item.explanation || '';
+              const userAnswer = mcqAnswers[i];
+              const isAnswered = userAnswer !== undefined;
+              return `
+                <div class="quiz-item" id="math_mcq_${i}">
+                  <p class="question">${i + 1}. ${escapeHtml(q)}</p>
+                  <div class="quiz-options" data-index="${i}">
+                    ${opts.map((opt, optIndex) => `
+                      <button type="button"
+                        class="mcq-option ${isAnswered ? (optIndex === correctIdx ? 'correct' : (userAnswer === optIndex ? 'wrong' : '')) : ''}"
+                        data-index="${optIndex}"
+                        ${isAnswered ? 'disabled' : ''}
+                      >${escapeHtml(opt)}</button>
+                    `).join('')}
+                  </div>
+                  ${isAnswered ? `
+                    <div class="fill-result ${userAnswer === correctIdx ? 'correct' : 'wrong'}">
+                      ${userAnswer === correctIdx ? '✅ Correct!' : '❌ Wrong'}
+                      <br>Explanation: ${escapeHtml(explanation)}
+                    </div>
+                  ` : `<div class="fill-result" id="math_mcq_fb_${i}"></div>`}
+                </div>
+              `;
+            } catch (e) {
+              console.error('renderMathQuiz item error:', e);
+              return '';
+            }
+          }).join('')}
+        </div>
+        <div class="reset-section">
+          <button type="button" id="reset-quiz-btn" class="reset-btn">Reset My Answers</button>
+        </div>
+      `;
 
-    container.querySelectorAll('.mcq-option:not([disabled])').forEach(btn => {
-      btn.addEventListener('click', handleMathMCQClick);
-    });
+      container.querySelectorAll('.mcq-option:not([disabled])').forEach(btn => {
+        btn.addEventListener('click', handleMathMCQClick);
+      });
 
-    const resetQuizBtn = document.getElementById('reset-quiz-btn');
-    if (resetQuizBtn) {
-      resetQuizBtn.addEventListener('click', resetQuiz);
+      const resetQuizBtn = document.getElementById('reset-quiz-btn');
+      if (resetQuizBtn) {
+        resetQuizBtn.addEventListener('click', resetQuiz);
+      }
+    } catch (e) {
+      console.error('renderMathQuiz error:', e);
+      container.innerHTML = '<h2>Quiz</h2><div class="section-card"><p>Something went wrong — try again</p></div>';
     }
   }
 
@@ -1630,8 +1755,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const optionIndex = parseInt(btn.dataset.index, 10);
     const container = btn.closest('.quiz-options');
     const questionIndex = parseInt(container.dataset.index, 10);
-    const item = data.mcqs[questionIndex];
-    const isCorrect = optionIndex === item.correct;
+    const item = mathQuizItems()[questionIndex];
+
+    // Find correct index with fallback to string matching
+    let correctIdx = item.correct;
+    if (correctIdx === -1 || correctIdx >= item.options.length) {
+      correctIdx = item.options.findIndex(o => String(o).trim().toLowerCase() === String(item.answer).trim().toLowerCase());
+    }
+    const isCorrect = optionIndex === correctIdx;
 
     mcqAnswers[questionIndex] = optionIndex;
     const ch = currentUnitId.replace('math-', '');
@@ -1639,7 +1770,7 @@ document.addEventListener('DOMContentLoaded', () => {
     localStorage.setItem(mcqKey, optionIndex);
 
     if (!isCorrect) {
-      addMistake('Quiz', item.q, item.options[optionIndex], item.options[item.correct], item.explanation);
+      addMistake('Quiz', item.q, item.options[optionIndex], item.options[correctIdx], item.explanation);
     }
 
     saveLastTab('quiz');
@@ -1726,7 +1857,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderMathRevision(container) {
-    const points = data.quickRevision || [];
+    const points = data.revision && data.revision.length ? data.revision : data.quickRevision;
     container.innerHTML = `
       <h2>Revision</h2>
       <ul class="revision-list">
