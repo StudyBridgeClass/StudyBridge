@@ -857,12 +857,21 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('back-from-unit').addEventListener('click', () => goBack());
 
     const startPracticeBtn = document.getElementById('start-practice-btn');
-    startPracticeBtn.addEventListener('click', () => {
-      const sub = curriculum.getSubject(currentClassId, currentSubjectId);
-      // Math: Practice tab; English: MCQs tab
-      const targetTab = (currentSubjectId === 'maths') ? 'practice' : 'mcqs';
-      renderStudyTab(targetTab);
-    });
+    // Hide button if current chapter is math-1-ch9 or practice data is empty
+    const unitConfig = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
+    const unitData = getUnitRawData(unitConfig);
+    const hasPracticeData = (unitData.practice && unitData.practice.length) || (unitData.fillInTheBlanks && unitData.fillInTheBlanks.length);
+
+    if (currentUnitId === 'math-1-ch9' || !hasPracticeData) {
+      startPracticeBtn.style.display = 'none';
+    } else {
+      startPracticeBtn.addEventListener('click', () => {
+        const sub = curriculum.getSubject(currentClassId, currentSubjectId);
+        // Math: Practice tab; English: MCQs tab
+        const targetTab = (currentSubjectId === 'maths') ? 'practice' : 'mcqs';
+        renderStudyTab(targetTab);
+      });
+    }
 
     // Render the existing study tabs inside #unit-tabs
     const unitTabs = document.getElementById('unit-tabs');
@@ -901,12 +910,21 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('back-from-study').addEventListener('click', () => goBack());
 
     const startPracticeBtn = document.getElementById('start-practice-btn');
-    startPracticeBtn.addEventListener('click', () => {
-      const sub = curriculum.getSubject(currentClassId, currentSubjectId);
-      // Math: Practice tab; English: MCQs tab
-      const targetTab = (currentSubjectId === 'maths') ? 'practice' : 'mcqs';
-      renderStudyTab(targetTab);
-    });
+    // Hide button if current chapter is math-1-ch9 or practice data is empty
+    const unitConfig = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
+    const unitData = getUnitRawData(unitConfig);
+    const hasPracticeData = (unitData.practice && unitData.practice.length) || (unitData.fillInTheBlanks && unitData.fillInTheBlanks.length);
+
+    if (currentUnitId === 'math-1-ch9' || !hasPracticeData) {
+      startPracticeBtn.style.display = 'none';
+    } else {
+      startPracticeBtn.addEventListener('click', () => {
+        const sub = curriculum.getSubject(currentClassId, currentSubjectId);
+        // Math: Practice tab; English: MCQs tab
+        const targetTab = (currentSubjectId === 'maths') ? 'practice' : 'mcqs';
+        renderStudyTab(targetTab);
+      });
+    }
 
     const unitTabs = document.getElementById('unit-tabs');
     unitTabs.innerHTML = buildTabNav(sub);
