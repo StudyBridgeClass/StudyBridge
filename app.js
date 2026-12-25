@@ -877,7 +877,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const unitData = getUnitRawData(unitConfig);
     const hasPracticeData = (unitData.practice && unitData.practice.length) || (unitData.fillInTheBlanks && unitData.fillInTheBlanks.length);
 
-    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-1-ch12' || !hasPracticeData) {
+    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-1-ch12' || !hasPracticeData || isClass10Chapter()) {
       startPracticeBtn.style.display = 'none';
     } else {
       startPracticeBtn.addEventListener('click', () => {
@@ -930,7 +930,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const unitData = getUnitRawData(unitConfig);
     const hasPracticeData = (unitData.practice && unitData.practice.length) || (unitData.fillInTheBlanks && unitData.fillInTheBlanks.length);
 
-    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-1-ch12' || !hasPracticeData) {
+    if (currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-1-ch12' || !hasPracticeData || isClass10Chapter()) {
       startPracticeBtn.style.display = 'none';
     } else {
       startPracticeBtn.addEventListener('click', () => {
@@ -2088,6 +2088,7 @@ document.addEventListener('DOMContentLoaded', () => {
             res.className = 'fill-result wrong';
             res.textContent = '❌ Wrong. ' + (item.explanation || '');
           }
+          btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
           optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
         });
       });
@@ -2110,6 +2111,7 @@ document.addEventListener('DOMContentLoaded', () => {
             res.className = 'fill-result wrong';
             res.textContent = '❌ Wrong. ' + (item.explanation || '');
           }
+          btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
           optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
         });
       });

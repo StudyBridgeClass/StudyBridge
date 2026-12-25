@@ -309,5 +309,6 @@
 ### Ch 1: Chemical Reactions and Equations (DONE)
 - [x] Clean old Class 10 completely and add fresh empty Class 10 card with `id: "class10"`, `name: "Class 10 CBSE (Mega Practice)"`, `subjects: []`
 - [x] Created `data/class10/science-ch1.js` with full content (Understand, Examples, Practice, Revision).
+- [x] Created `data/class10/science-ch1-pyq.js` with PYQ practice (MCQs, Assertion-Reason, Short Answers).
 - [x] Added `<script src="data/class10/science-ch1.js"></script>` to `index.html`.
 - [x] Validated with `node --check data/class10/science-ch1.js` and `data/curriculum.js`.
