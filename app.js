@@ -83,6 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
     { id: 'understand', label: 'Understand' },
     { id: 'examples', label: 'Examples' },
     { id: 'practice', label: 'Practice', badge: 'practice' },
+    { id: 'pyqs', label: 'PYQs' },
     { id: 'revision', label: 'Revision' }
   ];
 
@@ -1027,9 +1028,13 @@ document.addEventListener('DOMContentLoaded', () => {
         else renderMathPractice(studyContent);
         break;
       case 'quiz': try { renderMathQuiz(studyContent); } catch (e) { console.error(e); studyContent.innerHTML = '<h2>Quiz</h2><div class="section-card"><p>Something went wrong — try again</p></div>'; } break;
-      case 'revision': renderMathRevision(studyContent); break;
+      case 'revision':
+        if (isClass10Chapter()) renderClass10Revision(studyContent);
+        else renderMathRevision(studyContent);
+        break;
       // ---- Class 10 diagnostic tabs ----
       case 'understand': renderClass10Understand(studyContent); break;
+      case 'pyqs': renderClass10Pyqs(studyContent); break;
     }
 
     tabBtns.forEach(btn => {
@@ -2015,14 +2020,100 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
-  function renderMathRevision(container) {
-    const points = data.revision && data.revision.length ? data.revision : data.quickRevision;
+  function renderClass10Revision(container) {
+    const points = data.revision || [];
     container.innerHTML = `
       <h2>Revision</h2>
       <ul class="revision-list">
         ${points.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
       </ul>
     `;
+  }
+
+  function renderClass10Pyqs(container) {
+    const pyq = window.class10ScienceCh1Pyq || {};
+    container.innerHTML = `
+      <h2>Previous Years Questions (PYQs)</h2>
+      ${pyq.disclaimer ? `<div class="section-card"><p><em>${escapeHtml(pyq.disclaimer)}</em></p></div>` : ''}
+      <div class="section-card">
+        <h3>Multiple Choice Questions</h3>
+        ${(pyq.mcqs || []).map((m, i) => `
+          <div class="quiz-item" id="pyq_mcq_${i}">
+            <p class="question">${i + 1}. ${escapeHtml(m.question)}</p>
+            <div class="quiz-options" data-index="${i}">
+              ${(m.options || []).map((opt, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
+            </div>
+            <div class="fill-result" id="pyq_mcq_res_${i}"></div>
+          </div>
+        `).join('')}
+      </div>
+      <div class="section-card">
+        <h3>Assertion & Reason</h3>
+        ${(pyq.assertionReason || []).map((ar, i) => `
+          <div class="quiz-item" style="margin-bottom: 20px;">
+            <p class="question"><strong>Assertion (A):</strong> ${escapeHtml(ar.assertion)}</p>
+            <p class="question"><strong>Reason (R):</strong> ${escapeHtml(ar.reason)}</p>
+            <div class="quiz-options" data-ar-index="${i}">
+              ${(ar.options || []).map((opt, oi) => `<button type="button" class="mcq-option ar-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
+            </div>
+            <div class="fill-result" id="pyq_ar_res_${i}"></div>
+          </div>
+        `).join('')}
+      </div>
+      <div class="section-card">
+        <h3>Short Answer Questions</h3>
+        ${(pyq.shortAnswers || []).map((sa, i) => `
+          <div class="important-item" style="margin-bottom: 16px;">
+            <div class="q">${i + 1}. ${escapeHtml(sa.question)}</div>
+            <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> ${escapeHtml(sa.answer)}</div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+
+    // Wire up MCQ options
+    container.querySelectorAll('.quiz-options[data-index]').forEach(optsContainer => {
+      const qIndex = parseInt(optsContainer.dataset.index, 10);
+      const item = pyq.mcqs[qIndex];
+      optsContainer.querySelectorAll('.mcq-option').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const btnEl = e.target;
+          const optIndex = parseInt(btnEl.dataset.index, 10);
+          const isCorrect = optIndex === item.correct;
+          const res = document.getElementById(`pyq_mcq_res_${qIndex}`);
+          if (isCorrect) {
+            res.className = 'fill-result correct';
+            res.textContent = '✅ Correct! ' + (item.explanation || '');
+          } else {
+            res.className = 'fill-result wrong';
+            res.textContent = '❌ Wrong. ' + (item.explanation || '');
+          }
+          optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+        });
+      });
+    });
+
+    // Wire up Assertion & Reason options
+    container.querySelectorAll('.quiz-options[data-ar-index]').forEach(optsContainer => {
+      const arIndex = parseInt(optsContainer.dataset.arIndex, 10);
+      const item = pyq.assertionReason[arIndex];
+      optsContainer.querySelectorAll('.mcq-option').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const btnEl = e.target;
+          const optIndex = parseInt(btnEl.dataset.index, 10);
+          const isCorrect = optIndex === item.correct;
+          const res = document.getElementById(`pyq_ar_res_${arIndex}`);
+          if (isCorrect) {
+            res.className = 'fill-result correct';
+            res.textContent = '✅ Correct! ' + (item.explanation || '');
+          } else {
+            res.className = 'fill-result wrong';
+            res.textContent = '❌ Wrong. ' + (item.explanation || '');
+          }
+          optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+        });
+      });
+    });
   }
 
   function renderMyMistakes(container) {
