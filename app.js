@@ -2017,6 +2017,7 @@ document.addEventListener('DOMContentLoaded', () => {
           fb.innerHTML = '❌ Wrong' + (diag ? '<br>' + escapeHtml(diag) : '') + (item.improveHint ? '<br><em>' + escapeHtml(item.improveHint) + '</em>' : '');
         }
         optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+    btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
       });
     });
   }
