@@ -1,6 +1,30 @@
 const curriculum = {
   classes: [
     {
+      id: 'class-10',
+      name: 'Class 10',
+      emoji: '🎓',
+      available: true,
+      subjects: [
+        {
+          id: 'science',
+          name: 'Science',
+          emoji: '🔬',
+          available: true,
+          units: [
+            {
+              id: "class10-science-ch1",
+              name: "Ch 1: Chemical Reactions and Equations",
+              dataFile: "data/class10/science-ch1.js",
+              dataRef: "class10ScienceCh1",
+              available: true,
+              isDiagnostic: true
+            }
+          ]
+        }
+      ]
+    },
+    {
       id: 'class-1',
       name: 'Class 1',
       emoji: '🎒',

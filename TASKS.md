@@ -303,3 +303,11 @@
 - [x] Added <script src="data/hindi-1-ch18.js"></script> to index.html
 - [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Ch 1-17)
 - [x] Validated with node --check data/hindi-1-ch18.js && node --check data/curriculum.js && node --check app.js
+
+## Class 10 Science — Chapters
+
+### Ch 1: Chemical Reactions and Equations (DONE)
+- [x] Wired Class 10 Science Ch 1 into curriculum.js (available: true, isDiagnostic: true)
+- [x] Created `data/class10/science-ch1.js` with full content (Understand, Examples, Practice, Revision).
+- [x] Added `<script src="data/class10/science-ch1.js"></script>` to `index.html`.
+- [x] Validated with `node --check data/class10/science-ch1.js` and `data/curriculum.js`.

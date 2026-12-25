@@ -73,11 +73,22 @@ document.addEventListener('DOMContentLoaded', () => {
       learn: raw.learn || null,
       practice: raw.practice || [],
       quiz: raw.quiz || [],
-      revision: raw.revision || []
+      revision: raw.revision || [],
+      // Class 10 diagnostic fields
+      understand: raw.understand || []
     };
   }
 
-  // Default 9 English tabs; subjects can override via curriculum.js `tabs`.
+  const CLASS10_TABS = [
+    { id: 'understand', label: 'Understand' },
+    { id: 'examples', label: 'Examples' },
+    { id: 'practice', label: 'Practice', badge: 'practice' },
+    { id: 'revision', label: 'Revision' }
+  ];
+
+  function isClass10Chapter() {
+    return (currentUnitId && currentUnitId.startsWith('class10-')) || (data && Array.isArray(data.understand) && data.understand.length > 0);
+  }
   const DEFAULT_TABS = [
     { id: 'summary', label: '📖 Summary' },
     { id: 'characters', label: '🎭 Characters' },
@@ -104,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Build the tab-bar HTML from a subject's tabs config (defaults to the 9 English tabs).
   // Maths tabs are plain string IDs (e.g. 'learn'); English tabs are {id,label,badge} objects.
   function buildTabNav(subject) {
-    const tabs = (subject && subject.tabs) || DEFAULT_TABS;
+    const tabs = isClass10Chapter() ? CLASS10_TABS : ((subject && subject.tabs) || DEFAULT_TABS);
     const active = currentTab || 'summary';
     const isMathNoPractice = (currentUnitId === 'math-ch9' || currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-ch11' || currentUnitId === 'math-1-ch12' || currentUnitId === 'math-ch12' || (subject && subject.id === 'maths' && TAB_TOTALS.practice === 0));
     const items = tabs.map(tab => {
@@ -129,6 +140,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Tab IDs declared by the current subject (English: 9 {id,label} tabs; Maths: string IDs).
   function getTabIds(sub) {
+    if (isClass10Chapter()) return CLASS10_TABS.map(t => t.id);
     const tabs = (sub && sub.tabs) || DEFAULT_TABS;
     return tabs.map(t => (typeof t === 'string' ? t : t.id));
   }
@@ -1005,11 +1017,19 @@ document.addEventListener('DOMContentLoaded', () => {
       case 'mymistakes': renderMyMistakes(studyContent); break;
       // ---- Maths tabs (Class 1, Ch 1: Finding the Furry Cat) ----
       case 'learn': renderMathLearn(studyContent); break;
-      case 'examples': renderMathExamples(studyContent); break;
+      case 'examples':
+        if (isClass10Chapter()) renderClass10Examples(studyContent);
+        else renderMathExamples(studyContent);
+        break;
       case 'visual': renderMathVisual(studyContent); break;
-      case 'practice': renderMathPractice(studyContent); break;
+      case 'practice':
+        if (isClass10Chapter()) renderClass10Practice(studyContent);
+        else renderMathPractice(studyContent);
+        break;
       case 'quiz': try { renderMathQuiz(studyContent); } catch (e) { console.error(e); studyContent.innerHTML = '<h2>Quiz</h2><div class="section-card"><p>Something went wrong — try again</p></div>'; } break;
       case 'revision': renderMathRevision(studyContent); break;
+      // ---- Class 10 diagnostic tabs ----
+      case 'understand': renderClass10Understand(studyContent); break;
     }
 
     tabBtns.forEach(btn => {
@@ -1919,6 +1939,84 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  function renderClass10Understand(container) {
+    const items = (data.understand || []);
+    if (items.length === 0) {
+      container.innerHTML = `
+        <h2>Understand</h2>
+        <div class="section-card">
+          <p>Understand content for this chapter is being prepared.</p>
+        </div>
+      `;
+      return;
+    }
+    container.innerHTML = `
+      <h2>Understand</h2>
+      ${items.map(u => `
+        <div class="section-card">
+          <h3>${escapeHtml(u.title)}</h3>
+          <p class="summary-text">${escapeHtml(u.text)}</p>
+        </div>
+      `).join('')}
+    `;
+  }
+
+  function renderClass10Examples(container) {
+    const examples = (data.examples || []);
+    container.innerHTML = `
+      <h2>Examples</h2>
+      ${examples.map((ex, i) => `
+        <div class="example-card">
+          <div class="example-title"><strong>Example ${i + 1}: ${escapeHtml(ex.title)}</strong></div>
+          ${ex.steps && ex.steps.length ? `
+            <div class="example-steps-list">
+              ${ex.steps.map(step => `<div class="example-step">${escapeHtml(step)}</div>`).join('')}
+            </div>
+          ` : ''}
+          ${ex.answer ? `<div class="example-answer"><span class="answer-label">Answer:</span> <span class="answer-value">${escapeHtml(ex.answer)}</span></div>` : ''}
+        </div>
+      `).join('')}
+    `;
+  }
+
+  let class10PracticeAnswers = {};
+  function renderClass10Practice(container) {
+    const items = (data.practice || []);
+    container.innerHTML = `
+      <h2>Practice</h2>
+      ${items.map((q, i) => `
+        <div class="quiz-item" id="c10p_${i}">
+          <p class="question">${i + 1}. ${escapeHtml(q.question)}</p>
+          <div class="quiz-options" data-index="${i}">
+            ${(q.options || []).map((opt, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
+          </div>
+          <div class="fill-result" id="c10p_fb_${i}"></div>
+        </div>
+      `).join('')}
+    `;
+    container.querySelectorAll('.mcq-option').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const btnEl = e.target;
+        const optIndex = parseInt(btnEl.dataset.index, 10);
+        const optsContainer = btnEl.closest('.quiz-options');
+        const qIndex = parseInt(optsContainer.dataset.index, 10);
+        const item = items[qIndex];
+        const correctLetter = (item.answer || '').toUpperCase();
+        const correctIndex = (item.options || []).findIndex((_, idx) => String.fromCharCode(65 + idx) === correctLetter);
+        const isCorrect = optIndex === correctIndex;
+        const fb = document.getElementById(`c10p_fb_${qIndex}`);
+        if (isCorrect) {
+          fb.className = 'fill-result correct';
+          fb.textContent = '✅ Correct!';
+        } else {
+          const diag = (item.diagnosis && item.diagnosis[String.fromCharCode(65 + optIndex)]) || '';
+          fb.className = 'fill-result wrong';
+          fb.innerHTML = '❌ Wrong' + (diag ? '<br>' + escapeHtml(diag) : '') + (item.improveHint ? '<br><em>' + escapeHtml(item.improveHint) + '</em>' : '');
+        }
+        optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+      });
+    });
+  }
   function renderMathRevision(container) {
     const points = data.revision && data.revision.length ? data.revision : data.quickRevision;
     container.innerHTML = `
