@@ -69,7 +69,8 @@ const curriculum = {
             { id: 'hindi-1-ch14', name: 'Ch 14: बरखा और मेघा', dataFile: 'data/hindi-1-ch14.js', dataRef: 'hindiClass1Ch14', available: true },
             { id: 'hindi-1-ch15', name: 'Ch 15: होली', dataFile: 'data/hindi-1-ch15.js', dataRef: 'hindiClass1Ch15', available: true },
             { id: 'hindi-1-ch16', name: 'Ch 16: जन्मदिवस पर पेड़ लगाओ', dataFile: 'data/hindi-1-ch16.js', dataRef: 'hindiClass1Ch16', available: true },
-            { id: 'hindi-1-ch17', name: 'Ch 17: हवा', dataFile: 'data/hindi-1-ch17.js', dataRef: 'hindiClass1Ch17', available: true }
+            { id: 'hindi-1-ch17', name: 'Ch 17: हवा', dataFile: 'data/hindi-1-ch17.js', dataRef: 'hindiClass1Ch17', available: true },
+            { id: 'hindi-1-ch18', name: 'Ch 18: कितनी प्यारी है दुनिया', dataFile: 'data/hindi-1-ch18.js', dataRef: 'hindiClass1Ch18', available: true }
           ],
           tabs: ['learn','examples','visual','quiz','revision','mymistakes'] }
       ]
