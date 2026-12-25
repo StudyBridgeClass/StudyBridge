@@ -2001,15 +2001,13 @@ document.addEventListener('DOMContentLoaded', () => {
         const optsContainer = btnEl.closest('.quiz-options');
         const qIndex = parseInt(optsContainer.dataset.index, 10);
         const item = items[qIndex];
-        const correctLetter = (item.answer || '').toUpperCase();
-        const correctIndex = (item.options || []).findIndex((_, idx) => String.fromCharCode(65 + idx) === correctLetter);
-        const isCorrect = optIndex === correctIndex;
+        const isCorrect = optIndex === item.answer;
         const fb = document.getElementById(`c10p_fb_${qIndex}`);
         if (isCorrect) {
           fb.className = 'fill-result correct';
           fb.textContent = '✅ Correct!';
         } else {
-          const diag = (item.diagnosis && item.diagnosis[String.fromCharCode(65 + optIndex)]) || '';
+          const diag = (item.diagnosis && item.diagnosis[optIndex]) || '';
           fb.className = 'fill-result wrong';
           fb.innerHTML = '❌ Wrong' + (diag ? '<br>' + escapeHtml(diag) : '') + (item.improveHint ? '<br><em>' + escapeHtml(item.improveHint) + '</em>' : '');
         }
