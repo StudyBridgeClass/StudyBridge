@@ -262,3 +262,10 @@
 - [x] Added <script src="data/hindi-1-ch12.js"></script> to index.html
 - [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Ch 1-11)
 - [x] Validated with node --check data/hindi-1-ch12.js && node --check data/curriculum.js && node --check app.js
+
+### Ch 13: मेला (DONE)
+- [x] data/hindi-1-ch13.js created (Learn, Examples, Visual, Quiz, Revision; no practice key)
+- [x] Wired into curriculum.js (hindi-1-ch13 unit, dataRef hindiClass1Ch13, available: true)
+- [x] Added <script src="data/hindi-1-ch13.js"></script> to index.html
+- [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Ch 1-12)
+- [x] Validated with node --check data/hindi-1-ch13.js && node --check data/curriculum.js && node --check app.js
