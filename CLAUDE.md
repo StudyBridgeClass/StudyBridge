@@ -1,3 +1,5 @@
+NEVER use Artifact tool or web previews. This gateway session does not support claude.ai Artifacts. Just edit files directly with standard file tools and run node --check.
+
 # StudyBridge — Project Rules
 
 ## Before every edit
