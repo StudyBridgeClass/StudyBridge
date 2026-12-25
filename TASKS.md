@@ -283,3 +283,10 @@
 - [x] Added <script src="data/hindi-1-ch15.js"></script> to index.html
 - [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Ch 1-14)
 - [x] Validated with node --check data/hindi-1-ch15.js && node --check data/curriculum.js && node --check app.js
+
+### Ch 16: जन्मदिवस पर पेड़ लगाओ (DONE)
+- [x] data/hindi-1-ch16.js created (Learn, Examples, Visual, Quiz, Revision; no practice key)
+- [x] Wired into curriculum.js (hindi-1-ch16 unit, dataRef hindiClass1Ch16, available: true)
+- [x] Added <script src="data/hindi-1-ch16.js"></script> to index.html
+- [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Ch 1-15)
+- [x] Validated with node --check data/hindi-1-ch16.js && node --check data/curriculum.js && node --check app.js
