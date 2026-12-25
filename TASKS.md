@@ -290,3 +290,9 @@
 - [x] Added <script src="data/hindi-1-ch16.js"></script> to index.html
 - [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Ch 1-15)
 - [x] Validated with node --check data/hindi-1-ch16.js && node --check data/curriculum.js && node --check app.js
+
+### Ch 17: हवा (DONE)
+- [x] data/hindi-1-ch17.js wired into curriculum.js (hindi-1-ch17 unit, dataRef hindiClass1Ch17, available: true)
+- [x] Added <script src="data/hindi-1-ch17.js"></script> to index.html
+- [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Ch 1-16)
+- [x] Validated with node --check data/hindi-1-ch17.js && node --check data/curriculum.js && node --check app.js
