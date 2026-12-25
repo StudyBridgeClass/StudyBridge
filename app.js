@@ -2070,6 +2070,16 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
         `).join('')}
       </div>
+<div class="section-card">
+  <h3>Long Answer Questions (5 Marks)</h3>
+  ${(pyq.longAnswers || []).map((la, i) => `
+    <div class="important-item" style="margin-bottom: 16px;">
+      <div class="q">${i + 1}. ${escapeHtml(la.question)}</div>
+      <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> ${escapeHtml(la.answer)}</div>
+      ${la.markingPoints ? `<ul style="margin-top:6px;">${la.markingPoints.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ul>` : ''}
+    </div>
+  `).join('')}
+</div>
     `;
 
     // Wire up MCQ options
