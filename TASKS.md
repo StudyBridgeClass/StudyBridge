@@ -248,3 +248,10 @@
 - [x] Added <script src="data/hindi-1-ch10.js"></script> to index.html
 - [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Ch 1-9)
 - [x] Validated with node --check data/hindi-1-ch10.js && node --check data/curriculum.js && node --check app.js
+
+### Ch 11: भुट्टे (DONE)
+- [x] data/hindi-1-ch11.js created (Learn, Examples, Visual, Quiz, Revision; no practice key)
+- [x] Wired into curriculum.js (hindi-1-ch11 unit, dataRef hindiClass1Ch11, available: true)
+- [x] Added <script src="data/hindi-1-ch11.js"></script> to index.html
+- [x] Practice tab + Start Practice button hidden automatically (no practice key in Hindi data, same as Ch 1-10)
+- [x] Validated with node --check data/hindi-1-ch11.js && node --check data/curriculum.js && node --check app.js
