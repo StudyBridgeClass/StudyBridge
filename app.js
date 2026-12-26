@@ -1066,7 +1066,7 @@ document.addEventListener('DOMContentLoaded', () => {
       else if (tab === 'truefalse') badge.textContent = `${tfCount}/${TAB_TOTALS.truefalse}`;
       else if (tab === 'quiz') badge.textContent = `${Object.keys(mcqAnswers).length}/${TAB_TOTALS.quiz}`;
       else if (tab === 'practice') badge.textContent = `${Object.keys(fillAnswers).length}/${TAB_TOTALS.practice}`;
-  else if (isClass10Chapter() && tab === 'practice') badge.textContent = `${Object.keys(class10PracticeAnswers || {}).length}/${(data.practice || []).length}`;
+  else if (isClass10Chapter() && tab === 'practice') badge.textContent = `${Object.keys(JSON.parse(localStorage.getItem('sb10_practice_' + currentUnitId) || '{}')).length}/${(data.practice || []).length}`;
     });
   }
 
@@ -2724,6 +2724,7 @@ function renderClass10Practice(container) {
   loadState('ch1');
   switchLevel('home');
 });
+
 
 
 
