@@ -1992,6 +1992,25 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 let class10PracticeAnswers = {};
+function updateClass10PyqBadge() {
+  const pyqKey = 'sb10_pyq_' + currentUnitId;
+  const qSaved = JSON.parse(localStorage.getItem(pyqKey) || '{}');
+  const qDone = Object.keys(qSaved).filter(k => k.startsWith('mcq_') || k.startsWith('ar_')).length;
+  const pyqData = window.class10ScienceCh1Pyq || {};
+  const qTotal = ((pyqData.mcqs || []).length) + ((pyqData.assertionReason || []).length);
+  document.querySelectorAll('.tab-btn').forEach(tb => {
+    if ((tb.textContent || '').includes('PYQ')) {
+      let b = tb.querySelector('.tab-badge, .badge, span');
+      if (!b) {
+        b = document.createElement('span');
+        b.className = 'tab-badge';
+        tb.appendChild(b);
+      }
+      b.textContent = qDone + '/' + qTotal;
+    }
+  });
+}
+
 function renderClass10Practice(container) {
   const items = (data.practice || []);
   const storeKey = 'sb10_practice_' + currentUnitId;
@@ -2199,6 +2218,7 @@ function renderClass10Practice(container) {
     res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. ') + (ar.explanation || '');
   });
 
+  if (typeof updateClass10PyqBadge === 'function') updateClass10PyqBadge();
   // Wire up MCQ options
     container.querySelectorAll('.quiz-options[data-index]').forEach(optsContainer => {
       const qIndex = parseInt(optsContainer.dataset.index, 10);
@@ -2701,6 +2721,7 @@ function renderClass10Practice(container) {
   loadState('ch1');
   switchLevel('home');
 });
+
 
 
 
