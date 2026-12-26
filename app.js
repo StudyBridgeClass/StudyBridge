@@ -2100,559 +2100,150 @@ function renderClass10Practice(container) {
     `;
   }
 
-  function renderClass10Pyqs(container) {
-    const pyq = window.class10ScienceCh1Pyq || {};
-    container.innerHTML = `
-      <h2>Previous Years Questions (PYQs)</h2>
-      ${pyq.disclaimer ? `<div class="section-card"><p><em>${escapeHtml(pyq.disclaimer)}</em></p></div>` : ''}
-      <div class="section-card">
-        <h3>Multiple Choice Questions</h3>
-        ${(pyq.mcqs || []).map((m, i) => `
-          <div class="quiz-item" id="pyq_mcq_${i}">
-            <p class="question">${i + 1}. ${escapeHtml(m.question)}</p>
-            <div class="quiz-options" data-index="${i}">
-              ${(m.options || []).map((opt, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
-            </div>
-            <div class="fill-result" id="pyq_mcq_res_${i}"></div>
-          </div>
-        `).join('')}
-      </div>
-      <div class="section-card">
-        <h3>Assertion & Reason</h3>
-        ${(pyq.assertionReason || []).map((ar, i) => `
-          <div class="quiz-item" style="margin-bottom: 20px;">
-            <p class="question"><strong>Assertion (A):</strong> ${escapeHtml(ar.assertion)}</p>
-            <p class="question"><strong>Reason (R):</strong> ${escapeHtml(ar.reason)}</p>
-            <div class="quiz-options" data-ar-index="${i}">
-              ${(ar.options || []).map((opt, oi) => `<button type="button" class="mcq-option ar-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
-            </div>
-            <div class="fill-result" id="pyq_ar_res_${i}"></div>
-          </div>
-        `).join('')}
-      </div>
-      <div class="section-card">
-        <h3>Short Answer Questions</h3>
-        ${(pyq.shortAnswers || []).map((sa, i) => `
-          <div class="important-item" style="margin-bottom: 16px;">
-            <div class="q">${i + 1}. ${escapeHtml(sa.question)}</div>
-            <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> ${escapeHtml(sa.answer)}</div>
-          </div>
-        `).join('')}
-      </div>
-<div class="section-card">
-  <h3>Long Answer Questions (5 Marks)</h3>
-  ${(pyq.longAnswers || []).map((la, i) => `
-    <div class="important-item" style="margin-bottom: 16px;">
-      <div class="q">${i + 1}. ${escapeHtml(la.question)}</div>
-      <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> ${escapeHtml(la.answer)}</div>
-      ${la.markingPoints ? `<ul style="margin-top:6px;">${la.markingPoints.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ul>` : ''}
+function renderClass10Pyqs(container) {
+  const pyq = window.class10ScienceCh1Pyq || {};
+  const storeKey = 'sb10_pyq_' + currentUnitId;
+  const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
+  window._c10PyqSaved = saved;
+
+  container.innerHTML = `
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+      <h2 style="margin:0;">Previous Years Questions (PYQs)</h2>
+      <button type="button" id="c10_reset_pyq_btn" class="btn" style="font-size:13px; padding:6px 12px;">🔄 Reset My Answers</button>
     </div>
-  `).join('')}
-</div>
-    `;
-
-    // Wire up MCQ options
-    container.querySelectorAll('.quiz-options[data-index]').forEach(optsContainer => {
-      const qIndex = parseInt(optsContainer.dataset.index, 10);
-      const item = pyq.mcqs[qIndex];
-      optsContainer.querySelectorAll('.mcq-option').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          const btnEl = e.target;
-          const optIndex = parseInt(btnEl.dataset.index, 10);
-          const isCorrect = optIndex === item.correct;
-          const res = document.getElementById(`pyq_mcq_res_${qIndex}`);
-          if (isCorrect) {
-            res.className = 'fill-result correct';
-            res.textContent = '✅ Correct! ' + (item.explanation || '');
-          } else {
-            res.className = 'fill-result wrong';
-            res.textContent = '❌ Wrong. ' + (item.explanation || '');
-          }
-          btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
-          optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
-        });
-      });
-    });
-
-    // Wire up Assertion & Reason options
-    container.querySelectorAll('.quiz-options[data-ar-index]').forEach(optsContainer => {
-      const arIndex = parseInt(optsContainer.dataset.arIndex, 10);
-      const item = pyq.assertionReason[arIndex];
-      optsContainer.querySelectorAll('.mcq-option').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          const btnEl = e.target;
-          const optIndex = parseInt(btnEl.dataset.index, 10);
-          const isCorrect = optIndex === item.correct;
-          const res = document.getElementById(`pyq_ar_res_${arIndex}`);
-          if (isCorrect) {
-            res.className = 'fill-result correct';
-            res.textContent = '✅ Correct! ' + (item.explanation || '');
-          } else {
-            res.className = 'fill-result wrong';
-            res.textContent = '❌ Wrong. ' + (item.explanation || '');
-          }
-          btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
-          optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
-        });
-      });
-    });
-  }
-
-  function renderMyMistakes(container) {
-    if (mistakes.length === 0) {
-      container.innerHTML = `
-        <h2>My Mistakes</h2>
-        <div class="mistakes-empty">
-          <p>🎉 No mistakes recorded yet!</p>
-          <p>Keep practicing — mistakes help you learn.</p>
-        </div>
-      `;
-      return;
-    }
-
-    container.innerHTML = `
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h2 style="margin: 0;">My Mistakes (${mistakes.length})</h2>
-        <button type="button" id="clear-mistakes-btn" class="btn btn-clear-mistakes" style="background-color: var(--wrong-color); color: white; border: none; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.9rem; transition: opacity 0.2s;">Clear My Mistakes</button>
-      </div>
-      <div class="mistakes-list">
-        ${mistakes.map((m, i) => `
-          <div class="mistake-card">
-            <div class="type">${escapeHtml(m.type)}</div>
-            <div class="question">${escapeHtml(m.question)}</div>
-            <div class="user-answer">Your answer: ${escapeHtml(m.userAnswer)}</div>
-            <div class="correct-answer">Correct: ${escapeHtml(m.correctAnswer)}</div>
-            <div class="explanation">${escapeHtml(m.explanation)}</div>
+    ${pyq.disclaimer ? `<div class="section-card"><p><em>${escapeHtml(pyq.disclaimer)}</em></p></div>` : ''}
+    <div class="section-card">
+      <h3>Multiple Choice Questions</h3>
+      ${(pyq.mcqs || []).map((m, i) => `
+        <div class="quiz-item" id="pyq_mcq_${i}">
+          <p class="question">${i + 1}. ${escapeHtml(m.question)}</p>
+          <div class="quiz-options" data-index="${i}">
+            ${(m.options || []).map((opt, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
           </div>
-        `).join('')}
-      </div>
-    `;
+          <div class="fill-result" id="pyq_mcq_res_${i}"></div>
+        </div>
+      `).join('')}
+    </div>
+    <div class="section-card">
+      <h3>Assertion & Reason</h3>
+      ${(pyq.assertionReason || []).map((ar, i) => `
+        <div class="quiz-item" style="margin-bottom: 20px;">
+          <p class="question"><strong>Assertion (A):</strong> ${escapeHtml(ar.assertion)}</p>
+          <p class="question"><strong>Reason (R):</strong> ${escapeHtml(ar.reason)}</p>
+          <div class="quiz-options" data-ar-index="${i}">
+            ${(ar.options || []).map((opt, oi) => `<button type="button" class="mcq-option ar-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
+          </div>
+          <div class="fill-result" id="pyq_ar_res_${i}"></div>
+        </div>
+      `).join('')}
+    </div>
+    <div class="section-card">
+      <h3>Short Answer Questions</h3>
+      ${(pyq.shortAnswers || []).map((sa, i) => `
+        <div class="important-item" style="margin-bottom: 16px;">
+          <div class="q">${i + 1}. ${escapeHtml(sa.question)}</div>
+          <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> ${escapeHtml(sa.answer)}</div>
+        </div>
+      `).join('')}
+    </div>
+    <div class="section-card">
+      <h3>Long Answer Questions (5 Marks)</h3>
+      ${(pyq.longAnswers || []).map((la, i) => `
+        <div class="important-item" style="margin-bottom: 16px;">
+          <div class="q">${i + 1}. ${escapeHtml(la.question)}</div>
+          <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> ${escapeHtml(la.answer)}</div>
+          ${la.markingPoints ? `<ul style="margin-top:6px;">${la.markingPoints.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ul>` : ''}
+        </div>
+      `).join('')}
+    </div>
+  `;
 
-    const clearBtn = document.getElementById('clear-mistakes-btn');
-    if (clearBtn) {
-      clearBtn.addEventListener('click', () => {
-        if (!confirm('Clear all mistakes? This cannot be undone.')) return;
-        const mistakeKeysToRemove = [];
-        const unitTagValue = unitTag();
-        const mistakePrefix = 'sb_mistake' + unitTagValue + '_';
-        const isMath = currentUnitId.startsWith('math-');
-        const mathMistakePrefix = isMath ? `sb_math_${currentUnitId.replace('math-', '')}_mistakes_` : null;
-
-        for (let i = 0; i < localStorage.length; i++) {
-          const key = localStorage.key(i);
-          if (key && (key.startsWith(mistakePrefix) || (mathMistakePrefix && key.startsWith(mathMistakePrefix)))) {
-            mistakeKeysToRemove.push(key);
-          }
-        }
-        mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
-        mistakes = [];
-        renderMyMistakes(container);
-        toast('Mistakes cleared.');
-      });
-    }
-  }
-
-  function addMistake(type, question, userAnswer, correctAnswer, explanation) {
-    const mistake = {
-      type,
-      question,
-      userAnswer,
-      correctAnswer,
-      explanation,
-      timestamp: Date.now()
-    };
-    mistakes.unshift(mistake);
-    if (mistakes.length > 50) mistakes.pop();
-
-    let mistakeKey;
-    if (currentUnitId.startsWith('math-')) {
-      const ch = currentUnitId.replace('math-', '');
-      mistakeKey = `sb_math_${ch}_mistakes_${Date.now()}`;
-    } else {
-      mistakeKey = `sb_mistake${unitTag()}_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
-    }
-    localStorage.setItem(mistakeKey, JSON.stringify(mistake));
-  }
-
-  function resetMCQs() {
-    if (!confirm('Reset all MCQ answers? This will also clear related mistakes and shuffle questions.')) return;
-
-    const mcqPrefix = 'sb_mcq' + unitTag() + '_';
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key.startsWith(mcqPrefix)) {
-        localStorage.removeItem(key);
+  const resetBtn = document.getElementById('c10_reset_pyq_btn');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      if (confirm('Clear your saved PYQ answers for this chapter and retake?')) {
+        localStorage.removeItem(storeKey);
+        window._c10PyqSaved = {};
+        renderClass10Pyqs(container);
+        updateClass10PracticeBadge();
       }
-    }
-
-    const mistakeKeysToRemove = [];
-    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key.startsWith(mistakePrefix)) {
-        const mistake = JSON.parse(localStorage.getItem(key));
-        if (mistake.type === 'MCQ') {
-          mistakeKeysToRemove.push(key);
-        }
-      }
-    }
-    mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
-
-    mcqAnswers = {};
-    mistakes = mistakes.filter(m => m.type !== 'MCQ');
-    resetQuestionOrders();
-    renderMCQs(document.getElementById('study-content'));
-    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
-  }
-
-  function resetFillBlanks() {
-    if (!confirm('Reset all Fill in the Blanks answers? This will also clear related mistakes and shuffle questions.')) return;
-
-    const fbPrefix = 'sb_fb' + unitTag() + '_';
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key.startsWith(fbPrefix)) {
-        localStorage.removeItem(key);
-      }
-    }
-
-    const mistakeKeysToRemove = [];
-    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key.startsWith(mistakePrefix)) {
-        const mistake = JSON.parse(localStorage.getItem(key));
-        if (mistake.type === 'Fill in the Blanks') {
-          mistakeKeysToRemove.push(key);
-        }
-      }
-    }
-    mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
-
-    fillAnswers = {};
-    mistakes = mistakes.filter(m => m.type !== 'Fill in the Blanks');
-    resetQuestionOrders();
-    renderFillBlanks(document.getElementById('study-content'));
-    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
-  }
-
-  function resetTrueFalse() {
-    if (!confirm('Reset all True/False answers? This will also clear related mistakes and shuffle questions.')) return;
-
-    const tfPrefix = 'sb_tf' + unitTag() + '_';
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key.startsWith(tfPrefix)) {
-        localStorage.removeItem(key);
-      }
-    }
-
-    const mistakeKeysToRemove = [];
-    const mistakePrefix = 'sb_mistake' + unitTag() + '_';
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key.startsWith(mistakePrefix)) {
-        const mistake = JSON.parse(localStorage.getItem(key));
-        if (mistake.type === 'True/False') {
-          mistakeKeysToRemove.push(key);
-        }
-      }
-    }
-    mistakeKeysToRemove.forEach(key => localStorage.removeItem(key));
-
-    tfAnswers = {};
-    mistakes = mistakes.filter(m => m.type !== 'True/False');
-    resetQuestionOrders();
-    renderTrueFalse(document.getElementById('study-content'));
-    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
-  }
-
-  function resetAllAnswers() {
-    if (!confirm('Are you sure you want to reset all answers and mistakes across all chapters? This cannot be undone. Theme and font settings will be kept.')) {
-      return;
-    }
-
-    const keysToRemove = [];
-    const settingsKeys = ['sb_theme', 'sb_font', 'sb_sidebar_collapsed', 'sb_last_tab'];
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key && key.startsWith('sb_') && !settingsKeys.includes(key)) {
-        keysToRemove.push(key);
-      }
-    }
-    keysToRemove.forEach(key => localStorage.removeItem(key));
-
-    mcqAnswers = {};
-    fillAnswers = {};
-    tfAnswers = {};
-    mistakes = [];
-    class10PracticeAnswers = {};
-    resetQuestionOrders();
-    renderCurrentLevel();
-    if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
-
-    closeSettingsDrawer();
-    toast('All answers and mistakes have been reset.');
-  }
-
-  // ============ SETTINGS DRAWER ============
-  const settingsBtnImg = settingsBtn.querySelector('img');
-  let sidebarWasExpandedBeforeSettings = false;
-
-  settingsBtn.addEventListener('click', () => {
-    settingsBtnImg.classList.add('spinning');
-    setTimeout(() => {
-      settingsBtnImg.classList.remove('spinning');
-    }, 300);
-
-    sidebarWasExpandedBeforeSettings = !sidebar.classList.contains('collapsed');
-    if (sidebarWasExpandedBeforeSettings) {
-      applySidebarCollapsed(true);
-    }
-
-    settingsDrawer.classList.remove('hidden');
-    settingsDrawer.classList.add('open');
-    drawerOverlay.classList.add('visible');
-    document.body.style.overflow = 'hidden';
-  });
-
-  function closeSettingsDrawer() {
-    settingsDrawer.classList.remove('open');
-    settingsDrawer.classList.add('hidden');
-    drawerOverlay.classList.remove('visible');
-    document.body.style.overflow = '';
-
-    if (sidebarWasExpandedBeforeSettings) {
-      applySidebarCollapsed(false);
-      sidebarWasExpandedBeforeSettings = false;
-    }
-  }
-
-  closeDrawer.addEventListener('click', closeSettingsDrawer);
-  drawerOverlay.addEventListener('click', closeSettingsDrawer);
-
-  themeButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const theme = btn.dataset.theme;
-      themeButtons.forEach(b => b.setAttribute('aria-pressed', b === btn));
-      saveTheme(theme);
     });
-  });
+  }
 
-  fontButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const font = btn.dataset.font;
-      fontButtons.forEach(b => b.setAttribute('aria-pressed', b === btn));
-      saveFont(font);
+  // Restore saved
+  (pyq.mcqs || []).forEach((m, i) => {
+    const ans = saved['mcq_' + i];
+    if (ans === undefined) return;
+    const opts = container.querySelector(`.quiz-options[data-index="${i}"]`);
+    const res = document.getElementById(`pyq_mcq_res_${i}`);
+    if (!opts || !res) return;
+    const isCorrect = ans === m.correct;
+    opts.querySelectorAll('.mcq-option').forEach(b => {
+      if (parseInt(b.dataset.index, 10) === ans) b.classList.add(isCorrect ? 'correct' : 'wrong');
+      b.disabled = true;
     });
+    res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
+    res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. ') + (m.explanation || '');
+  });
+  (pyq.assertionReason || []).forEach((ar, i) => {
+    const ans = saved['ar_' + i];
+    if (ans === undefined) return;
+    const opts = container.querySelector(`.quiz-options[data-ar-index="${i}"]`);
+    const res = document.getElementById(`pyq_ar_res_${i}`);
+    if (!opts || !res) return;
+    const isCorrect = ans === ar.correct;
+    opts.querySelectorAll('.mcq-option').forEach(b => {
+      if (parseInt(b.dataset.index, 10) === ans) b.classList.add(isCorrect ? 'correct' : 'wrong');
+      b.disabled = true;
+    });
+    res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
+    res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. ') + (ar.explanation || '');
   });
 
-  resetAllBtn.addEventListener('click', resetAllAnswers);
-
-  // Sidebar theme toggle - opens theme selector only
-  themeToggle.addEventListener('click', () => {
-    // Create a simple theme selector popup
-    const themeSelector = document.createElement('div');
-    themeSelector.id = 'theme-selector';
-    themeSelector.className = 'theme-selector-popup';
-    themeSelector.innerHTML = `
-      <div class="theme-selector-header">
-        <h3>Theme</h3>
-        <button class="close-selector">&times;</button>
-      </div>
-      <div class="theme-selector-options">
-        <button type="button" class="theme-btn" data-theme="light" aria-pressed="${document.body.classList.contains('light') ? 'true' : 'false'}">Light</button>
-        <button type="button" class="theme-btn" data-theme="dark" aria-pressed="${document.body.classList.contains('dark') ? 'true' : 'false'}">Dark</button>
-        <button type="button" class="theme-btn" data-theme="sepia" aria-pressed="${document.body.classList.contains('sepia') ? 'true' : 'false'}">Sepia</button>
-      </div>
-    `;
-
-    // Add styles for theme selector
-    if (!document.getElementById('theme-selector-styles')) {
-      const style = document.createElement('style');
-      style.id = 'theme-selector-styles';
-      style.textContent = `
-        .theme-selector-popup {
-          position: fixed;
-          top: 50%;
-          left: 50%;
-          transform: translate(-50%, -50%);
-          background-color: var(--card-bg);
-          border: 1px solid var(--border-color);
-          border-radius: 12px;
-          box-shadow: 0 8px 32px var(--shadow-strong);
-          z-index: 2000;
-          min-width: 200px;
-          animation: fadeIn 0.2s ease;
-        }
-        .theme-selector-header {
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          padding: 12px 16px;
-          border-bottom: 1px solid var(--border-color);
-        }
-        .theme-selector-header h3 {
-          margin: 0;
-          font-size: 1rem;
-          font-weight: 600;
-        }
-        .close-selector {
-          background: none;
-          border: none;
-          font-size: 1.25rem;
-          cursor: pointer;
-          color: var(--text-color);
-          padding: 4px;
-          border-radius: 4px;
-          transition: background-color var(--transition-speed);
-        }
-        .close-selector:hover {
-          background-color: var(--border-color);
-        }
-        .theme-selector-options {
-          padding: 12px;
-        }
-        .theme-selector-options .theme-btn {
-          width: 100%;
-          margin-bottom: 8px;
-        }
-        .theme-selector-options .theme-btn:last-child {
-          margin-bottom: 0;
-        }
-      `;
-      document.head.appendChild(style);
-    }
-
-    document.body.appendChild(themeSelector);
-    document.body.style.overflow = 'hidden';
-
-    // Handle theme selection
-    themeSelector.querySelectorAll('.theme-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const theme = btn.dataset.theme;
-        themeButtons.forEach(b => b.setAttribute('aria-pressed', b.dataset.theme === theme));
-        saveTheme(theme);
-        themeSelector.remove();
-        document.body.style.overflow = '';
+  // MCQs click
+  container.querySelectorAll('.quiz-options[data-index]').forEach(optsContainer => {
+    const qIndex = parseInt(optsContainer.dataset.index, 10);
+    const item = pyq.mcqs[qIndex];
+    optsContainer.querySelectorAll('.mcq-option').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const btnEl = e.target;
+        const optIndex = parseInt(btnEl.dataset.index, 10);
+        const isCorrect = optIndex === item.correct;
+        const res = document.getElementById(`pyq_mcq_res_${qIndex}`);
+        res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
+        res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. ') + (item.explanation || '');
+        btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
+        optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+        window._c10PyqSaved['mcq_' + qIndex] = optIndex;
+        localStorage.setItem(storeKey, JSON.stringify(window._c10PyqSaved));
+        updateClass10PracticeBadge();
       });
     });
-
-    // Close button
-    themeSelector.querySelector('.close-selector').addEventListener('click', () => {
-      themeSelector.remove();
-      document.body.style.overflow = '';
-    });
-
-    // Close on outside click
-    const closeOnOutsideClick = (e) => {
-      if (!themeSelector.contains(e.target) && e.target !== themeToggle) {
-        themeSelector.remove();
-        document.body.style.overflow = '';
-        document.removeEventListener('click', closeOnOutsideClick);
-      }
-    };
-    setTimeout(() => {
-      document.addEventListener('click', closeOnOutsideClick);
-    }, 100);
   });
 
-  // ============ SIDEBAR NAVIGATION ============
-  document.querySelectorAll('.nav-item').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const nav = btn.dataset.nav;
-      document.querySelectorAll('.nav-item').forEach(b => {
-        b.classList.toggle('active', b === btn);
-        b.setAttribute('aria-selected', b === btn);
+  // AR click
+  container.querySelectorAll('.quiz-options[data-ar-index]').forEach(optsContainer => {
+    const arIndex = parseInt(optsContainer.dataset.arIndex, 10);
+    const item = pyq.assertionReason[arIndex];
+    optsContainer.querySelectorAll('.mcq-option').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const btnEl = e.target;
+        const optIndex = parseInt(btnEl.dataset.index, 10);
+        const isCorrect = optIndex === item.correct;
+        const res = document.getElementById(`pyq_ar_res_${arIndex}`);
+        res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
+        res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. ') + (item.explanation || '');
+        btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
+        optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+        window._c10PyqSaved['ar_' + arIndex] = optIndex;
+        localStorage.setItem(storeKey, JSON.stringify(window._c10PyqSaved));
+        updateClass10PracticeBadge();
       });
-      if (nav === 'home') {
-        switchLevel('home');
-      } else if (nav === 'search') {
-        switchLevel('home');
-        setTimeout(() => {
-          document.getElementById('search-input').focus();
-        }, 100);
-      } else if (nav === 'mistakes') {
-        switchLevel('unit', 'class-1', 'english', 'unit-1');
-        setTimeout(() => {
-          currentTab = 'mymistakes';
-          renderStudyView();
-        }, 0);
-      }
-      // Note: sidebar stays visible for view navigation;
-      // mobile/hamburger menu handles its own close behavior separately
     });
   });
-
-  // Mobile toggle
-  sidebarToggle.addEventListener('click', () => {
-    sidebar.classList.toggle('open');
-    mobileOverlay.classList.toggle('visible');
-  });
-
-  // Collapse / Expand Sidebar
-  const sidebarCollapseBtn = document.getElementById('sidebar-collapse-btn');
-  const sidebarExpandBtnRail = document.getElementById('sidebar-expand-btn-rail');
-
-  function applySidebarCollapsed(isCollapsed) {
-    if (isCollapsed) {
-      sidebar.classList.add('collapsed');
-      document.body.classList.add('sidebar-collapsed');
-      localStorage.setItem('sb_sidebar_collapsed', 'true');
-    } else {
-      sidebar.classList.remove('collapsed');
-      document.body.classList.remove('sidebar-collapsed');
-      localStorage.setItem('sb_sidebar_collapsed', 'false');
-    }
-  }
-
-  // Load saved sidebar state
-  const savedCollapsed = localStorage.getItem('sb_sidebar_collapsed') === 'true';
-  applySidebarCollapsed(savedCollapsed);
-
-  if (sidebarCollapseBtn) {
-    sidebarCollapseBtn.addEventListener('click', () => {
-      applySidebarCollapsed(true);
-    });
-  }
-
-  if (sidebarExpandBtnRail) {
-    sidebarExpandBtnRail.addEventListener('click', () => {
-      applySidebarCollapsed(false);
-    });
-  }
-
-  mobileOverlay.addEventListener('click', () => {
-    sidebar.classList.remove('open');
-    mobileOverlay.classList.remove('visible');
-  });
-
-  // Keyboard nav for tabs (existing study tabs)
-  const studyTabButtons = document.querySelectorAll('#unit-tabs .tab-btn');
-  studyTabButtons.forEach((btn, index) => {
-    btn.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-        e.preventDefault();
-        const nextIndex = index + (e.key === 'ArrowRight' ? 1 : -1);
-        const wrappedIndex = (nextIndex + studyTabButtons.length) % studyTabButtons.length;
-        studyTabButtons[wrappedIndex].focus();
-        studyTabButtons[wrappedIndex].click();
-      }
-    });
-  });
-
-  // Escape key to close drawer
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && settingsDrawer.classList.contains('open')) {
-      closeSettingsDrawer();
-    }
-  });
-
-  // ============ INIT ============
-  loadUnitData('ch1');
-  loadState('ch1');
-  switchLevel('home');
+}
 });
+
 
 
 
