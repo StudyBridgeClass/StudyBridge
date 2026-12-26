@@ -2102,8 +2102,14 @@ function renderClass10Practice(container) {
 
   function renderClass10Pyqs(container) {
     const pyq = window.class10ScienceCh1Pyq || {};
+  const pyqStoreKey = 'sb10_pyq_' + currentUnitId;
+  const pyqSaved = JSON.parse(localStorage.getItem(pyqStoreKey) || '{}');
+  window._c10PyqSaved = pyqSaved;
     container.innerHTML = `
-      <h2>Previous Years Questions (PYQs)</h2>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+  <h2 style="margin:0;">Previous Years Questions (PYQs)</h2>
+  <button type="button" id="c10_reset_pyq_btn" class="btn" style="font-size:13px; padding:6px 12px;">🔄 Reset My Answers</button>
+</div>
       ${pyq.disclaimer ? `<div class="section-card"><p><em>${escapeHtml(pyq.disclaimer)}</em></p></div>` : ''}
       <div class="section-card">
         <h3>Multiple Choice Questions</h3>
@@ -2151,7 +2157,49 @@ function renderClass10Practice(container) {
 </div>
     `;
 
-    // Wire up MCQ options
+    const resetPyqBtn = document.getElementById('c10_reset_pyq_btn');
+  if (resetPyqBtn) {
+    resetPyqBtn.addEventListener('click', () => {
+      if (confirm('Clear your saved PYQ answers for this chapter and retake?')) {
+        localStorage.removeItem(pyqStoreKey);
+        window._c10PyqSaved = {};
+        renderClass10Pyqs(container);
+        if (typeof updateClass10PracticeBadge === 'function') updateClass10PracticeBadge();
+      }
+    });
+  }
+
+  // Restore saved PYQ answers
+  (pyq.mcqs || []).forEach((m, i) => {
+    const ans = pyqSaved['mcq_' + i];
+    if (ans === undefined) return;
+    const opts = container.querySelector('.quiz-options[data-index="' + i + '"]');
+    const res = document.getElementById('pyq_mcq_res_' + i);
+    if (!opts || !res) return;
+    const isCorrect = ans === m.correct;
+    opts.querySelectorAll('.mcq-option').forEach(b => {
+      if (parseInt(b.dataset.index, 10) === ans) b.classList.add(isCorrect ? 'correct' : 'wrong');
+      b.disabled = true;
+    });
+    res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
+    res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. ') + (m.explanation || '');
+  });
+  (pyq.assertionReason || []).forEach((ar, i) => {
+    const ans = pyqSaved['ar_' + i];
+    if (ans === undefined) return;
+    const opts = container.querySelector('.quiz-options[data-ar-index="' + i + '"]');
+    const res = document.getElementById('pyq_ar_res_' + i);
+    if (!opts || !res) return;
+    const isCorrect = ans === ar.correct;
+    opts.querySelectorAll('.mcq-option').forEach(b => {
+      if (parseInt(b.dataset.index, 10) === ans) b.classList.add(isCorrect ? 'correct' : 'wrong');
+      b.disabled = true;
+    });
+    res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
+    res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. ') + (ar.explanation || '');
+  });
+
+  // Wire up MCQ options
     container.querySelectorAll('.quiz-options[data-index]').forEach(optsContainer => {
       const qIndex = parseInt(optsContainer.dataset.index, 10);
       const item = pyq.mcqs[qIndex];
@@ -2653,6 +2701,7 @@ function renderClass10Practice(container) {
   loadState('ch1');
   switchLevel('home');
 });
+
 
 
 
