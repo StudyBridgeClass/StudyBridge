@@ -1066,7 +1066,7 @@ document.addEventListener('DOMContentLoaded', () => {
       else if (tab === 'truefalse') badge.textContent = `${tfCount}/${TAB_TOTALS.truefalse}`;
       else if (tab === 'quiz') badge.textContent = `${Object.keys(mcqAnswers).length}/${TAB_TOTALS.quiz}`;
       else if (tab === 'practice') badge.textContent = `${Object.keys(fillAnswers).length}/${TAB_TOTALS.practice}`;
-  else if (isClass10Chapter() && tab === 'practice') badge.textContent = `${Object.keys(JSON.parse(localStorage.getItem('sb10_practice_' + currentUnitId) || '{}')).length}/${(data.practice || []).length}`;
+      else if (isClass10Chapter() && tab === 'practice') { let sk = 'sb10_practice_' + currentUnitId; let s = JSON.parse(localStorage.getItem(sk) || '{}'); if (!Object.keys(s).length) { const k = Object.keys(localStorage).find(k => k.startsWith('sb10_practice_')); if (k) s = JSON.parse(localStorage.getItem(k) || '{}'); } badge.textContent = Object.keys(s).length + '/' + (data.practice || []).length; }
     });
   }
 
@@ -2457,7 +2457,7 @@ function renderClass10Practice(container) {
     fillAnswers = {};
     tfAnswers = {};
     mistakes = [];
-    class10PracticeAnswers = {};
+    class10PracticeAnswers = JSON.parse(localStorage.getItem('sb10_practice_' + currentUnitId) || '{}');
     resetQuestionOrders();
     renderCurrentLevel();
     if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
