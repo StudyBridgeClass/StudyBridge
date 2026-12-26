@@ -1066,7 +1066,7 @@ document.addEventListener('DOMContentLoaded', () => {
       else if (tab === 'truefalse') badge.textContent = `${tfCount}/${TAB_TOTALS.truefalse}`;
       else if (tab === 'quiz') badge.textContent = `${Object.keys(mcqAnswers).length}/${TAB_TOTALS.quiz}`;
       else if (tab === 'practice') badge.textContent = `${Object.keys(fillAnswers).length}/${TAB_TOTALS.practice}`;
-      else if (typeof currentUnitId === 'string' && currentUnitId.startsWith('sci-') && tab === 'practice') badge.textContent = `${Object.keys(class10PracticeAnswers || {}).length}/${(data.practice || []).length}`;
+  else if (isClass10Chapter() && tab === 'practice') badge.textContent = `${Object.keys(class10PracticeAnswers || {}).length}/${(data.practice || []).length}`;
     });
   }
 
@@ -1985,43 +1985,75 @@ document.addEventListener('DOMContentLoaded', () => {
     `;
   }
 
-  let class10PracticeAnswers = {};
-  function renderClass10Practice(container) {
-    const items = (data.practice || []);
-    container.innerHTML = `
-      <h2>Practice</h2>
-      ${items.map((q, i) => `
-        <div class="quiz-item" id="c10p_${i}">
-          <p class="question">${i + 1}. ${escapeHtml(q.question)}</p>
-          <div class="quiz-options" data-index="${i}">
-            ${(q.options || []).map((opt, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
-          </div>
-          <div class="fill-result" id="c10p_fb_${i}"></div>
+let class10PracticeAnswers = {};
+function renderClass10Practice(container) {
+  const items = (data.practice || []);
+  const storeKey = 'sb10_practice_' + currentUnitId;
+  const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
+  class10PracticeAnswers = saved;
+
+  container.innerHTML = `
+    <h2>Practice</h2>
+    ${items.map((q, i) => `
+      <div class="quiz-item" id="c10p_${i}">
+        <p class="question">${i + 1}. ${escapeHtml(q.question)}</p>
+        <div class="quiz-options" data-index="${i}">
+          ${(q.options || []).map((opt, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
         </div>
-      `).join('')}
-    `;
-    container.querySelectorAll('.mcq-option').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        const btnEl = e.target;
-        const optIndex = parseInt(btnEl.dataset.index, 10);
-        const optsContainer = btnEl.closest('.quiz-options');
-        const qIndex = parseInt(optsContainer.dataset.index, 10);
-        const item = items[qIndex];
-        const isCorrect = optIndex === item.answer;
-        const fb = document.getElementById(`c10p_fb_${qIndex}`);
-        if (isCorrect) {
-          fb.className = 'fill-result correct';
-          fb.textContent = '✅ Correct!';
-        } else {
-          const diag = (item.diagnosis && item.diagnosis[optIndex]) || '';
-          fb.className = 'fill-result wrong';
-          fb.innerHTML = '❌ Wrong' + (diag ? '<br>' + escapeHtml(diag) : '') + (item.improveHint ? '<br><em>' + escapeHtml(item.improveHint) + '</em>' : '');
-        }
-        optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
-    btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
-      });
+        <div class="fill-result" id="c10p_fb_${i}"></div>
+      </div>
+    `).join('')}
+  `;
+
+  // Restore saved answers
+  items.forEach((q, i) => {
+    const ans = saved[i];
+    if (ans === undefined) return;
+    const optsContainer = container.querySelector(`.quiz-options[data-index="${i}"]`);
+    const fb = document.getElementById(`c10p_fb_${i}`);
+    if (!optsContainer || !fb) return;
+    const isCorrect = ans === q.answer;
+    optsContainer.querySelectorAll('.mcq-option').forEach(b => {
+      const oi = parseInt(b.dataset.index, 10);
+      if (oi === ans) b.classList.add(isCorrect ? 'correct' : 'wrong');
+      b.disabled = true;
     });
-  }
+    if (isCorrect) {
+      fb.className = 'fill-result correct';
+      fb.textContent = '✅ Correct!';
+    } else {
+      const diag = (q.diagnosis && q.diagnosis[ans]) || '';
+      fb.className = 'fill-result wrong';
+      fb.innerHTML = '❌ Wrong' + (diag ? '<br>' + escapeHtml(diag) : '') + (q.improveHint ? '<br><em>' + escapeHtml(q.improveHint) + '</em>' : '');
+    }
+  });
+
+  container.querySelectorAll('.mcq-option').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      const btnEl = e.target;
+      const optIndex = parseInt(btnEl.dataset.index, 10);
+      const optsContainer = btnEl.closest('.quiz-options');
+      const qIndex = parseInt(optsContainer.dataset.index, 10);
+      const item = items[qIndex];
+      const isCorrect = optIndex === item.answer;
+      const fb = document.getElementById(`c10p_fb_${qIndex}`);
+      if (isCorrect) {
+        fb.className = 'fill-result correct';
+        fb.textContent = '✅ Correct!';
+      } else {
+        const diag = (item.diagnosis && item.diagnosis[optIndex]) || '';
+        fb.className = 'fill-result wrong';
+        fb.innerHTML = '❌ Wrong' + (diag ? '<br>' + escapeHtml(diag) : '') + (item.improveHint ? '<br><em>' + escapeHtml(item.improveHint) + '</em>' : '');
+      }
+      optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+      btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
+
+      // Save to localStorage
+      class10PracticeAnswers[qIndex] = optIndex;
+      localStorage.setItem(storeKey, JSON.stringify(class10PracticeAnswers));
+    });
+  });
+}
   function renderClass10Revision(container) {
     const points = data.revision || [];
     container.innerHTML = `
