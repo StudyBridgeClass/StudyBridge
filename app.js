@@ -1991,6 +1991,20 @@ function renderClass10Practice(container) {
   const storeKey = 'sb10_practice_' + currentUnitId;
   const saved = JSON.parse(localStorage.getItem(storeKey) || '{}');
   class10PracticeAnswers = saved;
+  function updateClass10PracticeBadge() {
+    const total = items.length;
+    const done = Object.keys(class10PracticeAnswers).length;
+    const badge = document.querySelector('.tab-btn.active .tab-badge, .tab-btn.active .badge, #practice-badge');
+    if (badge) badge.textContent = done + '/' + total;
+    // also try any span containing current ratio
+    document.querySelectorAll('.tab-btn').forEach(tb => {
+      if (tb.textContent.includes('Practice')) {
+        const b = tb.querySelector('span, .badge, .tab-badge');
+        if (b) b.textContent = done + '/' + total;
+      }
+    });
+  }
+  updateClass10PracticeBadge();
 
   container.innerHTML = `
     <h2>Practice</h2>
@@ -2051,6 +2065,7 @@ function renderClass10Practice(container) {
       // Save to localStorage
       class10PracticeAnswers[qIndex] = optIndex;
       localStorage.setItem(storeKey, JSON.stringify(class10PracticeAnswers));
+      updateClass10PracticeBadge();
     });
   });
 }
@@ -2617,3 +2632,4 @@ function renderClass10Practice(container) {
   loadState('ch1');
   switchLevel('home');
 });
+
