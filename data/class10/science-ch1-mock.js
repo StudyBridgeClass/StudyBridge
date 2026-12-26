@@ -1,0 +1,32 @@
+window.class10ScienceCh1Mock = {
+  title: "Ch 1 Mock Test — Chemical Reactions and Equations",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "What is a chemical reaction?", options: ["A change in size only", "A change where new substances are formed", "A change in colour only", "Mixing of two things"], correct: 1, explanation: "A chemical reaction forms one or more new substances with new properties." },
+    { question: "Which of these is NOT a sign of a chemical reaction?", options: ["Change of state", "Colour change", "Gas bubbles forming", "Dissolving sugar in water"], correct: 3, explanation: "Dissolving sugar is a physical change; no new substance forms." },
+    { question: "When magnesium ribbon burns in air, it forms:", options: ["Magnesium oxide", "Magnesium hydroxide", "Magnesium carbonate", "Magnesium chloride"], correct: 0, explanation: "2Mg + O2 -> 2MgO; white ash of magnesium oxide." },
+    { question: "What type of reaction is CaO + H2O -> Ca(OH)2?", options: ["Decomposition", "Combination", "Displacement", "Double displacement"], correct: 1, explanation: "Two reactants combine to form one product." },
+    { question: "Which reaction is a decomposition reaction?", options: ["2H2 + O2 -> 2H2O", "CaO + H2O -> Ca(OH)2", "CaCO3 -> CaO + CO2", "Fe + CuSO4 -> FeSO4 + Cu"], correct: 2, explanation: "One compound breaks into two simpler substances on heating." },
+    { question: "A reaction that absorbs heat is called:", options: ["Exothermic", "Endothermic", "Combination", "Displacement"], correct: 1, explanation: "Endothermic reactions take in heat from surroundings." },
+    { question: "Respiration in our body is an example of:", options: ["Endothermic reaction", "Exothermic reaction", "Decomposition reaction", "Displacement reaction"], correct: 1, explanation: "Respiration releases energy to keep us alive." },
+    { question: "The law that says mass is neither created nor destroyed is:", options: ["Law of conservation of mass", "Law of conservation of energy", "Law of constant proportions", "Law of multiple proportions"], correct: 0, explanation: "Total mass of reactants equals total mass of products." },
+    { question: "Which equation is balanced?", options: ["H2 + O2 -> H2O", "2H2 + O2 -> 2H2O", "H2 + 2O2 -> 2H2O", "2H2 + 2O2 -> 2H2O"], correct: 1, explanation: "4 hydrogen and 2 oxygen atoms on both sides." },
+    { question: "The balanced form of Fe + H2O -> Fe3O4 + H2 is:", options: ["Fe + H2O -> Fe3O4 + H2", "3Fe + 4H2O -> Fe3O4 + 4H2", "2Fe + 3H2O -> Fe3O4 + 3H2", "Fe + 2H2O -> Fe3O4 + 2H2"], correct: 1, explanation: "3 Fe, 8 H and 4 O atoms on both sides." },
+    { question: "When an iron nail is dipped in copper sulphate solution:", options: ["Blue solution turns green and brown deposit forms", "No change happens", "Solution turns red", "Gas bubbles come out"], correct: 0, explanation: "Fe + CuSO4 -> FeSO4 + Cu; iron displaces copper." },
+    { question: "Which metal can displace copper from copper sulphate?", options: ["Silver", "Gold", "Zinc", "Mercury"], correct: 2, explanation: "Zinc is more reactive than copper." },
+    { question: "A reaction where ions are exchanged between two compounds is:", options: ["Combination reaction", "Decomposition reaction", "Double displacement reaction", "Displacement reaction"], correct: 2, explanation: "AB + CD -> AD + CB; ions exchange." },
+    { question: "BaCl2 + Na2SO4 -> BaSO4 + 2NaCl is a:", options: ["Displacement reaction", "Double displacement and precipitation reaction", "Combination reaction", "Decomposition reaction"], correct: 1, explanation: "Ions exchange and white barium sulphate precipitates." },
+    { question: "Pb(NO3)2 + 2KI -> PbI2 + 2KNO3 gives a:", options: ["White precipitate", "Yellow precipitate", "Blue precipitate", "No precipitate"], correct: 1, explanation: "Lead iodide is a bright yellow precipitate." },
+    { question: "In CuO + H2 -> Cu + H2O, which is reduced?", options: ["Cu", "H2", "CuO", "H2O"], correct: 2, explanation: "Copper oxide loses oxygen to become copper." },
+    { question: "Oxidation means:", options: ["Gain of oxygen or loss of hydrogen", "Loss of oxygen", "Gain of hydrogen only", "No change"], correct: 0, explanation: "Oxidation is addition of oxygen or removal of hydrogen." },
+    { question: "Reduction means:", options: ["Loss of oxygen or gain of hydrogen", "Gain of oxygen", "Loss of hydrogen only", "No change"], correct: 0, explanation: "Reduction is removal of oxygen or addition of hydrogen." },
+    { question: "Rusting of iron is an example of:", options: ["Crystallisation", "Corrosion", "Evaporation", "Combustion"], correct: 1, explanation: "Corrosion is the slow eating away of metals." },
+    { question: "Rust is chemically:", options: ["FeO", "Fe2O3.xH2O", "Fe3O4", "Fe(OH)2"], correct: 1, explanation: "Rust is hydrated iron(III) oxide." },
+    { question: "Rancidity is:", options: ["Oxidation of oils and fats", "Freezing of water", "Boiling of milk", "Melting of butter"], correct: 0, explanation: "Oxidation of oils and fats gives bad smell and taste." },
+    { question: "Which method prevents rancidity of food?", options: ["Adding antioxidants", "Keeping food in open air", "Heating strongly", "Adding more oil"], correct: 0, explanation: "Antioxidants slow down oxidation of oils and fats." },
+    { question: "Potato chip packets are flushed with nitrogen because:", options: ["Nitrogen adds taste", "Nitrogen prevents rancidity", "Nitrogen makes chips crispy", "Nitrogen is cheap"], correct: 1, explanation: "Nitrogen displaces air so oils do not oxidise." },
+    { question: "Magnesium ribbon is rubbed with sandpaper before burning because:", options: ["To make it shine", "To remove the layer of magnesium oxide", "To increase its length", "To cool it down"], correct: 1, explanation: "Sandpaper removes the dull magnesium oxide coating." },
+    { question: "Whitewash on walls becomes shiny after 2-3 days because:", options: ["Ca(OH)2 dries up", "Ca(OH)2 reacts with CO2 to form CaCO3", "Water evaporates", "Dust sticks to wall"], correct: 1, explanation: "Ca(OH)2 + CO2 -> CaCO3 + H2O; calcium carbonate gives shiny finish." }
+  ]
+};

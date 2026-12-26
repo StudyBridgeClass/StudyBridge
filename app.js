@@ -84,7 +84,8 @@ document.addEventListener('DOMContentLoaded', () => {
     { id: 'examples', label: 'Examples' },
     { id: 'practice', label: 'Practice', badge: 'practice' },
     { id: 'pyqs', label: 'PYQs' },
-    { id: 'revision', label: 'Revision' }
+    { id: 'revision', label: 'Revision' },
+    { id: 'mocktest', label: 'Mock Test' }
   ];
 
   function isClass10Chapter() {
@@ -1035,6 +1036,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // ---- Class 10 diagnostic tabs ----
       case 'understand': renderClass10Understand(studyContent); break;
       case 'pyqs': renderClass10Pyqs(studyContent); break;
+      case 'mocktest': renderClass10MockTest(studyContent); break;
     }
 
     tabBtns.forEach(btn => {
@@ -1967,7 +1969,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ${items.map(u => `
         <div class="section-card">
           <h3>${escapeHtml(u.title)}</h3>
-          <p class="summary-text">${escapeHtml(u.text)}</p>
+          <p class="summary-text" style="white-space: pre-line;">${escapeHtml(u.content || u.text || '')}</p>
         </div>
       `).join('')}
     `;
@@ -2732,3 +2734,57 @@ function renderClass10Practice(container) {
 
 
 
+
+function renderClass10MockTest(container) {
+  const mock = window.class10ScienceCh1Mock || {};
+  const questions = mock.questions || [];
+  const duration = (mock.durationMinutes || 30) * 60;
+  container.innerHTML = `<h2>${escapeHtml(mock.title || 'Mock Test')}</h2>
+    <div class="section-card">
+      <p>Total Questions: ${questions.length} | Total Marks: ${mock.totalMarks || questions.length} | Time: ${mock.durationMinutes || 30} min</p>
+      <button type="button" id="c10_mock_start_btn" class="btn">Start Test</button>
+      <div id="c10_mock_timer" style="font-weight:bold; margin-top:8px;"></div>
+    </div>
+    <div id="c10_mock_qs"></div>`;
+  const startBtn = document.getElementById('c10_mock_start_btn');
+  if (startBtn) startBtn.addEventListener('click', () => {
+    startBtn.style.display = 'none';
+    let timeLeft = duration;
+    const timerEl = document.getElementById('c10_mock_timer');
+    const qsEl = document.getElementById('c10_mock_qs');
+    const renderQs = () => {
+      qsEl.innerHTML = questions.map((q, i) => `
+        <div class="quiz-item">
+          <p class="question">${i + 1}. ${escapeHtml(q.question)}</p>
+          <div class="quiz-options" data-index="${i}">
+            ${(q.options || []).map((opt, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
+          </div>
+        </div>`).join('') + `<button type="button" id="c10_mock_submit_btn" class="btn">Submit Test</button>`;
+    };
+    renderQs();
+    const interval = setInterval(() => {
+      timeLeft--;
+      if (timerEl) timerEl.textContent = 'Time left: ' + Math.floor(timeLeft/60) + ':' + String(timeLeft%60).padStart(2,'0');
+      if (timeLeft <= 0) { clearInterval(interval); submit(); }
+    }, 1000);
+    const submit = () => {
+      clearInterval(interval);
+      let score = 0;
+      questions.forEach((q, i) => {
+        const opts = qsEl.querySelector(`.quiz-options[data-index="${i}"]`);
+        if (!opts) return;
+        opts.querySelectorAll('.mcq-option').forEach(b => {
+          const oi = parseInt(b.dataset.index, 10);
+          if (oi === q.correct) b.classList.add('correct');
+          b.disabled = true;
+        });
+      });
+      const res = document.createElement('div');
+      res.className = 'section-card';
+      res.innerHTML = '<h3>Test Submitted!</h3>';
+      qsEl.appendChild(res);
+    };
+    const subBtn = document.getElementById('c10_mock_submit_btn');
+    if (subBtn) subBtn.addEventListener('click', submit);
+  });
+}
