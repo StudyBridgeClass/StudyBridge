@@ -2051,6 +2051,18 @@ function renderClass10Practice(container) {
     }
   });
 
+  const resetBtn = document.getElementById('c10_reset_practice_btn');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      if (confirm('Clear your saved answers for this chapter and retake?')) {
+        localStorage.removeItem(storeKey);
+        class10PracticeAnswers = {};
+        renderClass10Practice(container);
+        if (typeof updateClass10PracticeBadge === 'function') updateClass10PracticeBadge();
+      }
+    });
+  }
+
   container.querySelectorAll('.mcq-option').forEach(btn => {
     btn.addEventListener('click', (e) => {
       const btnEl = e.target;
@@ -2641,5 +2653,6 @@ function renderClass10Practice(container) {
   loadState('ch1');
   switchLevel('home');
 });
+
 
 
