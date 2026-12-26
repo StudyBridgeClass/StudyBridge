@@ -1066,6 +1066,7 @@ document.addEventListener('DOMContentLoaded', () => {
       else if (tab === 'truefalse') badge.textContent = `${tfCount}/${TAB_TOTALS.truefalse}`;
       else if (tab === 'quiz') badge.textContent = `${Object.keys(mcqAnswers).length}/${TAB_TOTALS.quiz}`;
       else if (tab === 'practice') badge.textContent = `${Object.keys(fillAnswers).length}/${TAB_TOTALS.practice}`;
+      else if (typeof currentUnitId === 'string' && currentUnitId.startsWith('sci-') && tab === 'practice') badge.textContent = `${Object.keys(class10PracticeAnswers || {}).length}/${(data.practice || []).length}`;
     });
   }
 
