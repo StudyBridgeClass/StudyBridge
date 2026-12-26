@@ -2735,26 +2735,4 @@ function renderClass10Practice(container) {
 
 
 
-function renderClass10MockTest(container) {
-  var mock = window.class10ScienceCh1Mock || {};
-  var questions = mock.questions || [];
-  var html = '<h2>' + (mock.title || 'Mock Test') + '</h2>';
-  html += '<div class="section-card"><p>Total Questions: ' + questions.length + ' | Marks: ' + (mock.totalMarks || questions.length) + ' | Time: ' + (mock.durationMinutes || 30) + ' min</p>';
-  html += '<button type="button" id="c10_mock_start_btn" class="btn">Start Test</button>';
-  html += '<div id="c10_mock_timer" style="font-weight:bold;margin-top:8px;"></div></div>';
-  html += '<div id="c10_mock_qs"></div>';
-  container.innerHTML = html;
 
-  var qsEl = document.getElementById('c10_mock_qs');
-  var qhtml = '';
-  for (var i = 0; i < questions.length; i++) {
-    var q = questions[i];
-    qhtml += '<div class="section-card"><p class="question">' + (i + 1) + '. ' + q.question + '</p><div class="quiz-options" data-index="' + i + '">';
-    for (var oi = 0; oi < (q.options || []).length; oi++) {
-      qhtml += '<button type="button" class="mcq-option" data-index="' + oi + '">' + q.options[oi] + '</button>';
-    }
-    qhtml += '</div><div class="fill-result" id="c10_mock_fb_' + i + '"></div></div>';
-  }
-  qhtml += '<button type="button" id="c10_mock_submit_btn" class="btn">Submit Test</button>';
-  qsEl.innerHTML = qhtml;
-}
