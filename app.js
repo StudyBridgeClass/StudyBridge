@@ -1670,7 +1670,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const items = mathPracticeItems();
     if (items.length === 0) {
       container.innerHTML = `
-        <h2>Practice</h2>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+  <h2 style="margin:0;">Practice</h2>
+  <button type="button" id="c10_reset_practice_btn" class="btn" style="font-size:13px; padding:6px 12px;">🔄 Reset My Answers</button>
+</div>
         <div class="empty-state">
           <p>✏️ Content coming soon</p>
           <p>Practice questions for this chapter are being prepared.</p>
@@ -1679,7 +1682,10 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
     container.innerHTML = `
-      <h2>Practice</h2>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+  <h2 style="margin:0;">Practice</h2>
+  <button type="button" id="c10_reset_practice_btn" class="btn" style="font-size:13px; padding:6px 12px;">🔄 Reset My Answers</button>
+</div>
       ${items.map((item, i) => {
         const ch = currentUnitId.replace('math-', '');
         const practiceKey = `sb_math_${ch}_practice_${i}`;
@@ -2007,7 +2013,10 @@ function renderClass10Practice(container) {
   updateClass10PracticeBadge();
 
   container.innerHTML = `
-    <h2>Practice</h2>
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+  <h2 style="margin:0;">Practice</h2>
+  <button type="button" id="c10_reset_practice_btn" class="btn" style="font-size:13px; padding:6px 12px;">🔄 Reset My Answers</button>
+</div>
     ${items.map((q, i) => `
       <div class="quiz-item" id="c10p_${i}">
         <p class="question">${i + 1}. ${escapeHtml(q.question)}</p>
@@ -2041,6 +2050,18 @@ function renderClass10Practice(container) {
       fb.innerHTML = '❌ Wrong' + (diag ? '<br>' + escapeHtml(diag) : '') + (q.improveHint ? '<br><em>' + escapeHtml(q.improveHint) + '</em>' : '');
     }
   });
+
+  const resetBtn = document.getElementById('c10_reset_practice_btn');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      if (confirm('Clear your saved answers for this chapter and retake?')) {
+        localStorage.removeItem(storeKey);
+        class10PracticeAnswers = {};
+        renderClass10Practice(container);
+        updateClass10PracticeBadge();
+      }
+    });
+  }
 
   container.querySelectorAll('.mcq-option').forEach(btn => {
     btn.addEventListener('click', (e) => {
@@ -2632,4 +2653,6 @@ function renderClass10Practice(container) {
   loadState('ch1');
   switchLevel('home');
 });
+
+
 
