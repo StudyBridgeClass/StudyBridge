@@ -2738,53 +2738,58 @@ function renderClass10Practice(container) {
 function renderClass10MockTest(container) {
   const mock = window.class10ScienceCh1Mock || {};
   const questions = mock.questions || [];
-  const duration = (mock.durationMinutes || 30) * 60;
-  container.innerHTML = `<h2>${escapeHtml(mock.title || 'Mock Test')}</h2>
-    <div class="section-card">
-      <p>Total Questions: ${questions.length} | Total Marks: ${mock.totalMarks || questions.length} | Time: ${mock.durationMinutes || 30} min</p>
-      <button type="button" id="c10_mock_start_btn" class="btn">Start Test</button>
-      <div id="c10_mock_timer" style="font-weight:bold; margin-top:8px;"></div>
-    </div>
-    <div id="c10_mock_qs"></div>`;
+  let timeLeft = (mock.durationMinutes || 30) * 60;
+  let timerId = null;
+
+  let html = '<h2>' + (mock.title || 'Mock Test') + '</h2>';
+  html += '<div class="section-card">';
+  html += '<p>Total Questions: ' + questions.length + ' | Marks: ' + (mock.totalMarks || questions.length) + ' | Time: ' + (mock.durationMinutes || 30) + ' min</p>';
+  html += '<button type="button" id="c10_mock_start_btn" class="btn">Start Test</button>';
+  html += '<div id="c10_mock_timer" style="font-weight:bold;margin-top:8px;"></div>';
+  html += '</div><div id="c10_mock_qs"></div>';
+  container.innerHTML = html;
+
   const startBtn = document.getElementById('c10_mock_start_btn');
-  if (startBtn) startBtn.addEventListener('click', () => {
+  startBtn.addEventListener('click', function() {
     startBtn.style.display = 'none';
-    let timeLeft = duration;
+    let qhtml = '';
+    for (let i = 0; i < questions.length; i++) {
+      const q = questions[i];
+      qhtml += '<div class="section-card"><p class="question">' + (i + 1) + '. ' + escapeHtml(q.question) + '</p><div class="quiz-options" data-index="' + i + '">';
+      for (let oi = 0; oi < (q.options || []).length; oi++) {
+        qhtml += '<button type="button" class="mcq-option" data-index="' + oi + '">' + escapeHtml(q.options[oi]) + '</button>';
+      }
+      qhtml += '</div></div>';
+    }
+    qhtml += '<button type="button" id="c10_mock_submit_btn" class="btn">Submit Test</button>';
+    document.getElementById('c10_mock_qs').innerHTML = qhtml;
+
     const timerEl = document.getElementById('c10_mock_timer');
-    const qsEl = document.getElementById('c10_mock_qs');
-    const renderQs = () => {
-      qsEl.innerHTML = questions.map((q, i) => `
-        <div class="quiz-item">
-          <p class="question">${i + 1}. ${escapeHtml(q.question)}</p>
-          <div class="quiz-options" data-index="${i}">
-            ${(q.options || []).map((opt, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
-          </div>
-        </div>`).join('') + `<button type="button" id="c10_mock_submit_btn" class="btn">Submit Test</button>`;
-    };
-    renderQs();
-    const interval = setInterval(() => {
+    timerId = setInterval(function() {
       timeLeft--;
-      if (timerEl) timerEl.textContent = 'Time left: ' + Math.floor(timeLeft/60) + ':' + String(timeLeft%60).padStart(2,'0');
-      if (timeLeft <= 0) { clearInterval(interval); submit(); }
+      timerEl.textContent = 'Time left: ' + Math.floor(timeLeft / 60) + ':' + String(timeLeft % 60).padStart(2, '0');
+      if (timeLeft <= 0) { clearInterval(timerId); submitMock(); }
     }, 1000);
-    const submit = () => {
-      clearInterval(interval);
+
+    function submitMock() {
+      clearInterval(timerId);
+      timerEl.textContent = 'Test finished!';
       let score = 0;
-      questions.forEach((q, i) => {
-        const opts = qsEl.querySelector(`.quiz-options[data-index="${i}"]`);
-        if (!opts) return;
-        opts.querySelectorAll('.mcq-option').forEach(b => {
-          const oi = parseInt(b.dataset.index, 10);
-          if (oi === q.correct) b.classList.add('correct');
-          b.disabled = true;
-        });
-      });
-      const res = document.createElement('div');
-      res.className = 'section-card';
-      res.innerHTML = '<h3>Test Submitted!</h3>';
-      qsEl.appendChild(res);
-    };
-    const subBtn = document.getElementById('c10_mock_submit_btn');
-    if (subBtn) subBtn.addEventListener('click', submit);
+      for (let i = 0; i < questions.length; i++) {
+        const opts = document.querySelector('.quiz-options[data-index="' + i + '"]');
+        if (!opts) continue;
+        const btns = opts.querySelectorAll('.mcq-option');
+        for (let b = 0; b < btns.length; b++) {
+          const oi = parseInt(btns[b].dataset.index, 10);
+          if (oi === questions[i].correct) { btns[b].classList.add('correct'); }
+          btns[b].disabled = true;
+        }
+      }
+      const sub = document.getElementById('c10_mock_submit_btn');
+      if (sub) sub.style.display = 'none';
+    }
+
+    document.getElementById('c10_mock_submit_btn').addEventListener('click', submitMock);
   });
 }
+
