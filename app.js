@@ -2726,7 +2726,7 @@ function renderClass10Practice(container) {
     var questions = mock.questions || [];
     var html = '<h2>' + (mock.title || 'Mock Test') + '</h2>';
     html += '<div class="section-card"><p>Total Questions: ' + questions.length + ' | Marks: ' + (mock.totalMarks || questions.length) + ' | Time: ' + (mock.durationMinutes || 30) + ' min</p>';
-    html += '<button type="button" id="c10_mock_start_btn" class="btn">Start Test</button>';
+    html += '<button type="button" id="c10_mock_start_btn" class="btn">Start Test</button>'; html += ' <button type="button" id="c10_mock_reset_btn" class="btn">Reset Test</button>'; html += ' <button type="button" id="c10_mock_reset_btn" class="btn">Reset Test</button>';
     html += '<div id="c10_mock_timer" style="font-weight:bold;margin-top:8px;"></div></div><div id="c10_mock_qs"></div>';
     container.innerHTML = html;
     var qsEl = document.getElementById('c10_mock_qs');
@@ -2785,7 +2785,21 @@ function renderClass10Practice(container) {
       var sub = document.getElementById('c10_mock_submit_btn');
       if (sub) sub.style.display = 'none';
     }
-    document.getElementById('c10_mock_submit_btn').addEventListener('click', finish);
+    document.getElementById('c10_mock_reset_btn').addEventListener('click', function() {
+    if (confirm('Clear all answers and restart the test?')) {
+      if (timerId) clearInterval(timerId);
+      renderClass10MockTest(container);
+    }
+  });
+
+  document.getElementById('c10_mock_reset_btn').addEventListener('click', function() {
+    if (confirm('Clear all answers and restart the test?')) {
+      if (timerId) clearInterval(timerId);
+      renderClass10MockTest(container);
+    }
+  });
+
+  document.getElementById('c10_mock_submit_btn').addEventListener('click', finish);
   }
 
   // ============ INIT ============
