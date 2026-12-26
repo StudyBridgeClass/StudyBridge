@@ -2721,6 +2721,73 @@ function renderClass10Practice(container) {
     }
   });
 
+  function renderClass10MockTest(container) {
+    var mock = window.class10ScienceCh1Mock || {};
+    var questions = mock.questions || [];
+    var html = '<h2>' + (mock.title || 'Mock Test') + '</h2>';
+    html += '<div class="section-card"><p>Total Questions: ' + questions.length + ' | Marks: ' + (mock.totalMarks || questions.length) + ' | Time: ' + (mock.durationMinutes || 30) + ' min</p>';
+    html += '<button type="button" id="c10_mock_start_btn" class="btn">Start Test</button>';
+    html += '<div id="c10_mock_timer" style="font-weight:bold;margin-top:8px;"></div></div><div id="c10_mock_qs"></div>';
+    container.innerHTML = html;
+    var qsEl = document.getElementById('c10_mock_qs');
+    var timerEl = document.getElementById('c10_mock_timer');
+    var startBtn = document.getElementById('c10_mock_start_btn');
+    var qhtml = '';
+    for (var i = 0; i < questions.length; i++) {
+      var q = questions[i];
+      qhtml += '<div class="section-card"><p class="question">' + (i + 1) + '. ' + q.question + '</p><div class="quiz-options" data-index="' + i + '">';
+      for (var oi = 0; oi < (q.options || []).length; oi++) {
+        qhtml += '<button type="button" class="mcq-option" data-index="' + oi + '">' + q.options[oi] + '</button>';
+      }
+      qhtml += '</div><div class="fill-result" id="c10_mock_fb_' + i + '"></div></div>';
+    }
+    qhtml += '<button type="button" id="c10_mock_submit_btn" class="btn">Submit Test</button>';
+    qsEl.innerHTML = qhtml;
+    qsEl.querySelectorAll('.mcq-option').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var opts = btn.closest('.quiz-options');
+        opts.querySelectorAll('.mcq-option').forEach(function(b){ b.classList.remove('selected'); });
+        btn.classList.add('selected');
+      });
+    });
+    var timeLeft = (mock.durationMinutes || 30) * 60;
+    var timerId = null;
+    startBtn.addEventListener('click', function() {
+      startBtn.style.display = 'none';
+      timerEl.textContent = 'Time left: ' + Math.floor(timeLeft/60) + ':' + String(timeLeft%60).padStart(2,'0');
+      timerId = setInterval(function(){
+        timeLeft--;
+        timerEl.textContent = 'Time left: ' + Math.floor(timeLeft/60) + ':' + String(timeLeft%60).padStart(2,'0');
+        if (timeLeft <= 0) { clearInterval(timerId); finish(); }
+      }, 1000);
+    });
+    function finish() {
+      if (timerId) clearInterval(timerId);
+      var score = 0;
+      questions.forEach(function(q, i) {
+        var opts = qsEl.querySelector('.quiz-options[data-index="' + i + '"]');
+        if (!opts) return;
+        var selected = -1;
+        opts.querySelectorAll('.mcq-option').forEach(function(b) {
+          var oi = parseInt(b.dataset.index, 10);
+          if (b.classList.contains('selected')) selected = oi;
+          if (oi === q.correct) b.classList.add('correct');
+          b.disabled = true;
+        });
+        if (selected === q.correct) score++;
+        var fb = document.getElementById('c10_mock_fb_' + i);
+        if (fb) {
+          fb.className = 'fill-result ' + (selected === q.correct ? 'correct' : 'wrong');
+          fb.textContent = (selected === q.correct ? '✅ Correct! ' : '❌ Wrong. ') + (q.explanation || '');
+        }
+      });
+      timerEl.textContent = 'Score: ' + score + '/' + questions.length;
+      var sub = document.getElementById('c10_mock_submit_btn');
+      if (sub) sub.style.display = 'none';
+    }
+    document.getElementById('c10_mock_submit_btn').addEventListener('click', finish);
+  }
+
   // ============ INIT ============
   loadUnitData('ch1');
   loadState('ch1');

@@ -2497,3 +2497,10 @@ body.sepia .toast-notification {
   .pv-ones-block { width: 12px; height: 12px; }
   .pv-divider { height: 56px; }
 }
+.mcq-option.selected { background: var(--accent) !important; color: #111 !important; border-color: var(--accent) !important; font-weight: bold; }
+
+.mcq-option.selected { background: #22c55e !important; color: #000 !important; border: 2px solid #16a34a !important; font-weight: bold; }
+
+.mcq-option.correct { background: #16a34a !important; color: #fff !important; border-color: #16a34a !important; font-weight: bold; }
+
+.mcq-option.wrong { background: #dc2626 !important; color: #fff !important; border-color: #dc2626 !important; font-weight: bold; }
