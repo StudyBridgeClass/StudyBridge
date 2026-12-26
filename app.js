@@ -1991,7 +1991,7 @@ document.addEventListener('DOMContentLoaded', () => {
     `;
   }
 
-let class10PracticeAnswers = {};
+let class10PracticeAnswers = (() => { try { return JSON.parse(localStorage.getItem('sb10_practice_' + currentUnitId) || '{}'); } catch(e) { return {}; } })();
 function updateClass10PyqBadge() {
   const pyqKey = 'sb10_pyq_' + currentUnitId;
   const qSaved = JSON.parse(localStorage.getItem(pyqKey) || '{}');
@@ -2238,6 +2238,9 @@ function renderClass10Practice(container) {
           }
           btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
           optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+        window._c10PyqSaved['mcq_' + qIndex] = optIndex;
+        localStorage.setItem(pyqStoreKey, JSON.stringify(window._c10PyqSaved));
+        if (typeof updateClass10PyqBadge === 'function') updateClass10PyqBadge();
         });
       });
     });
@@ -2721,6 +2724,7 @@ function renderClass10Practice(container) {
   loadState('ch1');
   switchLevel('home');
 });
+
 
 
 
