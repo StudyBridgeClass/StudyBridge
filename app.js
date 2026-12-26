@@ -2018,7 +2018,7 @@ function renderClass10Practice(container) {
   class10PracticeAnswers = saved;
   function updateClass10PracticeBadge() {
     const total = items.length;
-    const done = Object.keys(class10PracticeAnswers).length;
+    const done = Object.keys(JSON.parse(localStorage.getItem(storeKey) || '{}')).length;
     const badge = document.querySelector('.tab-btn.active .tab-badge, .tab-btn.active .badge, #practice-badge');
     if (badge) badge.textContent = done + '/' + total;
     // also try any span containing current ratio
@@ -2724,6 +2724,7 @@ function renderClass10Practice(container) {
   loadState('ch1');
   switchLevel('home');
 });
+
 
 
 
