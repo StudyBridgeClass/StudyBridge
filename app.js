@@ -2317,6 +2317,7 @@ document.addEventListener('DOMContentLoaded', () => {
     fillAnswers = {};
     tfAnswers = {};
     mistakes = [];
+    class10PracticeAnswers = {};
     resetQuestionOrders();
     renderCurrentLevel();
     if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
