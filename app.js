@@ -1065,8 +1065,8 @@ document.addEventListener('DOMContentLoaded', () => {
       else if (tab === 'fillblanks') badge.textContent = `${fillCount}/${TAB_TOTALS.fillblanks}`;
       else if (tab === 'truefalse') badge.textContent = `${tfCount}/${TAB_TOTALS.truefalse}`;
       else if (tab === 'quiz') badge.textContent = `${Object.keys(mcqAnswers).length}/${TAB_TOTALS.quiz}`;
+      else if (isClass10Chapter() && tab === 'practice') { const sk = 'sb10_practice_' + currentUnitId; const saved = JSON.parse(localStorage.getItem(sk) || '{}'); badge.textContent = Object.keys(saved).length + '/' + (data.practice || []).length; }
       else if (tab === 'practice') badge.textContent = `${Object.keys(fillAnswers).length}/${TAB_TOTALS.practice}`;
-      else if (isClass10Chapter() && tab === 'practice') { let sk = 'sb10_practice_' + currentUnitId; let s = JSON.parse(localStorage.getItem(sk) || '{}'); if (!Object.keys(s).length) { const k = Object.keys(localStorage).find(k => k.startsWith('sb10_practice_')); if (k) s = JSON.parse(localStorage.getItem(k) || '{}'); } badge.textContent = Object.keys(s).length + '/' + (data.practice || []).length; }
     });
   }
 
