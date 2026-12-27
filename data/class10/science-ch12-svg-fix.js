@@ -1,22 +1,32 @@
 window.class10ScienceCh12 = window.class10ScienceCh12 || {};
 
 const barMagnetSVG = `
-<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
+<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
   <!-- bar magnet -->
-  <rect x="240" y="140" width="80" height="40" fill="#e14b4b" stroke="#fff" stroke-width="2"/>
-  <rect x="320" y="140" width="80" height="40" fill="#4b7be1" stroke="#fff" stroke-width="2"/>
-  <text x="270" y="167" fill="#fff" font-size="16">N</text>
-  <text x="350" y="167" fill="#fff" font-size="16">S</text>
-  <!-- field lines outside: curved from N to S (top & bottom arcs) -->
-  <path d="M 280 140 Q 320 60 400 140" fill="none" stroke="#4fd37a" stroke-width="2"/>
-  <path d="M 280 180 Q 320 260 400 180" fill="none" stroke="#4fd37a" stroke-width="2"/>
-  <path d="M 260 140 Q 200 80 120 110 Q 60 140 120 190 Q 200 220 260 180" fill="none" stroke="#4fd37a" stroke-width="2"/>
-  <path d="M 420 140 Q 480 80 560 110 Q 620 140 560 190 Q 480 220 420 180" fill="none" stroke="#4fd37a" stroke-width="2"/>
-  <!-- arrows N to S -->
-  <polygon points="330,70 320,78 332,82" fill="#4fd37a"/>
-  <polygon points="330,250 320,242 332,238" fill="#4fd37a"/>
-  <polygon points="330,70 320,78 332,82" fill="#4fd37a"/>
-  <text x="20" y="30" fill="#4fd37a" font-size="14">Magnetic field lines around a bar magnet (N → S outside)</text>
+  <rect x="260" y="150" width="60" height="40" fill="#e14b4b" stroke="#fff" stroke-width="2"/>
+  <rect x="320" y="150" width="60" height="40" fill="#4b7be1" stroke="#fff" stroke-width="2"/>
+  <text x="282" y="176" fill="#fff" font-size="16">N</text>
+  <text x="342" y="176" fill="#fff" font-size="16">S</text>
+
+  <!-- field lines from N (left) curving around to S (right): top loops and bottom loops -->
+  <path d="M 260 160 Q 200 70 120 90 Q 40 120 120 160 Q 180 190 260 170" fill="none" stroke="#4fd37a" stroke-width="2"/>
+  <path d="M 260 160 Q 210 100 150 115 Q 90 140 150 165 Q 200 180 260 170" fill="none" stroke="#4fd37a" stroke-width="2"/>
+  <path d="M 260 160 Q 200 250 120 230 Q 40 200 120 160 Q 180 130 260 170" fill="none" stroke="#4fd37a" stroke-width="2"/>
+  <path d="M 260 160 Q 210 220 150 205 Q 90 180 150 155 Q 200 140 260 170" fill="none" stroke="#4fd37a" stroke-width="2"/>
+
+  <!-- far right loops from S to N (return path outside) -->
+  <path d="M 380 160 Q 440 90 520 110 Q 600 140 520 170 Q 460 195 380 170" fill="none" stroke="#4fd37a" stroke-width="2"/>
+  <path d="M 380 160 Q 440 230 520 210 Q 600 180 520 160 Q 460 135 380 170" fill="none" stroke="#4fd37a" stroke-width="2"/>
+
+  <!-- arrows on field lines pointing N to S (rightward on top/bottom curves) -->
+  <polygon points="200,90 208,98 214,88" fill="#4fd37a"/>
+  <polygon points="200,240 208,232 214,242" fill="#4fd37a"/>
+
+  <!-- inside magnet field S to N (leftward) -->
+  <line x1="370" y1="170" x2="270" y2="170" stroke="#4fd37a" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <polygon points="285,165 285,175 270,170" fill="#4fd37a"/>
+
+  <text x="20" y="30" fill="#4fd37a" font-size="14">Bar magnet: field lines go N → S outside, S → N inside</text>
 </svg>`;
 
 const straightWireSVG = `
@@ -74,41 +84,64 @@ const flemingsLeftSVG = `
 </svg>`;
 
 const motorSVG = `
-<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
+<svg viewBox="0 0 680 360" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
   <!-- poles -->
-  <rect x="60" y="90" width="40" height="140" fill="#e14b4b" stroke="#fff" stroke-width="2"/>
-  <text x="72" y="165" fill="#fff" font-size="18">N</text>
-  <rect x="540" y="90" width="40" height="140" fill="#4b7be1" stroke="#fff" stroke-width="2"/>
-  <text x="552" y="165" fill="#fff" font-size="18">S</text>
-  <!-- coil -->
-  <rect x="220" y="120" width="200" height="80" fill="none" stroke="#4fd37a" stroke-width="3"/>
-  <text x="290" y="165" fill="#fff" font-size="13">Coil</text>
-  <!-- commutator split ring -->
-  <circle cx="320" cy="220" r="22" fill="none" stroke="#fff" stroke-width="3"/>
-  <line x1="320" y1="198" x2="320" y2="242" stroke="#fff" stroke-width="2"/>
-  <text x="250" y="270" fill="#fff" font-size="13">Split ring commutator</text>
-  <!-- brushes -->
-  <rect x="290" y="245" width="10" height="30" fill="#fff"/>
-  <rect x="340" y="245" width="10" height="30" fill="#fff"/>
-  <text x="350" y="295" fill="#fff" font-size="13">Brushes</text>
-  <text x="20" y="30" fill="#4fd37a" font-size="14">Electric motor: coil in N-S field + split ring commutator</text>
+  <rect x="50" y="80" width="40" height="140" fill="#e14b4b" stroke="#fff" stroke-width="2"/>
+  <text x="63" y="155" fill="#fff" font-size="18">N</text>
+  <rect x="590" y="80" width="40" height="140" fill="#4b7be1" stroke="#fff" stroke-width="2"/>
+  <text x="603" y="155" fill="#fff" font-size="18">S</text>
+
+  <!-- coil rectangle -->
+  <rect x="220" y="100" width="240" height="100" fill="none" stroke="#4fd37a" stroke-width="3"/>
+  <text x="310" y="155" fill="#fff" font-size="14">Coil</text>
+
+  <!-- shaft down from coil -->
+  <line x1="340" y1="200" x2="340" y2="240" stroke="#fff" stroke-width="2"/>
+
+  <!-- split ring commutator: two half circles -->
+  <path d="M 320 260 A 22 22 0 0 1 360 260" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M 320 260 A 22 22 0 0 0 360 260" fill="none" stroke="#fff" stroke-width="3"/>
+
+  <!-- brushes left and right touching ring -->
+  <rect x="288" y="250" width="14" height="22" fill="#fff"/>
+  <rect x="378" y="250" width="14" height="22" fill="#fff"/>
+
+  <!-- labels below -->
+  <text x="270" y="305" fill="#fff" font-size="13">Split ring commutator</text>
+  <text x="250" y="330" fill="#fff" font-size="13">Brushes</text>
+
+  <text x="20" y="30" fill="#4fd37a" font-size="14">Electric motor: coil in N-S field + split ring commutator + brushes</text>
 </svg>`;
 
 const domesticSVG = `
-<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
-  <!-- three wires -->
-  <line x1="40" y1="70" x2="600" y2="70" stroke="#e14b4b" stroke-width="3"/>
-  <text x="20" y="60" fill="#fff" font-size="12">Live (Red/Brown)</text>
-  <line x1="40" y1="160" x2="600" y2="160" stroke="#4b7be1" stroke-width="3"/>
-  <text x="20" y="150" fill="#fff" font-size="12">Neutral (Black/Blue)</text>
-  <line x1="40" y1="250" x2="600" y2="250" stroke="#4fd37a" stroke-width="3"/>
-  <text x="20" y="240" fill="#fff" font-size="12">Earth (Green/Yellow)</text>
-  <!-- appliances in parallel -->
-  <rect x="200" y="100" width="80" height="80" fill="none" stroke="#fff" stroke-width="2"/>
-  <text x="225" y="145" fill="#fff" font-size="12">Bulb</text>
-  <rect x="380" y="100" width="80" height="80" fill="none" stroke="#fff" stroke-width="2"/>
-  <text x="405" y="145" fill="#fff" font-size="12">Fan</text>
-  <text x="20" y="30" fill="#4fd37a" font-size="14">Domestic wiring: live, neutral, earth; appliances in parallel</text>
+<svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
+  <!-- live wire top -->
+  <line x1="40" y1="70" x2="640" y2="70" stroke="#e14b4b" stroke-width="3"/>
+  <text x="20" y="55" fill="#fff" font-size="12">Live (Red/Brown)</text>
+  <!-- neutral wire bottom -->
+  <line x1="40" y1="250" x2="640" y2="250" stroke="#4b7be1" stroke-width="3"/>
+  <text x="20" y="235" fill="#fff" font-size="12">Neutral (Black/Blue)</text>
+  <!-- earth wire bottommost -->
+  <line x1="40" y1="310" x2="640" y2="310" stroke="#4fd37a" stroke-width="3"/>
+  <text x="20" y="295" fill="#fff" font-size="12">Earth (Green/Yellow)</text>
+
+  <!-- Branch 1: bulb -->
+  <line x1="230" y1="70" x2="230" y2="120" stroke="#fff" stroke-width="2"/>
+  <rect x="190" y="120" width="80" height="70" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="215" y="160" fill="#fff" font-size="13">Bulb</text>
+  <line x1="230" y1="190" x2="230" y2="250" stroke="#fff" stroke-width="2"/>
+
+  <!-- Branch 2: fan -->
+  <line x1="450" y1="70" x2="450" y2="120" stroke="#fff" stroke-width="2"/>
+  <rect x="410" y="120" width="80" height="70" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="435" y="160" fill="#fff" font-size="13">Fan</text>
+  <line x1="450" y1="190" x2="450" y2="250" stroke="#fff" stroke-width="2"/>
+
+  <!-- earth connections to appliance bodies (dashed) -->
+  <line x1="230" y1="310" x2="230" y2="190" stroke="#4fd37a" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="450" y1="310" x2="450" y2="190" stroke="#4fd37a" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <text x="20" y="30" fill="#4fd37a" font-size="14">Domestic wiring: live → appliance → neutral (parallel); earth to appliance body</text>
 </svg>`;
 
 if (window.class10ScienceCh12.understand) {
