@@ -42,15 +42,13 @@
           q.questions.forEach(function(sq, si) {
             html += '<p>' + (si + 1) + ') ' + sq + '</p>';
           });
-          const ansEsc = (q.answer || '').replace(/"/g, '&quot;');
-          html += '<button type="button" class="show-ans-btn" data-ans="' + ansEsc + '">Show Model Answer</button>';
-          html += '<div class="model-ans" style="display:none;white-space:pre-line;margin-top:8px;"></div></div>';
+          html += '<div class="model-ans" style="display:none;white-space:pre-line;margin-top:8px;border-top:1px solid #333;padding-top:8px;"></div>';
+          html += '<input type="hidden" class="q-answer" value="' + (q.answer||'').replace(/"/g,'&quot;') + '"></div>';
         } else {
           html += '<div class="quiz-item">';
           html += '<p class="question"><strong>' + n + '.</strong> ' + q.question + ' <em>(' + q.marks + ' marks)</em></p>';
-          const ansEsc = (q.answer || '').replace(/"/g, '&quot;');
-          html += '<button type="button" class="show-ans-btn" data-ans="' + ansEsc + '">Show Model Answer</button>';
-          html += '<div class="model-ans" style="display:none;white-space:pre-line;margin-top:8px;"></div></div>';
+          html += '<div class="model-ans" style="display:none;white-space:pre-line;margin-top:8px;border-top:1px solid #333;padding-top:8px;"></div>';
+          html += '<input type="hidden" class="q-answer" value="' + (q.answer||'').replace(/"/g,'&quot;') + '"></div>';
         }
       });
       html += '</div>';
@@ -58,13 +56,7 @@
     html += '<button type="button" id="fm_submit" style="padding:10px 18px;font-size:16px;cursor:pointer;">Submit Paper</button>';
     bodyEl.innerHTML = html;
 
-    bodyEl.querySelectorAll('.show-ans-btn').forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        const box = btn.nextElementSibling;
-        box.style.display = 'block';
-        box.textContent = btn.dataset.ans || '';
-      });
-    });
+    // model answers revealed on submit only
 
     bodyEl.querySelectorAll('.mcq-option').forEach(function(btn) {
       btn.addEventListener('click', function() {
@@ -93,6 +85,12 @@
         const fb = item.querySelector('.fill-result');
         if (selIdx === q.correct) { autoScore += q.marks; fb.className='fill-result correct'; fb.textContent='✅ Correct! ' + (q.explanation||''); }
         else { fb.className='fill-result wrong'; fb.textContent='❌ Wrong. ' + (q.explanation||''); }
+      });
+      // reveal subjective model answers
+      bodyEl.querySelectorAll('.model-ans').forEach(function(box) {
+        const hidden = box.nextElementSibling;
+        if (hidden && hidden.classList.contains('q-answer')) box.textContent = hidden.value || '';
+        box.style.display = 'block';
       });
       timerEl.textContent = 'Auto-scored (MCQ + AR) marks: ' + autoScore + ' (check subjective answers with model answers)';
     });
