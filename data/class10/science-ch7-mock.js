@@ -1,0 +1,32 @@
+window.class10ScienceCh7Mock = {
+  title: "Ch 7 Mock Test — How do Organisms Reproduce?",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "Binary fission is seen in:", options: ["Yeast", "Amoeba", "Planaria", "Rhizopus"], correct: 1, explanation: "Amoeba divides into two daughter cells by binary fission." },
+    { question: "Budding is a mode of asexual reproduction in:", options: ["Amoeba", "Yeast", "Spirogyra", "Fern"], correct: 1, explanation: "Yeast reproduces by budding." },
+    { question: "Spore formation occurs in:", options: ["Rhizopus", "Amoeba", "Planaria", "Hydra"], correct: 0, explanation: "Rhizopus (bread mould) reproduces by spores." },
+    { question: "Regeneration is seen in:", options: ["Planaria", "Yeast", "Amoeba", "Spirogyra"], correct: 0, explanation: "Planaria can regenerate lost body parts." },
+    { question: "Vegetative propagation in potato occurs by:", options: ["Stem tubers", "Roots", "Leaves", "Spores"], correct: 0, explanation: "Potato has stem tubers with buds." },
+    { question: "Male part of a flower is:", options: ["Carpel", "Stamen", "Ovary", "Stigma"], correct: 1, explanation: "Stamen is the male reproductive part." },
+    { question: "Transfer of pollen from anther to stigma is:", options: ["Fertilisation", "Pollination", "Germination", "Photosynthesis"], correct: 1, explanation: "It is pollination." },
+    { question: "Fusion of male and female gametes is called:", options: ["Pollination", "Fertilisation", "Budding", "Regeneration"], correct: 1, explanation: "Fusion of gametes = fertilisation." },
+    { question: "Double fertilisation is found in:", options: ["Animals", "Flowering plants", "Amoeba", "Yeast"], correct: 1, explanation: "Double fertilisation occurs in angiosperms." },
+    { question: "Ovule after fertilisation becomes:", options: ["Fruit", "Seed", "Flower", "Leaf"], correct: 1, explanation: "Ovule becomes seed; ovary becomes fruit." },
+    { question: "Male reproductive organ in humans is:", options: ["Ovary", "Testes", "Uterus", "Vagina"], correct: 1, explanation: "Testes produce sperm." },
+    { question: "Female reproductive organ in humans is:", options: ["Testes", "Ovary", "Penis", "Vas deferens"], correct: 1, explanation: "Ovary produces egg." },
+    { question: "Site of fertilisation in humans is:", options: ["Uterus", "Ovary", "Fallopian tube", "Vagina"], correct: 2, explanation: "Fertilisation occurs in fallopian tube." },
+    { question: "Placenta connects:", options: ["Mother and foetus", "Ovary and uterus", "Testes and penis", "Umbilical cord only"], correct: 0, explanation: "Placenta links foetus to mother." },
+    { question: "Menstruation occurs when:", options: ["Fertilisation occurs", "No fertilisation occurs", "Ovulation never occurs", "Implantation occurs"], correct: 1, explanation: "Uterine lining sheds when no fertilisation." },
+    { question: "Surgical method of contraception in females:", options: ["Vasectomy", "Tubectomy", "Condom", "Copper-T"], correct: 1, explanation: "Tubectomy is female sterilisation." },
+    { question: "Surgical method of contraception in males:", options: ["Tubectomy", "Vasectomy", "Pills", "Condom"], correct: 1, explanation: "Vasectomy is male sterilisation." },
+    { question: "Condom is an example of:", options: ["Hormonal method", "Barrier method", "Surgical method", "IUCD"], correct: 1, explanation: "Condom is a barrier method." },
+    { question: "Copper-T is a type of:", options: ["Barrier", "Hormonal", "IUCD", "Surgical"], correct: 2, explanation: "Copper-T is intrauterine device." },
+    { question: "DNA copying in reproduction creates:", options: ["No variation", "Variations", "Only mutations", "No offspring"], correct: 1, explanation: "DNA copying creates slight variations." },
+    { question: "Which is not asexual reproduction?", options: ["Budding", "Regeneration", "Fertilisation", "Spore formation"], correct: 2, explanation: "Fertilisation involves two parents." },
+    { question: "Stamen consists of:", options: ["Anther and filament", "Stigma and style", "Ovary and ovule", "Petal and sepal"], correct: 0, explanation: "Stamen = anther + filament." },
+    { question: "Carpel consists of:", options: ["Anther and filament", "Stigma, style, ovary", "Sepal and petal", "Only ovule"], correct: 1, explanation: "Carpel = stigma + style + ovary." },
+    { question: "Sexual reproduction involves:", options: ["One parent", "Two parents", "No gametes", "Only spores"], correct: 1, explanation: "Sexual reproduction needs two parents." },
+    { question: "Variation is important for:", options: ["Extinction", "Survival of species", "No evolution", "Asexual reproduction only"], correct: 1, explanation: "Variation helps species adapt and survive." }
+  ]
+};

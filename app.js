@@ -2183,7 +2183,7 @@ function renderClass10Practice(container) {
   ${allLong.map((la, i) => `
     <div class="important-item" style="margin-bottom: 16px;">
       <div class="q">${i + 1}. ${escapeHtml(la.question)}</div>
-      <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> ${escapeHtml(la.answer)}</div>
+      <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> <span style="white-space:pre-line">${escapeHtml(la.answer)}</span></div>
       ${la.markingPoints ? `<ul style="margin-top:6px;">${la.markingPoints.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ul>` : ''}
     </div>
   `).join('')}
