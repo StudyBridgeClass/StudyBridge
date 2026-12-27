@@ -41,7 +41,7 @@ const curriculum = {
               available: true
             },
             { id: "class10-science-ch5", name: "Ch 5: Life Processes", dataFile: "data/class10/science-ch5.js", dataRef: "class10ScienceCh5", available: true },
-            { id: "class10-science-ch6", name: "Ch 6: Control and Coordination", dataFile: "data/class10/science-ch6.js", dataRef: "class10ScienceCh6", available: true }
+            { id: "class10-science-ch6", name: "Ch 6: Control and Coordination", dataFile: "data/class10/science-ch6.js", dataRef: "class10ScienceCh6", available: true },
       { id: "class10-science-ch7", name: "Ch 7: How do Organisms Reproduce?", dataFile: "data/class10/science-ch7.js", dataRef: "class10ScienceCh7", available: true }
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes']
