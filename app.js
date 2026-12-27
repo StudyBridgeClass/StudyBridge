@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
     { id: 'understand', label: 'Understand' },
     { id: 'examples', label: 'Examples' },
     { id: 'practice', label: 'Practice', badge: 'practice' },
-    { id: 'pyqs', label: 'PYQs' },
+    { id: 'pyqs', label: 'Exam-Style Qs' },
     { id: 'revision', label: 'Revision' },
     { id: 'mocktest', label: 'Mock Test' }
   ];
