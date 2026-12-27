@@ -1,29 +1,36 @@
 window.class10ScienceCh11 = window.class10ScienceCh11 || {};
 
 const simpleCircuitSVG = `
-<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
-  <!-- wires rectangle -->
-  <rect x="80" y="80" width="480" height="160" fill="none" stroke="#4fd37a" stroke-width="3"/>
-  <!-- cell at top -->
-  <line x1="280" y1="60" x2="280" y2="100" stroke="#fff" stroke-width="2"/>
-  <line x1="300" y1="70" x2="300" y2="90" stroke="#fff" stroke-width="2"/>
-  <text x="260" y="50" fill="#fff" font-size="13">Cell</text>
+<svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
+  <!-- wires loop -->
+  <rect x="90" y="80" width="480" height="160" fill="none" stroke="#4fd37a" stroke-width="3"/>
+
+  <!-- cell at top center -->
+  <line x1="300" y1="58" x2="300" y2="102" stroke="#fff" stroke-width="2"/>
+  <line x1="320" y1="68" x2="320" y2="92" stroke="#fff" stroke-width="2"/>
+  <text x="285" y="48" fill="#fff" font-size="13">Cell (+ −)</text>
+
   <!-- switch on right -->
-  <line x1="540" y1="140" x2="570" y2="160" stroke="#fff" stroke-width="3"/>
-  <text x="540" y="190" fill="#fff" font-size="13">Switch</text>
-  <!-- bulb bottom -->
-  <circle cx="320" cy="240" r="16" fill="none" stroke="#fff" stroke-width="3"/>
-  <text x="295" y="285" fill="#fff" font-size="13">Bulb</text>
-  <!-- ammeter left -->
-  <circle cx="80" cy="160" r="16" fill="none" stroke="#fff" stroke-width="3"/>
-  <text x="60" y="165" fill="#fff" font-size="12">A</text>
-  <text x="30" y="200" fill="#fff" font-size="12">Ammeter (series)</text>
-  <!-- voltmeter parallel across bulb -->
-  <path d="M 220 240 L 220 300 L 420 300 L 420 240" fill="none" stroke="#aaa" stroke-dasharray="4 4"/>
-  <circle cx="320" cy="300" r="16" fill="none" stroke="#fff" stroke-width="3"/>
-  <text x="315" y="305" fill="#fff" font-size="12">V</text>
-  <text x="350" y="310" fill="#fff" font-size="12">Voltmeter (parallel)</text>
-  <text x="20" y="28" fill="#4fd37a" font-size="14">Simple electric circuit: ammeter in series, voltmeter in parallel</text>
+  <line x1="570" y1="140" x2="540" y2="170" stroke="#fff" stroke-width="3"/>
+  <text x="550" y="200" fill="#fff" font-size="13">Switch</text>
+
+  <!-- ammeter on left -->
+  <circle cx="90" cy="160" r="18" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="84" y="165" fill="#fff" font-size="12">A</text>
+  <text x="20" y="205" fill="#fff" font-size="12">Ammeter (in series)</text>
+
+  <!-- bulb bottom center -->
+  <circle cx="330" cy="240" r="18" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="318" y="245" fill="#fff" font-size="13">B</text>
+  <text x="360" y="235" fill="#fff" font-size="12">Bulb</text>
+
+  <!-- voltmeter parallel across bulb (below) -->
+  <path d="M 250 240 L 250 310 L 410 310 L 410 240" fill="none" stroke="#aaa" stroke-dasharray="5 4"/>
+  <circle cx="330" cy="310" r="18" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="324" y="315" fill="#fff" font-size="12">V</text>
+  <text x="360" y="325" fill="#fff" font-size="12">Voltmeter (in parallel)</text>
+
+  <text x="20" y="28" fill="#4fd37a" font-size="14">Simple electric circuit: ammeter in series, voltmeter in parallel across bulb</text>
 </svg>`;
 
 const seriesResistorsSVG = `
