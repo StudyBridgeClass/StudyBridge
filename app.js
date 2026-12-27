@@ -2160,7 +2160,7 @@ function renderClass10Practice(container) {
         <h3>Assertion & Reason</h3>
         ${allAr.map((ar, i) => `
           <div class="quiz-item" style="margin-bottom: 20px;">
-            <p class="question"><strong>Assertion (A):</strong> ${escapeHtml(ar.assertion)}</p>
+            <p class="question"><strong>${i + 1}. Assertion (A):</strong> ${escapeHtml(ar.assertion)}</p>
             <p class="question"><strong>Reason (R):</strong> ${escapeHtml(ar.reason)}</p>
             <div class="quiz-options" data-ar-index="${i}">
               ${(ar.options || []).map((opt, oi) => `<button type="button" class="mcq-option ar-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
@@ -2236,7 +2236,7 @@ function renderClass10Practice(container) {
   // Wire up MCQ options
     container.querySelectorAll('.quiz-options[data-index]').forEach(optsContainer => {
       const qIndex = parseInt(optsContainer.dataset.index, 10);
-      const item = pyq.mcqs[qIndex];
+      const item = allMcqs[qIndex];
       optsContainer.querySelectorAll('.mcq-option').forEach(btn => {
         btn.addEventListener('click', (e) => {
           const btnEl = e.target;
@@ -2262,7 +2262,7 @@ function renderClass10Practice(container) {
     // Wire up Assertion & Reason options
     container.querySelectorAll('.quiz-options[data-ar-index]').forEach(optsContainer => {
       const arIndex = parseInt(optsContainer.dataset.arIndex, 10);
-      const item = pyq.assertionReason[arIndex];
+      const item = allAr[arIndex];
       optsContainer.querySelectorAll('.mcq-option').forEach(btn => {
         btn.addEventListener('click', (e) => {
           const btnEl = e.target;
