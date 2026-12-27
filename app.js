@@ -753,13 +753,17 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="sections-title">📖 Units</div>
         <div class="entity-grid" id="unit-grid"></div>
       </div>
-    `;
+    
+      }
+`;
 
     document.getElementById('back-from-subject').addEventListener('click', () => goBack());
 
     const grid = document.getElementById('unit-grid');
     grid.innerHTML = sub.units.map(unit => {
       const progress = getUnitProgress(unit.id);
+  
+
       return `
         <div class="entity-card ${unit.available ? 'available' : 'coming-soon'}"
           data-unit="${unit.id}"
@@ -773,6 +777,15 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
       `;
     }).join('');
+  if (currentClassId === 'class10' && currentSubjectId === 'science') {
+    const fmLink = document.createElement('a');
+    fmLink.href = 'fullmock.html';
+    fmLink.className = 'entity-card';
+    fmLink.style.textDecoration = 'none';
+    fmLink.innerHTML = '<div class="entity-icon">📝</div><div class="entity-name">Full Mock Paper 1 (80 marks)</div><div class="entity-status">3 hours • Sections A/B/C</div>';
+    grid.appendChild(fmLink);
+  }
+
 
     grid.querySelectorAll('.entity-card').forEach(card => {
       card.addEventListener('click', () => {
@@ -2947,3 +2960,6 @@ function renderClass10FullMock(container) {
     renderPaper();
   });
 }
+
+
+
