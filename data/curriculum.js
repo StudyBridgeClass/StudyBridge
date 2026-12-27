@@ -46,7 +46,8 @@ const curriculum = {
       { id: "class10-science-ch8", name: "Ch 8: Heredity", dataFile: "data/class10/science-ch8.js", dataRef: "class10ScienceCh8", available: true },
       { id: "class10-science-ch9", name: "Ch 9: Light - Reflection and Refraction", dataFile: "data/class10/science-ch9.js", dataRef: "class10ScienceCh9", available: true },
       { id: "class10-science-ch10", name: "Ch 10: The Human Eye and the Colourful World", dataFile: "data/class10/science-ch10.js", dataRef: "class10ScienceCh10", available: true },
-      { id: "class10-science-ch11", name: "Ch 11: Electricity", dataFile: "data/class10/science-ch11.js", dataRef: "class10ScienceCh11", available: true }
+      { id: "class10-science-ch11", name: "Ch 11: Electricity", dataFile: "data/class10/science-ch11.js", dataRef: "class10ScienceCh11", available: true },
+      { id: "class10-science-ch12", name: "Ch 12: Magnetic Effects of Electric Current", dataFile: "data/class10/science-ch12.js", dataRef: "class10ScienceCh12", available: true }
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes']
         }

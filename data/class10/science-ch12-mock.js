@@ -1,0 +1,32 @@
+window.class10ScienceCh12Mock = {
+  title: "Ch 12 Mock Test — Magnetic Effects of Electric Current",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "Magnetic field lines outside a bar magnet go from:", options: ["South to north", "North to south", "Both", "Random"], correct: 1, explanation: "Outside magnet, N to S." },
+    { question: "The region around a magnet where its force acts is:", options: ["Electric field", "Magnetic field", "Gravitational field", "Radiation"], correct: 1, explanation: "Magnetic field is region of magnetic force." },
+    { question: "Magnetic field lines are:", options: ["Open curves", "Closed curves", "Straight", "Parallel"], correct: 1, explanation: "Field lines form closed loops." },
+    { question: "Right-hand thumb rule gives:", options: ["Force on conductor", "Field due to current", "Induced current", "Resistance"], correct: 1, explanation: "Thumb along current, fingers show field." },
+    { question: "Magnetic field inside a solenoid is:", options: ["Zero", "Uniform", "Random", "Infinite"], correct: 1, explanation: "Uniform field inside solenoid." },
+    { question: "An electromagnet consists of:", options: ["Coil with iron core", "Permanent magnet", "Glass core", "Plastic core"], correct: 0, explanation: "Coil on soft iron core." },
+    { question: "Fleming's left-hand rule gives:", options: ["Induced current", "Force on conductor", "Field direction", "Voltage"], correct: 1, explanation: "Left-hand rule gives force." },
+    { question: "In Fleming's left-hand rule, index finger represents:", options: ["Magnetic field", "Current", "Force", "Voltage"], correct: 0, explanation: "Index = field, middle = current, thumb = force." },
+    { question: "Electric motor converts:", options: ["Mechanical to electrical", "Electrical to mechanical", "Chemical to electrical", "Electrical to chemical"], correct: 1, explanation: "Motor: electrical → mechanical." },
+    { question: "Split ring in a motor is called:", options: ["Slip ring", "Commutator", "Armature", "Solenoid"], correct: 1, explanation: "Commutator reverses current every half turn." },
+    { question: "Electromagnetic induction was discovered by:", options: ["Ohm", "Faraday", "Newton", "Ampere"], correct: 1, explanation: "Faraday discovered induction." },
+    { question: "Faraday's law relates induced emf to:", options: ["Current", "Rate of change of magnetic flux", "Resistance", "Charge"], correct: 1, explanation: "emf ∝ dΦ/dt." },
+    { question: "Fleming's right-hand rule gives:", options: ["Force on conductor", "Induced current", "Magnetic field", "Voltage"], correct: 1, explanation: "Right-hand rule gives induced current." },
+    { question: "Electric generator converts:", options: ["Electrical to mechanical", "Mechanical to electrical", "Chemical to electrical", "Electrical to chemical"], correct: 1, explanation: "Generator: mechanical → electrical." },
+    { question: "AC current changes direction:", options: ["Never", "Periodically", "Once", "Randomly"], correct: 1, explanation: "AC reverses periodically." },
+    { question: "Domestic wiring has how many wires?", options: ["1", "2", "3", "4"], correct: 2, explanation: "Live, neutral, earth." },
+    { question: "Domestic appliances are connected in:", options: ["Series", "Parallel", "Mixed", "Star"], correct: 1, explanation: "Parallel gives same voltage." },
+    { question: "Live wire colour is usually:", options: ["Black", "Green", "Red/brown", "Yellow"], correct: 2, explanation: "Live wire = red/brown." },
+    { question: "Earth wire colour is usually:", options: ["Red", "Black", "Green/yellow", "White"], correct: 2, explanation: "Earth wire = green/yellow." },
+    { question: "Earthing protects against:", options: ["Voltage drop", "Electric shock", "Current increase", "Resistance"], correct: 1, explanation: "Earth wire gives safe leakage path." },
+    { question: "Fuse works on:", options: ["Magnetic effect", "Heating effect", "Chemical effect", "Induction"], correct: 1, explanation: "Fuse melts due to heating effect." },
+    { question: "Force on a current-carrying conductor is given by:", options: ["F = BIL", "F = B/I L", "F = I/LB", "F = B + IL"], correct: 0, explanation: "F = B I L sin θ." },
+    { question: "A coil rotating in a magnetic field produces:", options: ["DC only", "AC", "No current", "Constant voltage"], correct: 1, explanation: "Rotating coil → AC." },
+    { question: "Transformer works on:", options: ["Heating effect", "Electromagnetic induction", "Magnetic effect of current", "Chemical effect"], correct: 1, explanation: "Transformer uses electromagnetic induction." },
+    { question: "A solenoid carrying current behaves like:", options: ["Resistor", "Bar magnet", "Capacitor", "Insulator"], correct: 1, explanation: "Solenoid acts like bar magnet." }
+  ]
+};
