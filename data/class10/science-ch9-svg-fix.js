@@ -4,28 +4,54 @@ const concaveMirrorSVG = `
 <svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
   <line x1="20" y1="150" x2="580" y2="150" stroke="#ffffff" stroke-width="2"/>
   <text x="500" y="138" fill="#fff" font-size="13">Principal Axis</text>
+
+  <!-- concave mirror arc: bulges right, reflective concave side faces left -->
   <path d="M 450 50 Q 390 150 450 250" fill="none" stroke="#4fd37a" stroke-width="4"/>
+
+  <!-- hatching on back (right/outer) side of mirror -->
+  <g stroke="#4fd37a" stroke-width="1.5">
+    <line x1="450" y1="55" x2="462" y2="62"/>
+    <line x1="443" y1="75" x2="455" y2="82"/>
+    <line x1="436" y1="95" x2="448" y2="102"/>
+    <line x1="430" y1="115" x2="442" y2="122"/>
+    <line x1="425" y1="135" x2="437" y2="142"/>
+    <line x1="424" y1="150" x2="436" y2="150"/>
+    <line x1="425" y1="165" x2="437" y2="158"/>
+    <line x1="430" y1="185" x2="442" y2="178"/>
+    <line x1="436" y1="205" x2="448" y2="198"/>
+    <line x1="443" y1="225" x2="455" y2="218"/>
+    <line x1="450" y1="245" x2="462" y2="238"/>
+  </g>
+
+  <!-- parallel incident rays from left -->
   <line x1="40" y1="100" x2="430" y2="100" stroke="#4fd37a" stroke-width="2"/>
   <line x1="40" y1="125" x2="415" y2="125" stroke="#4fd37a" stroke-width="2"/>
   <line x1="40" y1="175" x2="415" y2="175" stroke="#4fd37a" stroke-width="2"/>
   <line x1="40" y1="200" x2="430" y2="200" stroke="#4fd37a" stroke-width="2"/>
+
+  <!-- reflected rays converging to F (330,150) -->
   <line x1="430" y1="100" x2="330" y2="150" stroke="#4fd37a" stroke-width="2"/>
   <line x1="415" y1="125" x2="330" y2="150" stroke="#4fd37a" stroke-width="2"/>
   <line x1="415" y1="175" x2="330" y2="150" stroke="#4fd37a" stroke-width="2"/>
   <line x1="430" y1="200" x2="330" y2="150" stroke="#4fd37a" stroke-width="2"/>
+
   <!-- incident arrowheads pointing right -->
-  <polygon points="240,96 240,104 250,100" fill="#4fd37a"/>
-  <polygon points="240,171 240,179 250,175" fill="#4fd37a"/>
-  <!-- reflected arrowheads pointing to F -->
-  <polygon points="380,122 386,129 375,129" fill="#4fd37a"/>
-  <polygon points="380,178 386,171 375,171" fill="#4fd37a"/>
+  <polygon points="200,96 200,104 210,100" fill="#4fd37a"/>
+  <polygon points="200,196 200,204 210,200" fill="#4fd37a"/>
+
+  <!-- reflected arrowheads pointing toward F (down-left / up-left) -->
+  <polygon points="370,133 376,126 380,137" fill="#4fd37a"/>
+  <polygon points="370,167 376,174 380,163" fill="#4fd37a"/>
+
+  <!-- Points P, F, C -->
   <circle cx="450" cy="150" r="4" fill="#fff"/>
-  <text x="455" y="170" fill="#fff" font-size="16">P</text>
+  <text x="456" y="170" fill="#fff" font-size="16">P</text>
   <circle cx="330" cy="150" r="4" fill="#fff"/>
   <text x="325" y="170" fill="#fff" font-size="16">F</text>
   <circle cx="210" cy="150" r="4" fill="#fff"/>
   <text x="205" y="170" fill="#fff" font-size="16">C</text>
-  <text x="20" y="30" fill="#4fd37a" font-size="14">Concave Mirror (facing left): parallel rays converge at F</text>
+
+  <text x="20" y="30" fill="#4fd37a" font-size="14">Concave Mirror: parallel rays converge at F</text>
 </svg>`;
 
 const convexLensSVG = `
