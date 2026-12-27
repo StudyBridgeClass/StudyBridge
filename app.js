@@ -1970,6 +1970,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="section-card">
           <h3>${escapeHtml(u.title)}</h3>
           <p class="summary-text" style="white-space: pre-line;">${escapeHtml(u.content || u.text || '')}</p>
+          ${u.svg ? u.svg : ''}
         </div>
       `).join('')}
     `;
@@ -1987,6 +1988,7 @@ document.addEventListener('DOMContentLoaded', () => {
               ${ex.steps.map(step => `<div class="example-step">${escapeHtml(step)}</div>`).join('')}
             </div>
           ` : ''}
+          ${ex.svg ? ex.svg : ''}
           ${ex.answer ? `<div class="example-answer"><span class="answer-label">Answer:</span> <span class="answer-value">${escapeHtml(ex.answer)}</span></div>` : ''}
         </div>
       `).join('')}
