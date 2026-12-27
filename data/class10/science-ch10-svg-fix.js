@@ -1,5 +1,39 @@
 window.class10ScienceCh10 = window.class10ScienceCh10 || {};
 
+const prismSVG = `
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
+  <polygon points="320,70 250,240 390,240" fill="rgba(79,211,122,0.10)" stroke="#4fd37a" stroke-width="3"/>
+  <line x1="60" y1="150" x2="300" y2="170" stroke="#ffffff" stroke-width="3"/>
+  <text x="60" y="140" fill="#fff" font-size="13">White light</text>
+  <line x1="340" y1="178" x2="600" y2="130" stroke="#ff4d4d" stroke-width="2"/>
+  <line x1="340" y1="181" x2="600" y2="147" stroke="#ff9a3d" stroke-width="2"/>
+  <line x1="340" y1="184" x2="600" y2="164" stroke="#ffe14d" stroke-width="2"/>
+  <line x1="340" y1="187" x2="600" y2="181" stroke="#4dff88" stroke-width="2"/>
+  <line x1="340" y1="190" x2="600" y2="198" stroke="#4dd2ff" stroke-width="2"/>
+  <line x1="340" y1="193" x2="600" y2="215" stroke="#5c7cff" stroke-width="2"/>
+  <line x1="340" y1="196" x2="600" y2="232" stroke="#7a5cff" stroke-width="2"/>
+  <text x="565" y="125" fill="#ff4d4d" font-size="12">Red</text>
+  <text x="565" y="245" fill="#7a5cff" font-size="12">Violet</text>
+  <text x="20" y="30" fill="#4fd37a" font-size="14">Dispersion of white light through a prism (VIBGYOR)</text>
+</svg>`;
+
+const rainbowSVG = `
+<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
+  <circle cx="70" cy="70" r="22" fill="#ffd54d"/>
+  <text x="50" y="110" fill="#fff" font-size="13">Sun</text>
+  <circle cx="380" cy="180" r="55" fill="rgba(79,211,122,0.15)" stroke="#4fd37a" stroke-width="3"/>
+  <text x="335" y="185" fill="#fff" font-size="13">Water droplet</text>
+  <line x1="92" y1="85" x2="330" y2="150" stroke="#fff" stroke-width="2"/>
+  <line x1="330" y1="150" x2="430" y2="180" stroke="#fff" stroke-width="2"/>
+  <line x1="430" y1="180" x2="330" y2="215" stroke="#fff" stroke-width="2"/>
+  <line x1="330" y1="215" x2="150" y2="265" stroke="#ff4d4d" stroke-width="2"/>
+  <line x1="330" y1="212" x2="150" y2="252" stroke="#ffe14d" stroke-width="2"/>
+  <line x1="330" y1="209" x2="150" y2="239" stroke="#4dd2ff" stroke-width="2"/>
+  <line x1="330" y1="206" x2="150" y2="226" stroke="#7a5cff" stroke-width="2"/>
+  <text x="70" y="290" fill="#fff" font-size="13">Observer</text>
+  <text x="20" y="30" fill="#4fd37a" font-size="14">Rainbow: dispersion + internal reflection + refraction in droplets</text>
+</svg>`;
+
 const eyeSVG = `
 <svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
   <!-- eye outline almond -->
@@ -81,4 +115,10 @@ const hyperSVG = `
 if (window.class10ScienceCh10.understand) {
   if (window.class10ScienceCh10.understand[0]) window.class10ScienceCh10.understand[0].svg = eyeSVG;
   if (window.class10ScienceCh10.understand[2]) window.class10ScienceCh10.understand[2].svg = myopiaSVG + hyperSVG;
+}
+window.class10ScienceCh10 = window.class10ScienceCh10 || {};
+if (window.class10ScienceCh10.understand) {
+  if (window.class10ScienceCh10.understand[0]) window.class10ScienceCh10.understand[0].svg = eyeSVG;
+  if (window.class10ScienceCh10.understand[2]) window.class10ScienceCh10.understand[2].svg = myopiaSVG + hyperSVG;
+  if (window.class10ScienceCh10.understand[3]) window.class10ScienceCh10.understand[3].svg = prismSVG + rainbowSVG;
 }
