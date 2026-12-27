@@ -89,8 +89,16 @@
       // reveal subjective model answers
       bodyEl.querySelectorAll('.model-ans').forEach(function(box) {
         const hidden = box.nextElementSibling;
-        if (hidden && hidden.classList.contains('q-answer')) box.textContent = hidden.value || '';
+        if (hidden && hidden.classList.contains('q-answer')) {
+          box.innerHTML = '<strong style="color:#4fd37a;">Model Answer:</strong><br>' + (hidden.value || '').replace(/\n/g, '<br>');
+        }
         box.style.display = 'block';
+        box.style.background = 'rgba(79,211,122,0.12)';
+        box.style.borderLeft = '4px solid #4fd37a';
+        box.style.padding = '10px 12px';
+        box.style.borderRadius = '6px';
+        box.style.marginTop = '8px';
+        box.style.color = '#e6e6e6';
       });
       timerEl.textContent = 'Auto-scored (MCQ + AR) marks: ' + autoScore + ' (check subjective answers with model answers)';
     });
