@@ -1,0 +1,33 @@
+window.class10ScienceCh2Mock = {
+  title: "Ch 2 Mock Test — Acids, Bases and Salts",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "Which of these is a characteristic of acids?", options: ["Turns red litmus blue", "Sour taste", "Soapy feel", "Bitter taste"], correct: 1, explanation: "Acids have a sour taste like lemon juice and vinegar." },
+    { question: "A substance that turns blue litmus red is:", options: ["A base", "An acid", "A salt", "A neutral substance"], correct: 1, explanation: "Acids turn blue litmus paper red; bases turn red litmus blue." },
+    { question: "Which acid is present in our stomach?", options: ["Hydrochloric acid", "Sulphuric acid", "Nitric acid", "Carbonic acid"], correct: 0, explanation: "HCl helps in digestion of food in stomach." },
+    { question: "The acid present in sour milk is:", options: ["Lactic acid", "Citric acid", "Acetic acid", "Oxalic acid"], correct: 0, explanation: "Lactic acid is formed when milk turns sour." },
+    { question: "Which acid is present in citrus fruits like orange and lemon?", options: ["Citric acid", "Lactic acid", "Tartaric acid", "Acetic acid"], correct: 0, explanation: "Citrus fruits contain citric acid." },
+    { question: "A base that dissolves in water to form OH⁻ ions is called:", options: ["Alkali", "Acid", "Salt", "Neutral compound"], correct: 0, explanation: "Alkalis are soluble bases that produce OH⁻ ions in water." },
+    { question: "Which of these is an alkali?", options: ["Copper oxide", "Sodium hydroxide", "Iron oxide", "Aluminium oxide"], correct: 1, explanation: "NaOH is soluble in water and produces OH⁻ ions." },
+    { question: "The pH of a neutral solution is:", options: ["1", "7", "14", "0"], correct: 1, explanation: "pH 7 is neutral; less than 7 is acidic, more than 7 is basic." },
+    { question: "pH paper gives green colour for:", options: ["Strong acid", "Strong base", "Neutral solution", "Weak acid"], correct: 2, explanation: "Neutral solutions give green colour on pH paper." },
+    { question: "Which salt is used in making baking powder?", options: ["Sodium chloride", "Sodium bicarbonate", "Copper sulphate", "Potassium nitrate"], correct: 1, explanation: "Sodium bicarbonate (baking soda) is used in baking powder." },
+    { question: "The salt formed from HCl and NaOH is:", options: ["NaCl", "NaOH", "HCl", "Na₂CO₃"], correct: 0, explanation: "HCl + NaOH → NaCl + H₂O; sodium chloride is formed." },
+    { question: "Which salt is used in plaster of paris?", options: ["Calcium sulphate", "Calcium chloride", "Calcium carbonate", "Calcium hydroxide"], correct: 0, explanation: "Plaster of paris is calcium sulphate hemihydrate." },
+    { question: "The chemical name of washing soda is:", options: ["Sodium carbonate", "Sodium bicarbonate", "Sodium chloride", "Sodium hydroxide"], correct: 0, explanation: "Washing soda is sodium carbonate decahydrate." },
+    { question: "Which salt is used in fireworks for green colour?", options: ["Strontium chloride", "Barium chloride", "Copper sulphate", "Sodium chloride"], correct: 1, explanation: "Barium compounds give green flame in fireworks." },
+    { question: "A salt that is insoluble in water is:", options: ["Sodium chloride", "Potassium nitrate", "Lead chloride", "Ammonium chloride"], correct: 2, explanation: "Lead chloride is insoluble in cold water." },
+    { question: "The reaction between acid and base is called:", options: ["Decomposition", "Combination", "Neutralisation", "Displacement"], correct: 2, explanation: "Acid + Base → Salt + Water; this is neutralisation reaction." },
+    { question: "When HCl reacts with NaOH, the products are:", options: ["NaCl + H₂O", "NaCl + H₂", "NaOH + HCl", "Na + Cl + H + O"], correct: 0, explanation: "HCl + NaOH → NaCl + H₂O; salt and water are formed." },
+    { question: "The pH of lemon juice is approximately:", options: ["2", "7", "10", "14"], correct: 0, explanation: "Lemon juice is strongly acidic with pH around 2." },
+    { question: "Which base is used in antacids?", options: ["Sodium hydroxide", "Calcium hydroxide", "Magnesium hydroxide", "Aluminium hydroxide"], correct: 2, explanation: "Mg(OH)₂ is used in antacids to neutralise excess stomach acid." },
+    { question: "The salt used in food preservation is:", options: ["Sugar", "Sodium chloride", "Copper sulphate", "Potassium nitrate"], correct: 1, explanation: "NaCl (common salt) is used to preserve food like pickles." },
+    { question: "Which acid is present in vinegar?", options: ["Formic acid", "Acetic acid", "Citric acid", "Oxalic acid"], correct: 1, explanation: "Vinegar contains about 5% acetic acid." },
+    { question: "The chemical formula of baking soda is:", options: ["Na₂CO₃", "NaHCO₃", "NaOH", "NaCl"], correct: 1, explanation: "Baking soda is sodium bicarbonate (NaHCO₃)." },
+    { question: "When universal indicator is added to an acid, it turns:", options: ["Red", "Blue", "Green", "Purple"], correct: 0, explanation: "Acids turn universal indicator red or orange." },
+    { question: "Which gas is evolved when sodium carbonate reacts with HCl?", options: ["Oxygen", "Hydrogen", "Carbon dioxide", "Nitrogen"], correct: 2, explanation: "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂; CO₂ gas is evolved." },
+    { question: "The substance that can act as both acid and base is called:", options: ["Neutral substance", "Amphoteric", "Salt", "Indicator"], correct: 1, explanation: "Amphoteric substances can donate or accept protons." },
+    { question: "Which salt is used in plaster of paris setting reaction?", options: ["Calcium sulphate", "Calcium carbonate", "Calcium chloride", "Calcium oxide"], correct: 0, explanation: "Plaster of paris sets to form gypsum (calcium sulphate)." }
+  ]
+};

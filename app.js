@@ -1995,10 +1995,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
 let class10PracticeAnswers = (() => { try { return JSON.parse(localStorage.getItem('sb10_practice_' + currentUnitId) || '{}'); } catch(e) { return {}; } })();
 function updateClass10PyqBadge() {
+  const unitConfig = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
   const pyqKey = 'sb10_pyq_' + currentUnitId;
   const qSaved = JSON.parse(localStorage.getItem(pyqKey) || '{}');
   const qDone = Object.keys(qSaved).filter(k => k.startsWith('mcq_') || k.startsWith('ar_')).length;
-  const pyqData = window.class10ScienceCh1Pyq || {};
+  const pyqData = window[unitConfig.dataRef + 'Exam'] || {};
   const qTotal = ((pyqData.mcqs || []).length) + ((pyqData.assertionReason || []).length);
   document.querySelectorAll('.tab-btn').forEach(tb => {
     if ((tb.textContent || '').includes('PYQ')) {
@@ -2122,7 +2123,8 @@ function renderClass10Practice(container) {
   }
 
   function renderClass10Pyqs(container) {
-    const pyq = window.class10ScienceCh1Pyq || {};
+    const unitConfig = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
+    const pyq = window[unitConfig.dataRef + 'Exam'] || {};
   const pyqStoreKey = 'sb10_pyq_' + currentUnitId;
   const pyqSaved = JSON.parse(localStorage.getItem(pyqStoreKey) || '{}');
   window._c10PyqSaved = pyqSaved;
@@ -2722,7 +2724,8 @@ function renderClass10Practice(container) {
   });
 
   function renderClass10MockTest(container) {
-    var mock = window.class10ScienceCh1Mock || {};
+    const unitConfig = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
+    var mock = window[unitConfig.dataRef + 'Mock'] || {};
     var questions = mock.questions || [];
     var html = '<h2>' + (mock.title || 'Mock Test') + '</h2>';
     html += '<div class="section-card"><p>Total Questions: ' + questions.length + ' | Marks: ' + (mock.totalMarks || questions.length) + ' | Time: ' + (mock.durationMinutes || 30) + ' min</p>';

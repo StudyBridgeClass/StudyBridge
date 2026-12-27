@@ -312,3 +312,6 @@
 - [x] Created `data/class10/science-ch1-pyq.js` with PYQ practice (MCQs, Assertion-Reason, Short Answers).
 - [x] Added `<script src="data/class10/science-ch1.js"></script>` to `index.html`.
 - [x] Validated with `node --check data/class10/science-ch1.js` and `data/curriculum.js`.
+
+### Ch 2: Acids, Bases and Salts
+- [x] Created `data/class10/science-ch2-exam.js` with 20 MCQs, 5 Assertion-Reason, 5 Short Answers, and 3 Long Answers. Validated with `node --check`.

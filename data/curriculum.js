@@ -18,6 +18,13 @@ const curriculum = {
               dataFile: 'data/class10/science-ch1.js',
               dataRef: 'class10ScienceCh1',
               available: true
+            },
+            {
+              id: "class10-science-ch2",
+              name: "Ch 2: Acids, Bases and Salts",
+              dataFile: "data/class10/science-ch2.js",
+              dataRef: "class10ScienceCh2",
+              available: true
             }
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes']
