@@ -5,51 +5,50 @@ const concaveMirrorSVG = `
   <line x1="20" y1="150" x2="580" y2="150" stroke="#ffffff" stroke-width="2"/>
   <text x="500" y="138" fill="#fff" font-size="13">Principal Axis</text>
 
-  <!-- concave mirror arc: bulges right, reflective concave side faces left -->
-  <path d="M 450 50 Q 390 150 450 250" fill="none" stroke="#4fd37a" stroke-width="4"/>
+  <!-- Concave mirror facing LEFT: bulges right, inner concave side faces left -->
+  <path d="M 450 50 Q 510 150 450 250" fill="none" stroke="#4fd37a" stroke-width="4"/>
 
-  <!-- hatching on back (right/outer) side of mirror -->
+  <!-- hatching on right (back) side -->
   <g stroke="#4fd37a" stroke-width="1.5">
-    <line x1="450" y1="55" x2="462" y2="62"/>
-    <line x1="443" y1="75" x2="455" y2="82"/>
-    <line x1="436" y1="95" x2="448" y2="102"/>
-    <line x1="430" y1="115" x2="442" y2="122"/>
-    <line x1="425" y1="135" x2="437" y2="142"/>
-    <line x1="424" y1="150" x2="436" y2="150"/>
-    <line x1="425" y1="165" x2="437" y2="158"/>
-    <line x1="430" y1="185" x2="442" y2="178"/>
-    <line x1="436" y1="205" x2="448" y2="198"/>
-    <line x1="443" y1="225" x2="455" y2="218"/>
-    <line x1="450" y1="245" x2="462" y2="238"/>
+    <line x1="456" y1="65" x2="468" y2="71"/>
+    <line x1="464" y1="85" x2="476" y2="91"/>
+    <line x1="470" y1="105" x2="482" y2="111"/>
+    <line x1="475" y1="125" x2="487" y2="131"/>
+    <line x1="478" y1="145" x2="490" y2="151"/>
+    <line x1="478" y1="155" x2="490" y2="149"/>
+    <line x1="475" y1="175" x2="487" y2="169"/>
+    <line x1="470" y1="195" x2="482" y2="189"/>
+    <line x1="464" y1="215" x2="476" y2="209"/>
+    <line x1="456" y1="235" x2="468" y2="229"/>
   </g>
 
-  <!-- parallel incident rays from left -->
-  <line x1="40" y1="100" x2="430" y2="100" stroke="#4fd37a" stroke-width="2"/>
-  <line x1="40" y1="125" x2="415" y2="125" stroke="#4fd37a" stroke-width="2"/>
-  <line x1="40" y1="175" x2="415" y2="175" stroke="#4fd37a" stroke-width="2"/>
-  <line x1="40" y1="200" x2="430" y2="200" stroke="#4fd37a" stroke-width="2"/>
+  <!-- parallel rays from left to arc points -->
+  <line x1="40" y1="100" x2="472" y2="100" stroke="#4fd37a" stroke-width="2"/>
+  <line x1="40" y1="125" x2="478" y2="125" stroke="#4fd37a" stroke-width="2"/>
+  <line x1="40" y1="175" x2="478" y2="175" stroke="#4fd37a" stroke-width="2"/>
+  <line x1="40" y1="200" x2="472" y2="200" stroke="#4fd37a" stroke-width="2"/>
 
-  <!-- reflected rays converging to F (330,150) -->
-  <line x1="430" y1="100" x2="330" y2="150" stroke="#4fd37a" stroke-width="2"/>
-  <line x1="415" y1="125" x2="330" y2="150" stroke="#4fd37a" stroke-width="2"/>
-  <line x1="415" y1="175" x2="330" y2="150" stroke="#4fd37a" stroke-width="2"/>
-  <line x1="430" y1="200" x2="330" y2="150" stroke="#4fd37a" stroke-width="2"/>
+  <!-- reflected rays to F(360,150) -->
+  <line x1="472" y1="100" x2="360" y2="150" stroke="#4fd37a" stroke-width="2"/>
+  <line x1="478" y1="125" x2="360" y2="150" stroke="#4fd37a" stroke-width="2"/>
+  <line x1="478" y1="175" x2="360" y2="150" stroke="#4fd37a" stroke-width="2"/>
+  <line x1="472" y1="200" x2="360" y2="150" stroke="#4fd37a" stroke-width="2"/>
 
-  <!-- incident arrowheads pointing right -->
+  <!-- incident arrowheads -->
   <polygon points="200,96 200,104 210,100" fill="#4fd37a"/>
   <polygon points="200,196 200,204 210,200" fill="#4fd37a"/>
 
-  <!-- reflected arrowheads pointing toward F (down-left / up-left) -->
-  <polygon points="370,133 376,126 380,137" fill="#4fd37a"/>
-  <polygon points="370,167 376,174 380,163" fill="#4fd37a"/>
+  <!-- reflected arrowheads toward F -->
+  <polygon points="410,124 416,130 420,121" fill="#4fd37a"/>
+  <polygon points="410,176 416,170 420,179" fill="#4fd37a"/>
 
-  <!-- Points P, F, C -->
-  <circle cx="450" cy="150" r="4" fill="#fff"/>
-  <text x="456" y="170" fill="#fff" font-size="16">P</text>
-  <circle cx="330" cy="150" r="4" fill="#fff"/>
-  <text x="325" y="170" fill="#fff" font-size="16">F</text>
-  <circle cx="210" cy="150" r="4" fill="#fff"/>
-  <text x="205" y="170" fill="#fff" font-size="16">C</text>
+  <!-- P, F, C -->
+  <circle cx="480" cy="150" r="4" fill="#fff"/>
+  <text x="486" y="170" fill="#fff" font-size="16">P</text>
+  <circle cx="360" cy="150" r="4" fill="#fff"/>
+  <text x="355" y="170" fill="#fff" font-size="16">F</text>
+  <circle cx="240" cy="150" r="4" fill="#fff"/>
+  <text x="235" y="170" fill="#fff" font-size="16">C</text>
 
   <text x="20" y="30" fill="#4fd37a" font-size="14">Concave Mirror: parallel rays converge at F</text>
 </svg>`;
