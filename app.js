@@ -780,9 +780,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (currentClassId === 'class10' && currentSubjectId === 'science') {
     const fmLink = document.createElement('a');
     fmLink.href = 'fullmock.html';
-    fmLink.className = 'entity-card';
+    fmLink.className = 'entity-card'; fmLink.style.border = '2px solid #4fd37a'; fmLink.style.background = 'rgba(79,211,122,0.08)';
     fmLink.style.textDecoration = 'none';
-    fmLink.innerHTML = '<div class="entity-icon">📝</div><div class="entity-name">Full Mock Paper 1 (80 marks)</div><div class="entity-status">3 hours • Sections A/B/C</div>';
+    fmLink.innerHTML = '<div class="entity-emoji" style="font-size:42px;">📝</div><div class="entity-name" style="color:#4fd37a;">Full Mock Paper 1 (80 marks)</div><div class="entity-status" style="color:#4fd37a;">3 hours • Sections A/B/C</div><div style="margin-top:10px;"><span class="start-btn" style="display:inline-block;background:#4fd37a;color:#111;padding:6px 14px;border-radius:6px;font-weight:bold;">Start Full Mock</span></div>';
     grid.appendChild(fmLink);
   }
 
