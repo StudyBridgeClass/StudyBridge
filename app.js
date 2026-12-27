@@ -2126,17 +2126,21 @@ function renderClass10Practice(container) {
     const unitConfig = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
     const pyq = window[unitConfig.dataRef + 'Exam'] || {};
     const exam2 = window[unitConfig.dataRef + 'Exam2'] || {};
+    const exam3 = window[unitConfig.dataRef + 'Exam3'] || {};
+    const exam4 = window[unitConfig.dataRef + 'Exam4'] || {};
     const pyqStoreKey = 'sb10_pyq_' + currentUnitId;
     const pyqSaved = JSON.parse(localStorage.getItem(pyqStoreKey) || '{}');
     window._c10PyqSaved = pyqSaved;
 
     const allMcqs = (pyq.mcqs || []).concat(exam2.mcqs || []);
-    const ar = pyq.assertionReason || [];
+    const allAr = (pyq.assertionReason || []).concat(exam3.assertionReason || []);
+    const allShort = (pyq.shortAnswers || []).concat(exam4.shortAnswers || []);
+    const allLong = (pyq.longAnswers || []).concat(exam4.longAnswers || []);
     const answeredCount = Object.keys(pyqSaved).filter(k => k.startsWith('mcq_') || k.startsWith('ar_')).length;
 
     container.innerHTML = `
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-        <h2 style="margin:0;">Previous Years Questions (PYQs) <span class="badge">${answeredCount} / ${allMcqs.length + ar.length}</span></h2>
+        <h2 style="margin:0;">Previous Years Questions (PYQs) <span class="badge">${answeredCount} / ${allMcqs.length + allAr.length}</span></h2>
         <button type="button" id="c10_reset_pyq_btn" class="btn" style="font-size:13px; padding:6px 12px;">🔄 Reset My Answers</button>
       </div>
       ${pyq.disclaimer ? `<div class="section-card"><p><em>${escapeHtml(pyq.disclaimer)}</em></p></div>` : ''}
@@ -2154,7 +2158,7 @@ function renderClass10Practice(container) {
       </div>
       <div class="section-card">
         <h3>Assertion & Reason</h3>
-        ${ar.map((ar, i) => `
+        ${allAr.map((ar, i) => `
           <div class="quiz-item" style="margin-bottom: 20px;">
             <p class="question"><strong>Assertion (A):</strong> ${escapeHtml(ar.assertion)}</p>
             <p class="question"><strong>Reason (R):</strong> ${escapeHtml(ar.reason)}</p>
@@ -2167,7 +2171,7 @@ function renderClass10Practice(container) {
       </div>
       <div class="section-card">
         <h3>Short Answer Questions</h3>
-        ${(pyq.shortAnswers || []).map((sa, i) => `
+        ${allShort.map((sa, i) => `
           <div class="important-item" style="margin-bottom: 16px;">
             <div class="q">${i + 1}. ${escapeHtml(sa.question)}</div>
             <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> ${escapeHtml(sa.answer)}</div>
@@ -2176,7 +2180,7 @@ function renderClass10Practice(container) {
       </div>
 <div class="section-card">
   <h3>Long Answer Questions (5 Marks)</h3>
-  ${(pyq.longAnswers || []).map((la, i) => `
+  ${allLong.map((la, i) => `
     <div class="important-item" style="margin-bottom: 16px;">
       <div class="q">${i + 1}. ${escapeHtml(la.question)}</div>
       <div class="a" style="margin-top: 8px; font-weight: normal; background: var(--bg-color); padding: 10px; border-radius: 6px;"><strong>Answer:</strong> ${escapeHtml(la.answer)}</div>
@@ -2213,7 +2217,7 @@ function renderClass10Practice(container) {
     res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
     res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. ') + (m.explanation || '');
   });
-  (pyq.assertionReason || []).forEach((ar, i) => {
+  allAr.forEach((ar, i) => {
     const ans = pyqSaved['ar_' + i];
     if (ans === undefined) return;
     const opts = container.querySelector('.quiz-options[data-ar-index="' + i + '"]');
