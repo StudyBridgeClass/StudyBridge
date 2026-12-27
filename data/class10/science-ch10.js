@@ -1,0 +1,34 @@
+window.class10ScienceCh10 = {
+  understand: [
+    { title: "The Human Eye", content: "The human eye is like a camera.\n• Cornea: thin transparent front surface that refracts light.\n• Iris: controls the size of the pupil.\n• Pupil: opening that regulates light entering the eye.\n• Lens: fine-tunes focus on the retina.\n• Retina: light-sensitive screen with rods and cones.\n• Image formed on retina is real and inverted; brain interprets it as erect." },
+    { title: "Power of Accommodation", content: "The eye lens changes its focal length to focus on near and far objects.\n• Ciliary muscles relax → lens becomes thinner → focal length increases (far objects).\n• Ciliary muscles contract → lens becomes thicker → focal length decreases (near objects).\n• Near point: closest point clearly visible (25 cm for normal eye).\n• Far point: farthest point clearly visible (infinity for normal eye).\n• Least distance of distinct vision = 25 cm." },
+    { title: "Defects of Vision and Correction", content: "Myopia (short-sightedness):\n• Distant objects blurred; near objects clear.\n• Image forms in front of retina.\n• Corrected by concave lens.\nHypermetropia (long-sightedness):\n• Near objects blurred; distant objects clear.\n• Image forms behind retina.\n• Corrected by convex lens.\nPresbyopia: age-related loss of accommodation; corrected by bifocal lenses." },
+    { title: "Refraction Through Prism and Dispersion", content: "Prism: triangular glass piece that refracts and disperses light.\n• Dispersion: splitting of white light into seven colours (VIBGYOR).\n• Red bends least; violet bends most.\n• Rainbow forms due to dispersion, internal reflection and refraction in water droplets.\n• Recombination of colours is possible with a second inverted prism." },
+    { title: "Scattering of Light", content: "Scattering: light spreads in all directions by particles.\n• Tyndall effect: scattering of light by colloidal particles (e.g., sunlight through dust).\n• Blue sky: fine particles scatter blue (shorter wavelength) more than red.\n• Reddish sunrise/sunset: light travels longer path; blue scattered away, red reaches eye.\n• Danger signals are red because red is least scattered." },
+    { title: "Atmospheric Refraction and Optical Phenomena", content: "Atmospheric refraction: bending of light due to layers of air with different densities.\n• Twinkling of stars: starlight refracts through turbulent atmosphere.\n• Planets do not twinkle: they are closer and act as extended sources.\n• Advance sunrise and delayed sunset: due to atmospheric refraction.\n• Mirage: optical illusion due to total internal reflection in hot air layers." }
+  ],
+  examples: [
+    { title: "Example 1: Myopia Correction", steps: ["Step 1: Far point of myopic eye is 80 cm (instead of infinity).", "Step 2: To see infinity, image must form at 80 cm.", "Step 3: u = -∞, v = -80 cm; lens formula 1/v - 1/u = 1/f.", "Step 4: 1/f = 1/(-80) - 0 = -1/80 → f = -80 cm = -0.8 m."], answer: "Concave lens of focal length 80 cm (power -1.25 D) corrects the myopia." },
+    { title: "Example 2: Hypermetropia Correction", steps: ["Step 1: Near point is 1 m (instead of 25 cm).", "Step 2: To read at 25 cm, image must form at 1 m (100 cm).", "Step 3: u = -25 cm, v = -100 cm; 1/f = 1/v - 1/u = -1/100 + 1/25.", "Step 4: 1/f = 3/100 → f = 33.3 cm ≈ +0.33 m."], answer: "Convex lens of focal length ~33.3 cm (power +3 D) corrects the hypermetropia." },
+    { title: "Example 3: Power of Bifocal Lens", steps: ["Step 1: Upper part concave for distant vision f = -50 cm.", "Step 2: Lower part convex for reading f = +25 cm.", "Step 3: P1 = 1/(-0.5) = -2 D; P2 = 1/0.25 = +4 D.", "Step 4: Bifocal lens combines both powers."], answer: "Upper part: -2 D (concave), lower part: +4 D (convex)." },
+    { title: "Example 4: Near Point & Least Distance", steps: ["Step 1: Normal least distance of distinct vision = 25 cm.", "Step 2: If object is at 25 cm, eye lens focal length adjusts.", "Step 3: Image must form on retina (about 2.5 cm behind lens).", "Step 4: Power of accommodation changes lens thickness."], answer: "Normal near point = 25 cm; ciliary muscles adjust lens focal length." }
+  ],
+  practice: [
+    { question: "The image formed on the retina of the human eye is:", options: ["Virtual and erect", "Real and inverted", "Real and erect", "Virtual and inverted"], answer: 1, diagnosis: { "0": "Retina receives real image.", "2": "Real image on retina is inverted, brain interprets erect.", "3": "Image is real, not virtual." }, improveHint: "Retina forms real, inverted image; brain interprets it upright." },
+    { question: "Myopia is corrected by using:", options: ["Convex lens", "Concave lens", "Cylindrical lens", "Bifocal lens"], answer: 1, diagnosis: { "0": "Convex lens corrects hypermetropia.", "2": "Cylindrical for astigmatism.", "3": "Bifocal for presbyopia." }, improveHint: "Myopia (short-sightedness) → concave lens." },
+    { question: "The least distance of distinct vision for a normal human eye is:", options: ["25 cm", "25 m", "2.5 cm", "Infinity"], answer: 0, diagnosis: { "1": "25 m is too far.", "2": "2.5 cm is image distance inside eye.", "3": "Infinity is far point." }, improveHint: "Normal near point = 25 cm." },
+    { question: "Splitting of white light into seven colours is called:", options: ["Reflection", "Dispersion", "Scattering", "Diffraction"], answer: 1, diagnosis: { "0": "Reflection bounces light.", "2": "Scattering spreads light in all directions.", "3": "Diffraction is bending around obstacles." }, improveHint: "Prism splits white light = dispersion." },
+    { question: "The blue colour of the sky is due to:", options: ["Reflection", "Dispersion", "Scattering of light", "Refraction"], answer: 2, diagnosis: { "0": "Not reflection.", "1": "Dispersion splits colours in prism.", "3": "Refraction bends light but doesn't explain blue sky." }, improveHint: "Fine air particles scatter blue (shorter wavelength) more." },
+    { question: "Twinkling of stars is due to:", options: ["Atmospheric refraction", "Reflection", "Dispersion", "Diffraction"], answer: 0, diagnosis: { "1": "Reflection doesn't explain twinkling.", "2": "Dispersion splits colours.", "3": "Diffraction around tiny particles." }, improveHint: "Starlight refracts through turbulent air layers → twinkling." }
+  ],
+  revision: [
+    "Eye parts: cornea, iris, pupil, lens, retina.",
+    "Retina image is real and inverted; brain interprets erect.",
+    "Least distance of distinct vision = 25 cm.",
+    "Myopia → concave lens; hypermetropia → convex lens; presbyopia → bifocal.",
+    "Dispersion: white light splits into VIBGYOR; red bends least, violet most.",
+    "Blue sky due to scattering of blue light by air particles.",
+    "Red sunset/sunrise: blue scattered away, red reaches eye.",
+    "Twinkling stars due to atmospheric refraction; planets do not twinkle."
+  ]
+};

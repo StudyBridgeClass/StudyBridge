@@ -1,0 +1,32 @@
+window.class10ScienceCh10Mock = {
+  title: "Ch 10 Mock Test — The Human Eye and the Colourful World",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "The transparent front part of the eye is:", options: ["Retina", "Cornea", "Iris", "Lens"], correct: 1, explanation: "Cornea is transparent front surface refracting light." },
+    { question: "The size of the pupil is controlled by:", options: ["Cornea", "Iris", "Retina", "Lens"], correct: 1, explanation: "Iris controls pupil size." },
+    { question: "The image formed on the retina is:", options: ["Virtual and erect", "Real and inverted", "Real and erect", "Virtual and inverted"], correct: 1, explanation: "Retina forms real, inverted image." },
+    { question: "The light-sensitive screen of the eye is:", options: ["Cornea", "Iris", "Retina", "Lens"], correct: 2, explanation: "Retina contains rods and cones." },
+    { question: "The focal length of the eye lens is changed by:", options: ["Retina", "Ciliary muscles", "Iris", "Cornea"], correct: 1, explanation: "Ciliary muscles adjust lens focal length." },
+    { question: "When ciliary muscles contract, the lens becomes:", options: ["Thinner", "Thicker", "Opaque", "Cloudy"], correct: 1, explanation: "Contraction → thicker lens for near vision." },
+    { question: "The least distance of distinct vision for a normal eye is:", options: ["25 cm", "25 m", "2.5 cm", "Infinity"], correct: 0, explanation: "Normal near point = 25 cm." },
+    { question: "The far point of a normal eye is:", options: ["25 cm", "Infinity", "1 m", "2.5 cm"], correct: 1, explanation: "Normal eye sees distant objects up to infinity." },
+    { question: "Myopia is corrected by using:", options: ["Convex lens", "Concave lens", "Cylindrical lens", "Bifocal lens"], correct: 1, explanation: "Concave lens corrects myopia." },
+    { question: "Hypermetropia is corrected by using:", options: ["Concave lens", "Convex lens", "Cylindrical lens", "Plane lens"], correct: 1, explanation: "Convex lens corrects hypermetropia." },
+    { question: "Presbyopia is corrected by:", options: ["Concave lens", "Convex lens", "Bifocal lens", "Cylindrical lens"], correct: 2, explanation: "Bifocal lens corrects presbyopia." },
+    { question: "Astigmatism is corrected by:", options: ["Concave lens", "Convex lens", "Cylindrical lens", "Bifocal lens"], correct: 2, explanation: "Cylindrical lens corrects astigmatism." },
+    { question: "Splitting of white light into seven colours is called:", options: ["Reflection", "Dispersion", "Scattering", "Diffraction"], correct: 1, explanation: "Dispersion splits white light into VIBGYOR." },
+    { question: "Which colour bends the most in a prism?", options: ["Red", "Yellow", "Violet", "Green"], correct: 2, explanation: "Violet bends most." },
+    { question: "Which colour bends the least in a prism?", options: ["Violet", "Blue", "Red", "Green"], correct: 2, explanation: "Red bends least." },
+    { question: "The blue colour of the sky is due to:", options: ["Reflection", "Dispersion", "Scattering of light", "Refraction"], correct: 2, explanation: "Fine air particles scatter blue light more." },
+    { question: "The reddish appearance of the sun at sunrise/sunset is due to:", options: ["Scattering of blue light", "Reflection", "Dispersion in air", "Diffraction"], correct: 0, explanation: "Blue scattered away; red reaches observer." },
+    { question: "Twinkling of stars is due to:", options: ["Atmospheric refraction", "Reflection", "Dispersion", "Diffraction"], correct: 0, explanation: "Starlight refracts through turbulent air." },
+    { question: "Planets do not twinkle because:", options: ["They are closer and extended sources", "They emit no light", "They are brighter", "They are in space"], correct: 0, explanation: "Extended sources average atmospheric variations." },
+    { question: "Rainbow is formed due to:", options: ["Dispersion and internal reflection in droplets", "Reflection only", "Diffraction", "Polarisation"], correct: 0, explanation: "Dispersion + internal reflection + refraction in droplets." },
+    { question: "Tyndall effect is shown by:", options: ["Colloidal particles", "Pure water", "Vacuum", "Air only"], correct: 0, explanation: "Colloidal particles scatter light." },
+    { question: "Danger signals are red because:", options: ["Red is scattered least", "Red is scattered most", "Red is brightest", "Red is absorbed"], correct: 0, explanation: "Red scatters least, travels farthest." },
+    { question: "The focal length of corrective lens for myopia is negative because:", options: ["It is concave", "It is convex", "It is cylindrical", "It is bifocal"], correct: 0, explanation: "Concave lens has negative focal length." },
+    { question: "A person with myopia has:", options: ["Near point beyond 25 cm", "Far point less than infinity", "Both near and far point normal", "No vision"], correct: 1, explanation: "Myopia: far point closer than infinity." },
+    { question: "A person with hypermetropia has:", options: ["Near point beyond 25 cm", "Far point less than infinity", "Both near and far point normal", "No vision"], correct: 0, explanation: "Hypermetropia: near point farther than 25 cm." }
+  ]
+};

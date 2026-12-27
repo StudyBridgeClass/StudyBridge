@@ -1,0 +1,44 @@
+window.class10ScienceCh10Exam = {
+  disclaimer: "Original board-style practice based on CBSE trends. Not official CBSE papers.",
+  mcqs: [
+    { question: "The part of the eye that controls the amount of light entering is:", options: ["Cornea", "Iris", "Retina", "Lens"], correct: 1, explanation: "Iris controls the pupil size and regulates light entering." },
+    { question: "The image formed on the retina is:", options: ["Virtual and erect", "Real and inverted", "Virtual and inverted", "Real and erect"], correct: 1, explanation: "Retina forms a real, inverted image; brain interprets it erect." },
+    { question: "The least distance of distinct vision for a normal eye is:", options: ["25 cm", "25 m", "2.5 cm", "Infinity"], correct: 0, explanation: "Normal near point is 25 cm." },
+    { question: "The far point of a normal human eye is at:", options: ["25 cm", "Infinity", "2.5 cm", "1 m"], correct: 1, explanation: "Normal eye can see distant objects clearly up to infinity." },
+    { question: "Myopia is corrected by using:", options: ["Convex lens", "Concave lens", "Cylindrical lens", "Bifocal lens"], correct: 1, explanation: "Concave lens diverges light to shift image back onto retina." },
+    { question: "Hypermetropia is corrected by using:", options: ["Concave lens", "Convex lens", "Cylindrical lens", "Plane lens"], correct: 1, explanation: "Convex lens converges light to shift image forward onto retina." },
+    { question: "Presbyopia is corrected by:", options: ["Concave lens", "Convex lens", "Bifocal lens", "Cylindrical lens"], correct: 2, explanation: "Bifocal lens has concave upper part and convex lower part." },
+    { question: "Power of accommodation of the eye is due to:", options: ["Retina", "Ciliary muscles", "Cornea", "Iris"], correct: 1, explanation: "Ciliary muscles change lens focal length." },
+    { question: "When ciliary muscles relax, the eye lens becomes:", options: ["Thicker", "Thinner", "Opaque", "Cloudy"], correct: 1, explanation: "Relaxed ciliary muscles make lens thinner for distant vision." },
+    { question: "Splitting of white light into seven colours is called:", options: ["Reflection", "Dispersion", "Scattering", "Diffraction"], correct: 1, explanation: "Dispersion splits white light into VIBGYOR." },
+    { question: "Which colour bends the most in a prism?", options: ["Red", "Yellow", "Violet", "Green"], correct: 2, explanation: "Violet has shortest wavelength and bends most." },
+    { question: "Which colour bends the least in a prism?", options: ["Violet", "Blue", "Red", "Green"], correct: 2, explanation: "Red has longest wavelength and bends least." },
+    { question: "The blue colour of the sky is due to:", options: ["Reflection", "Dispersion", "Scattering of light", "Refraction"], correct: 2, explanation: "Fine air particles scatter blue light more than red." },
+    { question: "The reddish appearance of the sun at sunrise/sunset is due to:", options: ["Scattering of blue light", "Reflection", "Dispersion in air", "Diffraction"], correct: 0, explanation: "Blue light scattered away; red reaches the observer." },
+    { question: "Twinkling of stars is due to:", options: ["Atmospheric refraction", "Reflection", "Dispersion", "Diffraction"], correct: 0, explanation: "Starlight refracts through turbulent air layers." },
+    { question: "Planets do not twinkle because:", options: ["They are closer and act as extended sources", "They emit no light", "They are brighter", "They are in space"], correct: 0, explanation: "Extended source averages out atmospheric variations." },
+    { question: "Rainbow is formed due to:", options: ["Dispersion and internal reflection in water droplets", "Reflection only", "Diffraction", "Polarisation"], correct: 0, explanation: "Dispersion + internal reflection + refraction in droplets." },
+    { question: "Tyndall effect is shown by:", options: ["Colloidal particles", "Pure water", "Vacuum", "Air only"], correct: 0, explanation: "Colloidal particles scatter light — Tyndall effect." },
+    { question: "Danger signals are red because:", options: ["Red is scattered least", "Red is scattered most", "Red is brightest", "Red is absorbed"], correct: 0, explanation: "Red light is scattered least by fog/air, so visible far." },
+    { question: "The focal length of a corrective lens for myopia is negative because:", options: ["It is concave", "It is convex", "It is cylindrical", "It is bifocal"], correct: 0, explanation: "Concave lens has negative focal length." }
+  ],
+  assertionReason: [
+    { assertion: "The image on the retina is inverted but we see objects erect.", reason: "The brain interprets the inverted image as erect.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Retina image is inverted; brain processes it upright." },
+    { assertion: "Myopia is corrected by a concave lens.", reason: "Concave lens converges light rays to form image on retina.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "Concave lens diverges, not converges. A true but R false." },
+    { assertion: "The sky appears blue during the day.", reason: "Air particles scatter blue light more than red light.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Shorter wavelength blue scatters more → blue sky." },
+    { assertion: "Stars twinkle but planets do not.", reason: "Stars are point sources while planets are extended sources.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Point vs extended source affects atmospheric averaging." },
+    { assertion: "A rainbow is seen after rain.", reason: "Water droplets disperse sunlight and internally reflect it.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Dispersion + internal reflection + refraction in droplets forms rainbow." }
+  ],
+  shortAnswers: [
+    { question: "What is the power of accommodation?", answer: "Ability of the eye lens to change its focal length to focus on near and far objects." },
+    { question: "Define least distance of distinct vision.", answer: "The minimum distance at which an object can be seen clearly without strain; 25 cm for normal eye." },
+    { question: "What causes myopia and how is it corrected?", answer: "Image forms in front of retina; corrected by concave lens." },
+    { question: "Why is the sky blue?", answer: "Fine air particles scatter shorter wavelength blue light more than red." },
+    { question: "Why do stars twinkle?", answer: "Atmospheric refraction changes with turbulent air, causing apparent brightness variations." }
+  ],
+  longAnswers: [
+    { question: "Explain the structure of the human eye with functions of its parts.", answer: "1. Cornea: transparent front surface refracting light.\n2. Iris: controls pupil size.\n3. Pupil: regulates light entering eye.\n4. Lens: fine-tunes focus by changing shape.\n5. Retina: light-sensitive screen with rods and cones.\n6. Brain interprets inverted image as erect.", markingPoints: ["Cornea", "Iris and pupil", "Lens", "Retina", "Image formation and brain interpretation"] },
+    { question: "Explain myopia and hypermetropia with their corrections.", answer: "1. Myopia: near-sightedness, image forms in front of retina.\n2. Corrected by concave lens (diverges rays).\n3. Hypermetropia: far-sightedness, image forms behind retina.\n4. Corrected by convex lens (converges rays).\n5. Presbyopia: age-related; corrected by bifocal lens.", markingPoints: ["Myopia definition", "Myopia correction concave", "Hypermetropia definition", "Hypermetropia correction convex", "Presbyopia bifocal"] },
+    { question: "Explain dispersion of light and formation of rainbow.", answer: "1. White light splits into VIBGYOR on passing through prism.\n2. Red bends least, violet bends most.\n3. Rainbow forms after rain in water droplets.\n4. Droplets disperse, internally reflect and refract sunlight.\n5. Seven-colour arc appears opposite the sun.", markingPoints: ["Dispersion definition", "Red least violet most", "Rainbow after rain", "Droplets disperse + internal reflect", "Arc opposite sun"] }
+  ]
+};
