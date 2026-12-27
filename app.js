@@ -2140,7 +2140,7 @@ function renderClass10Practice(container) {
 
     container.innerHTML = `
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-        <h2 style="margin:0;">Previous Years Questions (PYQs) <span class="badge">${answeredCount} / ${allMcqs.length + allAr.length}</span></h2>
+        <h2 style="margin:0;">Exam-Style Questions (Board Pattern) <span class="badge">${answeredCount} / ${allMcqs.length + allAr.length}</span></h2>
         <button type="button" id="c10_reset_pyq_btn" class="btn" style="font-size:13px; padding:6px 12px;">🔄 Reset My Answers</button>
       </div>
       ${pyq.disclaimer ? `<div class="section-card"><p><em>${escapeHtml(pyq.disclaimer)}</em></p></div>` : ''}
