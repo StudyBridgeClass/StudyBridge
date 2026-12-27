@@ -1,0 +1,32 @@
+window.class10ScienceCh13Mock = {
+  title: "Ch 13 Mock Test — Our Environment",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "Which is a biotic component of ecosystem?", options: ["Sunlight", "Water", "Plants", "Temperature"], correct: 2, explanation: "Plants are living (biotic) components." },
+    { question: "Ultimate source of energy for ecosystems is:", options: ["Sun", "Water", "Soil", "Wind"], correct: 0, explanation: "Sun is ultimate energy source." },
+    { question: "Organisms that break down dead organic matter:", options: ["Producers", "Consumers", "Decomposers", "Herbivores"], correct: 2, explanation: "Decomposers (bacteria, fungi)." },
+    { question: "In a food chain, green plants occupy:", options: ["First trophic level", "Second", "Third", "Fourth"], correct: 0, explanation: "Producers occupy first level." },
+    { question: "The 10% law was given by:", options: ["Lindeman", "Darwin", "Mendel", "Pasteur"], correct: 0, explanation: "Lindeman proposed 10% law." },
+    { question: "Energy flow in an ecosystem is:", options: ["Cyclic", "Unidirectional", "Bidirectional", "Random"], correct: 1, explanation: "Energy flows one direction." },
+    { question: "Biomagnification causes chemicals to:", options: ["Decrease at higher levels", "Increase at higher trophic levels", "Remain constant", "Disappear"], correct: 1, explanation: "Concentration increases at higher levels." },
+    { question: "Main ozone-depleting substance:", options: ["CO2", "CFCs", "SO2", "NO2"], correct: 1, explanation: "CFCs release chlorine that destroys ozone." },
+    { question: "Ozone layer protects from:", options: ["Infrared rays", "UV rays", "X-rays", "Gamma rays"], correct: 1, explanation: "Ozone absorbs UV radiation." },
+    { question: "UV rays can cause:", options: ["Skin cancer", "Malaria", "Dengue", "Cholera"], correct: 0, explanation: "UV causes skin cancer and cataracts." },
+    { question: "Which is biodegradable?", options: ["Plastic", "Paper", "Glass", "Metal"], correct: 1, explanation: "Paper decomposes naturally." },
+    { question: "Which is non-biodegradable?", options: ["Kitchen waste", "Cotton", "Plastic", "Leaves"], correct: 2, explanation: "Plastic does not decompose." },
+    { question: "3Rs stand for:", options: ["Reduce, Reuse, Recycle", "Read, Write, Repeat", "Reuse, Repair, Rebuild", "Reduce, Remove, Recycle"], correct: 0, explanation: "Reduce, Reuse, Recycle." },
+    { question: "Position of organism in food chain is called:", options: ["Trophic level", "Biome", "Habitat", "Niche"], correct: 0, explanation: "Trophic level = position in food chain." },
+    { question: "Which is a decomposer?", options: ["Grass", "Deer", "Bacteria", "Lion"], correct: 2, explanation: "Bacteria and fungi are decomposers." },
+    { question: "Food web is:", options: ["Single food chain", "Interconnected food chains", "Only producers", "Only decomposers"], correct: 1, explanation: "Network of food chains." },
+    { question: "Montreal Protocol is related to:", options: ["Ozone protection", "Global warming", "Deforestation", "Water pollution"], correct: 0, explanation: "Phases out ozone-depleting substances." },
+    { question: "Highest concentration of harmful chemicals at:", options: ["Producers", "Herbivores", "Top carnivores", "Decomposers"], correct: 2, explanation: "Biomagnification peaks at top carnivores." },
+    { question: "Non-biodegradable waste should be:", options: ["Burned openly", "Recycled", "Thrown in rivers", "Buried anywhere"], correct: 1, explanation: "Recycle safely." },
+    { question: "Which is an abiotic component?", options: ["Bacteria", "Soil", "Fungi", "Grass"], correct: 1, explanation: "Soil is non-living." },
+    { question: "Greenhouse gas responsible for global warming:", options: ["O2", "CO2", "N2", "H2"], correct: 1, explanation: "CO2 traps heat." },
+    { question: "Vermicomposting uses:", options: ["Earthworms", "Bacteria only", "Fungi only", "Insects"], correct: 0, explanation: "Earthworms decompose waste." },
+    { question: "Food chain in pond starts with:", options: ["Fish", "Phytoplankton", "Frog", "Snake"], correct: 1, explanation: "Phytoplankton are pond producers." },
+    { question: "Sustainable development means:", options: ["Using resources without care", "Meeting present needs without harming future", "Stopping development", "Only fossil fuels"], correct: 1, explanation: "Balance present and future needs." },
+    { question: "Energy flow in ecosystem is:", options: ["Cyclic", "One-way", "Both ways", "No flow"], correct: 1, explanation: "Energy flows only one direction." }
+  ]
+};
