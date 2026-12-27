@@ -1,0 +1,32 @@
+window.class10ScienceCh9Mock = {
+  title: "Ch 9 Mock Test — Light: Reflection and Refraction",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "The angle of incidence is equal to the angle of reflection. This is:", options: ["First law of reflection", "Snell's law", "Law of refraction", "Second law of reflection"], correct: 0, explanation: "∠i = ∠r is the first law of reflection." },
+    { question: "A concave mirror is also called:", options: ["Diverging mirror", "Converging mirror", "Plane mirror", "Convex mirror"], correct: 1, explanation: "Concave mirror converges parallel rays to focus." },
+    { question: "A vehicle rear-view mirror is:", options: ["Concave", "Convex", "Plane", "Cylindrical"], correct: 1, explanation: "Convex mirror gives wider field of view and erect diminished image." },
+    { question: "The mirror formula is:", options: ["1/v + 1/u = 1/f", "1/v - 1/u = 1/f", "1/u - 1/v = 1/f", "v + u = f"], correct: 0, explanation: "Mirror formula: 1/v + 1/u = 1/f." },
+    { question: "Magnification for a mirror is:", options: ["v/u", "-v/u", "u/v", "-u/v"], correct: 1, explanation: "m = -v/u for mirrors." },
+    { question: "A convex mirror always forms:", options: ["Real and inverted image", "Virtual, erect, diminished image", "Real and erect image", "Virtual and inverted image"], correct: 1, explanation: "Convex mirror always forms virtual, erect, diminished image." },
+    { question: "Refractive index n is equal to:", options: ["v/c", "c/v", "c×v", "c+v"], correct: 1, explanation: "n = c/v." },
+    { question: "Snell's law states:", options: ["sin i / sin r = n", "sin r / sin i = n", "i = r", "n = f/v"], correct: 0, explanation: "sin i / sin r = n." },
+    { question: "Light travels fastest in:", options: ["Glass", "Water", "Diamond", "Vacuum"], correct: 3, explanation: "Maximum speed in vacuum." },
+    { question: "The lens formula is:", options: ["1/v + 1/u = 1/f", "1/v - 1/u = 1/f", "1/u - 1/v = 1/f", "v + u = f"], correct: 1, explanation: "Lens formula: 1/v - 1/u = 1/f." },
+    { question: "Magnification for a lens is:", options: ["-v/u", "v/u", "u/v", "-u/v"], correct: 1, explanation: "m = v/u for lens." },
+    { question: "Power of a lens is measured in:", options: ["Newton", "Dioptre", "Joule", "Metre"], correct: 1, explanation: "Dioptre (D)." },
+    { question: "A concave lens always forms:", options: ["Real image", "Virtual, erect, diminished image", "Inverted image", "Magnified image"], correct: 1, explanation: "Concave lens diverges and forms virtual erect diminished image." },
+    { question: "Focal length of a convex lens is 10 cm. Its power is:", options: ["+10 D", "+1 D", "+0.1 D", "-10 D"], correct: 0, explanation: "P = 1/0.1 = +10 D." },
+    { question: "Which lens is used to correct myopia?", options: ["Convex", "Concave", "Cylindrical", "Bifocal"], correct: 1, explanation: "Concave lens corrects myopia." },
+    { question: "Which lens is used to correct hypermetropia?", options: ["Concave", "Convex", "Cylindrical", "Plane"], correct: 1, explanation: "Convex lens corrects hypermetropia." },
+    { question: "Radius of curvature R is related to focal length f as:", options: ["R = f", "R = 2f", "R = f/2", "R = 4f"], correct: 1, explanation: "R = 2f." },
+    { question: "Focal length of a plane mirror is:", options: ["Zero", "Infinite", "Equal to R", "Negative"], correct: 1, explanation: "Plane mirror has infinite focal length." },
+    { question: "When light passes from air to glass, it bends:", options: ["Away from normal", "Towards normal", "No bending", "Backwards"], correct: 1, explanation: "Rarer→denser bends towards normal." },
+    { question: "Refractive index of glass is about:", options: ["1.0", "1.33", "1.5", "2.42"], correct: 2, explanation: "Glass n ≈ 1.5." },
+    { question: "Refractive index of diamond is about:", options: ["1.0", "1.33", "1.5", "2.42"], correct: 3, explanation: "Diamond n ≈ 2.42." },
+    { question: "A lens with negative focal length is:", options: ["Convex", "Concave", "Plane", "Bifocal"], correct: 1, explanation: "Concave lens has negative focal length." },
+    { question: "A concave mirror forms a virtual image when object is:", options: ["At infinity", "Beyond C", "Between P and F", "At C"], correct: 2, explanation: "Between P and F, virtual erect magnified image." },
+    { question: "The power of a concave lens of f = 25 cm is:", options: ["+4 D", "-4 D", "+0.4 D", "-0.4 D"], correct: 1, explanation: "P = 1/(-0.25) = -4 D." },
+    { question: "An object is placed at 2F of a convex lens; image forms at:", options: ["F", "2F", "Between F and 2F", "Infinity"], correct: 1, explanation: "At 2F, image is at 2F, real, inverted, same size." }
+  ]
+};
