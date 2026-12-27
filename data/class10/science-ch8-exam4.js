@@ -1,0 +1,25 @@
+window.class10ScienceCh8Exam4 = {
+  shortAnswers: [
+    { question: "Define variation.", answer: "Differences in traits among individuals of the same species." },
+    { question: "What is a gene?", answer: "A gene is the unit of inheritance present on a chromosome that carries information for a trait." },
+    { question: "Differentiate homozygous and heterozygous.", answer: "Homozygous: two identical alleles (TT or tt). Heterozygous: two different alleles (Tt)." },
+    { question: "State the law of segregation.", answer: "During gamete formation, the two alleles of a gene separate so each gamete receives only one allele." },
+    { question: "What is phenotype?", answer: "The observable characteristics of an organism (e.g., tall or dwarf)." },
+    { question: "What is genotype?", answer: "The genetic constitution of an organism (e.g., TT, Tt, tt)." },
+    { question: "Why did Mendel select pea plants?", answer: "They show clear contrasting traits, have short life cycle, and can be self-pollinated easily." },
+    { question: "How is the sex of a child determined in humans?", answer: "By the father's sperm: X sperm forms a girl (XX), Y sperm forms a boy (XY)." },
+    { question: "Name the two sex chromosomes in humans.", answer: "X and Y. Females are XX and males are XY." },
+    { question: "Why are acquired traits not inherited?", answer: "They are changes in body cells, not in germ-cell DNA, so they are not passed to offspring." }
+  ],
+  longAnswers: [
+    { question: "Explain the monohybrid cross with F1 and F2 generations.", answer: "1. Cross pure tall TT with pure dwarf tt.\n2. F1 generation: all Tt (tall).\n3. F1 selfing Tt x Tt produces F2.\n4. F2 phenotypes: 3 tall : 1 dwarf.\n5. F2 genotypes: 1 TT : 2 Tt : 1 tt.", markingPoints: ["Parents TT x tt", "F1 all Tt tall", "F1 selfing", "F2 3:1 phenotype", "F2 1:2:1 genotype"] },
+    { question: "Explain the dihybrid cross with example.", answer: "1. Cross round-yellow RRYY x wrinkled-green rryy.\n2. F1: RrYy (round-yellow).\n3. F1 selfing gives F2.\n4. F2 phenotype ratio = 9:3:3:1.\n5. This shows independent assortment of two traits.", markingPoints: ["RRYY x rryy", "F1 RrYy", "F2 9:3:3:1", "Independent assortment"] },
+    { question: "Explain sex determination in humans.", answer: "1. Females are XX, males are XY.\n2. Egg always carries X chromosome.\n3. Sperm carries either X or Y.\n4. X + X = girl, X + Y = boy.\n5. Hence father determines the child's sex.", markingPoints: ["Female XX male XY", "Egg X only", "Sperm X or Y", "XX girl, XY boy", "Father determines sex"] },
+    { question: "What is variation? Explain its importance.", answer: "1. Variation means differences among individuals.\n2. Caused by DNA copying errors and sexual reproduction.\n3. Helps species adapt to environmental changes.\n4. Some variations are beneficial for survival.\n5. Beneficial variations pass on to next generations.", markingPoints: ["Definition of variation", "Causes", "Adaptation", "Survival advantage", "Inheritance"] },
+    { question: "Differentiate acquired and inherited traits with examples.", answer: "1. Acquired traits develop during lifetime.\n2. Examples: riding cycle, language.\n3. Acquired traits do not change DNA.\n4. Inherited traits are present from birth.\n5. Examples: eye colour, blood group.\n6. Only inherited traits pass to next generation.", markingPoints: ["Definition acquired", "Examples", "Definition inherited", "Examples", "Inheritance difference"] },
+    { question: "State and explain Mendel's law of dominance.", answer: "1. In a pair of contrasting alleles, one is dominant.\n2. Dominant allele expresses itself in F1.\n3. Recessive allele remains hidden in F1.\n4. Recessive reappears in F2.\n5. Example: Tt is tall though it has t allele.", markingPoints: ["Dominant allele", "F1 shows dominant", "Recessive hidden", "F2 reappears", "Example Tt tall"] },
+    { question: "Explain the law of independent assortment.", answer: "1. Two pairs of genes are considered together.\n2. Each pair segregates independently during gamete formation.\n3. Example: dihybrid cross RRYY x rryy.\n4. F2 ratio = 9:3:3:1.\n5. Shows traits combine independently.", markingPoints: ["Two gene pairs", "Independent segregation", "Dihybrid example", "9:3:3:1", "Random combination"] },
+    { question: "Explain how sex is determined in humans and why father is responsible.", answer: "1. Mother has XX, father has XY.\n2. Egg from mother is always X.\n3. Sperm can be X or Y.\n4. X + X = girl; Y + X = boy.\n5. So the father's sperm determines sex.", markingPoints: ["Mother XX", "Father XY", "Egg X", "Sperm X/Y", "Father determines sex"] },
+    { question: "Explain the importance of DNA copying in reproduction.", answer: "1. DNA carries genetic information.\n2. During reproduction DNA is copied to offspring.\n3. Copying creates slight variations.\n4. Variations help species adapt.\n5. DNA copying is essential for continuity of species.", markingPoints: ["DNA carries genes", "Copying to offspring", "Slight variations", "Adaptation", "Continuity of species"] }
+  ]
+};

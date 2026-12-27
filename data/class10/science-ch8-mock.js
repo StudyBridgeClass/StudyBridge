@@ -1,0 +1,32 @@
+window.class10ScienceCh8Mock = {
+  title: "Ch 8 Mock Test — Heredity",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "Heredity is the transmission of traits from:", options: ["Parents to offspring", "Teacher to student", "Environment to organism", "Soil to plant"], correct: 0, explanation: "Heredity means passing of traits from parents to offspring." },
+    { question: "Who is known as the father of genetics?", options: ["Charles Darwin", "Gregor Mendel", "Robert Hooke", "Louis Pasteur"], correct: 1, explanation: "Mendel studied inheritance using pea plants." },
+    { question: "Mendel used which organism for his experiments?", options: ["Fruit fly", "Pea plant", "Mouse", "Maize"], correct: 1, explanation: "Mendel worked on garden pea plants." },
+    { question: "A pure tall pea plant has genotype:", options: ["TT", "Tt", "tt", "T"], correct: 0, explanation: "Pure tall = homozygous dominant TT." },
+    { question: "A heterozygous tall plant has genotype:", options: ["TT", "Tt", "tt", "t"], correct: 1, explanation: "Tt is heterozygous tall." },
+    { question: "Which genotype shows dwarf phenotype?", options: ["TT", "Tt", "tt", "T"], correct: 2, explanation: "Dwarf appears only with tt." },
+    { question: "F1 generation of TT x tt is:", options: ["All tall", "All dwarf", "50% tall 50% dwarf", "25% tall"], correct: 0, explanation: "F1 is Tt, all tall." },
+    { question: "Monohybrid F2 phenotypic ratio is:", options: ["1:1", "3:1", "9:3:3:1", "1:2:1"], correct: 1, explanation: "F2 is 3 tall : 1 dwarf." },
+    { question: "Monohybrid F2 genotypic ratio is:", options: ["3:1", "1:1", "1:2:1", "9:3:3:1"], correct: 2, explanation: "F2 genotypes 1 TT : 2 Tt : 1 tt." },
+    { question: "Dihybrid F2 phenotypic ratio is:", options: ["3:1", "9:3:3:1", "1:2:1", "1:1"], correct: 1, explanation: "Dihybrid F2 ratio is 9:3:3:1." },
+    { question: "The unit of inheritance is:", options: ["Gene", "Cell", "Organ", "Tissue"], correct: 0, explanation: "Gene is the unit of inheritance." },
+    { question: "Human females have sex chromosomes:", options: ["XY", "XX", "YY", "XO"], correct: 1, explanation: "Females are XX." },
+    { question: "Human males have sex chromosomes:", options: ["XX", "XY", "YY", "XO"], correct: 1, explanation: "Males are XY." },
+    { question: "Who determines the sex of a human child?", options: ["Mother", "Father", "Both", "Environment"], correct: 1, explanation: "Father's sperm (X or Y) determines sex." },
+    { question: "Which chromosome does a mother always give to the child?", options: ["Y", "X", "Z", "W"], correct: 1, explanation: "Mother contributes X chromosome." },
+    { question: "A boy child has chromosome pair:", options: ["XX", "XY", "YY", "XO"], correct: 1, explanation: "Boy = XY." },
+    { question: "A girl child has chromosome pair:", options: ["XX", "XY", "YY", "XO"], correct: 0, explanation: "Girl = XX." },
+    { question: "Which of these is an inherited trait?", options: ["Eye colour", "Riding a bicycle", "Language spoken", "Swimming"], correct: 0, explanation: "Eye colour is genetic." },
+    { question: "Which of these is an acquired trait?", options: ["Blood group", "Height", "Painting skill", "Eye colour"], correct: 2, explanation: "Painting is a learned skill." },
+    { question: "Homozygous means:", options: ["Two different alleles", "Two identical alleles", "No alleles", "Three alleles"], correct: 1, explanation: "Homozygous = identical alleles (TT or tt)." },
+    { question: "Heterozygous means:", options: ["Two identical alleles", "Two different alleles", "One allele only", "Three alleles"], correct: 1, explanation: "Heterozygous = Tt." },
+    { question: "Dominant allele is expressed in:", options: ["Homozygous only", "Heterozygous only", "Both homozygous and heterozygous", "Never"], correct: 2, explanation: "Dominant allele shows in TT and Tt." },
+    { question: "Variation is important because:", options: ["It causes extinction", "It helps species adapt and survive", "It stops evolution", "It happens only in clones"], correct: 1, explanation: "Variation helps adaptation and survival." },
+    { question: "DNA copying during reproduction produces:", options: ["No variation", "Slight variations", "Only harmful changes", "No offspring"], correct: 1, explanation: "DNA copying produces slight variations." },
+    { question: "The law of independent assortment is shown by:", options: ["Monohybrid cross", "Dihybrid cross", "Test cross only", "Back cross only"], correct: 1, explanation: "Dihybrid cross shows independent assortment." }
+  ]
+};
