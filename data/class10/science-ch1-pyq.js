@@ -474,3 +474,5 @@ window.class10ScienceCh1Pyq = {
     }
   ]
 };
+
+window.class10ScienceCh1Exam = window.class10ScienceCh1Pyq;
