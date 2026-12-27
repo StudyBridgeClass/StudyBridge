@@ -1,11 +1,11 @@
 window.class10ScienceCh8 = {
   understand: [
-    { title: "What is Heredity?", content: "Heredity is the passing of traits from parents to offspring.\n- Traits include eye colour, height, blood group.\n- Acquired traits are learned (cycling, language) and not inherited.\n- Inherited traits are passed through genes in DNA." },
-    { title: "Variation", content: "Differences in traits among individuals of the same species.\n- Causes: DNA copying errors, sexual reproduction (mixing of parents' genes).\n- Importance: helps species adapt and survive changes." },
-    { title: "Mendel's Experiments", content: "Gregor Mendel worked on garden pea plants.\n- Studied tall vs dwarf, round vs wrinkled seeds.\n- Used pure-breeding plants (TT and tt).\n- Results gave laws of inheritance." },
-    { title: "Dominant and Recessive Traits", content: "Dominant allele shows its effect even in heterozygous condition (Tt is tall).\n- Recessive allele shows only in homozygous condition (tt is dwarf).\n- Example: Tall (T) is dominant over dwarf (t)." },
-    { title: "Monohybrid and Dihybrid Cross", content: "Monohybrid cross: one trait studied.\n- F1 = all tall (Tt).\n- F2 phenotype ratio = 3 tall : 1 dwarf.\n- Genotype ratio = 1 TT : 2 Tt : 1 tt.\nDihybrid cross: two traits studied.\n- F2 phenotype ratio = 9:3:3:1." },
-    { title: "Sex Determination in Humans", content: "Human females have XX chromosomes.\n- Human males have XY chromosomes.\n- Mother always gives X.\n- Father gives X (girl) or Y (boy).\n- Hence father's sperm determines the sex of the child." }
+    { title: "What is Heredity?", content: "Heredity is the passing of traits from parents to offspring.\n• Traits include eye colour, height, blood group.\n• Acquired traits are learned (cycling, language) and not inherited.\n• Inherited traits are passed through genes in DNA." },
+    { title: "Variation", content: "Differences in traits among individuals of the same species.\n• Causes: DNA copying errors, sexual reproduction (mixing of parents' genes).\n• Importance: helps species adapt and survive changes." },
+    { title: "Mendel's Experiments", content: "Gregor Mendel worked on garden pea plants.\n• Studied tall vs dwarf, round vs wrinkled seeds.\n• Used pure-breeding plants (TT and tt).\n• Results gave laws of inheritance." },
+    { title: "Dominant and Recessive Traits", content: "Dominant allele shows its effect even in heterozygous condition (Tt is tall).\n• Recessive allele shows only in homozygous condition (tt is dwarf).\n• Example: Tall (T) is dominant over dwarf (t)." },
+    { title: "Monohybrid and Dihybrid Cross", content: "Monohybrid cross: one trait studied.\n• F1 = all tall (Tt).\n• F2 phenotype ratio = 3 tall : 1 dwarf.\n• Genotype ratio = 1 TT : 2 Tt : 1 tt.\nDihybrid cross: two traits studied.\n• F2 phenotype ratio = 9:3:3:1." },
+    { title: "Sex Determination in Humans", content: "Human females have XX chromosomes.\n• Human males have XY chromosomes.\n• Mother always gives X.\n• Father gives X (girl) or Y (boy).\n• Hence father's sperm determines the sex of the child." }
   ],
   examples: [
     { title: "Monohybrid Cross: TT × tt", steps: ["Parents: TT (pure tall) and tt (pure dwarf).", "Gametes: T from parent 1, t from parent 2.", "F1 = Tt (all tall).", "F1 selfing: Tt × Tt gives F2 = 3 tall : 1 dwarf."], answer: "F1 all tall; F2 3:1 (tall:dwarf), genotype 1 TT : 2 Tt : 1 tt." },
