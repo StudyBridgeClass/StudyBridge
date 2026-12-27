@@ -2125,18 +2125,24 @@ function renderClass10Practice(container) {
   function renderClass10Pyqs(container) {
     const unitConfig = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
     const pyq = window[unitConfig.dataRef + 'Exam'] || {};
-  const pyqStoreKey = 'sb10_pyq_' + currentUnitId;
-  const pyqSaved = JSON.parse(localStorage.getItem(pyqStoreKey) || '{}');
-  window._c10PyqSaved = pyqSaved;
+    const exam2 = window[unitConfig.dataRef + 'Exam2'] || {};
+    const pyqStoreKey = 'sb10_pyq_' + currentUnitId;
+    const pyqSaved = JSON.parse(localStorage.getItem(pyqStoreKey) || '{}');
+    window._c10PyqSaved = pyqSaved;
+
+    const allMcqs = (pyq.mcqs || []).concat(exam2.mcqs || []);
+    const ar = pyq.assertionReason || [];
+    const answeredCount = Object.keys(pyqSaved).filter(k => k.startsWith('mcq_') || k.startsWith('ar_')).length;
+
     container.innerHTML = `
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-  <h2 style="margin:0;">Previous Years Questions (PYQs)</h2>
-  <button type="button" id="c10_reset_pyq_btn" class="btn" style="font-size:13px; padding:6px 12px;">🔄 Reset My Answers</button>
-</div>
+        <h2 style="margin:0;">Previous Years Questions (PYQs) <span class="badge">${answeredCount} / ${allMcqs.length + ar.length}</span></h2>
+        <button type="button" id="c10_reset_pyq_btn" class="btn" style="font-size:13px; padding:6px 12px;">🔄 Reset My Answers</button>
+      </div>
       ${pyq.disclaimer ? `<div class="section-card"><p><em>${escapeHtml(pyq.disclaimer)}</em></p></div>` : ''}
       <div class="section-card">
         <h3>Multiple Choice Questions</h3>
-        ${(pyq.mcqs || []).map((m, i) => `
+        ${allMcqs.map((m, i) => `
           <div class="quiz-item" id="pyq_mcq_${i}">
             <p class="question">${i + 1}. ${escapeHtml(m.question)}</p>
             <div class="quiz-options" data-index="${i}">
@@ -2148,7 +2154,7 @@ function renderClass10Practice(container) {
       </div>
       <div class="section-card">
         <h3>Assertion & Reason</h3>
-        ${(pyq.assertionReason || []).map((ar, i) => `
+        ${ar.map((ar, i) => `
           <div class="quiz-item" style="margin-bottom: 20px;">
             <p class="question"><strong>Assertion (A):</strong> ${escapeHtml(ar.assertion)}</p>
             <p class="question"><strong>Reason (R):</strong> ${escapeHtml(ar.reason)}</p>
