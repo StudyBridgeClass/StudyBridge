@@ -1,0 +1,32 @@
+window.class10ScienceCh11Mock = {
+  title: "Ch 11 Mock Test — Electricity",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "SI unit of electric current is:", options: ["Volt", "Ampere", "Ohm", "Watt"], correct: 1, explanation: "Current is measured in ampere (A)." },
+    { question: "I = Q/t. If Q = 60 C, t = 3 s, current is:", options: ["20 A", "30 A", "180 A", "0.05 A"], correct: 0, explanation: "I = 60/3 = 20 A." },
+    { question: "SI unit of potential difference is:", options: ["Ampere", "Volt", "Ohm", "Joule"], correct: 1, explanation: "Potential difference is in volt (V)." },
+    { question: "Ammeter is connected in:", options: ["Series", "Parallel", "Both", "Neither"], correct: 0, explanation: "Ammeter in series measures current." },
+    { question: "Voltmeter is connected in:", options: ["Series", "Parallel", "Both", "Neither"], correct: 1, explanation: "Voltmeter in parallel measures potential difference." },
+    { question: "Ohm's law states:", options: ["V ∝ 1/I", "V ∝ I at constant temperature", "V independent of I", "R ∝ V only"], correct: 1, explanation: "V = IR at constant temperature." },
+    { question: "SI unit of resistance is:", options: ["Volt", "Ampere", "Ohm", "Watt"], correct: 2, explanation: "Resistance unit: ohm (Ω)." },
+    { question: "Resistance is directly proportional to:", options: ["Area", "Length", "Current", "Voltage"], correct: 1, explanation: "R ∝ l." },
+    { question: "Resistance is inversely proportional to:", options: ["Length", "Area", "Resistivity", "Temperature"], correct: 1, explanation: "R ∝ 1/A." },
+    { question: "Unit of resistivity is:", options: ["Ω", "Ω m", "Ω/m", "A/m"], correct: 1, explanation: "Resistivity unit: ohm-metre (Ω m)." },
+    { question: "In series, current through each resistor is:", options: ["Different", "Same", "Zero", "Infinite"], correct: 1, explanation: "Same current in series." },
+    { question: "Equivalent resistance in series is:", options: ["R1R2/(R1+R2)", "R1+R2", "R1-R2", "R1/R2"], correct: 1, explanation: "Rs = R1 + R2 + ..." },
+    { question: "In parallel, potential difference is:", options: ["Different", "Same", "Zero", "Infinite"], correct: 1, explanation: "Same voltage across parallel branches." },
+    { question: "Two 4 Ω resistors in parallel give:", options: ["8 Ω", "4 Ω", "2 Ω", "16 Ω"], correct: 2, explanation: "1/R = 1/4+1/4=1/2 → R=2 Ω." },
+    { question: "Joule's law of heating is:", options: ["H = IRt", "H = I²Rt", "H = IR²t", "H = VIt²"], correct: 1, explanation: "H = I² R t." },
+    { question: "Electric power is:", options: ["V/I", "VI", "I/V", "V+I"], correct: 1, explanation: "P = VI = I²R = V²/R." },
+    { question: "SI unit of power is:", options: ["Joule", "Watt", "Volt", "Ampere"], correct: 1, explanation: "Power unit: watt (W)." },
+    { question: "1 kWh equals:", options: ["3.6 × 10^3 J", "3.6 × 10^6 J", "3.6 × 10^9 J", "1000 J"], correct: 1, explanation: "1 kWh = 3.6 × 10^6 J." },
+    { question: "A 60 W bulb runs for 10 hours. Energy used is:", options: ["600 kWh", "6 kWh", "0.6 kWh", "60 kWh"], correct: 2, explanation: "E = 60×10=600 Wh=0.6 kWh." },
+    { question: "If V = 20 V, R = 5 Ω, current is:", options: ["4 A", "0.25 A", "100 A", "25 A"], correct: 0, explanation: "I = V/R = 20/5 = 4 A." },
+    { question: "A fuse works on:", options: ["Magnetic effect", "Heating effect", "Chemical effect", "Electrostatic effect"], correct: 1, explanation: "Fuse melts due to heating effect." },
+    { question: "Earthing protects against:", options: ["Voltage drop", "Electric shock", "Current increase", "Resistance"], correct: 1, explanation: "Earthing gives leakage current safe path to ground." },
+    { question: "A 100 W bulb at 220 V has resistance:", options: ["220 Ω", "484 Ω", "100 Ω", "44 Ω"], correct: 1, explanation: "R=V²/P=220²/100=484 Ω." },
+    { question: "Which is the commercial unit of electric energy?", options: ["Watt", "kWh", "Joule", "Ohm"], correct: 1, explanation: "kWh is commercial unit (1 unit)." },
+    { question: "Resistance of a wire of length 2 m, area 1×10^-6 m², resistivity 1.5×10^-6 Ωm:", options: ["1 Ω", "2 Ω", "3 Ω", "0.5 Ω"], correct: 2, explanation: "R=ρl/A=1.5×2/1=3 Ω." }
+  ]
+};
