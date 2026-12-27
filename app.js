@@ -902,6 +902,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---- Study View (reuses existing tab interface) ----
   function renderStudyView() {
+  const _fu = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
+  if (_fu && _fu.isFullMock) {
+    const _fc = document.getElementById('study-content') || document.getElementById('content');
+    if (_fc) { renderClass10FullMock(_fc); return; }
+  }
+
     const cls = curriculum.getClass(currentClassId);
     const sub = curriculum.getSubject(currentClassId, currentSubjectId);
     const unit = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
@@ -2832,3 +2838,112 @@ function renderClass10Practice(container) {
 
 
 
+
+
+function renderClass10FullMock(container) {
+  const paper = window.class10ScienceFullMock1 || {};
+  const sections = paper.sections || [];
+  container.innerHTML = '<h2>' + (paper.title || 'Full Mock Paper') + '</h2>'
+    + '<div class="section-card"><p><em>' + (paper.disclaimer || '') + '</em></p>'
+    + '<p>Total Marks: ' + (paper.totalMarks || 80) + ' | Time: ' + (paper.durationMinutes || 180) + ' min</p>'
+    + '<button type="button" id="c10_fullmock_start" class="btn">Start Paper</button>'
+    + '<div id="c10_fullmock_timer" style="font-weight:bold;margin-top:8px;"></div></div>'
+    + '<div id="c10_fullmock_body"></div>';
+
+  const startBtn = document.getElementById('c10_fullmock_start');
+  const timerEl = document.getElementById('c10_fullmock_timer');
+  const bodyEl = document.getElementById('c10_fullmock_body');
+  let timeLeft = (paper.durationMinutes || 180) * 60;
+  let timerId = null;
+
+  function renderPaper() {
+    let html = '';
+    sections.forEach(function(sec) {
+      html += '<div class="section-card"><h3>' + sec.name + '</h3>';
+      sec.questions.forEach(function(q, i) {
+        const qnum = i + 1;
+        if (q.type === 'mcq' || q.type === 'assertionReason') {
+          const qText = q.type === 'assertionReason'
+            ? ('Assertion (A): ' + q.assertion + '<br><strong>Reason (R):</strong> ' + q.reason)
+            : q.question;
+          html += '<div class="quiz-item" data-type="' + q.type + '" data-section="' + sec.id + '" data-qi="' + i + '">';
+          html += '<p class="question">' + qnum + '. ' + qText + ' <em>(' + q.marks + ' mark)</em></p>';
+          html += '<div class="quiz-options">';
+          q.options.forEach(function(opt, oi) {
+            html += '<button type="button" class="mcq-option" data-index="' + oi + '">' + opt + '</button>';
+          });
+          html += '</div><div class="fill-result"></div></div>';
+        } else if (q.type === 'caseBased') {
+          html += '<div class="quiz-item" data-type="caseBased">';
+          html += '<p class="question">' + qnum + '. Case Study (' + q.marks + ' marks)</p>';
+          html += '<p><strong>Passage:</strong> ' + q.passage + '</p>';
+          q.questions.forEach(function(sq, si) {
+            html += '<p>' + (si+1) + ') ' + sq + '</p>';
+          });
+          html += '<button type="button" class="btn show-ans-btn" data-ans="' + (q.answer||'').replace(/"/g,'&quot;') + '">Show Model Answer</button>';
+          html += '<div class="fill-result model-ans" style="display:none;white-space:pre-line"></div></div>';
+        } else {
+          html += '<div class="quiz-item" data-type="' + q.type + '">';
+          html += '<p class="question">' + qnum + '. ' + q.question + ' <em>(' + q.marks + ' marks)</em></p>';
+          html += '<button type="button" class="btn show-ans-btn" data-ans="' + (q.answer||'').replace(/"/g,'&quot;') + '">Show Model Answer</button>';
+          html += '<div class="fill-result model-ans" style="display:none;white-space:pre-line"></div></div>';
+        }
+      });
+      html += '</div>';
+    });
+    html += '<button type="button" id="c10_fullmock_submit" class="btn">Submit Paper</button>';
+    bodyEl.innerHTML = html;
+
+    // show model answer buttons
+    bodyEl.querySelectorAll('.show-ans-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        const box = btn.nextElementSibling;
+        box.style.display = 'block';
+        box.textContent = btn.dataset.ans || '';
+      });
+    });
+
+    // MCQ selection
+    bodyEl.querySelectorAll('.mcq-option').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        const item = btn.closest('.quiz-item');
+        item.querySelectorAll('.mcq-option').forEach(function(b){ b.classList.remove('selected'); });
+        btn.classList.add('selected');
+      });
+    });
+
+    document.getElementById('c10_fullmock_submit').addEventListener('click', function() {
+      if (timerId) clearInterval(timerId);
+      let score = 0;
+      bodyEl.querySelectorAll('.quiz-item[data-type="mcq"], .quiz-item[data-type="assertionReason"]').forEach(function(item) {
+        const secId = item.dataset.section;
+        const qi = parseInt(item.dataset.qi, 10);
+        const sec = sections.find(function(s){ return s.id === secId; });
+        const q = sec.questions[qi];
+        const selectedBtn = item.querySelector('.mcq-option.selected');
+        const selectedIdx = selectedBtn ? parseInt(selectedBtn.dataset.index, 10) : -1;
+        item.querySelectorAll('.mcq-option').forEach(function(b) {
+          const oi = parseInt(b.dataset.index, 10);
+          if (oi === q.correct) b.classList.add('correct');
+          else if (oi === selectedIdx) b.classList.add('wrong');
+          b.disabled = true;
+        });
+        const fb = item.querySelector('.fill-result');
+        if (selectedIdx === q.correct) { score += q.marks; fb.className='fill-result correct'; fb.textContent='✅ Correct! ' + (q.explanation||''); }
+        else { fb.className='fill-result wrong'; fb.textContent='❌ Wrong. ' + (q.explanation||''); }
+      });
+      timerEl.textContent = 'Auto-scored MCQ/AR marks: ' + score + ' (check subjective answers manually)';
+    });
+  }
+
+  startBtn.addEventListener('click', function() {
+    startBtn.style.display = 'none';
+    timerEl.textContent = 'Time left: ' + Math.floor(timeLeft/60) + ':' + String(timeLeft%60).padStart(2,'0');
+    timerId = setInterval(function() {
+      timeLeft--;
+      timerEl.textContent = 'Time left: ' + Math.floor(timeLeft/60) + ':' + String(timeLeft%60).padStart(2,'0');
+      if (timeLeft <= 0) { clearInterval(timerId); }
+    }, 1000);
+    renderPaper();
+  });
+}
