@@ -1,0 +1,32 @@
+window.class10ScienceCh5Mock = {
+  title: "Ch 5 Mock Test — Life Processes",
+  durationMinutes: 30,
+  totalMarks: 25,
+  questions: [
+    { question: "Which of the following is an autotroph?", options: ["Lion", "Green plant", "Human", "Fungus"], correct: 1, explanation: "Green plants produce their own food through photosynthesis." },
+    { question: "The process of breakdown of glucose into pyruvate takes place in:", options: ["Mitochondria", "Cytoplasm", "Nucleus", "Chloroplast"], correct: 1, explanation: "Glycolysis takes place in the cytoplasm." },
+    { question: "Which vessel carries deoxygenated blood to the lungs?", options: ["Pulmonary artery", "Pulmonary vein", "Aorta", "Vena cava"], correct: 0, explanation: "Pulmonary artery carries deoxygenated blood from the heart to the lungs." },
+    { question: "The excretory unit of the human kidney is:", options: ["Neuron", "Nephron", "Alveoli", "Bronchi"], correct: 1, explanation: "Nephron is the structural and functional unit of the kidney." },
+    { question: "Which enzyme is responsible for the digestion of starch in the mouth?", options: ["Pepsin", "Lipase", "Amylase", "Trypsin"], correct: 2, explanation: "Salivary amylase breaks down starch into maltose." },
+    { question: "Which plant hormone promotes cell division?", options: ["Auxin", "Gibberellin", "Cytokinin", "Abscisic acid"], correct: 2, explanation: "Cytokinin promotes cell division." },
+    { question: "The movement of water in plants is through:", options: ["Phloem", "Xylem", "Cambium", "Cortex"], correct: 1, explanation: "Xylem is responsible for water transport." },
+    { question: "What is the common end-product of aerobic and anaerobic respiration?", options: ["Lactic acid", "Ethyl alcohol", "Pyruvate", "CO2 and Water"], correct: 2, explanation: "Pyruvate is formed as the first stage product in both." },
+    { question: "The movement of food in the oesophagus is by:", options: ["Peristalsis", "Gravity", "Diffusion", "Active transport"], correct: 0, explanation: "Rhythmic contractions called peristalsis move food." },
+    { question: "Where does the exchange of gases take place in the lungs?", options: ["Bronchi", "Bronchioles", "Alveoli", "Trachea"], correct: 2, explanation: "Alveoli are the sites of gaseous exchange." },
+    { question: "Which part of the brain controls blood pressure?", options: ["Cerebrum", "Cerebellum", "Medulla", "Pons"], correct: 2, explanation: "Medulla oblongata controls involuntary actions like blood pressure." },
+    { question: "The organ where most absorption of nutrients occurs is:", options: ["Stomach", "Large intestine", "Small intestine", "Oesophagus"], correct: 2, explanation: "Small intestine is the main site of absorption." },
+    { question: "Which organism shows saprophytic nutrition?", options: ["Bread mould", "Amoeba", "Paramecium", "Human"], correct: 0, explanation: "Bread mould (Rhizopus) feeds on decaying organic matter." },
+    { question: "Chlorophyll is present in:", options: ["Stomata", "Chloroplasts", "Mitochondria", "Cytoplasm"], correct: 1, explanation: "Chlorophyll is the pigment inside chloroplasts." },
+    { question: "What is the main byproduct of photosynthesis?", options: ["Carbon dioxide", "Oxygen", "Nitrogen", "Glucose"], correct: 1, explanation: "Oxygen is released as a byproduct." },
+    { question: "Which blood cell is involved in blood clotting?", options: ["RBC", "WBC", "Platelets", "Plasma"], correct: 2, explanation: "Platelets initiate blood clotting." },
+    { question: "The breakdown of pyruvate into CO2, water and energy takes place in:", options: ["Cytoplasm", "Mitochondria", "Nucleus", "Ribosome"], correct: 1, explanation: "This aerobic respiration occurs in the mitochondria." },
+    { question: "Which hormone is associated with the fight-or-flight response?", options: ["Insulin", "Adrenaline", "Thyroxine", "Estrogen"], correct: 1, explanation: "Adrenaline is the emergency hormone." },
+    { question: "What is the function of the bile juice?", options: ["Digest starch", "Digest protein", "Emulsify fats", "Digest vitamins"], correct: 2, explanation: "Bile emulsifies large fat globules." },
+    { question: "The process of removing waste from the body is:", options: ["Digestion", "Respiration", "Excretion", "Circulation"], correct: 2, explanation: "Excretion removes nitrogenous wastes." },
+    { question: "Which part of the neuron receives the impulse?", options: ["Axon", "Dendrite", "Cell body", "Synapse"], correct: 1, explanation: "Dendrites receive chemical signals/impulses." },
+    { question: "The gap between two neurons is called:", options: ["Axon", "Synapse", "Dendrite", "Impulse"], correct: 1, explanation: "The synaptic cleft or synapse is the gap." },
+    { question: "Which blood vessel has valves to prevent backflow?", options: ["Artery", "Vein", "Capillary", "Arteriole"], correct: 1, explanation: "Veins have valves." },
+    { question: "The site of fertilisation in humans is:", options: ["Ovary", "Uterus", "Fallopian tube", "Vagina"], correct: 2, explanation: "Fallopian tube is where fertilisation usually occurs." },
+    { question: "Which part of the plant is positively geotropic?", options: ["Shoot", "Leaf", "Root", "Flower"], correct: 2, explanation: "Roots grow towards gravity." }
+  ]
+};

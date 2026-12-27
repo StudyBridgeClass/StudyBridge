@@ -318,3 +318,9 @@
 - [x] Created `data/class10/science-ch2-exam3.js` and `data/class10/science-ch2-exam4.js`, and wired them into `index.html` and `app.js` (`renderClass10Pyqs`) for Class 10 Science Chapter 2 Exam-Style tab. Validated with `node --check`.
 - [x] Created `data/class10/science-ch4-exam4.js` with 10 short and 9 long answers for Class 10 Science Ch 4, and validated with `node --check`.
 
+### Ch 5: Life Processes (DONE)
+- [x] Created `data/class10/science-ch5.js` with full content (Understand, Examples, Practice, Revision).
+- [x] Created `data/class10/science-ch5-exam.js` with 20 MCQs, 5 Assertion-Reason, 5 Short Answers, and 3 Long Answers. Validated with `node --check`.
+- [x] Created `data/class10/science-ch5-exam3.js` with 10 Assertion-Reason items. Validated with `node --check`.
+- [x] Validated with `node --check data/class10/science-ch5.js`.
+

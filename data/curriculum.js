@@ -39,7 +39,8 @@ const curriculum = {
               dataFile: "data/class10/science-ch4.js",
               dataRef: "class10ScienceCh4",
               available: true
-            }
+            },
+            { id: "class10-science-ch5", name: "Ch 5: Life Processes", dataFile: "data/class10/science-ch5.js", dataRef: "class10ScienceCh5", available: true }
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes']
         }
