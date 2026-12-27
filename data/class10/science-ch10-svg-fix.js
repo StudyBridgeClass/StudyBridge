@@ -18,20 +18,41 @@ const prismSVG = `
 </svg>`;
 
 const rainbowSVG = `
-<svg viewBox="0 0 640 320" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
-  <circle cx="70" cy="70" r="22" fill="#ffd54d"/>
-  <text x="50" y="110" fill="#fff" font-size="13">Sun</text>
-  <circle cx="380" cy="180" r="55" fill="rgba(79,211,122,0.15)" stroke="#4fd37a" stroke-width="3"/>
-  <text x="335" y="185" fill="#fff" font-size="13">Water droplet</text>
-  <line x1="92" y1="85" x2="330" y2="150" stroke="#fff" stroke-width="2"/>
-  <line x1="330" y1="150" x2="430" y2="180" stroke="#fff" stroke-width="2"/>
-  <line x1="430" y1="180" x2="330" y2="215" stroke="#fff" stroke-width="2"/>
-  <line x1="330" y1="215" x2="150" y2="265" stroke="#ff4d4d" stroke-width="2"/>
-  <line x1="330" y1="212" x2="150" y2="252" stroke="#ffe14d" stroke-width="2"/>
-  <line x1="330" y1="209" x2="150" y2="239" stroke="#4dd2ff" stroke-width="2"/>
-  <line x1="330" y1="206" x2="150" y2="226" stroke="#7a5cff" stroke-width="2"/>
-  <text x="70" y="290" fill="#fff" font-size="13">Observer</text>
-  <text x="20" y="30" fill="#4fd37a" font-size="14">Rainbow: dispersion + internal reflection + refraction in droplets</text>
+<svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
+  <!-- sun top-left -->
+  <circle cx="70" cy="60" r="22" fill="#ffd54d"/>
+  <text x="48" y="100" fill="#fff" font-size="13">Sun</text>
+
+  <!-- droplet -->
+  <circle cx="420" cy="180" r="58" fill="rgba(79,211,122,0.15)" stroke="#4fd37a" stroke-width="3"/>
+  <text x="375" y="185" fill="#fff" font-size="13">Water droplet</text>
+
+  <!-- sunlight enters droplet top-left -->
+  <line x1="92" y1="75" x2="375" y2="148" stroke="#ffffff" stroke-width="2"/>
+  <!-- internal reflection at back (right) surface -->
+  <line x1="375" y1="148" x2="472" y2="182" stroke="#ffffff" stroke-width="2"/>
+  <line x1="472" y1="182" x2="375" y2="220" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- dispersed rays exiting toward bottom-left, red top / violet bottom -->
+  <line x1="375" y1="220" x2="170" y2="238" stroke="#ff4d4d" stroke-width="2"/>
+  <line x1="375" y1="221" x2="170" y2="246" stroke="#ff9a3d" stroke-width="2"/>
+  <line x1="375" y1="222" x2="170" y2="254" stroke="#ffe14d" stroke-width="2"/>
+  <line x1="375" y1="223" x2="170" y2="262" stroke="#4dff88" stroke-width="2"/>
+  <line x1="375" y1="224" x2="170" y2="270" stroke="#4dd2ff" stroke-width="2"/>
+  <line x1="375" y1="225" x2="170" y2="278" stroke="#5c7cff" stroke-width="2"/>
+  <line x1="375" y1="226" x2="170" y2="286" stroke="#7a5cff" stroke-width="2"/>
+
+  <!-- observer eye bottom-left -->
+  <circle cx="120" cy="300" r="10" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="80" y="330" fill="#fff" font-size="13">Observer eye</text>
+
+  <!-- small rainbow arc near observer -->
+  <path d="M 60 290 Q 110 230 160 290" fill="none" stroke="#ff4d4d" stroke-width="3"/>
+  <path d="M 68 292 Q 110 242 152 292" fill="none" stroke="#ffe14d" stroke-width="2"/>
+  <path d="M 76 294 Q 110 254 144 294" fill="none" stroke="#4dd2ff" stroke-width="2"/>
+  <path d="M 84 296 Q 110 266 136 296" fill="none" stroke="#7a5cff" stroke-width="2"/>
+
+  <text x="20" y="24" fill="#4fd37a" font-size="14">Rainbow: refraction → internal reflection → refraction in droplets (red top, violet bottom)</text>
 </svg>`;
 
 const eyeSVG = `
