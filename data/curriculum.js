@@ -32,6 +32,13 @@ const curriculum = {
               dataFile: "data/class10/science-ch3.js",
               dataRef: "class10ScienceCh3",
               available: true
+            },
+            {
+              id: "class10-science-ch4",
+              name: "Ch 4: Carbon and its Compounds",
+              dataFile: "data/class10/science-ch4.js",
+              dataRef: "class10ScienceCh4",
+              available: true
             }
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes']
