@@ -1,5 +1,5 @@
 (function() {
-  const paper = window.class10ScienceFullMock1 || {};
+  const paper = window[window._FULLMOCK_KEY || 'class10ScienceFullMock1'] || window.class10ScienceFullMock1 || {};
   const sections = paper.sections || [];
   const root = document.getElementById('fullmock-root');
   if (!root) return;
@@ -30,6 +30,7 @@
             : q.question;
           html += '<div class="quiz-item" data-type="' + q.type + '" data-sec="' + sec.id + '" data-qi="' + i + '">';
           html += '<p class="question"><strong>' + n + '.</strong> ' + qText + ' <em>(' + q.marks + ' mark)</em></p>';
+          if (q.diagramSvg) html += '<div class="diagram-wrap" style="margin:10px 0;">' + q.diagramSvg + '</div>';
           html += '<div class="quiz-options">';
           q.options.forEach(function(opt, oi) {
             html += '<button type="button" class="mcq-option" data-index="' + oi + '">' + opt + '</button>';
@@ -39,6 +40,7 @@
           html += '<div class="quiz-item">';
           html += '<p class="question"><strong>' + n + '.</strong> Case Study <em>(' + q.marks + ' marks)</em></p>';
           html += '<p><strong>Passage:</strong> ' + q.passage + '</p>';
+          if (q.diagramSvg) html += '<div class="diagram-wrap" style="margin:10px 0;">' + q.diagramSvg + '</div>';
           q.questions.forEach(function(sq, si) {
             html += '<p>' + (si + 1) + ') ' + sq + '</p>';
           });
@@ -47,6 +49,7 @@
         } else {
           html += '<div class="quiz-item">';
           html += '<p class="question"><strong>' + n + '.</strong> ' + q.question + ' <em>(' + q.marks + ' marks)</em></p>';
+          if (q.diagramSvg) html += '<div class="diagram-wrap" style="margin:10px 0;">' + q.diagramSvg + '</div>';
           html += '<div class="model-ans" style="display:none;white-space:pre-line;margin-top:8px;border-top:1px solid #333;padding-top:8px;"></div>';
           html += '<input type="hidden" class="q-answer" value="' + (q.answer||'').replace(/"/g,'&quot;') + '"></div>';
         }

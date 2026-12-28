@@ -784,6 +784,12 @@ document.addEventListener('DOMContentLoaded', () => {
     fmLink.style.textDecoration = 'none';
     fmLink.innerHTML = '<div class="entity-emoji" style="font-size:42px;">📝</div><div class="entity-name" style="color:#4fd37a;">Full Mock Paper 1 (80 marks)</div><div class="entity-status" style="color:#4fd37a;">3 hours • Sections A/B/C</div><div style="margin-top:10px;"><span class="start-btn" style="display:inline-block;background:#4fd37a;color:#111;padding:6px 14px;border-radius:6px;font-weight:bold;">Start Full Mock</span></div>';
     grid.appendChild(fmLink);
+    const fmLink2 = document.createElement('a');
+    fmLink2.href = 'fullmock2.html';
+    fmLink2.className = 'entity-card'; fmLink2.style.border = '2px solid #4fd37a'; fmLink2.style.background = 'rgba(79,211,122,0.08)';
+    fmLink2.style.textDecoration = 'none';
+    fmLink2.innerHTML = '<div class="entity-emoji" style="font-size:42px;">📝</div><div class="entity-name" style="color:#4fd37a;">Full Mock Paper 2 (80 marks)</div><div class="entity-status" style="color:#4fd37a;">3 hours • Sections A/B/C</div><div style="margin-top:10px;"><span class="start-btn" style="display:inline-block;background:#4fd37a;color:#111;padding:6px 14px;border-radius:6px;font-weight:bold;">Start Full Mock</span></div>';
+    grid.appendChild(fmLink2);
   }
 
 
