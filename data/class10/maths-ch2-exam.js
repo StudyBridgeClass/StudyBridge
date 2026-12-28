@@ -1,0 +1,62 @@
+window.class10MathsCh2Exam = {
+  disclaimer: "Original board-style practice based on CBSE trends. Not official CBSE papers.",
+  mcqs: [
+    { level: "basic", question: "If one zero of x² + 3x + k is 2, then k is:", options: ["10", "−10", "5", "−5"], correct: 1, explanation: "p(2)=0 → 4+6+k=0 → k=−10." },
+    { level: "basic", question: "The zeroes of x² + 99x + 127 are:", options: ["both positive", "both negative", "one positive, one negative", "both equal"], correct: 1, explanation: "Sum=−99, product=127 → both negative." },
+    { level: "basic", question: "Quadratic polynomial with zeroes 3 and −4 is:", options: ["x² − x − 12", "x² + x − 12", "x² − 7x + 12", "x² + 7x + 12"], correct: 1, explanation: "Sum=−1, product=−12 → x²+x−12." },
+    { level: "basic", question: "A quadratic polynomial has at most how many zeroes?", options: ["1", "2", "3", "4"], correct: 1, explanation: "Degree 2 → at most 2 zeroes." },
+    { level: "standard", question: "If α, β are zeroes of x² − 6x + 4, then 1/α + 1/β =", options: ["3/2", "2/3", "3", "1/4"], correct: 0, explanation: "(α+β)/αβ = 6/4 = 3/2." },
+    { level: "standard", question: "If one zero of 2x² + 3x + k is 1/2, the other zero is:", options: ["−2", "2", "−1", "−1/2"], correct: 0, explanation: "Sum=−3/2; β = −3/2 − 1/2 = −2." },
+    { level: "standard", question: "Quadratic with zeroes 2+√3 and 2−√3 is:", options: ["x² − 4x + 1", "x² + 4x + 1", "x² − 4x − 1", "x² + 4x − 1"], correct: 0, explanation: "Sum=4, product=4−3=1 → x²−4x+1." },
+    { level: "basic", question: "Which is NOT a polynomial?", options: ["x² + 3x + 1", "5", "√x + 2", "x³ − 1"], correct: 2, explanation: "√x = x^(1/2) has fractional power." },
+    { level: "basic", question: "A degree 1 polynomial is called:", options: ["Linear", "Quadratic", "Cubic", "Constant"], correct: 0, explanation: "Degree 1 → linear." },
+    { level: "standard", question: "If graph of y=p(x) cuts x-axis at 3 points, number of zeroes is:", options: ["1", "2", "3", "Cannot say"], correct: 2, explanation: "Each x-intercept is a zero." },
+    { level: "standard", question: "If α, β are zeroes of ax²+bx+c, then α²+β² =", options: ["(b²−2ac)/a²", "(b²+2ac)/a²", "b²/a²", "c²/a²"], correct: 0, explanation: "(−b/a)² − 2(c/a) = (b²−2ac)/a²." },
+    { level: "basic", question: "Zeroes of x² − 4x + 4 are:", options: ["2, 2", "−2, −2", "4, 1", "−4, −1"], correct: 0, explanation: "(x−2)² → zeroes 2 and 2." },
+    { level: "standard", question: "If sum of zeroes of kx²+2x+3k equals their product, k =", options: ["2/3", "−2/3", "3/2", "1/3"], correct: 1, explanation: "Sum=−2/k, product=3. −2/k=3 → k=−2/3." },
+    { level: "standard", question: "If one zero of (a²+4)x²+13x+4a is reciprocal of the other, a =", options: ["1 or 2", "2 or −2", "1 or −1", "0"], correct: 1, explanation: "Product=1 → 4a/(a²+4)=1 → a²−4a+4=0 → a=2." },
+    { level: "basic", question: "A cubic polynomial has at most how many zeroes?", options: ["1", "2", "3", "4"], correct: 2, explanation: "Degree 3 → at most 3 zeroes." },
+    { level: "standard", question: "If α, β are zeroes of x²+x−2, then α/β + β/α =", options: ["−5/2", "5/2", "2", "−2"], correct: 0, explanation: "Zeroes 1, −2 → 1/(−2) + (−2)/1 = −5/2." },
+    { level: "basic", question: "Degree of the zero polynomial is:", options: ["0", "1", "Not defined", "Any positive integer"], correct: 2, explanation: "Zero polynomial (0) has no defined degree." },
+    { level: "standard", question: "If p(x)=2x²−3x+1, then p(1/2) =", options: ["0", "1", "−1", "1/2"], correct: 0, explanation: "2(1/4)−3(1/2)+1 = 0." },
+    { level: "standard", question: "Graph of a quadratic polynomial is a:", options: ["Straight line", "Circle", "Parabola", "Hyperbola"], correct: 2, explanation: "Quadratic graphs as a parabola." },
+    { level: "basic", question: "If (x−2) is a factor of x²+kx+2, then k =", options: ["2", "−2", "−3", "3"], correct: 2, explanation: "p(2)=0 → 4+2k+2=0 → k=−3." },
+    { level: "standard", question: "If α, β are zeroes of x²−3x+2, then α²+β² =", options: ["5", "9", "13", "1"], correct: 0, explanation: "Sum=3, prod=2 → 9−4=5." },
+    { level: "basic", question: "If a polynomial has no real zeroes, its graph:", options: ["cuts x-axis once", "cuts x-axis twice", "never meets x-axis", "touches x-axis"], correct: 2, explanation: "No real zeroes → no x-intercept." },
+    { level: "standard", question: "If zeroes of x²+px+q are 2 and −3, then:", options: ["p=1, q=−6", "p=−1, q=−6", "p=1, q=6", "p=−1, q=6"], correct: 0, explanation: "Sum=−1=−p → p=1; product=−6=q." },
+    { level: "standard", question: "If α, β are zeroes of x²−5x+6, then (α−β)² =", options: ["1", "4", "9", "25"], correct: 0, explanation: "(α+β)²−4αβ = 25−24 = 1." },
+    { level: "basic", question: "Which of these is a cubic polynomial?", options: ["2x+1", "x²−4", "x³−2x+5", "7"], correct: 2, explanation: "Highest power of x is 3." }
+  ],
+  assertionReason: [
+    { Assertion: "If the graph of a quadratic polynomial lies entirely above the x-axis, it has no real zeroes.", reason: "Zeroes are x-coordinates where y=p(x) meets the x-axis.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Above x-axis → no y=0 → no real zeroes." },
+    { Assertion: "For ax²+bx+c, sum of zeroes is −b/a.", reason: "ax²+bx+c = a(x−α)(x−β) = a[x²−(α+β)x+αβ].", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Comparing x-coeff: b=−a(α+β) → α+β=−b/a." },
+    { Assertion: "A quadratic polynomial can have at most 2 zeroes.", reason: "A degree n polynomial has at most n zeroes.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Degree 2 → at most 2 zeroes." },
+    { Assertion: "x² + 4 has no real zeroes.", reason: "x² ≥ 0 for real x, so x²+4 ≥ 4 > 0.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Always positive, never 0." },
+    { Assertion: "1/x is a polynomial.", reason: "Powers of variables in a polynomial must be non-negative integers.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "1/x=x⁻¹ not polynomial → A false, R true." },
+    { Assertion: "If α, β are zeroes of x²−5x+6, then α+β=5.", reason: "Sum of zeroes = c/a.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 2, explanation: "α+β=5 true, but sum is −b/a → R false." },
+    { Assertion: "A linear polynomial has exactly one zero.", reason: "ax+b=0 has a unique solution x=−b/a.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Unique root → exactly one zero." },
+    { Assertion: "Dividing p(x) by (x−k) gives remainder p(k).", reason: "p(x)=(x−k)q(x)+r; put x=k → p(k)=r.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Remainder theorem; R is its proof." },
+    { Assertion: "If both zeroes of ax²+bx+c are negative, then b/a > 0 and c/a > 0.", reason: "Sum = −b/a < 0 and product = c/a > 0.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Negative sum → b/a>0; positive product → c/a>0." },
+    { Assertion: "A cubic polynomial always has at least one real zero.", reason: "Odd-degree polynomial graphs always cross the x-axis at least once.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Odd degree → must cross x-axis." }
+  ],
+  shortAnswers: [
+    { level: "basic", question: "Find the zero of p(x) = 4x − 12.", answer: "4x−12=0 → x=3." },
+    { level: "basic", question: "Find sum of zeroes of 3x²−5x+2.", answer: "−b/a = 5/3." },
+    { level: "standard", question: "If α, β are zeroes of x²−4x+3, find α+β and αβ.", answer: "α+β=4, αβ=3." },
+    { level: "standard", question: "Form a quadratic with zeroes −2 and 5.", answer: "Sum=3, product=−10 → x²−3x−10." },
+    { level: "basic", question: "Degree of 7x⁴−3x³+2x−9?", answer: "4." },
+    { level: "standard", question: "If (x−3) is a factor of x²−4x+k, find k.", answer: "p(3)=0 → 9−12+k=0 → k=3." },
+    { level: "standard", question: "If α, β are zeroes of 2x²−5x+3, find α²+β².", answer: "α+β=5/2, αβ=3/2 → 25/4−3 = 13/4." },
+    { level: "basic", question: "How many zeroes can a linear polynomial have?", answer: "Exactly one." },
+    { level: "standard", question: "Remainder when x³−2x²+4x−5 ÷ (x−1)?", answer: "p(1)=1−2+4−5 = −2." },
+    { level: "standard", question: "Sum of zeroes of kx²+2x+3k equals product. Find k.", answer: "−2/k = 3 → k = −2/3." }
+  ],
+  longAnswers: [
+    { level: "standard", question: "Find zeroes of x²−8x+15 and verify relationship with coefficients.", answer: "1. x²−8x+15=0\n2. (x−3)(x−5)=0\n3. α=3, β=5\n4. Sum=8=−b/a ✓\n5. Product=15=c/a ✓", markingPoints: ["Factorisation", "Zeroes 3, 5", "Sum check", "Product check"] },
+    { level: "standard", question: "If α, β are zeroes of 2x²+5x−3, find quadratic with zeroes 2α, 2β.", answer: "1. α+β=−5/2, αβ=−3/2\n2. New sum=2(−5/2)=−5\n3. New product=4(−3/2)=−6\n4. x²+5x−6", markingPoints: ["Original sum/product", "New sum −5", "New product −6", "Polynomial x²+5x−6"] },
+    { level: "standard", question: "Divide 2x⁴+3x³−2x²−9x−12 by x²−3 and verify algorithm.", answer: "1. q=2x²+3x+4, r=0\n2. (x²−3)(2x²+3x+4)=2x⁴+3x³−2x²−9x−12 ✓", markingPoints: ["Quotient", "Remainder 0", "Verification"] },
+    { level: "standard", question: "Verify −1, 1, 2 are zeroes of x³−2x²−x+2 and check coefficient relation.", answer: "1. p(−1)=p(1)=p(2)=0\n2. Sum=2=−b/a ✓\n3. Pair-sum=−1=c/a ✓\n4. Product=−2=−d/a ✓", markingPoints: ["Check zeroes", "Sum", "Pair-sum", "Product"] },
+    { level: "standard", question: "Find zeroes of 6x²−7x−3 and verify relationship.", answer: "1. (3x+1)(2x−3)=0\n2. Zeroes −1/3, 3/2\n3. Sum=7/6=−b/a ✓\n4. Product=−1/2=c/a ✓", markingPoints: ["Factorisation", "Zeroes", "Sum check", "Product check"] },
+    { level: "standard", question: "Factorise x⁴+2x³−7x²−8x+12 given zeroes 1, 2, −2, −3; verify sum.", answer: "1. (x−1)(x−2)(x+2)(x+3)\n2. Expands to x⁴+2x³−7x²−8x+12 ✓\n3. Sum=−2=−b/a ✓", markingPoints: ["Factored form", "Expansion", "Sum check"] }
+  ]
+};
