@@ -106,6 +106,13 @@ const curriculum = {
         dataFile: 'data/class10/maths-ch7.js',
         dataRef: 'class10MathsCh7',
         available: true
+      },
+      {
+        id: 'class10-maths-ch8',
+        name: 'Ch 8: Introduction to Trigonometry',
+        dataFile: 'data/class10/maths-ch8.js',
+        dataRef: 'class10MathsCh8',
+        available: true
       }
         ],
         tabs: [{id:'startfromzero',label:'Start From Zero'},{id:'understand',label:'Understand'},{id:'examples',label:'Examples'},{id:'practice',label:'Practice'},{id:'exam',label:'Exam-Style Qs'},{id:'revision',label:'Revision'},{id:'mymistakes',label:'My Mistakes'}]
