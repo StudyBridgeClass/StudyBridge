@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
       quiz: raw.quiz || [],
       revision: raw.revision || [],
       // Class 10 diagnostic fields
-      understand: raw.understand || []
+      understand: raw.understand || [], startFromZero: raw.startFromZero || null
     };
   }
 
@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Build the tab-bar HTML from a subject's tabs config (defaults to the 9 English tabs).
   // Maths tabs are plain string IDs (e.g. 'learn'); English tabs are {id,label,badge} objects.
   function buildTabNav(subject) {
-    const tabs = isClass10Chapter() ? CLASS10_TABS : ((subject && subject.tabs) || DEFAULT_TABS);
+    const tabs = (subject && subject.id === 'maths10' && subject.tabs && subject.tabs.length) ? subject.tabs : (isClass10Chapter() ? CLASS10_TABS : ((subject && subject.tabs) || DEFAULT_TABS));
     const active = currentTab || 'summary';
     const isMathNoPractice = (currentUnitId === 'math-ch9' || currentUnitId === 'math-1-ch9' || currentUnitId === 'math-1-ch10' || currentUnitId === 'math-ch10' || currentUnitId === 'math-1-ch11' || currentUnitId === 'math-ch11' || currentUnitId === 'math-1-ch12' || currentUnitId === 'math-ch12' || (subject && subject.id === 'maths' && TAB_TOTALS.practice === 0));
     const items = tabs.map(tab => {
@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Tab IDs declared by the current subject (English: 9 {id,label} tabs; Maths: string IDs).
   function getTabIds(sub) {
-    if (isClass10Chapter()) return CLASS10_TABS.map(t => t.id);
+    if (sub && sub.id === 'maths10' && sub.tabs && sub.tabs.length) return sub.tabs.map(t => (typeof t === 'string' ? t : t.id)); if (isClass10Chapter()) return CLASS10_TABS.map(t => t.id);
     const tabs = (sub && sub.tabs) || DEFAULT_TABS;
     return tabs.map(t => (typeof t === 'string' ? t : t.id));
   }
@@ -1059,7 +1059,9 @@ document.addEventListener('DOMContentLoaded', () => {
         else renderMathRevision(studyContent);
         break;
       // ---- Class 10 diagnostic tabs ----
+      case 'startfromzero': renderClass10StartFromZero(studyContent); break;
       case 'understand': renderClass10Understand(studyContent); break;
+      case 'exam': renderClass10Pyqs(studyContent); break;
       case 'pyqs': renderClass10Pyqs(studyContent); break;
       case 'mocktest': renderClass10MockTest(studyContent); break;
     }
@@ -1978,7 +1980,48 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  function renderClass10Understand(container) {
+  function renderClass10StartFromZero(container) {
+  const d = data.startFromZero || {};
+  const intro = d.intro || '';
+  const diagnostic = d.diagnostic || [];
+  const refreshers = d.refreshers || [];
+  container.innerHTML = `<h2>Start From Zero</h2>
+    <div class="section-card" style="margin-bottom:12px;"><p>${escapeHtml(intro)}</p></div>
+    <h3>Quick Diagnostic — try these 5 questions</h3>
+    <div id="sfz-diag"></div>
+    <h3 style="margin-top:16px;">Refreshers</h3>
+    <div id="sfz-ref"></div>`;
+  const diag = document.getElementById('sfz-diag');
+  diagnostic.forEach((q, i) => {
+    const card = document.createElement('div');
+    card.className = 'quiz-item';
+    card.innerHTML = `<p class="question">${i + 1}. ${escapeHtml(q.question)}</p>
+      <div class="quiz-options" data-index="${i}">
+        ${(q.options || []).map((o, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(o)}</button>`).join('')}
+      </div>
+      <div class="fill-result" id="sfz_fb_${i}"></div>`;
+    diag.appendChild(card);
+    card.querySelectorAll('.mcq-option').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const oi = parseInt(e.target.dataset.index, 10);
+        const ok = oi === q.correct;
+        card.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; if (parseInt(b.dataset.index, 10) === q.correct) b.classList.add('correct'); });
+        if (!ok) e.target.classList.add('wrong');
+        const fb = document.getElementById('sfz_fb_' + i);
+        if (fb) { fb.className = 'fill-result ' + (ok ? 'correct' : 'wrong'); fb.innerHTML = (ok ? '✅ Correct! ' : '❌ Wrong. ') + escapeHtml(q.explanation || ''); }
+      });
+    });
+  });
+  const ref = document.getElementById('sfz-ref');
+  refreshers.forEach(r => {
+    const card = document.createElement('div');
+    card.className = 'section-card';
+    card.style.marginBottom = '10px';
+    card.innerHTML = `<h4>${escapeHtml(r.title || '')}</h4><p style="white-space:pre-line;">${escapeHtml(r.content || '')}</p>`;
+    ref.appendChild(card);
+  });
+}
+function renderClass10Understand(container) {
     const items = (data.understand || []);
     if (items.length === 0) {
       container.innerHTML = `
@@ -2289,7 +2332,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
             res.textContent = '✅ Correct! ' + (item.explanation || '');
           } else {
             res.className = 'fill-result wrong';
-            res.textContent = '❌ Wrong. ' + (item.explanation || '');
+            res.textContent = '❌ Wrong. ' + (item.explanation || ''); addMistake('Exam-Style', item.question || item.q || '', item.options[optIndex], item.options[item.correct], item.explanation || '');
           }
           btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
           optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.answer) b.classList.add('correct'); });
@@ -2315,7 +2358,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
             res.textContent = '✅ Correct! ' + (item.explanation || '');
           } else {
             res.className = 'fill-result wrong';
-            res.textContent = '❌ Wrong. ' + (item.explanation || '');
+            res.textContent = '❌ Wrong. ' + (item.explanation || ''); addMistake('Exam-Style', item.question || item.q || '', item.options[optIndex], item.options[item.correct], item.explanation || '');
           }
           btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
           optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.answer) b.classList.add('correct'); });
@@ -2985,6 +3028,11 @@ function renderClass10FullMock(container) {
     renderPaper();
   });
 }
+
+
+
+
+
 
 
 

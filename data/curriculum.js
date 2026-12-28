@@ -66,7 +66,7 @@ const curriculum = {
             available: true
           }
         ],
-        tabs: ['understand','examples','practice','exam','revision','mymistakes']
+        tabs: [{id:'startfromzero',label:'Start From Zero'},{id:'understand',label:'Understand'},{id:'examples',label:'Examples'},{id:'practice',label:'Practice'},{id:'exam',label:'Exam-Style Qs'},{id:'revision',label:'Revision'},{id:'mymistakes',label:'My Mistakes'}]
       }
       ]
     },
@@ -156,3 +156,4 @@ const curriculum = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = curriculum;
 }
+
