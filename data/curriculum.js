@@ -64,7 +64,14 @@ const curriculum = {
             dataFile: 'data/class10/maths-ch1.js',
             dataRef: 'class10MathsCh1',
             available: true
-          }
+      },
+      {
+        id: 'class10-maths-ch2',
+        name: 'Ch 2: Polynomials',
+        dataFile: 'data/class10/maths-ch2.js',
+        dataRef: 'class10MathsCh2',
+        available: true
+      }
         ],
         tabs: [{id:'startfromzero',label:'Start From Zero'},{id:'understand',label:'Understand'},{id:'examples',label:'Examples'},{id:'practice',label:'Practice'},{id:'exam',label:'Exam-Style Qs'},{id:'revision',label:'Revision'},{id:'mymistakes',label:'My Mistakes'}]
       }
