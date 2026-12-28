@@ -120,6 +120,13 @@ const curriculum = {
         dataFile: 'data/class10/maths-ch9.js',
         dataRef: 'class10MathsCh9',
         available: true
+      },
+      {
+        id: 'class10-maths-ch10',
+        name: 'Ch 10: Circles',
+        dataFile: 'data/class10/maths-ch10.js',
+        dataRef: 'class10MathsCh10',
+        available: true
       }
         ],
         tabs: [{id:'startfromzero',label:'Start From Zero'},{id:'understand',label:'Understand'},{id:'examples',label:'Examples'},{id:'practice',label:'Practice'},{id:'exam',label:'Exam-Style Qs'},{id:'revision',label:'Revision'},{id:'mymistakes',label:'My Mistakes'}]
