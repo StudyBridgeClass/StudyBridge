@@ -51,7 +51,23 @@ const curriculum = {
       { id: "class10-science-ch13", name: "Ch 13: Our Environment", dataFile: "data/class10/science-ch13.js", dataRef: "class10ScienceCh13", available: true },
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes']
-        }
+        },
+      {
+        id: 'maths10',
+        name: 'Maths (Class 10)',
+        emoji: '📐',
+        available: true,
+        units: [
+          {
+            id: 'class10-maths-ch1',
+            name: 'Ch 1: Real Numbers',
+            dataFile: 'data/class10/maths-ch1.js',
+            dataRef: 'class10MathsCh1',
+            available: true
+          }
+        ],
+        tabs: ['understand','examples','practice','exam','revision','mymistakes']
+      }
       ]
     },
     {

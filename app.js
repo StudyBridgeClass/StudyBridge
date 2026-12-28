@@ -2807,13 +2807,18 @@ function renderClass10Practice(container) {
       questions.forEach(function(q, i) {
         var opts = qsEl.querySelector('.quiz-options[data-index="' + i + '"]');
         if (!opts) return;
-        var selected = -1;
-        opts.querySelectorAll('.mcq-option').forEach(function(b) {
-          var oi = parseInt(b.dataset.index, 10);
-          if (b.classList.contains('selected')) selected = oi;
-          if (oi === q.correct) b.classList.add('correct');
-          b.disabled = true;
-        });
+    var selected = -1;
+    opts.querySelectorAll('.mcq-option').forEach(function(b) {
+      var oi = parseInt(b.dataset.index, 10);
+      if (b.classList.contains('selected')) selected = oi;
+    });
+    opts.querySelectorAll('.mcq-option').forEach(function(b) {
+      var oi = parseInt(b.dataset.index, 10);
+      b.classList.remove('selected');
+      if (oi === q.correct) b.classList.add('correct');
+      if (selected !== -1 && selected !== q.correct && oi === selected) b.classList.add('wrong');
+      b.disabled = true;
+    });
         if (selected === q.correct) score++;
         var fb = document.getElementById('c10_mock_fb_' + i);
         if (fb) {
