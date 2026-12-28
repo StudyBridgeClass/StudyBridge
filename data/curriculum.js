@@ -71,6 +71,13 @@ const curriculum = {
         dataFile: 'data/class10/maths-ch2.js',
         dataRef: 'class10MathsCh2',
         available: true
+      },
+      {
+        id: 'class10-maths-ch3',
+        name: 'Ch 3: Pair of Linear Equations',
+        dataFile: 'data/class10/maths-ch3.js',
+        dataRef: 'class10MathsCh3',
+        available: true
       }
         ],
         tabs: [{id:'startfromzero',label:'Start From Zero'},{id:'understand',label:'Understand'},{id:'examples',label:'Examples'},{id:'practice',label:'Practice'},{id:'exam',label:'Exam-Style Qs'},{id:'revision',label:'Revision'},{id:'mymistakes',label:'My Mistakes'}]

@@ -1,0 +1,62 @@
+window.class10MathsCh3Exam = {
+  disclaimer: "Original board-style practice based on CBSE trends. Not official CBSE papers.",
+  mcqs: [
+    { level: "basic", question: "If x + y = 7 and x − y = 3, then x =", options: ["5", "2", "4", "10"], correct: 0, explanation: "Add: 2x=10 → x=5." },
+    { level: "basic", question: "The pair 2x + y = 6 and x + y = 4 has solution:", options: ["(2, 2)", "(1, 3)", "(3, 1)", "(0, 6)"], correct: 0, explanation: "Subtract: x=2, then y=2." },
+    { level: "basic", question: "If a₁/a₂ = b₁/b₂ = c₁/c₂, the lines are:", options: ["Parallel", "Coincident", "Intersecting", "Perpendicular"], correct: 1, explanation: "All ratios equal → same line → coincident." },
+    { level: "basic", question: "A system with no solution is called:", options: ["Consistent", "Inconsistent", "Dependent", "Identical"], correct: 1, explanation: "No common solution → inconsistent." },
+    { level: "basic", question: "The graph of 2x + y = 4 passes through:", options: ["(2, 0)", "(0, 4)", "(1, 2)", "All of these"], correct: 3, explanation: "(2,0)→4 ✓; (0,4)→4 ✓; (1,2)→4 ✓." },
+    { level: "basic", question: "If x = 2y and x + y = 9, then y =", options: ["3", "6", "2", "4"], correct: 0, explanation: "2y+y=9 → y=3." },
+    { level: "basic", question: "For parallel lines, which is true?", options: ["a₁/a₂ = b₁/b₂ = c₁/c₂", "a₁/a₂ = b₁/b₂ ≠ c₁/c₂", "a₁/a₂ ≠ b₁/b₂", "a₁/a₂ = c₁/c₂"], correct: 1, explanation: "Equal a,b ratios, different c ratio." },
+    { level: "basic", question: "The number of solutions of a consistent pair with intersecting lines:", options: ["0", "1", "2", "Infinite"], correct: 1, explanation: "Intersecting → exactly 1 point." },
+    { level: "standard", question: "If 3x + 2y = 12 and x = y, then x =", options: ["12/5", "5/12", "3", "4"], correct: 0, explanation: "3x+2x=12 → 5x=12 → x=12/5." },
+    { level: "standard", question: "The pair 4x + 6y = 12 and 2x + 3y = 6 has:", options: ["Unique solution", "No solution", "Infinitely many solutions", "Two solutions"], correct: 2, explanation: "Ratios all = 1/2 → coincident." },
+    { level: "standard", question: "If x/2 + y/3 = 1 and x − y = 1, then y =", options: ["3/5", "1/5", "5/3", "−1/5"], correct: 0, explanation: "3x+2y=6; x=y+1 → 3y+3+2y=6 → 5y=3 → y=3/5." },
+    { level: "standard", question: "For what k do 2x + 3y = 5 and 4x + ky = 10 have infinitely many solutions?", options: ["3", "6", "9", "12"], correct: 1, explanation: "2/4 = 3/k = 5/10 → k=6." },
+    { level: "standard", question: "The pair x + 2y = 4 and 2x + 4y = 8 has:", options: ["No solution", "Unique solution", "Infinitely many solutions", "Exactly 2"], correct: 2, explanation: "All ratios = 1/2 → coincident." },
+    { level: "standard", question: "If 2x − y = 4 and x + y = 5, then x =", options: ["3", "2", "1", "4"], correct: 0, explanation: "Add: 3x=9 → x=3." },
+    { level: "standard", question: "Which pair is inconsistent?", options: ["x + y = 5, x − y = 1", "x + y = 4, 2x + 2y = 10", "2x + y = 4, 4x + 2y = 8", "x + 2y = 3, 2x + 4y = 6"], correct: 1, explanation: "1/2 = 1/2 ≠ 4/10 → parallel." },
+    { level: "standard", question: "If 3x − y = 7 and x + y = 5, then y =", options: ["2", "3", "1", "4"], correct: 0, explanation: "4x=12 → x=3; y=2." },
+    { level: "standard", question: "The equations x + y = 3 and 2x + 2y = 7 are:", options: ["Consistent", "Inconsistent", "Coincident", "Same line"], correct: 1, explanation: "1/2 = 1/2 ≠ 3/7 → parallel." },
+    { level: "standard", question: "If x + 2y = 8 and 3x − y = 3, then y =", options: ["3", "2", "1", "4"], correct: 0, explanation: "x=2, y=3." },
+    { level: "standard", question: "Two numbers sum to 20 and differ by 4. Smaller number is:", options: ["8", "10", "12", "6"], correct: 0, explanation: "x=12, y=8 → smaller 8." },
+    { level: "standard", question: "For what k do kx + 3y = 5 and 2x + 6y = 10 have infinitely many solutions?", options: ["1", "2", "3", "4"], correct: 0, explanation: "k/2 = 3/6 = 5/10 → k=1." },
+    { level: "standard", question: "A father is 3 times as old as his son. Sum of ages is 48. Son's age:", options: ["12", "36", "10", "14"], correct: 0, explanation: "4s=48 → s=12." },
+    { level: "standard", question: "The lines x = 2 and y = 3 intersect at:", options: ["(2, 3)", "(3, 2)", "(0, 0)", "(2, 0)"], correct: 0, explanation: "Point (2,3)." },
+    { level: "standard", question: "If 5x + 2y = 16 and 3x − 2y = 0, then x =", options: ["2", "1", "3", "4"], correct: 0, explanation: "8x=16 → x=2." },
+    { level: "standard", question: "For 2x + 3y = 9 and 4x + 6y = 18, the pair is:", options: ["Inconsistent", "Unique solution", "Infinitely many solutions", "Parallel"], correct: 2, explanation: "All ratios = 1/2 → coincident." },
+    { level: "standard", question: "If 2x + y = 8 and x − y = 1, then x + y =", options: ["5", "4", "6", "7"], correct: 0, explanation: "x=3, y=2 → 5." }
+  ],
+  assertionReason: [
+    { Assertion: "The pair x + y = 5 and x − y = 1 has a unique solution.", reason: "a₁/a₂ ≠ b₁/b₂ for these equations.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "1 ≠ −1 → intersecting → unique." },
+    { Assertion: "Parallel lines have no common solution.", reason: "Parallel lines never meet.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "No intersection → no solution." },
+    { Assertion: "2x + 2y = 4 and x + y = 2 have infinitely many solutions.", reason: "The equations are proportional.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "2/1 = 2/1 = 4/2 → coincident." },
+    { Assertion: "A consistent pair can have infinitely many solutions.", reason: "Consistent means at least one solution.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Consistent includes unique or infinite." },
+    { Assertion: "x + y = 3 and 2x + 2y = 7 is inconsistent.", reason: "a₁/a₂ = b₁/b₂ ≠ c₁/c₂.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "1/2=1/2≠3/7 → parallel." },
+    { Assertion: "A pair of linear equations can have exactly two solutions.", reason: "Two straight lines can meet at only one point.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "Can't have 2; A false, R true." },
+    { Assertion: "Solution of x + y = 4 and x − y = 0 is (2, 2).", reason: "x = y and 2x = 4.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "x=y=2." },
+    { Assertion: "A pair is consistent if lines intersect at one point.", reason: "Intersecting lines have one common point.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "One point = unique solution." },
+    { Assertion: "If a₁/a₂ = b₁/b₂, lines must be parallel.", reason: "They may also be coincident.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "Equal a,b ratios → parallel OR coincident." },
+    { Assertion: "The pair 2x + 3y = 6 and 4x + 6y = 12 has infinitely many solutions.", reason: "2/4 = 3/6 = 6/12.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is NOT the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "All ratios equal → coincident." }
+  ],
+  shortAnswers: [
+    { level: "basic", question: "Solve x + y = 6 and x − y = 2.", answer: "Add: 2x=8 → x=4; y=2." },
+    { level: "basic", question: "Check if (2, 3) satisfies 2x + y = 7.", answer: "2(2)+3 = 7 ✓." },
+    { level: "standard", question: "Solve by substitution: x + y = 5, 2x − y = 4.", answer: "x=3, y=2." },
+    { level: "standard", question: "For what k are 2x + 3y = 5 and 4x + ky = 10 coincident?", answer: "k=6." },
+    { level: "basic", question: "Are lines x + y = 4 and 2x + 2y = 9 consistent?", answer: "No (parallel, inconsistent)." },
+    { level: "standard", question: "The sum of two numbers is 15, difference 3. Find them.", answer: "9 and 6." },
+    { level: "standard", question: "Solve 3x + 2y = 12 and x = y.", answer: "x = y = 12/5." },
+    { level: "basic", question: "How many solutions does a coincident pair have?", answer: "Infinitely many." },
+    { level: "standard", question: "Solve 2x + y = 8 and x − y = 1.", answer: "x=3, y=2." },
+    { level: "standard", question: "For what k do kx + 2y = 5 and 3x + 6y = 10 have no solution?", answer: "k/3 = 2/6 ≠ 5/10 → k=1 gives 1/3 = 1/3 ≠ 1/2 → parallel → no solution, so k=1." }
+  ],
+  longAnswers: [
+    { level: "standard", question: "Solve graphically: x + y = 5 and x − y = 1.", answer: "1. Line 1: points (0,5), (5,0)\n2. Line 2: points (0,−1), (1,0)\n3. They intersect at (3, 2)\n4. Check: 3+2=5 ✓, 3−2=1 ✓", markingPoints: ["Points on both lines", "Intersection (3,2)", "Verification"] },
+    { level: "standard", question: "Solve 2x + 3y = 11 and 2x − 4y = −24 by elimination.", answer: "1. Subtract: 7y = 35 → y = 5\n2. Put y=5: 2x + 15 = 11 → 2x = −4 → x = −2\n3. Solution: x=−2, y=5\n4. Check: 2(−2)+3(5)=11 ✓; 2(−2)−4(5)=−24 ✓", markingPoints: ["Eliminate x", "y=5", "x=−2", "Check"] },
+    { level: "standard", question: "The sum of a two-digit number and the number formed by reversing its digits is 66. If digits differ by 2, find the number.", answer: "1. Let number = 10a + b\n2. (10a+b)+(10b+a)=66 → 11(a+b)=66 → a+b=6\n3. a−b=2 → a=4, b=2\n4. Number = 42", markingPoints: ["Form equations", "a+b=6", "a=4, b=2", "Number 42"] },
+    { level: "standard", question: "For what values of k does 2x + 3y = 7 and (k−1)x + (k+2)y = 3k have infinitely many solutions?", answer: "1. Need 2/(k−1) = 3/(k+2) = 7/(3k)\n2. From first two: 2(k+2)=3(k−1) → 2k+4=3k−3 → k=7\n3. Check third: 7/(21) = 1/3; 2/6 = 1/3 ✓\n4. So k=7", markingPoints: ["Ratio condition", "k=7", "Check third ratio"] },
+    { level: "standard", question: "A boat goes 30 km upstream and 44 km downstream in 10 hours. In 13 hours it can go 40 km upstream and 55 km downstream. Find speed of boat and stream.", answer: "1. Let boat speed = b, stream = s. Upstream = b−s, downstream = b+s.\n2. 30/(b−s) + 44/(b+s) = 10\n3. 40/(b−s) + 55/(b+s) = 13\n4. Let u=1/(b−s), v=1/(b+s): 30u+44v=10, 40u+55v=13\n5. Solve: u=1/5, v=1/11 → b−s=5, b+s=11 → b=8, s=3", markingPoints: ["Variables", "Two equations", "u,v solution", "b=8, s=3"] },
+    { level: "standard", question: "Solve: 5/(x+y) − 2/(x−y) = −1 and 15/(x+y) + 7/(x−y) = 10.", answer: "1. Let u=1/(x+y), v=1/(x−y)\n2. 5u − 2v = −1; 15u + 7v = 10\n3. Multiply first by 3: 15u − 6v = −3; subtract from second: 13v = 13 → v = 1\n4. 5u − 2 = −1 → u = 1/5\n5. x+y=5, x−y=1 → x=3, y=2", markingPoints: ["Substitution u,v", "v=1, u=1/5", "x=3, y=2"] }
+  ]
+};
