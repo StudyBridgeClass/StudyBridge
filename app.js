@@ -2193,6 +2193,32 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
       class10PracticeAnswers[qIndex] = optIndex;
       localStorage.setItem(storeKey, JSON.stringify(class10PracticeAnswers));
       updateClass10PracticeBadge();
+      // --- REAL-TIME MY MISTAKES ---
+      if (!isCorrect) {
+        const mistakeObj = {
+          type: 'Practice',
+          question: item.question,
+          options: item.options || [],
+          yourAnswer: optIndex,
+          correctAnswer: item.answer,
+          diagnosis: (item.diagnosis && item.diagnosis[optIndex]) || '',
+          improveHint: item.improveHint || '',
+          mistakeType: item.mistakeType || '',
+          unitId: currentUnitId,
+          timestamp: Date.now()
+        };
+        const mKey = 'sb10_mistakes_' + currentUnitId;
+        let existing = [];
+        try { existing = JSON.parse(localStorage.getItem(mKey) || '[]'); } catch(e) {}
+        const foundIdx = existing.findIndex(x => x.question === mistakeObj.question);
+        if (foundIdx >= 0) existing[foundIdx] = mistakeObj; else existing.unshift(mistakeObj);
+        localStorage.setItem(mKey, JSON.stringify(existing));
+        mistakes = mistakes.filter(m => m.question !== mistakeObj.question);
+        mistakes.unshift(mistakeObj);
+        if (currentTab === 'mymistakes') {
+          renderMyMistakes(document.getElementById('study-content'));
+        }
+      }
     });
   });
 }
@@ -2368,6 +2394,16 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
   }
 
   function renderMyMistakes(container) {
+  if (currentUnitId && currentUnitId.startsWith('class10-maths-')) {
+    try {
+      const saved = JSON.parse(localStorage.getItem('sb10_mistakes_' + currentUnitId) || '[]');
+      if (Array.isArray(saved) && saved.length) {
+        saved.forEach(sm => {
+          if (!mistakes.some(m => m.question === sm.question)) mistakes.push(sm);
+        });
+      }
+    } catch(e) {}
+  }
     if (mistakes.length === 0) {
       container.innerHTML = `
         <h2>My Mistakes</h2>
