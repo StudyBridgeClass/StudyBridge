@@ -148,6 +148,13 @@ const curriculum = {
         dataFile: 'data/class10/maths-ch13.js',
         dataRef: 'class10MathsCh13',
         available: true
+      },
+      {
+        id: 'class10-maths-ch14',
+        name: 'Ch 14: Probability',
+        dataFile: 'data/class10/maths-ch14.js',
+        dataRef: 'class10MathsCh14',
+        available: true
       }
         ],
         tabs: [{id:'startfromzero',label:'Start From Zero'},{id:'understand',label:'Understand'},{id:'examples',label:'Examples'},{id:'practice',label:'Practice'},{id:'exam',label:'Exam-Style Qs'},{id:'revision',label:'Revision'},{id:'mymistakes',label:'My Mistakes'}]
