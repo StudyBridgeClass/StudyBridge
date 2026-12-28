@@ -2072,7 +2072,7 @@ function renderClass10Practice(container) {
         <div class="quiz-options" data-index="${i}">
           ${(q.options || []).map((opt, oi) => `<button type="button" class="mcq-option" data-index="${oi}">${escapeHtml(opt)}</button>`).join('')}
         </div>
-        <div class="fill-result" id="c10p_fb_${i}"></div>
+        <div class="hint-ladder" id="c10p_hint_${i}" style="margin-top:8px;">${(q.hints||[]).map((h,hi)=>`<button type="button" class="btn hint-btn" data-idx="${i}" data-level="${hi}" style="margin-right:6px;padding:4px 10px;font-size:12px;">Hint ${hi+1}</button>`).join("")}<div class="hint-box" id="c10p_hint_box_${i}" style="margin-top:8px;padding:8px 10px;background:var(--card-bg);border-left:3px solid var(--accent);border-radius:6px;font-size:0.9rem;display:none;"></div></div><div class="fill-result" id="c10p_fb_${i}"></div>
       </div>
     `).join('')}
   `;
@@ -2087,7 +2087,7 @@ function renderClass10Practice(container) {
     const isCorrect = ans === q.answer;
     optsContainer.querySelectorAll('.mcq-option').forEach(b => {
       const oi = parseInt(b.dataset.index, 10);
-      if (oi === ans) b.classList.add(isCorrect ? 'correct' : 'wrong');
+      if (oi === ans) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === q.answer) b.classList.add('correct');
       b.disabled = true;
     });
     if (isCorrect) {
@@ -2112,7 +2112,21 @@ function renderClass10Practice(container) {
     });
   }
 
-  container.querySelectorAll('.mcq-option').forEach(btn => {
+  container.querySelectorAll('.hint-btn').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    const idx = parseInt(e.target.dataset.idx, 10);
+    const level = parseInt(e.target.dataset.level, 10);
+    const q = items[idx];
+    if (!q || !q.hints || !q.hints[level]) return;
+    const box = document.getElementById('c10p_hint_box_' + idx);
+    if (!box) return;
+    box.style.display = 'block';
+    box.innerHTML = (box.dataset.shown ? box.innerHTML + '<br>' : '') + '<strong>Hint ' + (level + 1) + ':</strong> ' + escapeHtml(q.hints[level]);
+    box.dataset.shown = '1';
+    e.target.disabled = true;
+  });
+});
+container.querySelectorAll('.mcq-option').forEach(btn => {
     btn.addEventListener('click', (e) => {
       const btnEl = e.target;
       const optIndex = parseInt(btnEl.dataset.index, 10);
@@ -2129,7 +2143,7 @@ function renderClass10Practice(container) {
         fb.className = 'fill-result wrong';
         fb.innerHTML = '❌ Wrong' + (diag ? '<br>' + escapeHtml(diag) : '') + (item.improveHint ? '<br><em>' + escapeHtml(item.improveHint) + '</em>' : '');
       }
-      optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+      optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.answer) b.classList.add('correct'); });
       btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
 
       // Save to localStorage
@@ -2278,7 +2292,7 @@ function renderClass10Practice(container) {
             res.textContent = '❌ Wrong. ' + (item.explanation || '');
           }
           btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
-          optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+          optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.answer) b.classList.add('correct'); });
         window._c10PyqSaved['mcq_' + qIndex] = optIndex;
         localStorage.setItem(pyqStoreKey, JSON.stringify(window._c10PyqSaved));
         if (typeof updateClass10PyqBadge === 'function') updateClass10PyqBadge();
@@ -2304,7 +2318,7 @@ function renderClass10Practice(container) {
             res.textContent = '❌ Wrong. ' + (item.explanation || '');
           }
           btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
-          optsContainer.querySelectorAll('.mcq-option').forEach(b => { b.disabled = true; });
+          optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.answer) b.classList.add('correct'); });
         });
       });
     });
@@ -2971,6 +2985,11 @@ function renderClass10FullMock(container) {
     renderPaper();
   });
 }
+
+
+
+
+
 
 
 
