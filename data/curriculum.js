@@ -275,7 +275,9 @@ const curriculum = {
           name: 'Social Science — History',
           emoji: '🌍',
           available: true,
-          units: [],
+          units: [
+          { id: 'class10-sst-history-ch1', name: "Ch 1: The Rise of Nationalism in Europe", dataFile: 'data/class10/sst-history-ch1.js', dataRef: 'class10SstHistoryCh1', available: true }
+        ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
             { id: 'characters', label: '👥 Characters' },
