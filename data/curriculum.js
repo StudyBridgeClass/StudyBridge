@@ -279,7 +279,8 @@ const curriculum = {
           { id: 'class10-sst-history-ch1', name: "Ch 1: The Rise of Nationalism in Europe", dataFile: 'data/class10/sst-history-ch1.js', dataRef: 'class10SstHistoryCh1', available: true },
           { id: 'class10-sst-history-ch2', name: "Ch 2: Nationalism in India", dataFile: 'data/class10/sst-history-ch2.js', dataRef: 'class10SstHistoryCh2', available: true },
           { id: 'class10-sst-history-ch3', name: "Ch 3: The Making of a Global World", dataFile: 'data/class10/sst-history-ch3.js', dataRef: 'class10SstHistoryCh3', available: true },
-          { id: 'class10-sst-history-ch4', name: "Ch 4: The Age of Industrialisation", dataFile: 'data/class10/sst-history-ch4.js', dataRef: 'class10SstHistoryCh4', available: true }
+          { id: 'class10-sst-history-ch4', name: "Ch 4: The Age of Industrialisation", dataFile: 'data/class10/sst-history-ch4.js', dataRef: 'class10SstHistoryCh4', available: true },
+          { id: 'class10-sst-history-ch5', name: "Ch 5: Print Culture and the Modern World", dataFile: 'data/class10/sst-history-ch5.js', dataRef: 'class10SstHistoryCh5', available: true }
         ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
