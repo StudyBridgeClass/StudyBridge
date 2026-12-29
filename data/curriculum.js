@@ -158,9 +158,7 @@ const curriculum = {
       }
         ],
         tabs: [{id:'startfromzero',label:'Start From Zero'},{id:'understand',label:'Understand'},{id:'examples',label:'Examples'},{id:'practice',label:'Practice'},{id:'exam',label:'Exam-Style Qs'},{id:'revision',label:'Revision'},{id:'mymistakes',label:'My Mistakes'}]
-      }
-      ]
-    },
+      },
       {
         id: 'english10',
         name: 'English (Class 10)',
@@ -181,6 +179,8 @@ const curriculum = {
           { id: 'mymistakes', label: '💥 My Mistakes' }
         ]
       }
+      ]
+    },
     {
       id: 'class-1',
       name: 'Class 1',
