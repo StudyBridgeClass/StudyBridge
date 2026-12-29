@@ -160,8 +160,8 @@ const curriculum = {
         tabs: [{id:'startfromzero',label:'Start From Zero'},{id:'understand',label:'Understand'},{id:'examples',label:'Examples'},{id:'practice',label:'Practice'},{id:'exam',label:'Exam-Style Qs'},{id:'revision',label:'Revision'},{id:'mymistakes',label:'My Mistakes'}]
       },
       {
-        id: 'english10',
-        name: 'English (Class 10)',
+        id: 'english10-ff',
+        name: 'English — First Flight',
         emoji: '📘',
         available: true,
         units: [
@@ -175,6 +175,24 @@ const curriculum = {
           { id: 'class10-english-ch8', name: 'Ch 8: The Sermon at Benares', dataFile: 'data/class10/english-ch8.js', dataRef: 'class10EnglishCh8', available: true },
           { id: 'class10-english-ch9', name: 'Ch 9: The Proposal', dataFile: 'data/class10/english-ch9.js', dataRef: 'class10EnglishCh9', available: true }
         ],
+        tabs: [
+          { id: 'summary', label: '📖 Summary' },
+          { id: 'characters', label: '👥 Characters' },
+          { id: 'mcqs', label: '✅ MCQs' },
+          { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+          { id: 'truefalse', label: '✔️ True/False' },
+          { id: 'important', label: '⭐ Important Questions' },
+          { id: 'wordmeanings', label: '📚 Word Meanings' },
+          { id: 'quickrevision', label: '⚡ Quick Revision' },
+          { id: 'mymistakes', label: '💥 My Mistakes' }
+        ]
+      },
+      {
+        id: 'english10-fw',
+        name: 'English — Footprints Without Feet',
+        emoji: '📗',
+        available: true,
+        units: [],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
           { id: 'characters', label: '👥 Characters' },
