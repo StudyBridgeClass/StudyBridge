@@ -799,6 +799,15 @@ document.addEventListener('DOMContentLoaded', () => {
     mf.innerHTML = '<div class="entity-emoji" style="font-size:42px;">🧮</div><div class="entity-name" style="color:#4fd37a;">Maths Full Mock Paper 1 (80 marks)</div><div class="entity-status" style="color:#4fd37a;">3 hours • Sections A–E</div><div style="margin-top:10px;"><span class="start-btn" style="display:inline-block;background:#4fd37a;color:#111;padding:6px 14px;border-radius:6px;font-weight:bold;">Start Maths Mock</span></div>';
     grid.appendChild(mf);
   }
+  if (currentClassId === 'class10' && (currentSubjectId === 'maths10' || currentSubjectId === 'maths')) {
+    const mf2 = document.createElement('a');
+    mf2.href = 'mathsfullmock2.html';
+    mf2.className = 'entity-card'; mf2.style.border = '2px solid #4fd37a'; mf2.style.background = 'rgba(79,211,122,0.08)';
+    mf2.style.textDecoration = 'none';
+    mf2.innerHTML = '<div class="entity-emoji" style="font-size:42px;">🧮</div><div class="entity-name" style="color:#4fd37a;">Maths Full Mock Paper 2 (80 marks)</div><div class="entity-status" style="color:#4fd37a;">3 hours • Sections A–E</div><div style="margin-top:10px;"><span class="start-btn" style="display:inline-block;background:#4fd37a;color:#111;padding:6px 14px;border-radius:6px;font-weight:bold;">Start Maths Mock</span></div>';
+    grid.appendChild(mf2);
+  }
+
 
 
 
