@@ -173,7 +173,7 @@ const curriculum = {
           { id: 'mcqs', label: '✅ MCQs' },
           { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
           { id: 'truefalse', label: '✔️ True/False' },
-          { id: 'importantqs', label: '⭐ Important Questions' },
+          { id: 'important', label: '⭐ Important Questions' },
           { id: 'wordmeanings', label: '📚 Word Meanings' },
           { id: 'quickrevision', label: '⚡ Quick Revision' },
           { id: 'mymistakes', label: '💥 My Mistakes' }

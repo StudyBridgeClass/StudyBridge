@@ -886,6 +886,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---- Unit View ----
   function renderUnitView() {
+    if (currentUnitId) { try { loadUnitData(currentUnitId); } catch(e) {} }
     const cls = curriculum.getClass(currentClassId);
     const sub = curriculum.getSubject(currentClassId, currentSubjectId);
     const unit = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
@@ -939,6 +940,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ---- Study View (reuses existing tab interface) ----
   function renderStudyView() {
+    if (currentUnitId) { try { loadUnitData(currentUnitId); } catch(e) {} }
   const _fu = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
   if (_fu && _fu.isFullMock) {
     const _fc = document.getElementById('study-content') || document.getElementById('content');
