@@ -170,7 +170,8 @@ const curriculum = {
           { id: 'class10-english-ch3', name: 'Ch 3: Two Stories about Flying', dataFile: 'data/class10/english-ch3.js', dataRef: 'class10EnglishCh3', available: true },
           { id: 'class10-english-ch4', name: 'Ch 4: From the Diary of Anne Frank', dataFile: 'data/class10/english-ch4.js', dataRef: 'class10EnglishCh4', available: true },
           { id: 'class10-english-ch5', name: 'Ch 5: Glimpses of India', dataFile: 'data/class10/english-ch5.js', dataRef: 'class10EnglishCh5', available: true },
-          { id: 'class10-english-ch6', name: 'Ch 6: Mijbil the Otter', dataFile: 'data/class10/english-ch6.js', dataRef: 'class10EnglishCh6', available: true }
+          { id: 'class10-english-ch6', name: 'Ch 6: Mijbil the Otter', dataFile: 'data/class10/english-ch6.js', dataRef: 'class10EnglishCh6', available: true },
+          { id: 'class10-english-ch7', name: 'Ch 7: Madam Rides the Bus', dataFile: 'data/class10/english-ch7.js', dataRef: 'class10EnglishCh7', available: true }
         ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
