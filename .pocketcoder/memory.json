@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "facts": {
+    "project_structure": {
+      "value": "list_files .\\",
+      "fact_type": "pointer",
+      "category": "project",
+      "created": "2026-12-28T21:25:27.995235",
+      "ttl_days": 30,
+      "source": "tool"
+    },
+    "visible_folders": {
+      "value": "assets, data",
+      "fact_type": "value",
+      "category": "project",
+      "created": "2026-12-28T21:25:27.996328",
+      "ttl_days": 1,
+      "source": "tool"
+    },
+    "files_count": {
+      "value": "24",
+      "fact_type": "value",
+      "category": "project",
+      "created": "2026-12-28T21:25:27.996880",
+      "ttl_days": 1,
+      "source": "tool"
+    }
+  },
+  "meta": {
+    "created": "2026-12-28T21:23:15.174728",
+    "last_cleanup": null,
+    "requests_since_cleanup": 6
+  }
+}
