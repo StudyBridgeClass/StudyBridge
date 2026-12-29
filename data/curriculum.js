@@ -200,7 +200,8 @@ const curriculum = {
           { id: 'class10-english-fw-ch5', name: "Ch 5: Footprints Without Feet", dataFile: 'data/class10/english-fw-ch5.js', dataRef: 'class10EnglishFwCh5', available: true },
           { id: 'class10-english-fw-ch6', name: "Ch 6: The Making of a Scientist", dataFile: 'data/class10/english-fw-ch6.js', dataRef: 'class10EnglishFwCh6', available: true },
           { id: 'class10-english-fw-ch7', name: "Ch 7: The Necklace", dataFile: 'data/class10/english-fw-ch7.js', dataRef: 'class10EnglishFwCh7', available: true },
-          { id: 'class10-english-fw-ch8', name: "Ch 8: Bholi", dataFile: 'data/class10/english-fw-ch8.js', dataRef: 'class10EnglishFwCh8', available: true }
+          { id: 'class10-english-fw-ch8', name: "Ch 8: Bholi", dataFile: 'data/class10/english-fw-ch8.js', dataRef: 'class10EnglishFwCh8', available: true },
+          { id: 'class10-english-fw-ch9', name: "Ch 9: The Book That Saved the Earth", dataFile: 'data/class10/english-fw-ch9.js', dataRef: 'class10EnglishFwCh9', available: true }
         ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
