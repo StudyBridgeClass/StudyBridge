@@ -253,7 +253,9 @@ const curriculum = {
         name: 'Hindi — Sanchayan (संचयन)',
         emoji: '📙',
         available: true,
-        units: [],
+        units: [
+          { id: 'class10-hindi-sanchayan-ch1', name: "Ch 1: हरिहर काका", dataFile: 'data/class10/hindi-sanchayan-ch1.js', dataRef: 'class10HindiSanchayanCh1', available: true }
+        ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
           { id: 'characters', label: '👥 Characters' },
