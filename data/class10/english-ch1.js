@@ -80,3 +80,5 @@ const class10EnglishCh1 = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = class10EnglishCh1;
 }
+
+window.class10EnglishCh1 = class10EnglishCh1;
