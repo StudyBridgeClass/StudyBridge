@@ -222,7 +222,8 @@ const curriculum = {
         available: true,
         units: [
           { id: 'class10-hindi-sparsh-ch1', name: "Ch 1: साखी (कबीर)", dataFile: 'data/class10/hindi-sparsh-ch1.js', dataRef: 'class10HindiSparshCh1', available: true },
-          { id: 'class10-hindi-sparsh-ch2', name: "Ch 2: राम-लक्ष्मण-परशुराम संवाद", dataFile: 'data/class10/hindi-sparsh-ch2.js', dataRef: 'class10HindiSparshCh2', available: true }
+          { id: 'class10-hindi-sparsh-ch2', name: "Ch 2: राम-लक्ष्मण-परशुराम संवाद", dataFile: 'data/class10/hindi-sparsh-ch2.js', dataRef: 'class10HindiSparshCh2', available: true },
+          { id: 'class10-hindi-sparsh-ch3', name: "Ch 3: मनुष्यता", dataFile: 'data/class10/hindi-sparsh-ch3.js', dataRef: 'class10HindiSparshCh3', available: true }
         ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
