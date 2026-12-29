@@ -326,7 +326,8 @@ const curriculum = {
           emoji: '🌍',
           available: true,
           units: [
-          { id: 'class10-sst-political-ch1', name: "Ch 1: Power Sharing", dataFile: 'data/class10/sst-political-ch1.js', dataRef: 'class10SstPoliticalCh1', available: true }
+          { id: 'class10-sst-political-ch1', name: "Ch 1: Power Sharing", dataFile: 'data/class10/sst-political-ch1.js', dataRef: 'class10SstPoliticalCh1', available: true },
+          { id: 'class10-sst-political-ch2', name: "Ch 2: Federalism", dataFile: 'data/class10/sst-political-ch2.js', dataRef: 'class10SstPoliticalCh2', available: true }
         ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
