@@ -194,7 +194,7 @@ const curriculum = {
         available: true,
         units: [
           { id: 'class10-english-fw-ch1', name: 'Ch 1: A Triumph of Surgery', dataFile: 'data/class10/english-fw-ch1.js', dataRef: 'class10EnglishFwCh1', available: true },
-          { id: 'class10-english-fw-ch2', name: 'Ch 2: The Thief's Story', dataFile: 'data/class10/english-fw-ch2.js', dataRef: 'class10EnglishFwCh2', available: true }
+          { id: 'class10-english-fw-ch2', name: "Ch 2: The Thief's Story", dataFile: 'data/class10/english-fw-ch2.js', dataRef: 'class10EnglishFwCh2', available: true }
         ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
