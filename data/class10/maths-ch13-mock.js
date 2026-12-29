@@ -1,5 +1,7 @@
 window.class10MathsCh13Mock = {
-  "timeLimit": 30,
+  "title": "Ch 13 Mock Test — Statistics",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "Mean of 2, 4, 6, 8, 10:",

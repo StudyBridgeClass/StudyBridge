@@ -1,5 +1,7 @@
 window.class10MathsCh12Mock = {
-  "timeLimit": 30,
+  "title": "Ch 12 Mock Test — Surface Areas and Volumes",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "Volume of cube side 6 cm:",

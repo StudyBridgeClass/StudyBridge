@@ -1,5 +1,7 @@
 window.class10MathsCh11Mock = {
-  "timeLimit": 30,
+  "title": "Ch 11 Mock Test — Areas Related to Circles",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "Circumference of circle r=7 (π=22/7):",

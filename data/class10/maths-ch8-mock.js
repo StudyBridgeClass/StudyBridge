@@ -1,5 +1,7 @@
 window.class10MathsCh8Mock = {
-  "timeLimit": 30,
+  "title": "Ch 8 Mock Test — Introduction to Trigonometry",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "sin 45° =",

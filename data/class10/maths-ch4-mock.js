@@ -1,5 +1,7 @@
 window.class10MathsCh4Mock = {
-  "timeLimit": 30,
+  "title": "Ch 4 Mock Test — Quadratic Equations",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "Which is a quadratic equation?",

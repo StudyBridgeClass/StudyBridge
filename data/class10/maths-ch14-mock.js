@@ -1,5 +1,7 @@
 window.class10MathsCh14Mock = {
-  "timeLimit": 30,
+  "title": "Ch 14 Mock Test — Probability",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "P(impossible) =",

@@ -1,5 +1,7 @@
 window.class10MathsCh10Mock = {
-  "timeLimit": 30,
+  "title": "Ch 10 Mock Test — Circles",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "Tangent at a point of circle ⟂ to:",

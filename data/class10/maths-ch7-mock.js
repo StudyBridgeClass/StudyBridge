@@ -1,5 +1,7 @@
 window.class10MathsCh7Mock = {
-  "timeLimit": 30,
+  "title": "Ch 7 Mock Test — Coordinate Geometry",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "Distance between (0,0) and (6,8):",

@@ -1,5 +1,7 @@
 window.class10MathsCh9Mock = {
-  "timeLimit": 30,
+  "title": "Ch 9 Mock Test — Applications of Trigonometry",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "Angle of elevation is measured:",

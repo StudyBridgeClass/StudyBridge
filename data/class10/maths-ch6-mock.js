@@ -1,5 +1,7 @@
 window.class10MathsCh6Mock = {
-  "timeLimit": 30,
+  "title": "Ch 6 Mock Test — Triangles",
+  "durationMinutes": 30,
+  "totalMarks": 25,
   "questions": [
     {
       "question": "If △ABC ∼ △DEF with AB/DE=2/3, then BC/EF =",
