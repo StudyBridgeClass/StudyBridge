@@ -325,7 +325,9 @@ const curriculum = {
           name: 'Social Science — Political Science',
           emoji: '🌍',
           available: true,
-          units: [],
+          units: [
+          { id: 'class10-sst-political-ch1', name: "Ch 1: Power Sharing", dataFile: 'data/class10/sst-political-ch1.js', dataRef: 'class10SstPoliticalCh1', available: true }
+        ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
             { id: 'characters', label: '👥 Characters' },
