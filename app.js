@@ -89,7 +89,8 @@ document.addEventListener('DOMContentLoaded', () => {
   ];
 
   function isClass10Chapter() {
-    return (currentUnitId && currentUnitId.startsWith('class10-')) || (data && Array.isArray(data.understand) && data.understand.length > 0);
+    if (!currentUnitId) return false;
+    return currentUnitId.startsWith('class10-science-') || currentUnitId.startsWith('class10-maths-');
   }
   const DEFAULT_TABS = [
     { id: 'summary', label: '📖 Summary' },
