@@ -192,7 +192,9 @@ const curriculum = {
         name: 'English — Footprints Without Feet',
         emoji: '📗',
         available: true,
-        units: [],
+        units: [
+          { id: 'class10-english-fw-ch1', name: 'Ch 1: A Triumph of Surgery', dataFile: 'data/class10/english-fw-ch1.js', dataRef: 'class10EnglishFwCh1', available: true }
+        ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
           { id: 'characters', label: '👥 Characters' },
