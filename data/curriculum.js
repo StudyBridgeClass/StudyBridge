@@ -350,7 +350,8 @@ const curriculum = {
           emoji: '🌍',
           available: true,
           units: [
-          { id: 'class10-sst-economics-ch1', name: "Ch 1: Development", dataFile: 'data/class10/sst-economics-ch1.js', dataRef: 'class10SstEconomicsCh1', available: true }
+          { id: 'class10-sst-economics-ch1', name: "Ch 1: Development", dataFile: 'data/class10/sst-economics-ch1.js', dataRef: 'class10SstEconomicsCh1', available: true },
+          { id: 'class10-sst-economics-ch2', name: "Ch 2: Sectors of the Indian Economy", dataFile: 'data/class10/sst-economics-ch2.js', dataRef: 'class10SstEconomicsCh2', available: true }
         ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
