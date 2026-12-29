@@ -168,7 +168,8 @@ const curriculum = {
           { id: 'class10-english-ch1', name: 'Ch 1: A Letter to God', dataFile: 'data/class10/english-ch1.js', dataRef: 'class10EnglishCh1', available: true },
           { id: 'class10-english-ch2', name: 'Ch 2: Nelson Mandela - Long Walk to Freedom', dataFile: 'data/class10/english-ch2.js', dataRef: 'class10EnglishCh2', available: true },
           { id: 'class10-english-ch3', name: 'Ch 3: Two Stories about Flying', dataFile: 'data/class10/english-ch3.js', dataRef: 'class10EnglishCh3', available: true },
-          { id: 'class10-english-ch4', name: 'Ch 4: From the Diary of Anne Frank', dataFile: 'data/class10/english-ch4.js', dataRef: 'class10EnglishCh4', available: true }
+          { id: 'class10-english-ch4', name: 'Ch 4: From the Diary of Anne Frank', dataFile: 'data/class10/english-ch4.js', dataRef: 'class10EnglishCh4', available: true },
+          { id: 'class10-english-ch5', name: 'Ch 5: Glimpses of India', dataFile: 'data/class10/english-ch5.js', dataRef: 'class10EnglishCh5', available: true }
         ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
