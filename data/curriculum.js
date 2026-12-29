@@ -305,7 +305,8 @@ const curriculum = {
           { id: 'class10-sst-geography-ch3', name: "Ch 3: Water Resources", dataFile: 'data/class10/sst-geography-ch3.js', dataRef: 'class10SstGeographyCh3', available: true },
           { id: 'class10-sst-geography-ch4', name: "Ch 4: Agriculture", dataFile: 'data/class10/sst-geography-ch4.js', dataRef: 'class10SstGeographyCh4', available: true },
           { id: 'class10-sst-geography-ch5', name: "Ch 5: Minerals and Energy Resources", dataFile: 'data/class10/sst-geography-ch5.js', dataRef: 'class10SstGeographyCh5', available: true },
-          { id: 'class10-sst-geography-ch6', name: "Ch 6: Manufacturing Industries", dataFile: 'data/class10/sst-geography-ch6.js', dataRef: 'class10SstGeographyCh6', available: true }
+          { id: 'class10-sst-geography-ch6', name: "Ch 6: Manufacturing Industries", dataFile: 'data/class10/sst-geography-ch6.js', dataRef: 'class10SstGeographyCh6', available: true },
+          { id: 'class10-sst-geography-ch7', name: "Ch 7: Lifelines of National Economy", dataFile: 'data/class10/sst-geography-ch7.js', dataRef: 'class10SstGeographyCh7', available: true }
         ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
