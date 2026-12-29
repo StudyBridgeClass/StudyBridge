@@ -301,7 +301,8 @@ const curriculum = {
           available: true,
           units: [
           { id: 'class10-sst-geography-ch1', name: "Ch 1: Resources and Development", dataFile: 'data/class10/sst-geography-ch1.js', dataRef: 'class10SstGeographyCh1', available: true },
-          { id: 'class10-sst-geography-ch2', name: "Ch 2: Forest and Wildlife Resources", dataFile: 'data/class10/sst-geography-ch2.js', dataRef: 'class10SstGeographyCh2', available: true }
+          { id: 'class10-sst-geography-ch2', name: "Ch 2: Forest and Wildlife Resources", dataFile: 'data/class10/sst-geography-ch2.js', dataRef: 'class10SstGeographyCh2', available: true },
+          { id: 'class10-sst-geography-ch3', name: "Ch 3: Water Resources", dataFile: 'data/class10/sst-geography-ch3.js', dataRef: 'class10SstGeographyCh3', available: true }
         ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
