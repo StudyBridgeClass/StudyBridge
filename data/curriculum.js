@@ -226,7 +226,8 @@ const curriculum = {
           { id: 'class10-hindi-sparsh-ch3', name: "Ch 3: मनुष्यता", dataFile: 'data/class10/hindi-sparsh-ch3.js', dataRef: 'class10HindiSparshCh3', available: true },
           { id: 'class10-hindi-sparsh-ch4', name: "Ch 4: पर्वत प्रदेश में पावस", dataFile: 'data/class10/hindi-sparsh-ch4.js', dataRef: 'class10HindiSparshCh4', available: true },
           { id: 'class10-hindi-sparsh-ch5', name: "Ch 5: तोप", dataFile: 'data/class10/hindi-sparsh-ch5.js', dataRef: 'class10HindiSparshCh5', available: true },
-          { id: 'class10-hindi-sparsh-ch6', name: "Ch 6: कर चले हम फ़िदा", dataFile: 'data/class10/hindi-sparsh-ch6.js', dataRef: 'class10HindiSparshCh6', available: true }
+          { id: 'class10-hindi-sparsh-ch6', name: "Ch 6: कर चले हम फ़िदा", dataFile: 'data/class10/hindi-sparsh-ch6.js', dataRef: 'class10HindiSparshCh6', available: true },
+          { id: 'class10-hindi-sparsh-ch7', name: "Ch 7: आत्मत्राण", dataFile: 'data/class10/hindi-sparsh-ch7.js', dataRef: 'class10HindiSparshCh7', available: true }
         ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
