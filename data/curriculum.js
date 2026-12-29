@@ -161,6 +161,26 @@ const curriculum = {
       }
       ]
     },
+      {
+        id: 'english10',
+        name: 'English (Class 10)',
+        emoji: '📘',
+        available: true,
+        units: [
+          { id: 'class10-english-ch1', name: 'Ch 1: A Letter to God', dataFile: 'data/class10/english-ch1.js', dataRef: 'class10EnglishCh1', available: true }
+        ],
+        tabs: [
+          { id: 'summary', label: '📖 Summary' },
+          { id: 'characters', label: '👥 Characters' },
+          { id: 'mcqs', label: '✅ MCQs' },
+          { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+          { id: 'truefalse', label: '✔️ True/False' },
+          { id: 'importantqs', label: '⭐ Important Questions' },
+          { id: 'wordmeanings', label: '📚 Word Meanings' },
+          { id: 'quickrevision', label: '⚡ Quick Revision' },
+          { id: 'mymistakes', label: '💥 My Mistakes' }
+        ]
+      }
     {
       id: 'class-1',
       name: 'Class 1',
