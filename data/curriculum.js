@@ -220,7 +220,9 @@ const curriculum = {
         name: 'Hindi — Sparsh (स्पर्श)',
         emoji: '📕',
         available: true,
-        units: [],
+        units: [
+          { id: 'class10-hindi-sparsh-ch1', name: "Ch 1: साखी (कबीर)", dataFile: 'data/class10/hindi-sparsh-ch1.js', dataRef: 'class10HindiSparshCh1', available: true }
+        ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
           { id: 'characters', label: '👥 Characters' },
