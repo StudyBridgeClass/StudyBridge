@@ -269,7 +269,79 @@ const curriculum = {
           { id: 'quickrevision', label: '⚡ Quick Revision' },
           { id: 'mymistakes', label: '💥 My Mistakes' }
         ]
-      }
+      },
+              {
+          id: 'sst-history',
+          name: 'Social Science — History',
+          emoji: '🌍',
+          available: true,
+          units: [],
+          tabs: [
+            { id: 'summary', label: '📖 Summary' },
+            { id: 'characters', label: '👥 Characters' },
+            { id: 'mcqs', label: '✅ MCQs' },
+            { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+            { id: 'truefalse', label: '✔️ True/False' },
+            { id: 'important', label: '⭐ Important Questions' },
+            { id: 'wordmeanings', label: '📚 Word Meanings' },
+            { id: 'quickrevision', label: '⚡ Quick Revision' },
+            { id: 'mymistakes', label: '💥 My Mistakes' }
+          ]
+        },
+              {
+          id: 'sst-geography',
+          name: 'Social Science — Geography',
+          emoji: '🌍',
+          available: true,
+          units: [],
+          tabs: [
+            { id: 'summary', label: '📖 Summary' },
+            { id: 'characters', label: '👥 Characters' },
+            { id: 'mcqs', label: '✅ MCQs' },
+            { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+            { id: 'truefalse', label: '✔️ True/False' },
+            { id: 'important', label: '⭐ Important Questions' },
+            { id: 'wordmeanings', label: '📚 Word Meanings' },
+            { id: 'quickrevision', label: '⚡ Quick Revision' },
+            { id: 'mymistakes', label: '💥 My Mistakes' }
+          ]
+        },
+              {
+          id: 'sst-political',
+          name: 'Social Science — Political Science',
+          emoji: '🌍',
+          available: true,
+          units: [],
+          tabs: [
+            { id: 'summary', label: '📖 Summary' },
+            { id: 'characters', label: '👥 Characters' },
+            { id: 'mcqs', label: '✅ MCQs' },
+            { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+            { id: 'truefalse', label: '✔️ True/False' },
+            { id: 'important', label: '⭐ Important Questions' },
+            { id: 'wordmeanings', label: '📚 Word Meanings' },
+            { id: 'quickrevision', label: '⚡ Quick Revision' },
+            { id: 'mymistakes', label: '💥 My Mistakes' }
+          ]
+        },
+              {
+          id: 'sst-economics',
+          name: 'Social Science — Economics',
+          emoji: '🌍',
+          available: true,
+          units: [],
+          tabs: [
+            { id: 'summary', label: '📖 Summary' },
+            { id: 'characters', label: '👥 Characters' },
+            { id: 'mcqs', label: '✅ MCQs' },
+            { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+            { id: 'truefalse', label: '✔️ True/False' },
+            { id: 'important', label: '⭐ Important Questions' },
+            { id: 'wordmeanings', label: '📚 Word Meanings' },
+            { id: 'quickrevision', label: '⚡ Quick Revision' },
+            { id: 'mymistakes', label: '💥 My Mistakes' }
+          ]
+        }
       ]
     },
     {
