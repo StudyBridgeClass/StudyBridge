@@ -353,7 +353,8 @@ const curriculum = {
           { id: 'class10-sst-economics-ch1', name: "Ch 1: Development", dataFile: 'data/class10/sst-economics-ch1.js', dataRef: 'class10SstEconomicsCh1', available: true },
           { id: 'class10-sst-economics-ch2', name: "Ch 2: Sectors of the Indian Economy", dataFile: 'data/class10/sst-economics-ch2.js', dataRef: 'class10SstEconomicsCh2', available: true },
           { id: 'class10-sst-economics-ch3', name: "Ch 3: Money and Credit", dataFile: 'data/class10/sst-economics-ch3.js', dataRef: 'class10SstEconomicsCh3', available: true },
-          { id: 'class10-sst-economics-ch4', name: "Ch 4: Globalisation and the Indian Economy", dataFile: 'data/class10/sst-economics-ch4.js', dataRef: 'class10SstEconomicsCh4', available: true }
+          { id: 'class10-sst-economics-ch4', name: "Ch 4: Globalisation and the Indian Economy", dataFile: 'data/class10/sst-economics-ch4.js', dataRef: 'class10SstEconomicsCh4', available: true },
+          { id: 'class10-sst-economics-ch5', name: "Ch 5: Consumer Rights", dataFile: 'data/class10/sst-economics-ch5.js', dataRef: 'class10SstEconomicsCh5', available: true }
         ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
