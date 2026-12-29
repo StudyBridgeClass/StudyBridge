@@ -349,7 +349,9 @@ const curriculum = {
           name: 'Social Science — Economics',
           emoji: '🌍',
           available: true,
-          units: [],
+          units: [
+          { id: 'class10-sst-economics-ch1', name: "Ch 1: Development", dataFile: 'data/class10/sst-economics-ch1.js', dataRef: 'class10SstEconomicsCh1', available: true }
+        ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
             { id: 'characters', label: '👥 Characters' },
