@@ -254,7 +254,8 @@ const curriculum = {
         emoji: '📙',
         available: true,
         units: [
-          { id: 'class10-hindi-sanchayan-ch1', name: "Ch 1: हरिहर काका", dataFile: 'data/class10/hindi-sanchayan-ch1.js', dataRef: 'class10HindiSanchayanCh1', available: true }
+          { id: 'class10-hindi-sanchayan-ch1', name: "Ch 1: हरिहर काका", dataFile: 'data/class10/hindi-sanchayan-ch1.js', dataRef: 'class10HindiSanchayanCh1', available: true },
+          { id: 'class10-hindi-sanchayan-ch2', name: "Ch 2: सपनों के-से दिन", dataFile: 'data/class10/hindi-sanchayan-ch2.js', dataRef: 'class10HindiSanchayanCh2', available: true }
         ],
         tabs: [
           { id: 'summary', label: '📖 Summary' },
