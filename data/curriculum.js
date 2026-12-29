@@ -214,6 +214,42 @@ const curriculum = {
           { id: 'quickrevision', label: '⚡ Quick Revision' },
           { id: 'mymistakes', label: '💥 My Mistakes' }
         ]
+      },
+      {
+        id: 'hindi10-sparsh',
+        name: 'Hindi — Sparsh (स्पर्श)',
+        emoji: '📕',
+        available: true,
+        units: [],
+        tabs: [
+          { id: 'summary', label: '📖 Summary' },
+          { id: 'characters', label: '👥 Characters' },
+          { id: 'mcqs', label: '✅ MCQs' },
+          { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+          { id: 'truefalse', label: '✔️ True/False' },
+          { id: 'important', label: '⭐ Important Questions' },
+          { id: 'wordmeanings', label: '📚 Word Meanings' },
+          { id: 'quickrevision', label: '⚡ Quick Revision' },
+          { id: 'mymistakes', label: '💥 My Mistakes' }
+        ]
+      },
+      {
+        id: 'hindi10-sanchayan',
+        name: 'Hindi — Sanchayan (संचयन)',
+        emoji: '📙',
+        available: true,
+        units: [],
+        tabs: [
+          { id: 'summary', label: '📖 Summary' },
+          { id: 'characters', label: '👥 Characters' },
+          { id: 'mcqs', label: '✅ MCQs' },
+          { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+          { id: 'truefalse', label: '✔️ True/False' },
+          { id: 'important', label: '⭐ Important Questions' },
+          { id: 'wordmeanings', label: '📚 Word Meanings' },
+          { id: 'quickrevision', label: '⚡ Quick Revision' },
+          { id: 'mymistakes', label: '💥 My Mistakes' }
+        ]
       }
       ]
     },
