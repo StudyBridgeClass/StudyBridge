@@ -299,7 +299,9 @@ const curriculum = {
           name: 'Social Science — Geography',
           emoji: '🌍',
           available: true,
-          units: [],
+          units: [
+          { id: 'class10-sst-geography-ch1', name: "Ch 1: Resources and Development", dataFile: 'data/class10/sst-geography-ch1.js', dataRef: 'class10SstGeographyCh1', available: true }
+        ],
           tabs: [
             { id: 'summary', label: '📖 Summary' },
             { id: 'characters', label: '👥 Characters' },
