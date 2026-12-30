@@ -190,7 +190,7 @@ const curriculum = {
       {
         id: 'english10-fw',
         name: 'English — Footprints Without Feet',
-        emoji: '📗',
+        emoji: '📚',
         available: true,
         units: [
           { id: 'class10-english-fw-ch1', name: 'Ch 1: A Triumph of Surgery', dataFile: 'data/class10/english-fw-ch1.js', dataRef: 'class10EnglishFwCh1', available: true },
@@ -215,8 +215,47 @@ const curriculum = {
           { id: 'mymistakes', label: '💥 My Mistakes' }
         ]
       },
+            {
+        id: 'english10-grammar',
+        name: 'English — Grammar & Writing',
+        emoji: '✍️',
+        available: true,
+        units: [
+          { id: 'class10-english-grammar', name: 'Grammar & Writing (Easy Guide)', dataFile: 'data/class10/english-grammar.js', dataRef: 'class10EnglishGrammar', available: true }
+        ],
+        tabs: [
+          { id: 'summary', label: '📖 Summary' },
+          { id: 'characters', label: '👥 Key Rules' },
+          { id: 'mcqs', label: '✅ MCQs' },
+          { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+          { id: 'truefalse', label: '✔️ True/False' },
+          { id: 'important', label: '⭐ Important Questions' },
+          { id: 'wordmeanings', label: '📚 Grammar Terms' },
+          { id: 'quickrevision', label: '⚡ Quick Revision' },
+          { id: 'mymistakes', label: '💥 My Mistakes' }
+        ]
+      },
+      {
+        id: 'english-fullmocks',
+        name: 'English — Full Mocks',
+        emoji: '📝',
+        available: true,
+        units: [],
+        tabs: [
+          { id: 'summary', label: '📖 Summary' },
+          { id: 'characters', label: '👥 Characters' },
+          { id: 'mcqs', label: '✅ MCQs' },
+          { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+          { id: 'truefalse', label: '✔️ True/False' },
+          { id: 'important', label: '⭐ Important Questions' },
+          { id: 'wordmeanings', label: '📚 Word Meanings' },
+          { id: 'quickrevision', label: '⚡ Quick Revision' },
+          { id: 'mymistakes', label: '💥 My Mistakes' }
+        ]
+      },
       {
         id: 'hindi10-sparsh',
+
         name: 'Hindi — Sparsh (स्पर्श)',
         emoji: '📕',
         available: true,
@@ -270,8 +309,26 @@ const curriculum = {
           { id: 'mymistakes', label: '💥 My Mistakes' }
         ]
       },
-              {
-          id: 'sst-history',
+                    {
+        id: 'hindi-fullmocks',
+        name: 'Hindi — Full Mocks',
+        emoji: '📝',
+        available: true,
+        units: [],
+        tabs: [
+          { id: 'summary', label: '📖 Summary' },
+          { id: 'characters', label: '👥 Characters' },
+          { id: 'mcqs', label: '✅ MCQs' },
+          { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+          { id: 'truefalse', label: '✔️ True/False' },
+          { id: 'important', label: '⭐ Important Questions' },
+          { id: 'wordmeanings', label: '📚 Word Meanings' },
+          { id: 'quickrevision', label: '⚡ Quick Revision' },
+          { id: 'mymistakes', label: '💥 My Mistakes' }
+        ]
+      },
+      {
+        id: 'sst-history',
           name: 'Social Science — History',
           emoji: '🌍',
           available: true,
@@ -367,7 +424,25 @@ const curriculum = {
             { id: 'quickrevision', label: '⚡ Quick Revision' },
             { id: 'mymistakes', label: '💥 My Mistakes' }
           ]
-        }
+        },
+      {
+        id: 'sst-fullmocks',
+        name: 'Social Science — Full Mocks',
+        emoji: '📝',
+        available: true,
+        units: [],
+        tabs: [
+          { id: 'summary', label: '📖 Summary' },
+          { id: 'characters', label: '👥 Characters' },
+          { id: 'mcqs', label: '✅ MCQs' },
+          { id: 'fillblanks', label: '✏️ Fill in the Blanks' },
+          { id: 'truefalse', label: '✔️ True/False' },
+          { id: 'important', label: '⭐ Important Questions' },
+          { id: 'wordmeanings', label: '📚 Word Meanings' },
+          { id: 'quickrevision', label: '⚡ Quick Revision' },
+          { id: 'mymistakes', label: '💥 My Mistakes' }
+        ]
+      }
       ]
     },
     {
@@ -456,4 +531,8 @@ const curriculum = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = curriculum;
 }
+
+
+
+
 

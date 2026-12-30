@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBridge Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Left sidebar (collapsible / top bar on mobile) -->
+    <aside id="sidebar">
+        <div class="sidebar-header">
+            <img src="assets/logo.png" alt="Logo" width="32" height="32" class="sidebar-logo">
+            <div class="brand">
+                <h2>StudyBridge</h2>
+                <p class="tagline">100% Free · No Login · Works Offline</p>
+            </div>
+            <button type="button" id="sidebar-collapse-btn" class="sidebar-collapse-btn" aria-label="Collapse sidebar" title="Collapse sidebar">
+                ◀
+            </button>
+            <button type="button" id="sidebar-expand-btn-rail" class="sidebar-expand-btn-rail" aria-label="Expand sidebar" title="Expand sidebar">
+                ☰
+            </button>
+        </div>
+
+        <nav class="sidebar-nav" role="navigation" aria-label="Main navigation">
+            <button type="button" class="nav-item active" data-nav="home" aria-selected="true">
+                <span class="nav-icon">🏠</span> Home
+            </button>
+            <button type="button" class="nav-item" data-nav="search">
+                <span class="nav-icon">🔍</span> Search
+            </button>
+            <button type="button" class="nav-item" data-nav="mistakes">
+                <span class="nav-icon">🎯</span> My Progress & Mistakes
+            </button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <nav class="sidebar-settings">
+            <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+                <span class="theme-icon">🎨</span> Theme
+            </button>
+            <button type="button" id="settings-btn" aria-label="Settings">
+                <img src="assets/gear.png" alt="Settings" width="22" height="22"> Settings
+            </button>
+        </div>
+    </aside>
+
+    <!-- Mobile toggle -->
+    <button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-label="Open menu">
+        ☰
+    </button>
+
+    <!-- Main content area -->
+    <main id="main">
+        <!-- Breadcrumb -->
+        <nav id="breadcrumb" class="breadcrumb" aria-label="Breadcrumb" hidden>
+            <ol class="breadcrumb-list"></ol>
+        </nav>
+
+        <!-- Page title -->
+        <header id="page-header" class="page-header">
+            <div id="page-title" class="dashboard-hero-quote">
+                <em>"Rishtedaar aur CCTV camera mein koi farak nahi hota—dono ko bas is baat ki tension hai ki 'Beta aage kya kar raha hai?'"</em>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div id="content" class="content-area" role="main"></div>
+    </main>
+
+    <!-- Settings drawer (existing drawer must still work) -->
+    <aside id="settings-drawer" class="hidden" role="dialog" aria-label="Settings">
+        <div class="drawer-header">
+            <h2>Settings</h2>
+            <button id="close-drawer" aria-label="Close settings">&times;</button>
+        </div>
+        <div class="drawer-content">
+            <section class="setting-group">
+                <h3>Theme</h3>
+                <div class="setting-options">
+                    <button type="button" class="theme-btn" data-theme="light" aria-pressed="true">Light</button>
+                    <button type="button" class="theme-btn" data-theme="dark" aria-pressed="false">Dark</button>
+                    <button type="button" class="theme-btn" data-theme="sepia" aria-pressed="false">Sepia</button>
+                </div>
+            </section>
+            <section class="setting-group">
+                <h3>Font Size</h3>
+                <div class="setting-options">
+                    <button type="button" class="font-btn" data-font="small" aria-pressed="false">Small</button>
+                    <button type="button" class="font-btn" data-font="medium" aria-pressed="true">Medium</button>
+                    <button type="button" class="font-btn" data-font="large" aria-pressed="false">Large</button>
+                </div>
+            </section>
+            <section class="setting-group danger-zone">
+                <button id="reset-all-btn" class="danger-btn">Reset My Answers</button>
+                <p class="reset-note">Clears all quiz progress and mistakes. Keeps theme/font settings.</p>
+            </section>
+        </div>
+    </aside>
+
+    <div id="drawer-overlay" class="hidden" aria-hidden="true"></div>
+    <div id="mobile-overlay" class="mobile-overlay"></div>
+
+    <!-- Data: curriculum -->
+    <script src="data/curriculum.js"></script>
+    <!-- Data: unit content -->
+    <script src="data/class1-english-ch1.js"></script>
+    <script src="data/class1-english-ch2.js"></script>
+    <script src="data/class1-english-ch3.js"></script>
+    <script src="data/class1-english-ch4.js"></script>
+    <script src="data/class1-english-ch5.js"></script>
+    <script src="data/class1-english-ch6.js"></script>
+    <script src="data/class1-english-ch7.js"></script>
+    <script src="data/class1-english-ch8.js"></script>
+    <script src="data/class1-english-ch9.js"></script>
+    <script src="data/math-1-ch1.js"></script>
+    <script src="data/math-1-ch2.js"></script>
+    <script src="data/math-1-ch3.js"></script>
+    <script src="data/math-1-ch4.js"></script>
+    <script src="data/math-1-ch5.js"></script>
+    <script src="data/math-1-ch6.js"></script>
+<script src="data/math-1-ch7.js"></script>
+    <script src="data/math-1-ch8.js"></script>
+    <script src="data/math-1-ch9.js"></script>
+    <script src="data/math-1-ch10.js"></script>
+    <script src="data/math-1-ch11.js"></script>
+    <script src="data/math-1-ch12.js"></script>
+    <script src="data/math-1-ch13.js"></script>
+    <!-- App logic -->
+<script src="data/hindi-1-ch1.js"></script>
+    <script src="data/hindi-1-ch2.js"></script>
+    <script src="data/hindi-1-ch3.js"></script>
+    <script src="data/hindi-1-ch4.js"></script>
+    <script src="data/hindi-1-ch5.js"></script>
+    <script src="data/hindi-1-ch6.js"></script>
+<script src="data/hindi-1-ch7.js"></script>
+<script src="data/hindi-1-ch8.js"></script>
+	<script src="data/hindi-1-ch9.js"></script>
+<script src="data/hindi-1-ch10.js"></script>
+<script src="data/hindi-1-ch11.js"></script>
+<script src="data/hindi-1-ch12.js"></script>
+<script src="data/hindi-1-ch13.js"></script>
+<script src="data/hindi-1-ch14.js"></script>
+<script src="data/hindi-1-ch15.js"></script>
+<script src="data/hindi-1-ch16.js"></script>
+<script src="data/hindi-1-ch17.js"></script>
+<script src="data/hindi-1-ch18.js"></script>
+<script src="data/hindi-1-ch19.js"></script>
+    <script src="data/class10/science-ch1.js"></script>
+    <script src="data/class10/science-ch1-pyq.js"></script>
+    <script src="data/class10/science-ch1-mock.js?v=3"></script>
+    <script src="data/class10/science-ch2.js"></script>
+    <script src="data/class10/science-ch2-exam.js"></script>
+    <script src="data/class10/science-ch2-exam2.js"></script>
+    <script src="data/class10/science-ch2-exam3.js"></script>
+    <script src="data/class10/science-ch2-exam4.js"></script>
+    <script src="data/class10/science-ch2-mock.js"></script>
+    <script src="data/class10/science-ch3.js"></script>
+    <script src="data/class10/science-ch3-exam.js"></script>
+    <script src="data/class10/science-ch3-exam2.js"></script>
+    <script src="data/class10/science-ch3-exam3.js"></script>
+    <script src="data/class10/science-ch3-exam4.js"></script>
+    <script src="data/class10/science-ch3-mock.js"></script>
+    <script src="data/class10/science-ch4.js"></script>
+    <script src="data/class10/science-ch4-exam.js"></script>
+    <script src="data/class10/science-ch4-exam2.js"></script>
+    <script src="data/class10/science-ch4-exam3.js"></script>
+    <script src="data/class10/science-ch4-exam4.js"></script>
+    <script src="data/class10/science-ch4-mock.js"></script>
+    <script src="data/class10/science-ch5.js"></script>
+    <script src="data/class10/science-ch5-exam.js"></script>
+    <script src="data/class10/science-ch5-exam2.js"></script>
+    <script src="data/class10/science-ch5-exam3.js"></script>
+    <script src="data/class10/science-ch5-exam4.js"></script>
+    <script src="data/class10/science-ch5-mock.js"></script>
+    <script src="data/class10/science-ch6.js"></script>
+    <script src="data/class10/science-ch6-exam.js"></script>
+    <script src="data/class10/science-ch6-exam2.js"></script>
+    <script src="data/class10/science-ch6-exam3.js"></script>
+    <script src="data/class10/science-ch6-exam4.js"></script>
+    <script src="data/class10/science-ch6-mock.js"></script>
+    <script src="data/class10/science-ch7.js"></script>
+    <script src="data/class10/science-ch7-exam.js"></script>
+    <script src="data/class10/science-ch7-exam2.js"></script>
+    <script src="data/class10/science-ch7-exam3.js"></script>
+    <script src="data/class10/science-ch7-exam4.js"></script>
+    <script src="data/class10/science-ch7-mock.js"></script>
+    <script src="data/class10/science-ch8.js"></script>
+    <script src="data/class10/science-ch8-examples-fix.js"></script>
+    <script src="data/class10/science-ch8-exam.js"></script>
+    <script src="data/class10/science-ch8-exam2.js"></script>
+    <script src="data/class10/science-ch8-exam3.js"></script>
+    <script src="data/class10/science-ch8-exam4.js"></script>
+    <script src="data/class10/science-ch8-mock.js"></script>
+    <script src="data/class10/science-ch9.js"></script>
+    <script src="data/class10/science-ch9-practice-fix.js"></script>
+    <script src="data/class10/science-ch9-exam.js"></script>
+    <script src="data/class10/science-ch9-exam2.js"></script>
+    <script src="data/class10/science-ch9-exam3.js"></script>
+    <script src="data/class10/science-ch9-exam4.js"></script>
+    <script src="data/class10/science-ch9-mock.js"></script>
+    <script src="data/class10/science-ch10.js"></script>
+    <script src="data/class10/science-ch10-exam.js"></script>
+    <script src="data/class10/science-ch10-exam2.js"></script>
+    <script src="data/class10/science-ch10-exam3.js"></script>
+    <script src="data/class10/science-ch10-exam4.js"></script>
+    <script src="data/class10/science-ch10-mock.js"></script>
+    <script src="data/class10/science-ch10-svg-fix.js"></script>
+    <script src="data/class10/science-ch11.js"></script>
+    <script src="data/class10/science-ch11-exam.js"></script>
+    <script src="data/class10/science-ch11-exam2.js"></script>
+    <script src="data/class10/science-ch11-exam3.js"></script>
+    <script src="data/class10/science-ch11-exam4.js"></script>
+    <script src="data/class10/science-ch11-mock.js"></script>
+    <script src="data/class10/science-ch11-svg-fix.js"></script>
+    <script src="data/class10/science-ch12.js"></script>
+    <script src="data/class10/science-ch12-practice-fix.js"></script>
+    <script src="data/class10/science-ch12-exam.js"></script>
+    <script src="data/class10/science-ch12-exam2.js"></script>
+    <script src="data/class10/science-ch12-exam3.js"></script>
+    <script src="data/class10/science-ch12-exam4.js"></script>
+    <script src="data/class10/science-ch12-mock.js"></script>
+    <script src="data/class10/science-ch12-svg-fix.js"></script>
+    <script src="data/class10/science-ch13.js"></script>
+    <script src="data/class10/science-ch13-exam.js"></script>
+    <script src="data/class10/science-ch13-exam2.js"></script>
+    <script src="data/class10/science-ch13-exam3.js"></script>
+    <script src="data/class10/science-ch13-exam4.js"></script>
+    <script src="data/class10/science-ch13-mock.js"></script>
+    <script src="data/class10/maths-ch1.js"></script>
+    <script src="data/class10/maths-ch1-exam.js"></script>
+    <script src="data/class10/maths-ch1-mock.js"></script>
+  <script src="data/class10/maths-ch2.js"></script>
+  <script src="data/class10/maths-ch2-exam.js"></script>
+  <script src="data/class10/maths-ch2-exam2.js"></script>
+  <script src="data/class10/maths-ch2-exam3.js"></script>
+  <script src="data/class10/maths-ch2-exam4.js"></script>
+  <script src="data/class10/maths-ch2-mock.js"></script>
+  <script src="data/class10/maths-ch3.js"></script>
+  <script src="data/class10/maths-ch3-exam.js"></script>
+  <script src="data/class10/maths-ch3-exam2.js"></script>
+  <script src="data/class10/maths-ch3-exam3.js"></script>
+  <script src="data/class10/maths-ch3-exam4.js"></script>
+  <script src="data/class10/maths-ch3-mock.js"></script>
+  <script src="data/class10/maths-ch4.js"></script>
+  <script src="data/class10/maths-ch4-exam.js"></script>
+  <script src="data/class10/maths-ch4-exam2.js"></script>
+  <script src="data/class10/maths-ch4-exam3.js"></script>
+  <script src="data/class10/maths-ch4-exam4.js"></script>
+  <script src="data/class10/maths-ch4-mock.js"></script>
+  <script src="data/class10/maths-ch5.js"></script>
+  <script src="data/class10/maths-ch5-exam.js"></script>
+  <script src="data/class10/maths-ch5-exam2.js"></script>
+  <script src="data/class10/maths-ch5-exam3.js"></script>
+  <script src="data/class10/maths-ch5-exam4.js"></script>
+  <script src="data/class10/maths-ch5-mock.js"></script>
+  <script src="data/class10/maths-ch6.js"></script>
+  <script src="data/class10/maths-ch6-exam.js"></script>
+  <script src="data/class10/maths-ch6-exam2.js"></script>
+  <script src="data/class10/maths-ch6-exam3.js"></script>
+  <script src="data/class10/maths-ch6-exam4.js"></script>
+  <script src="data/class10/maths-ch6-mock.js"></script>
+  <script src="data/class10/maths-ch7.js"></script>
+  <script src="data/class10/maths-ch7-exam.js"></script>
+  <script src="data/class10/maths-ch7-exam2.js"></script>
+  <script src="data/class10/maths-ch7-exam3.js"></script>
+  <script src="data/class10/maths-ch7-exam4.js"></script>
+  <script src="data/class10/maths-ch7-mock.js"></script>
+  <script src="data/class10/maths-ch8.js"></script>
+  <script src="data/class10/maths-ch8-exam.js"></script>
+  <script src="data/class10/maths-ch8-exam2.js"></script>
+  <script src="data/class10/maths-ch8-exam3.js"></script>
+  <script src="data/class10/maths-ch8-exam4.js"></script>
+  <script src="data/class10/maths-ch8-mock.js"></script>
+  <script src="data/class10/maths-ch9.js"></script>
+  <script src="data/class10/maths-ch9-exam.js"></script>
+  <script src="data/class10/maths-ch9-exam2.js"></script>
+  <script src="data/class10/maths-ch9-exam3.js"></script>
+  <script src="data/class10/maths-ch9-exam4.js"></script>
+  <script src="data/class10/maths-ch9-mock.js"></script>
+  <script src="data/class10/maths-ch10.js"></script>
+  <script src="data/class10/maths-ch10-exam.js"></script>
+  <script src="data/class10/maths-ch10-exam2.js"></script>
+  <script src="data/class10/maths-ch10-exam3.js"></script>
+  <script src="data/class10/maths-ch10-exam4.js"></script>
+  <script src="data/class10/maths-ch10-mock.js"></script>
+  <script src="data/class10/maths-ch11.js"></script>
+  <script src="data/class10/maths-ch11-exam.js"></script>
+  <script src="data/class10/maths-ch11-exam2.js"></script>
+  <script src="data/class10/maths-ch11-exam3.js"></script>
+  <script src="data/class10/maths-ch11-exam4.js"></script>
+  <script src="data/class10/maths-ch11-mock.js"></script>
+  <script src="data/class10/maths-ch12.js"></script>
+  <script src="data/class10/maths-ch12-exam.js"></script>
+  <script src="data/class10/maths-ch12-exam2.js"></script>
+  <script src="data/class10/maths-ch12-exam3.js"></script>
+  <script src="data/class10/maths-ch12-exam4.js"></script>
+  <script src="data/class10/maths-ch12-mock.js"></script>
+  <script src="data/class10/maths-ch13.js"></script>
+  <script src="data/class10/maths-ch13-exam.js"></script>
+  <script src="data/class10/maths-ch13-exam2.js"></script>
+  <script src="data/class10/maths-ch13-exam3.js"></script>
+  <script src="data/class10/maths-ch13-exam4.js"></script>
+  <script src="data/class10/maths-ch13-mock.js"></script>
+  <script src="data/class10/maths-ch14.js"></script>
+    <script src="data/class10/english-ch1.js"></script>
+    <script src="data/class10/english-ch2.js"></script>
+    <script src="data/class10/english-ch3.js"></script>
+    <script src="data/class10/english-ch4.js"></script>
+    <script src="data/class10/english-ch5.js"></script>
+    <script src="data/class10/english-ch6.js"></script>
+    <script src="data/class10/english-ch7.js"></script>
+    <script src="data/class10/english-ch8.js"></script>
+    <script src="data/class10/english-ch9.js"></script>
+    <script src="data/class10/english-fw-ch1.js"></script>
+    <script src="data/class10/english-fw-ch2.js"></script>
+    <script src="data/class10/english-fw-ch3.js"></script>
+    <script src="data/class10/english-fw-ch4.js"></script>
+    <script src="data/class10/english-fw-ch5.js"></script>
+    <script src="data/class10/english-fw-ch6.js"></script>
+    <script src="data/class10/english-fw-ch7.js"></script>
+    <script src="data/class10/english-fw-ch8.js"></script>
+    <script src="data/class10/english-fw-ch9.js"></script>
+    <script src="data/class10/hindi-sparsh-ch1.js"></script>
+    <script src="data/class10/hindi-sparsh-ch2.js"></script>
+    <script src="data/class10/hindi-sparsh-ch3.js"></script>
+    <script src="data/class10/hindi-sparsh-ch4.js"></script>
+    <script src="data/class10/hindi-sparsh-ch5.js"></script>
+    <script src="data/class10/hindi-sparsh-ch6.js"></script>
+    <script src="data/class10/hindi-sparsh-ch7.js"></script>
+    <script src="data/class10/hindi-sparsh-ch8.js"></script>
+    <script src="data/class10/hindi-sparsh-ch9.js"></script>
+    <script src="data/class10/hindi-sparsh-ch10.js"></script>
+    <script src="data/class10/hindi-sparsh-ch11.js"></script>
+    <script src="data/class10/hindi-sparsh-ch12.js"></script>
+    <script src="data/class10/hindi-sparsh-ch13.js"></script>
+    <script src="data/class10/hindi-sparsh-ch14.js"></script>
+    <script src="data/class10/hindi-sanchayan-ch1.js"></script>
+    <script src="data/class10/hindi-sanchayan-ch2.js"></script>
+    <script src="data/class10/hindi-sanchayan-ch3.js"></script>
+    <script src="data/class10/sst-history-ch1.js"></script>
+    <script src="data/class10/sst-history-ch2.js"></script>
+    <script src="data/class10/sst-history-ch3.js"></script>
+    <script src="data/class10/sst-history-ch4.js"></script>
+    <script src="data/class10/sst-history-ch5.js"></script>
+    <script src="data/class10/sst-geography-ch1.js"></script>
+    <script src="data/class10/sst-geography-ch2.js"></script>
+    <script src="data/class10/sst-geography-ch3.js"></script>
+    <script src="data/class10/sst-geography-ch4.js"></script>
+    <script src="data/class10/sst-geography-ch5.js"></script>
+    <script src="data/class10/sst-geography-ch6.js"></script>
+    <script src="data/class10/sst-geography-ch7.js"></script>
+    <script src="data/class10/sst-political-ch1.js"></script>
+    <script src="data/class10/sst-political-ch2.js"></script>
+    <script src="data/class10/sst-political-ch3.js"></script>
+    <script src="data/class10/sst-political-ch4.js"></script>
+    <script src="data/class10/sst-political-ch5.js"></script>
+    <script src="data/class10/sst-economics-ch1.js"></script>
+    <script src="data/class10/sst-economics-ch2.js"></script>
+    <script src="data/class10/sst-economics-ch3.js"></script>
+    <script src="data/class10/sst-economics-ch4.js"></script>
+    <script src="data/class10/sst-economics-ch5.js"></script>
+  <script src="data/class10/maths-ch14-exam.js"></script>
+  <script src="data/class10/maths-ch14-exam2.js"></script>
+  <script src="data/class10/maths-ch14-exam3.js"></script>
+  <script src="data/class10/maths-ch14-exam4.js"></script>
+  <script src="data/class10/maths-ch14-mock.js"></script>
+    <script src="data/class10/science-ch13-svg-fix.js"></script>
+    <script src="data/class10/science-ch9-svg-fix.js"></script>
+    <script src="data/class10/english-grammar.js"></script>
+    <script src="data/class10/english-grammar-mock.js"></script>
+    <script src="app.js"></script>
+
+    <footer class="app-footer">
+        Works offline · Save this page to your device.
+    </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

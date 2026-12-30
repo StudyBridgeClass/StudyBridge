@@ -2506,3 +2506,6 @@ body.sepia .toast-notification {
 .mcq-option.wrong { background: #dc2626 !important; color: #fff !important; border-color: #dc2626 !important; font-weight: bold; }
 
 .mcq-option.wrong { background: #dc2626 !important; color: #fff !important; border-color: #dc2626 !important; font-weight: bold; }
+
+/* StudyBridge fix: preserve newlines in refresher content */
+#sfz-ref .section-card p { white-space: pre-line; }

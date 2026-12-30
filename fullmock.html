@@ -24,8 +24,35 @@
   <button type="button" id="fm-theme-toggle" style="margin-left:auto;background:#222;color:#eee;border:1px solid #444;border-radius:6px;padding:6px 12px;cursor:pointer;">🌙 Theme</button>
 </header>
 <div id="fullmock-root" style="max-width:1000px;margin:20px auto;padding:16px;"></div>
-<script src="data/class10/science-fullmock1.js"></script>
-<script>window._FULLMOCK_KEY = "class10ScienceFullMock1";</script>
+
+<script>
+(function(){
+  const params = new URLSearchParams(location.search);
+  const file = params.get('file');
+  const key = params.get('key');
+  if (file && key) {
+    window._FULLMOCK_KEY = key;
+    const s = document.createElement('script');
+    s.src = file;
+    s.onload = function(){
+      const r = document.createElement('script');
+      r.src = 'fullmock.js';
+      document.body.appendChild(r);
+    };
+    document.body.appendChild(s);
+  } else {
+    window._FULLMOCK_KEY = "class10ScienceFullMock1";
+    const s1 = document.createElement('script');
+    s1.src = 'data/class10/science-fullmock1.js';
+    s1.onload = function(){
+      const r = document.createElement('script');
+      r.src = 'fullmock.js';
+      document.body.appendChild(r);
+    };
+    document.body.appendChild(s1);
+  }
+})();
+</script>
 <script src="fullmock.js"></script>
 
 <style>
@@ -60,3 +87,4 @@
 
 </body>
 </html>
+
