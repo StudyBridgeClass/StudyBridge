@@ -5,12 +5,12 @@ window.class10MathsCh13 = {
       {
         "question": "The mean of 2, 4, 6, 8 is:",
         "options": [
-          "5",
-          "4",
+          "20",
           "6",
-          "20"
+          "5",
+          "4"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "(2+4+6+8)/4 = 5."
       },
       {
@@ -18,8 +18,8 @@ window.class10MathsCh13 = {
         "options": [
           "7",
           "5",
-          "9",
-          "6"
+          "6",
+          "9"
         ],
         "correct": 0,
         "explanation": "Middle value = 7."
@@ -27,21 +27,21 @@ window.class10MathsCh13 = {
       {
         "question": "The mode of 2, 3, 3, 5, 7 is:",
         "options": [
-          "3",
+          "7",
           "2",
-          "5",
-          "7"
+          "3",
+          "5"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "Most frequent value = 3."
       },
       {
         "question": "The median of 4, 2, 8, 6 is:",
         "options": [
           "5",
+          "8",
           "4",
-          "6",
-          "8"
+          "6"
         ],
         "correct": 0,
         "explanation": "Sorted: 2,4,6,8 → (4+6)/2 = 5."
@@ -49,12 +49,12 @@ window.class10MathsCh13 = {
       {
         "question": "In statistics, Σf means:",
         "options": [
+          "Median",
           "Sum of frequencies",
           "Product",
-          "Mean",
-          "Median"
+          "Mean"
         ],
-        "correct": 0,
+        "correct": 1,
         "explanation": "Σf = total frequency."
       }
     ],

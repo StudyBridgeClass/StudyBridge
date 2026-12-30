@@ -5,56 +5,56 @@ window.class10MathsCh12 = {
       {
         "question": "The volume of a cube of side a is:",
         "options": [
-          "a³",
-          "a²",
           "6a²",
-          "3a"
+          "a²",
+          "3a",
+          "a³"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "V = a³."
       },
       {
         "question": "The curved surface area of a cylinder is:",
         "options": [
-          "2πrh",
-          "πr²h",
           "πr(r+h)",
-          "2πr²"
+          "2πr²",
+          "πr²h",
+          "2πrh"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "CSA = 2πrh."
       },
       {
         "question": "The volume of a sphere radius r is:",
         "options": [
-          "4/3 πr³",
-          "4πr²",
           "2/3 πr³",
-          "πr³"
+          "πr³",
+          "4/3 πr³",
+          "4πr²"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "V = 4/3 πr³."
       },
       {
         "question": "The total surface area of a cube side 5 cm is:",
         "options": [
+          "25 cm²",
           "150 cm²",
           "125 cm²",
-          "25 cm²",
           "100 cm²"
         ],
-        "correct": 0,
+        "correct": 1,
         "explanation": "6a² = 6×25 = 150."
       },
       {
         "question": "The volume of a cylinder radius r, height h is:",
         "options": [
-          "πr²h",
+          "1/3 πr²h",
           "2πrh",
           "πr²",
-          "1/3 πr²h"
+          "πr²h"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "V = πr²h."
       }
     ],

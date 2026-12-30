@@ -2509,3 +2509,10 @@ body.sepia .toast-notification {
 
 /* StudyBridge fix: preserve newlines in refresher content */
 #sfz-ref .section-card p { white-space: pre-line; }
+
+/* === StudyBridge Board Exam Styles === */
+@media print {
+  .board-header .board-timer, .board-actions, .board-sec-tabs, #bx-reset, #bx-submit, .board-timer { display: none !important; }
+  body { background: #fff !important; color: #000 !important; }
+  .board-qcard { border: 1px solid #999 !important; background: #fff !important; color: #000 !important; page-break-inside: avoid; }
+}

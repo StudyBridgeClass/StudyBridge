@@ -5,21 +5,21 @@ window.class10MathsCh8 = {
       {
         "question": "In a right triangle, which side is opposite the right angle?",
         "options": [
-          "Hypotenuse",
           "Base",
-          "Perpendicular",
-          "Median"
+          "Median",
+          "Hypotenuse",
+          "Perpendicular"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "Hypotenuse is opposite the 90° angle."
       },
       {
         "question": "In a 3-4-5 right triangle, the hypotenuse is:",
         "options": [
           "5",
-          "4",
+          "12",
           "3",
-          "12"
+          "4"
         ],
         "correct": 0,
         "explanation": "Longest side = 5."
@@ -27,23 +27,23 @@ window.class10MathsCh8 = {
       {
         "question": "The ratio of sides in a 45°-45°-90° triangle is:",
         "options": [
-          "1:1:√2",
-          "1:√3:2",
+          "1:2:3",
           "3:4:5",
-          "1:2:3"
+          "1:√3:2",
+          "1:1:√2"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "Isosceles right → legs equal, hyp = leg√2."
       },
       {
         "question": "sin θ is defined as:",
         "options": [
-          "Opposite/Hypotenuse",
-          "Adjacent/Hypotenuse",
           "Opposite/Adjacent",
-          "Hypotenuse/Opposite"
+          "Hypotenuse/Opposite",
+          "Opposite/Hypotenuse",
+          "Adjacent/Hypotenuse"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "sin = opposite/hypotenuse."
       },
       {

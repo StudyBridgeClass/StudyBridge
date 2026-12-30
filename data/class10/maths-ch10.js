@@ -5,32 +5,32 @@ window.class10MathsCh10 = {
       {
         "question": "The distance from center to any point on circle is called:",
         "options": [
-          "Radius",
           "Diameter",
           "Tangent",
+          "Radius",
           "Chord"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "Radius = distance from center to circle."
       },
       {
         "question": "A line touching a circle at exactly one point is:",
         "options": [
-          "Tangent",
           "Secant",
           "Chord",
-          "Diameter"
+          "Diameter",
+          "Tangent"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "Tangent touches at one point."
       },
       {
         "question": "Diameter = 2 × ?",
         "options": [
           "Radius",
-          "Circumference",
           "Area",
-          "Chord"
+          "Chord",
+          "Circumference"
         ],
         "correct": 0,
         "explanation": "Diameter = 2 × radius."
@@ -39,9 +39,9 @@ window.class10MathsCh10 = {
         "question": "A line segment joining two points on a circle is:",
         "options": [
           "Chord",
+          "Secant",
           "Tangent",
-          "Radius",
-          "Secant"
+          "Radius"
         ],
         "correct": 0,
         "explanation": "Chord connects two points on circle."
@@ -49,12 +49,12 @@ window.class10MathsCh10 = {
       {
         "question": "The angle between tangent and radius at point of contact is:",
         "options": [
-          "90°",
-          "60°",
           "45°",
-          "180°"
+          "60°",
+          "180°",
+          "90°"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "Tangent ⟂ radius."
       }
     ],

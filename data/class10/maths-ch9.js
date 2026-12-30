@@ -5,42 +5,42 @@ window.class10MathsCh9 = {
       {
         "question": "The angle of elevation is measured from:",
         "options": [
-          "Horizontal",
+          "Sky",
           "Vertical",
-          "Ground",
-          "Sky"
+          "Horizontal",
+          "Ground"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "Angle above horizontal."
       },
       {
         "question": "tan 45° =",
         "options": [
+          "1/√3",
           "1",
-          "0",
           "√3",
-          "1/√3"
+          "0"
         ],
-        "correct": 0,
+        "correct": 1,
         "explanation": "tan 45° = 1."
       },
       {
         "question": "The angle of depression is measured from:",
         "options": [
+          "Ground",
           "Horizontal (downward)",
           "Vertical",
-          "Ground",
           "Upward"
         ],
-        "correct": 0,
+        "correct": 1,
         "explanation": "Angle below horizontal."
       },
       {
         "question": "If tan θ = √3, then θ =",
         "options": [
           "60°",
-          "30°",
           "45°",
+          "30°",
           "90°"
         ],
         "correct": 0,
@@ -49,12 +49,12 @@ window.class10MathsCh9 = {
       {
         "question": "In a right triangle, sin θ = opp/hyp. If opp = 10 and hyp = 20, sin θ =",
         "options": [
-          "1/2",
           "2",
           "1",
+          "1/2",
           "0"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "10/20 = 1/2."
       }
     ],

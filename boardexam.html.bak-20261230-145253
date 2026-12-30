@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyBridge — Class 10 Board Exam</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Board paper inner layout — matches StudyBridge dark theme */
+  body { background: #0d1210; color: #e8f1eb; margin: 0; }
+  .board-shell { display: flex; gap: 18px; max-width: 1280px; margin: 0 auto; padding: 18px 16px 60px; align-items: flex-start; }
+  .board-sidebar { width: 240px; flex: 0 0 240px; position: sticky; top: 16px; background: #141b17; border: 1px solid #2b3a31; border-radius: 12px; padding: 14px; max-height: calc(100vh - 32px); overflow-y: auto; }
+  .board-main { flex: 1; min-width: 0; }
+  .board-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; background: #181f1b; border: 1px solid #2b3a31; border-radius: 12px; padding: 16px 20px; margin-bottom: 16px; }
+  .board-title { font-size: 1.25rem; font-weight: 700; color: #4fd37a; margin: 0; }
+  .board-meta { color: #a8b8ae; font-size: 0.9rem; }
+  .board-timer { font-family: monospace; font-size: 1.2rem; font-weight: 700; background: #101512; border: 1px solid #4fd37a; color: #4fd37a; padding: 6px 14px; border-radius: 8px; }
+  .board-timer.warn { border-color: #f5a623; color: #f5a623; }
+  .board-timer.danger { border-color: #ff5252; color: #ff5252; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.6; } }
+  .board-sec-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .board-sec-tab { background: #1f2923; border: 1px solid #2f4036; color: #cfe3d6; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+  .board-sec-tab.active { background: #4fd37a; color: #0b130e; font-weight: 700; border-color: #4fd37a; }
+  .board-qcard { background: #151b18; border: 1px solid #2a3830; border-radius: 12px; padding: 18px; margin-bottom: 16px; }
+  .board-qhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .board-qnum { font-weight: 700; color: #4fd37a; }
+  .board-marks { background: #223128; color: #8ee6ae; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; }
+  .board-qtext { white-space: pre-line; font-size: 1rem; line-height: 1.55; margin-bottom: 12px; color: #e8f1eb; }
+  .board-opts { display: grid; gap: 8px; margin-top: 8px; }
+  .board-opt { text-align: left; background: #1b241f; border: 1px solid #2d3e34; color: #d6e6dc; padding: 10px 14px; border-radius: 8px; cursor: pointer; font-size: 0.95rem; }
+  .board-opt:hover:not(:disabled) { border-color: #4fd37a; }
+  .board-opt.correct { background: #173a24; border-color: #4fd37a; color: #8ee6ae; font-weight: 600; }
+  .board-opt.wrong { background: #3a1717; border-color: #ff5252; color: #ff9b9b; }
+  .board-opt:disabled { cursor: default; opacity: 0.92; }
+  .board-subj { margin-top: 10px; }
+  .board-subj textarea { width: 100%; min-height: 90px; background: #101512; border: 1px solid #2e3d34; color: #e8f1eb; border-radius: 8px; padding: 10px; font-family: inherit; font-size: 0.95rem; box-sizing: border-box; }
+  .board-rubric-box { margin-top: 12px; background: #111813; border: 1px dashed #4fd37a; border-radius: 8px; padding: 12px; color: #cfe3d6; font-size: 0.92rem; white-space: pre-line; display: none; }
+  .board-selfeval { margin-top: 10px; display: none; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .board-selfeval button { background: #23342a; border: 1px solid #4fd37a; color: #8ee6ae; padding: 5px 11px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; }
+  .board-selfeval button.chosen { background: #4fd37a; color: #0b130e; font-weight: 700; }
+  .board-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-top: 22px; background: #181f1b; border: 1px solid #2b3a31; border-radius: 12px; padding: 16px 20px; }
+  .board-btn { background: #4fd37a; color: #0b130e; border: none; border-radius: 8px; padding: 10px 18px; font-weight: 700; cursor: pointer; font-size: 0.95rem; }
+  .board-btn.secondary { background: #23322a; color: #cfe3d6; border: 1px solid #3a5042; }
+  .board-result { background: #141b17; border: 1px solid #4fd37a; border-radius: 12px; padding: 22px; margin-top: 20px; }
+  .board-score-big { font-size: 2.2rem; font-weight: 800; color: #4fd37a; margin: 6px 0; }
+  .board-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+  .board-table th, .board-table td { border-bottom: 1px solid #28362e; padding: 8px 10px; text-align: left; font-size: 0.92rem; }
+  .board-table th { color: #8ee6ae; }
+  .bx-sb-title { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px; color: #8ee6ae; margin: 12px 0 8px; font-weight: 700; }
+  .bx-sb-title:first-child { margin-top: 0; }
+  .bx-progress-bar { height: 8px; background: #23322a; border-radius: 6px; overflow: hidden; margin-bottom: 6px; }
+  .bx-progress-fill { height: 100%; background: #4fd37a; width: 0%; transition: width 0.25s; }
+  .bx-sb-sec { display: flex; justify-content: space-between; align-items: center; width: 100%; text-align: left; background: #1b241f; border: 1px solid #2d3e34; color: #cfe3d6; padding: 8px 10px; border-radius: 8px; cursor: pointer; font-size: 0.86rem; margin-bottom: 6px; }
+  .bx-sb-sec.active { background: #4fd37a; color: #0b130e; font-weight: 700; border-color: #4fd37a; }
+  .bx-sb-sec small { opacity: 0.85; font-size: 0.78rem; }
+  .bx-qgrid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-top: 6px; }
+  .bx-qbtn { background: #1d2722; border: 1px solid #2e3f35; color: #a8b8ae; border-radius: 6px; padding: 5px 0; font-size: 0.75rem; cursor: pointer; text-align: center; }
+  .bx-qbtn.done { background: #1d472b; border-color: #4fd37a; color: #8ee6ae; font-weight: 700; }
+  @media (max-width: 900px) {
+    .board-shell { flex-direction: column; }
+    .board-sidebar { width: 100%; flex: none; position: static; max-height: none; }
+  }
+
+  /* StudyBridge Theme support on Board Exam page */
+  html, body { background: var(--bg, #0d1210); color: var(--text, #e8f1eb); }
+  html[data-theme="light"], body[data-theme="light"] { background: #f7faf8 !important; color: #14201a !important; }
+  html[data-theme="light"] .board-main, html[data-theme="light"] main#main { background: #f7faf8; }
+  html[data-theme="dark"], html[data-theme="dark"] body { background: #0d1210 !important; color: #e8f1eb !important; }
+  html[data-theme="sepia"], html[data-theme="sepia"] body { background: #1e1a14 !important; color: #f3e9d2 !important; }
+
+  /* Make main area fill viewport nicely next to sidebar */
+  #main { min-height: 100vh; }
+  .board-shell { background: transparent; }
+</style>
+</head>
+<body>
+    <!-- StudyBridge Left Sidebar -->
+    <aside id="sidebar">
+        <div class="sidebar-header">
+            <img src="assets/logo.png" alt="Logo" width="32" height="32" class="sidebar-logo">
+            <div class="brand">
+                <h2>StudyBridge</h2>
+                <p class="tagline">100% Free · No Login · Works Offline</p>
+            </div>
+            <button type="button" id="sidebar-collapse-btn" class="sidebar-collapse-btn" aria-label="Collapse sidebar" title="Collapse sidebar">◀</button>
+            <button type="button" id="sidebar-expand-btn-rail" class="sidebar-expand-btn-rail" aria-label="Expand sidebar" title="Expand sidebar">☰</button>
+        </div>
+        <nav class="sidebar-nav" role="navigation" aria-label="Main navigation">
+            <button type="button" class="nav-item" data-nav="home" onclick="window.location.href='index.html'">
+                <span class="nav-icon">🏠</span> Home
+            </button>
+            <button type="button" class="nav-item" data-nav="search" onclick="window.location.href='index.html'">
+                <span class="nav-icon">🔍</span> Search
+            </button>
+            <button type="button" class="nav-item" data-nav="mistakes" onclick="window.location.href='index.html'">
+                <span class="nav-icon">🎯</span> My Progress & Mistakes
+            </button>
+        </nav>
+        <div class="sidebar-divider"></div>
+        <nav class="sidebar-settings">
+            <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+                <span class="theme-icon">🎨</span> Theme
+            </button>
+            <button type="button" id="settings-btn" aria-label="Settings">
+                <img src="assets/gear.png" alt="Settings" width="22" height="22"> Settings
+            </button>
+        </nav>
+    </aside>
+
+    <button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-label="Open menu">☰</button>
+
+    <main id="main">
+        <div class="board-shell">
+            <aside class="board-sidebar" id="bx-sidebar">
+                <div class="bx-sb-title">Progress</div>
+                <div class="bx-progress-bar"><div class="bx-progress-fill" id="bx-sb-fill"></div></div>
+                <div id="bx-sb-progress" style="font-size:0.82rem;color:#a8b8ae;">0 answered</div>
+                <div class="bx-sb-title">Sections</div>
+                <div id="bx-sb-sections"></div>
+                <div class="bx-sb-title">Questions (Current Section)</div>
+                <div class="bx-qgrid" id="bx-sb-qgrid"></div>
+            </aside>
+            <div class="board-main">
+                <div class="board-header">
+                    <div>
+                        <h1 class="board-title" id="bx-title">Class 10 CBSE-Style Board Paper</h1>
+                        <div class="board-meta" id="bx-meta">Loading paper...</div>
+                    </div>
+                    <div style="display:flex; gap:10px; align-items:center;">
+                        <div class="board-timer" id="bx-timer">03:00:00</div>
+                        <button class="board-btn secondary" id="bx-pause" type="button">Pause</button>
+                        <a class="board-btn secondary" href="index.html" style="text-decoration:none;">Exit</a>
+                    </div>
+                </div>
+                <div class="board-sec-tabs" id="bx-tabs"></div>
+                <div id="bx-questions"></div>
+                <div class="board-actions">
+                    <div id="bx-progress-text" class="board-meta">0 answered</div>
+                    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                        <button class="board-btn secondary" id="bx-reset" type="button">Reset Paper</button>
+                        <button class="board-btn" id="bx-submit" type="button">Submit Board Paper</button>
+                    </div>
+                </div>
+                <div id="bx-result" class="board-result" style="display:none;"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Settings drawer -->
+    <aside id="settings-drawer" class="hidden" role="dialog" aria-label="Settings">
+        <div class="drawer-header">
+            <h2>Settings</h2>
+            <button id="close-drawer" aria-label="Close settings">&times;</button>
+        </div>
+        <div class="drawer-content">
+            <section class="setting-group">
+                <h3>Theme</h3>
+                <div class="setting-options">
+                    <button type="button" class="theme-btn" data-theme="light" aria-pressed="false">Light</button>
+                    <button type="button" class="theme-btn" data-theme="dark" aria-pressed="true">Dark</button>
+                    <button type="button" class="theme-btn" data-theme="sepia" aria-pressed="false">Sepia</button>
+                </div>
+            </section>
+            <section class="setting-group">
+                <h3>Font Size</h3>
+                <div class="setting-options">
+                    <button type="button" class="font-btn" data-font="small" aria-pressed="false">Small</button>
+                    <button type="button" class="font-btn" data-font="medium" aria-pressed="true">Medium</button>
+                    <button type="button" class="font-btn" data-font="large" aria-pressed="false">Large</button>
+                </div>
+            </section>
+        </div>
+    </aside>
+
+    <div id="drawer-overlay" class="hidden" aria-hidden="true"></div>
+    <div id="mobile-overlay" class="mobile-overlay"></div>
+
+    <script src="boardexam.js"></script>
+        <script>
+      // StudyBridge Board Exam page — Sidebar + Theme + Settings drawer wiring
+      (function () {
+        const sb = document.getElementById('sidebar');
+        const collapseBtn = document.getElementById('sidebar-collapse-btn');
+        const expandRail = document.getElementById('sidebar-expand-btn-rail');
+        const toggle = document.getElementById('sidebar-toggle');
+        const overlay = document.getElementById('mobile-overlay');
+
+        if (collapseBtn) collapseBtn.addEventListener('click', () => document.body.classList.add('sidebar-collapsed'));
+        if (expandRail) expandRail.addEventListener('click', () => document.body.classList.remove('sidebar-collapsed'));
+        if (toggle) toggle.addEventListener('click', () => { sb.classList.toggle('open'); if (overlay) overlay.classList.toggle('active'); });
+        if (overlay) overlay.addEventListener('click', () => { sb.classList.remove('open'); overlay.classList.remove('active'); });
+
+        // Theme storage (same keys as app.js/index.html)
+        const THEME_KEY = 'sb_theme';
+        const FONT_KEY = 'sb_font';
+        function applyTheme(theme) {
+          document.documentElement.setAttribute('data-theme', theme);
+          document.body.setAttribute('data-theme', theme);
+          try { localStorage.setItem(THEME_KEY, theme); } catch {}
+          document.querySelectorAll('.theme-btn').forEach(b => {
+            const on = b.dataset.theme === theme;
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            b.classList.toggle('active', on);
+          });
+        }
+        function applyFont(font) {
+          document.documentElement.setAttribute('data-font', font);
+          try { localStorage.setItem(FONT_KEY, font); } catch {}
+          const sizes = { small: '14px', medium: '16px', large: '18px' };
+          document.documentElement.style.fontSize = sizes[font] || '16px';
+          document.querySelectorAll('.font-btn').forEach(b => {
+            const on = b.dataset.font === font;
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            b.classList.toggle('active', on);
+          });
+        }
+
+        // Initial load
+        let savedTheme = 'dark';
+        let savedFont = 'medium';
+        try {
+          savedTheme = localStorage.getItem(THEME_KEY) || 'dark';
+          savedFont = localStorage.getItem(FONT_KEY) || 'medium';
+        } catch {}
+        applyTheme(savedTheme);
+        applyFont(savedFont);
+
+        // Theme cycle button in sidebar
+        const themeToggle = document.getElementById('theme-toggle');
+        if (themeToggle) {
+          themeToggle.addEventListener('click', () => {
+            const cur = document.documentElement.getAttribute('data-theme') || 'dark';
+            const next = cur === 'dark' ? 'light' : cur === 'light' ? 'sepia' : 'dark';
+            applyTheme(next);
+          });
+        }
+
+        // Settings drawer open/close
+        const settingsBtn = document.getElementById('settings-btn');
+        const drawer = document.getElementById('settings-drawer');
+        const closeDrawerBtn = document.getElementById('close-drawer');
+        const drawerOverlay = document.getElementById('drawer-overlay');
+        function openDrawer() {
+          if (drawer) drawer.classList.remove('hidden');
+          if (drawerOverlay) drawerOverlay.classList.remove('hidden');
+        }
+        function closeDrawer() {
+          if (drawer) drawer.classList.add('hidden');
+          if (drawerOverlay) drawerOverlay.classList.add('hidden');
+        }
+        if (settingsBtn) settingsBtn.addEventListener('click', openDrawer);
+        if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeDrawer);
+        if (drawerOverlay) drawerOverlay.addEventListener('click', closeDrawer);
+
+        // Theme buttons inside drawer
+        document.querySelectorAll('.theme-btn').forEach(btn => {
+          btn.addEventListener('click', () => applyTheme(btn.dataset.theme));
+        });
+        // Font buttons inside drawer
+        document.querySelectorAll('.font-btn').forEach(btn => {
+          btn.addEventListener('click', () => applyFont(btn.dataset.font));
+        });
+      })();
+    </script>
+    </body>
+    </html>

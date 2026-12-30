@@ -5,56 +5,56 @@ window.class10MathsCh11 = {
       {
         "question": "The value of π (approximately) is:",
         "options": [
-          "22/7",
-          "7/22",
           "3/2",
+          "7/22",
+          "22/7",
           "2/3"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "π ≈ 22/7 ≈ 3.14."
       },
       {
         "question": "Circumference of a circle with radius r is:",
         "options": [
-          "2πr",
           "πr²",
           "πr",
-          "4πr²"
+          "4πr²",
+          "2πr"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "C = 2πr."
       },
       {
         "question": "Area of a circle is:",
         "options": [
-          "πr²",
-          "2πr",
           "πr",
-          "πd"
+          "πd",
+          "2πr",
+          "πr²"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "A = πr²."
       },
       {
         "question": "Area of a sector with angle θ is:",
         "options": [
-          "(θ/360) × πr²",
-          "θπr²",
           "2πr",
+          "θπr²",
+          "(θ/360) × πr²",
           "(θ/180) × πr"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "Sector = fraction of circle."
       },
       {
         "question": "Diameter = 14 cm. Radius =",
         "options": [
-          "7 cm",
-          "28 cm",
+          "21 cm",
           "14 cm",
-          "21 cm"
+          "7 cm",
+          "28 cm"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "r = d/2 = 7."
       }
     ],

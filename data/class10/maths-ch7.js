@@ -5,21 +5,21 @@ window.class10MathsCh7 = {
       {
         "question": "The point (3, 4) lies in which quadrant?",
         "options": [
-          "I",
           "II",
-          "III",
-          "IV"
+          "I",
+          "IV",
+          "III"
         ],
-        "correct": 0,
+        "correct": 1,
         "explanation": "Both x and y positive → Quadrant I."
       },
       {
         "question": "The x-coordinate of (5, −2) is:",
         "options": [
           "5",
-          "−2",
+          "0",
           "2",
-          "0"
+          "−2"
         ],
         "correct": 0,
         "explanation": "First coordinate is x = 5."
@@ -27,20 +27,20 @@ window.class10MathsCh7 = {
       {
         "question": "The distance between (0,0) and (3,4) is:",
         "options": [
-          "5",
           "7",
+          "25",
           "1",
-          "25"
+          "5"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "√(9+16)=5."
       },
       {
         "question": "The midpoint of (2,4) and (6,8) is:",
         "options": [
           "(4,6)",
-          "(8,12)",
           "(3,5)",
+          "(8,12)",
           "(2,2)"
         ],
         "correct": 0,
@@ -49,12 +49,12 @@ window.class10MathsCh7 = {
       {
         "question": "The point on the x-axis has:",
         "options": [
-          "y = 0",
           "x = 0",
-          "x = y",
-          "x = 1"
+          "x = 1",
+          "y = 0",
+          "x = y"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "On x-axis, y-coordinate is 0."
       }
     ],

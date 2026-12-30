@@ -5,20 +5,20 @@ window.class10MathsCh14 = {
       {
         "question": "Probability of an impossible event is:",
         "options": [
-          "0",
-          "1",
           "1/2",
+          "1",
+          "0",
           "−1"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "Impossible event → P=0."
       },
       {
         "question": "Probability of a certain event is:",
         "options": [
           "1",
-          "0",
           "1/2",
+          "0",
           "2"
         ],
         "correct": 0,
@@ -27,31 +27,31 @@ window.class10MathsCh14 = {
       {
         "question": "A coin is tossed. P(heads) =",
         "options": [
-          "1/2",
-          "1",
           "0",
-          "2"
+          "2",
+          "1",
+          "1/2"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "Two outcomes, one head → 1/2."
       },
       {
         "question": "A die is rolled. P(even) =",
         "options": [
-          "1/2",
+          "2/3",
           "1/3",
-          "1/6",
-          "2/3"
+          "1/2",
+          "1/6"
         ],
-        "correct": 0,
+        "correct": 2,
         "explanation": "Even outcomes: 2,4,6 → 3/6 = 1/2."
       },
       {
         "question": "Probability always lies between:",
         "options": [
           "0 and 1",
-          "−1 and 1",
           "0 and 2",
+          "−1 and 1",
           "1 and 2"
         ],
         "correct": 0,

@@ -700,6 +700,9 @@ document.addEventListener('DOMContentLoaded', () => {
     '  <div class="entity-grid" id="subject-grid"></div>' +
     '  <div class="sections-title" id="mock-title" style="display:none;margin-top:24px;">📝 Mock Tests</div>' +
     '  <div class="entity-grid" id="mock-grid" style="display:none;"></div>' +
+    '  <div class="sections-title" id="board-title" style="display:none;margin-top:28px;">🏆 Board Exam (500 Marks — CBSE-Style Practice)</div>' +
+    '  <div class="entity-grid" id="board-grid" style="display:none;"></div>' +
+    '  <div id="board-report-card" style="display:none;margin-top:18px;"></div>' +
     '</div>';
 
   document.getElementById('back-from-class').addEventListener('click', () => goBack());
@@ -736,13 +739,86 @@ document.addEventListener('DOMContentLoaded', () => {
       mockTitle.style.display = 'block';
       mockGrid.style.display = 'grid';
       mockGrid.innerHTML = mockList.map(m => {
-        return '<a href="' + m.href + '" class="entity-card" style="border:2px solid #4fd37a;background:rgba(79,211,122,0.08);text-decoration:none;">' +
+        let onclick = '';
+        let hrefAttr = '';
+        if (m.href.indexOf('boardexam.html?file=') === 0) {
+          const u = new URL(m.href, 'http://x/');
+          onclick = "openBoardExamInPage('" + u.searchParams.get('file') + "','" + u.searchParams.get('key') + "')";
+        } else if (m.href.indexOf('fullmock.html?file=') === 0) {
+          const u = new URL(m.href, 'http://x/');
+          onclick = "openFullMockInPage('" + u.searchParams.get('file') + "','" + u.searchParams.get('key') + "')";
+        } else if (m.href === 'fullmock.html') {
+          onclick = "openFullMockInPage('data/class10/science-fullmock1.js','class10ScienceFullMock1')";
+        } else if (m.href === 'fullmock2.html') {
+          onclick = "openFullMockInPage('data/class10/science-fullmock2.js','class10ScienceFullMock2')";
+        } else if (m.href === 'mathsfullmock.html') {
+          onclick = "openFullMockInPage('data/class10/maths-fullmock1.js','class10MathsFullMock1')";
+        } else if (m.href === 'mathsfullmock2.html') {
+          onclick = "openFullMockInPage('data/class10/maths-fullmock2.js','class10MathsFullMock2')";
+        } else {
+          hrefAttr = ' href="' + m.href + '"';
+        }
+        return '<a' + hrefAttr + ' class="entity-card" onclick="' + onclick + ';return false;" style="border:2px solid #4fd37a;background:rgba(79,211,122,0.08);text-decoration:none;cursor:pointer;">' +
           '<div class="entity-emoji" style="font-size:42px;">' + m.emoji + '</div>' +
           '<div class="entity-name" style="color:#4fd37a;">' + m.name + '</div>' +
           '<div class="entity-status" style="color:#4fd37a;">' + m.sub + '</div>' +
           '<div style="margin-top:10px;"><span class="start-btn" style="display:inline-block;background:#4fd37a;color:#111;padding:6px 14px;border-radius:6px;font-weight:bold;">Start Test</span></div>' +
           '</a>';
       }).join('');
+    }
+
+    // === CLASS 10 BOARD EXAM (500 MARKS) SECTION ===
+    const boardGrid = document.getElementById('board-grid');
+    const boardTitle = document.getElementById('board-title');
+    const boardReport = document.getElementById('board-report-card');
+    if (boardGrid && boardTitle) {
+      const boardList = [
+        { href: 'boardexam.html?file=data/class10/board-maths.js&key=class10BoardMaths', name: 'Maths Board Paper 1 (80 marks)', sub: '3 hours • Sections A–E • Theory', emoji: '📐' },
+        { href: 'boardexam.html?file=data/class10/board-science.js&key=class10BoardScience', name: 'Science Board Paper 1 (80 marks)', sub: '3 hours • Sections A–E • Theory', emoji: '🧪' },
+        { href: 'boardexam.html?file=data/class10/board-english.js&key=class10BoardEnglish', name: 'English Board Paper 1 (80 marks)', sub: '3 hours • Reading + Grammar + Writing + Lit', emoji: '📘' },
+        { href: 'boardexam.html?file=data/class10/board-hindi.js&key=class10BoardHindi', name: 'Hindi Board Paper 1 (80 marks)', sub: '3 hours • Sparsh + Sanchayan', emoji: '📕' },
+        { href: 'boardexam.html?file=data/class10/board-sst.js&key=class10BoardSst', name: 'SST Board Paper 1 (80 marks)', sub: '3 hours • Hist + Geo + Pol + Eco', emoji: '🌍' },
+        { href: 'boardexam.html?file=data/class10/board-internal.js&key=class10BoardInternal', name: 'Internal Assessment Practice (100 marks)', sub: '20 marks × 5 subjects • Self-Assessment', emoji: '📋' }
+      ];
+      boardTitle.style.display = 'block';
+      boardGrid.style.display = 'grid';
+      boardGrid.innerHTML = boardList.map(m => {
+        const u = new URL(m.href, 'http://x/');
+        const file = u.searchParams.get('file');
+        const key = u.searchParams.get('key');
+        return '<a href="javascript:void(0)" onclick="openBoardExamInPage(\'' + file + '\',\'' + key + '\')" class="entity-card" style="border:2px solid #4fd37a;background:rgba(79,211,122,0.08);text-decoration:none;cursor:pointer;">' +
+          '<div class="entity-emoji" style="font-size:42px;">' + m.emoji + '</div>' +
+          '<div class="entity-name" style="color:#4fd37a;">' + m.name + '</div>' +
+          '<div class="entity-status" style="color:#4fd37a;">' + m.sub + '</div>' +
+          '<div style="margin-top:10px;"><span class="start-btn" style="display:inline-block;background:#4fd37a;color:#111;padding:6px 14px;border-radius:6px;font-weight:bold;">Start Board Paper</span></div>' +
+          '</a>';
+      }).join('');
+
+      // Report Card summary if any saved scores exist
+      let scores = {};
+      try { scores = JSON.parse(localStorage.getItem('sb_board_scores') || '{}'); } catch {}
+      const keys = Object.keys(scores);
+      if (boardReport && keys.length > 0) {
+        let theoryTotal = 0, maxTheory = 0, internalScore = 0, internalMax = 100;
+        keys.forEach(k => {
+          const s = scores[k];
+          if (k === 'class10BoardInternal') {
+            internalScore = s.earned;
+            internalMax = s.max || 100;
+          } else {
+            theoryTotal += s.earned || 0;
+            maxTheory += s.max || 80;
+          }
+        });
+        const grand = theoryTotal + internalScore;
+        const grandMax = maxTheory + internalMax;
+        boardReport.style.display = 'block';
+        boardReport.innerHTML = '<div class="section-card" style="border:1px solid #4fd37a;background:#141b17;padding:16px;border-radius:12px;">' +
+          '<h3 style="margin:0 0 8px;color:#4fd37a;">📊 My Board Report Card</h3>' +
+          '<div style="font-size:1.4rem;font-weight:700;color:#4fd37a;margin:6px 0;">' + grand + ' / ' + grandMax + ' Marks</div>' +
+          '<div style="color:#a8b8ae;font-size:0.9rem;">Theory saved: ' + theoryTotal + '/' + maxTheory + ' • Internal Practice: ' + internalScore + '/' + internalMax + '</div>' +
+          '</div>';
+      }
     }
   }
 
@@ -2204,7 +2280,247 @@ function renderClass10Understand(container) {
     `;
   }
 
-let class10PracticeAnswers = (() => { try { return JSON.parse(localStorage.getItem('sb10_practice_' + currentUnitId) || '{}'); } catch(e) { return {}; } })();
+let class10PracticeAnswers = (() => { try { return JSON.parse(localStorage.getItem('sb10_practice_' + currentUnitId) || '{}'); } catch(e) { return {}; } 
+  function loadScriptOnce(src) {
+    return new Promise((resolve, reject) => {
+      const clean = src.split('?')[0];
+      const existing = Array.from(document.scripts).find(s => s.src && s.src.endsWith(clean));
+      if (existing) return resolve();
+      const s = document.createElement('script');
+      s.src = clean + '?v=' + Date.now();
+      s.onload = () => resolve();
+      s.onerror = () => reject(new Error('Failed to load ' + src));
+      document.head.appendChild(s);
+    });
+  }
+
+  window.openBoardExamInPage = function(file, key) {
+    const content = document.getElementById('content');
+    if (!content) return;
+    content.innerHTML = '<div class="section-card"><p>Loading board paper...</p></div>';
+    loadScriptOnce(file).then(() => {
+      const paper = window[key];
+      if (!paper) { content.innerHTML = '<div class="section-card"><p>Paper data not found: ' + key + '</p></div>'; return; }
+      const questions = [];
+      (paper.sections || []).forEach((sec, si) => {
+        (sec.questions || []).forEach((q, qi) => {
+          questions.push(Object.assign({ uid: (si+1)+'_'+(qi+1), secIndex: si, secName: sec.name || ('Section ' + String.fromCharCode(65+si)) }, q));
+        });
+      });
+      const totalMarks = questions.reduce((s, q) => s + (Number(q.marks) || 1), 0);
+      const durationMin = Number(paper.durationMinutes) || 180;
+      const stateKey = 'sb_board_' + key;
+      let state = {};
+      try { state = JSON.parse(localStorage.getItem(stateKey) || '{}'); } catch {}
+      let timeLeft = typeof state.timeLeft === 'number' ? state.timeLeft : durationMin * 60;
+      let paused = !!state.paused;
+      let activeSec = 0;
+
+      function saveState() { try { localStorage.setItem(stateKey, JSON.stringify(state)); } catch {} }
+      function esc(s) { const d = document.createElement('div'); d.textContent = String(s || ''); return d.innerHTML; }
+
+      content.innerHTML =
+        '<div class="board-shell" style="display:flex;gap:16px;align-items:flex-start;">' +
+          '<aside class="board-sidebar" id="ip-sidebar" style="width:230px;flex:0 0 230px;position:sticky;top:12px;background:var(--card-bg,#141b17);border:1px solid #2b3a31;border-radius:12px;padding:12px;">' +
+            '<div class="bx-sb-title">Progress</div>' +
+            '<div class="bx-progress-bar"><div class="bx-progress-fill" id="ip-fill"></div></div>' +
+            '<div id="ip-prog-text" style="font-size:0.82rem;color:#a8b8ae;">0 answered</div>' +
+            '<div class="bx-sb-title">Sections</div><div id="ip-sections"></div>' +
+            '<div class="bx-sb-title">Questions</div><div class="bx-qgrid" id="ip-qgrid"></div>' +
+          '</aside>' +
+          '<div style="flex:1;min-width:0;">' +
+            '<div class="board-header">' +
+              '<div><h1 class="board-title">' + esc(paper.title || key) + '</h1>' +
+              '<div class="board-meta">Total Marks: ' + totalMarks + ' • Time: ' + durationMin + ' min • Sections: ' + (paper.sections || []).length + '</div></div>' +
+              '<div style="display:flex;gap:8px;align-items:center;">' +
+                '<div class="board-timer" id="ip-timer">03:00:00</div>' +
+                '<button type="button" class="board-btn secondary" id="ip-pause">Pause</button>' +
+                '<button type="button" class="board-btn secondary" id="ip-exit">Back to Dashboard</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="board-sec-tabs" id="ip-tabs"></div>' +
+            '<div id="ip-questions"></div>' +
+            '<div class="board-actions">' +
+              '<div id="ip-bottom-prog" class="board-meta">0 answered</div>' +
+              '<div style="display:flex;gap:8px;">' +
+                '<button type="button" class="board-btn secondary" id="ip-reset">Reset</button>' +
+                '<button type="button" class="board-btn" id="ip-submit">Submit Board Paper</button>' +
+              '</div>' +
+            '</div>' +
+            '<div id="ip-result" class="board-result" style="display:none;"></div>' +
+          '</div>' +
+        '</div>';
+
+      document.getElementById('ip-exit').onclick = () => { switchLevel('class', 'class10'); };
+
+      const tabs = (paper.sections || []).map((sec, i) => ({
+        index: i, label: sec.name || ('Section ' + String.fromCharCode(65+i)),
+        shortLabel: 'Sec ' + String.fromCharCode(65+i),
+        marks: (sec.questions || []).reduce((s, q) => s + (Number(q.marks) || 1), 0)
+      }));
+      const tabsEl = document.getElementById('ip-tabs');
+      tabsEl.innerHTML = tabs.map(t => '<button type="button" class="board-sec-tab" data-sec="' + t.index + '">' + esc(t.label) + ' (' + t.marks + 'M)</button>').join('');
+
+      function renderSidebar() {
+        const attempted = questions.filter(q => { const a = (state.answers || {})[q.uid]; return a && (a.selected !== undefined || typeof a.selfMarks === 'number' || (a.text && a.text.trim().length)); }).length;
+        document.getElementById('ip-prog-text').textContent = attempted + ' / ' + questions.length + ' attempted';
+        document.getElementById('ip-bottom-prog').textContent = attempted + ' / ' + questions.length + ' attempted';
+        document.getElementById('ip-fill').style.width = questions.length ? (attempted / questions.length * 100) + '%' : '0%';
+        document.getElementById('ip-sections').innerHTML = tabs.map(t => {
+          const qs = questions.filter(q => q.secIndex === t.index);
+          const done = qs.filter(q => { const a = (state.answers || {})[q.uid]; return a && (a.selected !== undefined || typeof a.selfMarks === 'number' || (a.text && a.text.trim().length)); }).length;
+          return '<button type="button" class="bx-sb-sec' + (t.index === activeSec ? ' active' : '') + '" data-sec="' + t.index + '" style="width:100%;display:flex;justify-content:space-between;margin-bottom:6px;"><span>' + t.shortLabel + ' (' + done + '/' + qs.length + ')</span><span>' + t.marks + 'M</span></button>';
+        }).join('');
+        document.querySelectorAll('#ip-sections .bx-sb-sec').forEach(b => b.onclick = () => { activeSec = Number(b.dataset.sec); renderQuestions(); });
+        document.getElementById('ip-qgrid').innerHTML = questions.filter(q => q.secIndex === activeSec).map(q => {
+          const a = (state.answers || {})[q.uid] || {};
+          const done = (a.selected !== undefined) || (typeof a.selfMarks === 'number') || (a.text && a.text.trim().length);
+          return '<button type="button" class="bx-qbtn' + (done ? ' done' : '') + '" data-uid="' + q.uid + '">' + q.uid.replace('_', '.') + '</button>';
+        }).join('');
+        document.querySelectorAll('#ip-qgrid .bx-qbtn').forEach(b => b.onclick = () => {
+          const card = document.querySelector('.board-qcard[data-uid="' + b.dataset.uid + '"]');
+          if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      }
+
+      function renderQuestions() {
+        const qEl = document.getElementById('ip-questions');
+        qEl.innerHTML = '';
+        questions.filter(q => q.secIndex === activeSec).forEach(q => {
+          const qState = (state.answers || {})[q.uid] || {};
+          const isMCQ = Array.isArray(q.options) && q.options.length;
+          const card = document.createElement('div');
+          card.className = 'board-qcard';
+          card.dataset.uid = q.uid;
+          let html = '<div class="board-qhead"><span class="board-qnum">Q ' + q.uid.replace('_', '.') + '</span><span class="board-marks">' + (q.marks || 1) + ' Marks</span></div><div class="board-qtext">' + esc(q.question || '') + '</div>';
+          if (isMCQ) {
+            const correctIdx = Number(q.answer);
+            html += '<div class="board-opts">' + q.options.map((o, oi) => {
+              let cls = 'board-opt';
+              if (qState.selected !== undefined) { if (oi === correctIdx) cls += ' correct'; else if (oi === qState.selected) cls += ' wrong'; }
+              return '<button type="button" class="' + cls + '" data-oi="' + oi + '"' + (qState.selected !== undefined ? ' disabled' : '') + '>' + String.fromCharCode(65+oi) + '. ' + esc(o) + '</button>';
+            }).join('') + '</div>';
+          } else {
+            html += '<div class="board-subj"><textarea placeholder="Write your answer here...">' + esc(qState.text || '') + '</textarea>' +
+              '<div style="margin-top:8px;"><button type="button" class="board-btn secondary ip-reveal">Show Model Answer & Rubric</button></div>' +
+              '<div class="board-rubric-box"></div><div class="board-selfeval"><span style="color:#a8b8ae;font-size:0.88rem;">Self-evaluate marks:</span></div></div>';
+          }
+          card.innerHTML = html;
+          qEl.appendChild(card);
+
+          if (isMCQ) {
+            card.querySelectorAll('.board-opt').forEach(btn => btn.onclick = () => {
+              if (qState.selected !== undefined) return;
+              const oi = Number(btn.dataset.oi);
+              card.querySelectorAll('.board-opt').forEach(b => { b.disabled = true; const bi = Number(b.dataset.oi); if (bi === Number(q.answer)) b.classList.add('correct'); else if (bi === oi) b.classList.add('wrong'); });
+              state.answers = state.answers || {};
+              state.answers[q.uid] = { selected: oi, earned: oi === Number(q.answer) ? (Number(q.marks) || 1) : 0 };
+              saveState(); renderSidebar();
+            });
+          } else {
+            const ta = card.querySelector('textarea');
+            const revBtn = card.querySelector('.ip-reveal');
+            const rBox = card.querySelector('.board-rubric-box');
+            const se = card.querySelector('.board-selfeval');
+            const rubricHtml = (q.modelAnswer ? '✅ Model Answer:\n' + q.modelAnswer : '') + (q.rubric ? '\n\n📋 Rubric:\n' + (Array.isArray(q.rubric) ? q.rubric.join('\n') : q.rubric) : '');
+            ta.addEventListener('input', () => { state.answers = state.answers || {}; state.answers[q.uid] = state.answers[q.uid] || {}; state.answers[q.uid].text = ta.value; saveState(); renderSidebar(); });
+            revBtn.onclick = () => { rBox.style.display = 'block'; rBox.textContent = rubricHtml; se.style.display = 'flex'; state.answers[q.uid] = Object.assign(state.answers[q.uid] || {}, { revealed: true }); saveState(); };
+            const maxM = Number(q.marks) || 1;
+            for (let m = 0; m <= maxM; m++) {
+              const b = document.createElement('button'); b.type = 'button'; b.textContent = m + '/' + maxM;
+              b.onclick = () => { se.querySelectorAll('button').forEach(x => x.classList.remove('chosen')); b.classList.add('chosen'); state.answers[q.uid] = Object.assign(state.answers[q.uid] || {}, { selfMarks: m, earned: m }); saveState(); renderSidebar(); };
+              se.appendChild(b);
+            }
+          }
+        });
+        tabsEl.querySelectorAll('.board-sec-tab').forEach(tb => { tb.classList.toggle('active', Number(tb.dataset.sec) === activeSec); tb.onclick = () => { activeSec = Number(tb.dataset.sec); renderQuestions(); }; });
+        renderSidebar();
+      }
+
+      function fmt(t) { const h = Math.floor(t/3600), m = Math.floor((t%3600)/60), s = t%60; return String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0'); }
+      function updateTimer() { const el = document.getElementById('ip-timer'); el.textContent = fmt(Math.max(0, timeLeft)); el.classList.toggle('warn', timeLeft <= 900 && timeLeft > 300); el.classList.toggle('danger', timeLeft <= 300); }
+      document.getElementById('ip-pause').onclick = () => { paused = !paused; document.getElementById('ip-pause').textContent = paused ? 'Resume' : 'Pause'; state.paused = paused; saveState(); };
+      if (paused) document.getElementById('ip-pause').textContent = 'Resume';
+      updateTimer();
+      const timerId = setInterval(() => { if (paused) return; if (timeLeft > 0) { timeLeft--; state.timeLeft = timeLeft; if (timeLeft % 10 === 0) saveState(); updateTimer(); } }, 1000);
+
+      document.getElementById('ip-reset').onclick = () => { if (confirm('Reset this board paper?')) { localStorage.removeItem(stateKey); openBoardExamInPage(file, key); } };
+      document.getElementById('ip-submit').onclick = () => {
+        if (!confirm('Submit board paper now?')) return;
+        clearInterval(timerId);
+        const resEl = document.getElementById('ip-result');
+        let totalEarned = 0;
+        const secStats = tabs.map((t, si) => {
+          const qs = questions.filter(q => q.secIndex === si);
+          let earned = 0; const max = qs.reduce((s, q) => s + (Number(q.marks) || 1), 0);
+          qs.forEach(q => { const a = (state.answers || {})[q.uid] || {}; if (Array.isArray(q.options) && q.options.length) { if (a.selected !== undefined && a.selected === Number(q.answer)) earned += Number(q.marks) || 1; } else if (typeof a.selfMarks === 'number') earned += a.selfMarks; });
+          totalEarned += earned; return { name: t.label, earned, max };
+        });
+        const pct = totalMarks ? ((totalEarned / totalMarks) * 100).toFixed(1) : '0.0';
+        resEl.style.display = 'block';
+        resEl.innerHTML = '<h2 style="margin:0 0 6px;color:#4fd37a;">Board Paper Result</h2><div class="board-score-big">' + totalEarned + ' / ' + totalMarks + ' <span style="font-size:1rem;color:#a8b8ae;">(' + pct + '%)</span></div>' +
+          '<table class="board-table"><thead><tr><th>Section</th><th>Marks</th><th>Max</th></tr></thead><tbody>' + secStats.map(s => '<tr><td>' + esc(s.name) + '</td><td>' + s.earned + '</td><td>' + s.max + '</td></tr>').join('') + '</tbody></table>' +
+          '<button type="button" class="board-btn" id="ip-save-report" style="margin-top:12px;">Save to Board Report Card</button>';
+        resEl.scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('ip-save-report').onclick = () => { let sc = {}; try { sc = JSON.parse(localStorage.getItem('sb_board_scores') || '{}'); } catch {} sc[key] = { title: paper.title || key, earned: totalEarned, max: totalMarks, pct: Number(pct), date: new Date().toISOString() }; try { localStorage.setItem('sb_board_scores', JSON.stringify(sc)); } catch {} alert('Saved! ' + totalEarned + '/' + totalMarks); };
+      };
+
+      renderQuestions();
+    }).catch(err => { content.innerHTML = '<div class="section-card"><p>Error: ' + err.message + '</p></div>'; });
+  };
+
+  window.openFullMockInPage = function(file, key) {
+    const content = document.getElementById('content');
+    if (!content) return;
+    content.innerHTML = '<div class="section-card"><p>Loading mock test...</p></div>';
+    loadScriptOnce(file).then(() => {
+      const paper = window[key];
+      if (!paper) { content.innerHTML = '<div class="section-card"><p>Mock data not found: ' + key + '</p></div>'; return; }
+      content.innerHTML = '<div class="section-card" style="padding:20px;">' +
+        '<button type="button" class="board-btn secondary" id="ip-fm-back" style="margin-bottom:12px;">Back to Dashboard</button>' +
+        '<h2>' + (paper.title || key) + '</h2>' +
+        '<p><em>' + (paper.disclaimer || '') + '</em></p>' +
+        '<p><strong>Total Marks:</strong> ' + (paper.totalMarks || 80) + ' | <strong>Time:</strong> ' + (paper.durationMinutes || 180) + ' minutes</p>' +
+        '<button type="button" class="board-btn" id="ip-fm-start">Start Paper</button>' +
+        '<div id="ip-fm-timer" style="font-weight:bold;margin:10px 0;"></div><div id="ip-fm-body"></div></div>';
+      document.getElementById('ip-fm-back').onclick = () => switchLevel('class', 'class10');
+      const startBtn = document.getElementById('ip-fm-start');
+      const timerEl = document.getElementById('ip-fm-timer');
+      const bodyEl = document.getElementById('ip-fm-body');
+      let timeLeft = (paper.durationMinutes || 180) * 60;
+      let timerId = null;
+      startBtn.onclick = () => {
+        startBtn.style.display = 'none';
+        timerEl.textContent = 'Time left: ' + Math.floor(timeLeft/60) + ':' + String(timeLeft%60).padStart(2,'0');
+        timerId = setInterval(() => { timeLeft--; timerEl.textContent = 'Time left: ' + Math.floor(timeLeft/60) + ':' + String(timeLeft%60).padStart(2,'0'); if (timeLeft <= 0) clearInterval(timerId); }, 1000);
+        let html = '';
+        (paper.sections || []).forEach(sec => {
+          html += '<div class="section-card" style="margin-bottom:20px;"><h3>' + sec.name + '</h3>';
+          (sec.questions || []).forEach((q, i) => {
+            html += '<div class="quiz-item" style="margin-bottom:14px;"><p class="question"><strong>' + (i+1) + '.</strong> ' + (q.question || '') + ' <em>(' + (q.marks || 1) + ' mark)</em></p>';
+            if (Array.isArray(q.options) && q.options.length) {
+              html += '<div class="quiz-options">' + q.options.map((o, oi) => '<button type="button" class="mcq-option" data-oi="' + oi + '">' + o + '</button>').join('') + '</div><div class="fill-result"></div>';
+            } else {
+              html += '<div style="margin-top:6px;"><button type="button" class="board-btn secondary ip-fm-showans">Show Model Answer</button><div class="fill-result" style="white-space:pre-line;margin-top:6px;"></div></div>';
+            }
+            html += '</div>';
+          });
+          html += '</div>';
+        });
+        html += '<button type="button" class="board-btn" id="ip-fm-submit">Submit Mock</button>';
+        bodyEl.innerHTML = html;
+        bodyEl.querySelectorAll('.mcq-option').forEach(b => b.onclick = () => { const item = b.closest('.quiz-item'); item.querySelectorAll('.mcq-option').forEach(x => x.classList.remove('selected')); b.classList.add('selected'); });
+        bodyEl.querySelectorAll('.ip-fm-showans').forEach(b => b.onclick = () => { const item = b.closest('.quiz-item'); const qIndex = Array.from(bodyEl.querySelectorAll('.quiz-item')).indexOf(item); const fb = item.querySelector('.fill-result'); const sec = paper.sections[0]; fb.textContent = (sec.questions[qIndex] && sec.questions[qIndex].answer) || 'No model answer.'; });
+        document.getElementById('ip-fm-submit').onclick = () => { if (timerId) clearInterval(timerId); let score = 0; bodyEl.querySelectorAll('.quiz-item').forEach((item, idx) => { const sec = paper.sections[0]; const q = sec.questions[idx]; const sel = item.querySelector('.mcq-option.selected'); const fb = item.querySelector('.fill-result'); if (sel && q) { const oi = Number(sel.dataset.oi); if (oi === Number(q.correct)) { score += (q.marks || 1); fb.className = 'fill-result correct'; fb.textContent = '✅ Correct! ' + (q.explanation || ''); } else { fb.className = 'fill-result wrong'; fb.textContent = '❌ Wrong. ' + (q.explanation || ''); } } }); timerEl.textContent = 'Auto-scored MCQ marks: ' + score; };
+      };
+    }).catch(err => { content.innerHTML = '<div class="section-card"><p>Error: ' + err.message + '</p></div>'; });
+  };
+
+  if (typeof window !== 'undefined') {
+    window.openBoardExamInPage = window.openBoardExamInPage;
+    window.openFullMockInPage = window.openFullMockInPage;
+  }
+})();
 function updateClass10PyqBadge() {
   const unitConfig = curriculum.getUnit(currentClassId, currentSubjectId, currentUnitId);
   const pyqKey = 'sb10_pyq_' + currentUnitId;
@@ -3206,27 +3522,397 @@ function renderClass10FullMock(container) {
   });
 }
 
+// === OPEN_BOARD_EXAM_RUNNER_V2 ===
+(function () {
+  function loadScriptOnce(src) {
+    return new Promise(function (resolve, reject) {
+      const clean = src.split('?')[0];
+      const existing = Array.prototype.slice.call(document.scripts).find(function (s) {
+        return s.src && s.src.split('?')[0].endsWith(clean);
+      });
+      if (existing) return resolve();
+      const s = document.createElement('script');
+      s.src = clean + '?v=' + Date.now();
+      s.onload = function () { resolve(); };
+      s.onerror = function () { reject(new Error('Failed to load ' + src)); };
+      document.head.appendChild(s);
+    });
+  }
 
+  function escHtml(s) {
+    const d = document.createElement('div');
+    d.textContent = String(s == null ? '' : s);
+    return d.innerHTML;
+  }
 
+  window.openBoardExamInPage = function (file, key) {
+    const content = document.getElementById('content') || document.getElementById('study-content');
+    if (!content) return;
+    content.innerHTML = '<div class="section-card"><p>Loading board paper...</p></div>';
 
+    loadScriptOnce(file).then(function () {
+      const paper = window[key];
+      if (!paper) {
+        content.innerHTML = '<div class="section-card"><p>Paper data not found: ' + key + '</p></div>';
+        return;
+      }
+      const questions = [];
+      (paper.sections || []).forEach(function (sec, si) {
+        (sec.questions || []).forEach(function (q, qi) {
+          questions.push(Object.assign({
+            uid: (si + 1) + '_' + (qi + 1),
+            secIndex: si,
+            secName: sec.name || ('Section ' + String.fromCharCode(65 + si))
+          }, q));
+        });
+      });
+      const totalMarks = questions.reduce(function (s, q) { return s + (Number(q.marks) || 1); }, 0);
+      const durationMin = Number(paper.durationMinutes) || 180;
+      const stateKey = 'sb_board_' + key;
+      let state = {};
+      try { state = JSON.parse(localStorage.getItem(stateKey) || '{}'); } catch (e) {}
+      let timeLeft = typeof state.timeLeft === 'number' ? state.timeLeft : durationMin * 60;
+      let paused = !!state.paused;
+      let activeSec = 0;
 
+      function saveState() { try { localStorage.setItem(stateKey, JSON.stringify(state)); } catch (e) {} }
 
+      content.innerHTML =
+        '<div style="display:flex;gap:16px;align-items:flex-start;">' +
+          '<aside style="width:230px;flex:0 0 230px;position:sticky;top:12px;background:#141b17;border:1px solid #2b3a31;border-radius:12px;padding:12px;">' +
+            '<div style="font-size:0.82rem;text-transform:uppercase;color:#8ee6ae;margin:0 0 8px;font-weight:700;">Progress</div>' +
+            '<div style="height:8px;background:#23322a;border-radius:6px;overflow:hidden;margin-bottom:6px;"><div id="ip-fill" style="height:100%;background:#4fd37a;width:0%;"></div></div>' +
+            '<div id="ip-prog-text" style="font-size:0.82rem;color:#a8b8ae;">0 answered</div>' +
+            '<div style="font-size:0.82rem;text-transform:uppercase;color:#8ee6ae;margin:12px 0 8px;font-weight:700;">Sections</div><div id="ip-sections"></div>' +
+            '<div style="font-size:0.82rem;text-transform:uppercase;color:#8ee6ae;margin:12px 0 8px;font-weight:700;">Questions</div><div id="ip-qgrid" style="display:grid;grid-template-columns:repeat(5,1fr);gap:5px;"></div>' +
+          '</aside>' +
+          '<div style="flex:1;min-width:0;">' +
+            '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:#181f1b;border:1px solid #2b3a31;border-radius:12px;padding:16px 20px;margin-bottom:16px;">' +
+              '<div><h1 style="font-size:1.25rem;font-weight:700;color:#4fd37a;margin:0;">' + escHtml(paper.title || key) + '</h1>' +
+              '<div style="color:#a8b8ae;font-size:0.9rem;">Total Marks: ' + totalMarks + ' • Time: ' + durationMin + ' min • Sections: ' + (paper.sections || []).length + '</div></div>' +
+              '<div style="display:flex;gap:8px;align-items:center;">' +
+                '<div id="ip-timer" style="font-family:monospace;font-size:1.2rem;font-weight:700;background:#101512;border:1px solid #4fd37a;color:#4fd37a;padding:6px 14px;border-radius:8px;">03:00:00</div>' +
+                '<button type="button" id="ip-pause" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Pause</button>' +
+                '<button type="button" id="ip-exit" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Back to Dashboard</button>' +
+              '</div>' +
+            '</div>' +
+            '<div id="ip-tabs" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;"></div>' +
+            '<div id="ip-questions"></div>' +
+            '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:22px;background:#181f1b;border:1px solid #2b3a31;border-radius:12px;padding:16px 20px;">' +
+              '<div id="ip-bottom-prog" style="color:#a8b8ae;font-size:0.9rem;">0 answered</div>' +
+              '<div style="display:flex;gap:8px;">' +
+                '<button type="button" id="ip-reset" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Reset</button>' +
+                '<button type="button" id="ip-submit" style="background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Submit Board Paper</button>' +
+              '</div>' +
+            '</div>' +
+            '<div id="ip-result" style="display:none;background:#141b17;border:1px solid #4fd37a;border-radius:12px;padding:22px;margin-top:20px;"></div>' +
+          '</div>' +
+        '</div>';
 
+      const exitBtn = document.getElementById('ip-exit');
+      if (exitBtn) {
+        exitBtn.onclick = function () {
+          if (typeof switchLevel === 'function') switchLevel('class', 'class10');
+          else if (typeof renderClassView === 'function') renderClassView();
+        };
+      }
 
+      const tabs = (paper.sections || []).map(function (sec, i) {
+        return {
+          index: i,
+          label: sec.name || ('Section ' + String.fromCharCode(65 + i)),
+          shortLabel: 'Sec ' + String.fromCharCode(65 + i),
+          marks: (sec.questions || []).reduce(function (s, q) { return s + (Number(q.marks) || 1); }, 0)
+        };
+      });
+      const tabsEl = document.getElementById('ip-tabs');
+      tabsEl.innerHTML = tabs.map(function (t) {
+        return '<button type="button" data-sec="' + t.index + '" style="background:#1f2923;border:1px solid #2f4036;color:#cfe3d6;padding:8px 14px;border-radius:8px;cursor:pointer;font-size:0.9rem;">' + escHtml(t.label) + ' (' + t.marks + 'M)</button>';
+      }).join('');
 
+      function renderSidebar() {
+        const attempted = questions.filter(function (q) {
+          const a = (state.answers || {})[q.uid];
+          return a && (a.selected !== undefined || typeof a.selfMarks === 'number' || (a.text && a.text.trim().length));
+        }).length;
+        document.getElementById('ip-prog-text').textContent = attempted + ' / ' + questions.length + ' attempted';
+        document.getElementById('ip-bottom-prog').textContent = attempted + ' / ' + questions.length + ' attempted';
+        document.getElementById('ip-fill').style.width = questions.length ? (attempted / questions.length * 100) + '%' : '0%';
+        document.getElementById('ip-sections').innerHTML = tabs.map(function (t) {
+          const qs = questions.filter(function (q) { return q.secIndex === t.index; });
+          const done = qs.filter(function (q) {
+            const a = (state.answers || {})[q.uid];
+            return a && (a.selected !== undefined || typeof a.selfMarks === 'number' || (a.text && a.text.trim().length));
+          }).length;
+          const act = t.index === activeSec ? 'background:#4fd37a;color:#0b130e;font-weight:700;' : 'background:#1b241f;color:#cfe3d6;';
+          return '<button type="button" data-sec="' + t.index + '" style="display:flex;justify-content:space-between;width:100%;border:1px solid #2d3e34;border-radius:8px;padding:8px 10px;cursor:pointer;font-size:0.86rem;margin-bottom:6px;' + act + '"><span>' + t.shortLabel + ' (' + done + '/' + qs.length + ')</span><span>' + t.marks + 'M</span></button>';
+        }).join('');
+        document.querySelectorAll('#ip-sections button').forEach(function (b) {
+          b.onclick = function () { activeSec = Number(b.dataset.sec); renderQuestions(); };
+        });
+        document.getElementById('ip-qgrid').innerHTML = questions.filter(function (q) { return q.secIndex === activeSec; }).map(function (q) {
+          const a = (state.answers || {})[q.uid] || {};
+          const done = (a.selected !== undefined) || (typeof a.selfMarks === 'number') || (a.text && a.text.trim().length);
+          return '<button type="button" data-uid="' + q.uid + '" style="background:' + (done ? '#1d472b' : '#1d2722') + ';border:1px solid #2e3f35;color:' + (done ? '#8ee6ae' : '#a8b8ae') + ';border-radius:6px;padding:5px 0;font-size:0.75rem;cursor:pointer;text-align:center;">' + q.uid.replace('_', '.') + '</button>';
+        }).join('');
+        document.querySelectorAll('#ip-qgrid button').forEach(function (b) {
+          b.onclick = function () {
+            const card = document.querySelector('[data-ip-uid="' + b.dataset.uid + '"]');
+            if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          };
+        });
+      }
 
+      function renderQuestions() {
+        const qEl = document.getElementById('ip-questions');
+        qEl.innerHTML = '';
+        questions.filter(function (q) { return q.secIndex === activeSec; }).forEach(function (q) {
+          const qState = (state.answers || {})[q.uid] || {};
+          const isMCQ = Array.isArray(q.options) && q.options.length;
+          const card = document.createElement('div');
+          card.dataset.ipUid = q.uid;
+          card.style.cssText = 'background:#151b18;border:1px solid #2a3830;border-radius:12px;padding:18px;margin-bottom:16px;';
+          let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><span style="font-weight:700;color:#4fd37a;">Q ' + q.uid.replace('_', '.') + '</span><span style="background:#223128;color:#8ee6ae;border-radius:6px;padding:2px 8px;font-size:0.8rem;">' + (q.marks || 1) + ' Marks</span></div><div style="white-space:pre-line;font-size:1rem;line-height:1.55;margin-bottom:12px;color:#e8f1eb;">' + escHtml(q.question || '') + '</div>';
+          if (isMCQ) {
+            const correctIdx = Number(q.answer);
+            html += '<div style="display:grid;gap:8px;">' + q.options.map(function (o, oi) {
+              let st = 'text-align:left;background:#1b241f;border:1px solid #2d3e34;color:#d6e6dc;padding:10px 14px;border-radius:8px;cursor:pointer;font-size:0.95rem;';
+              if (qState.selected !== undefined) {
+                if (oi === correctIdx) st = 'text-align:left;background:#173a24;border:1px solid #4fd37a;color:#8ee6ae;font-weight:600;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
+                else if (oi === qState.selected) st = 'text-align:left;background:#3a1717;border:1px solid #ff5252;color:#ff9b9b;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
+                else st = 'text-align:left;background:#1b241f;border:1px solid #2d3e34;color:#d6e6dc;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
+              }
+              return '<button type="button" data-oi="' + oi + '"' + (qState.selected !== undefined ? ' disabled' : '') + ' style="' + st + '">' + String.fromCharCode(65 + oi) + '. ' + escHtml(o) + '</button>';
+            }).join('') + '</div>';
+          } else {
+            html += '<textarea placeholder="Write your answer here..." style="width:100%;min-height:90px;background:#101512;border:1px solid #2e3d34;color:#e8f1eb;border-radius:8px;padding:10px;font-family:inherit;font-size:0.95rem;box-sizing:border-box;">' + escHtml(qState.text || '') + '</textarea>' +
+              '<div style="margin-top:8px;"><button type="button" data-reveal="1" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;">Show Model Answer &amp; Rubric</button></div>' +
+              '<div data-rubric="1" style="display:none;margin-top:12px;background:#111813;border:1px dashed #4fd37a;border-radius:8px;padding:12px;color:#cfe3d6;font-size:0.92rem;white-space:pre-line;"></div>' +
+              '<div data-selfeval="1" style="display:none;margin-top:10px;flex-wrap:wrap;gap:6px;align-items:center;"><span style="color:#a8b8ae;font-size:0.88rem;">Self-evaluate marks:</span></div>';
+          }
+          card.innerHTML = html;
+          qEl.appendChild(card);
 
+          if (isMCQ) {
+            card.querySelectorAll('button[data-oi]').forEach(function (btn) {
+              btn.onclick = function () {
+                if (qState.selected !== undefined) return;
+                const oi = Number(btn.dataset.oi);
+                const ok = oi === Number(q.answer);
+                state.answers = state.answers || {};
+                state.answers[q.uid] = { selected: oi, earned: ok ? (Number(q.marks) || 1) : 0 };
+                saveState(); renderQuestions();
+              };
+            });
+          } else {
+            const ta = card.querySelector('textarea');
+            const revBtn = card.querySelector('button[data-reveal]');
+            const rBox = card.querySelector('div[data-rubric]');
+            const se = card.querySelector('div[data-selfeval]');
+            const rubricHtml = (q.modelAnswer ? '✅ Model Answer:\n' + q.modelAnswer : '') + (q.rubric ? '\n\n📋 Marking Rubric:\n' + (Array.isArray(q.rubric) ? q.rubric.join('\n') : q.rubric) : '');
+            ta.addEventListener('input', function () {
+              state.answers = state.answers || {};
+              state.answers[q.uid] = state.answers[q.uid] || {};
+              state.answers[q.uid].text = ta.value;
+              saveState(); renderSidebar();
+            });
+            if (qState.revealed) { rBox.style.display = 'block'; rBox.textContent = rubricHtml; se.style.display = 'flex'; }
+            revBtn.onclick = function () {
+              rBox.style.display = 'block'; rBox.textContent = rubricHtml; se.style.display = 'flex';
+              state.answers[q.uid] = Object.assign(state.answers[q.uid] || {}, { revealed: true });
+              saveState();
+            };
+            const maxM = Number(q.marks) || 1;
+            const step = maxM >= 5 ? 1 : 0.5;
+            for (let m = 0; m <= maxM; m += step) {
+              const b = document.createElement('button');
+              b.type = 'button';
+              b.textContent = m + '/' + maxM;
+              b.style.cssText = 'background:#23342a;border:1px solid #4fd37a;color:#8ee6ae;padding:5px 11px;border-radius:6px;cursor:pointer;font-size:0.85rem;';
+              if (qState.selfMarks === m) { b.style.background = '#4fd37a'; b.style.color = '#0b130e'; b.style.fontWeight = '700'; }
+              b.onclick = function () {
+                se.querySelectorAll('button').forEach(function (x) { x.style.background = '#23342a'; x.style.color = '#8ee6ae'; x.style.fontWeight = 'normal'; });
+                b.style.background = '#4fd37a'; b.style.color = '#0b130e'; b.style.fontWeight = '700';
+                state.answers[q.uid] = Object.assign(state.answers[q.uid] || {}, { selfMarks: m, earned: m });
+                saveState(); renderSidebar();
+              };
+              se.appendChild(b);
+            }
+          }
+        });
+        tabsEl.querySelectorAll('button').forEach(function (tb) {
+          tb.style.background = Number(tb.dataset.sec) === activeSec ? '#4fd37a' : '#1f2923';
+          tb.style.color = Number(tb.dataset.sec) === activeSec ? '#0b130e' : '#cfe3d6';
+          tb.onclick = function () { activeSec = Number(tb.dataset.sec); renderQuestions(); };
+        });
+        renderSidebar();
+      }
 
+      function fmt(t) {
+        const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60;
+        return String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+      }
+      function updateTimer() {
+        const el = document.getElementById('ip-timer');
+        if (el) el.textContent = fmt(Math.max(0, timeLeft));
+      }
+      document.getElementById('ip-pause').onclick = function () {
+        paused = !paused;
+        document.getElementById('ip-pause').textContent = paused ? 'Resume' : 'Pause';
+        state.paused = paused; saveState();
+      };
+      if (paused) document.getElementById('ip-pause').textContent = 'Resume';
+      updateTimer();
+      const timerId = setInterval(function () {
+        if (paused) return;
+        if (timeLeft > 0) {
+          timeLeft--;
+          state.timeLeft = timeLeft;
+          if (timeLeft % 10 === 0) saveState();
+          updateTimer();
+        }
+      }, 1000);
 
+      document.getElementById('ip-reset').onclick = function () {
+        if (confirm('Reset this board paper?')) {
+          localStorage.removeItem(stateKey);
+          openBoardExamInPage(file, key);
+        }
+      };
+      document.getElementById('ip-submit').onclick = function () {
+        if (!confirm('Submit board paper now?')) return;
+        clearInterval(timerId);
+        const resEl = document.getElementById('ip-result');
+        let totalEarned = 0;
+        const secStats = tabs.map(function (t, si) {
+          const qs = questions.filter(function (q) { return q.secIndex === si; });
+          let earned = 0;
+          const max = qs.reduce(function (s, q) { return s + (Number(q.marks) || 1); }, 0);
+          qs.forEach(function (q) {
+            const a = (state.answers || {})[q.uid] || {};
+            if (Array.isArray(q.options) && q.options.length) {
+              if (a.selected !== undefined && a.selected === Number(q.answer)) earned += Number(q.marks) || 1;
+            } else if (typeof a.selfMarks === 'number') earned += a.selfMarks;
+          });
+          totalEarned += earned;
+          return { name: t.label, earned: earned, max: max };
+        });
+        const pct = totalMarks ? ((totalEarned / totalMarks) * 100).toFixed(1) : '0.0';
+        resEl.style.display = 'block';
+        resEl.innerHTML = '<h2 style="margin:0 0 6px;color:#4fd37a;">Board Paper Result</h2><div style="font-size:2.2rem;font-weight:800;color:#4fd37a;margin:6px 0;">' + totalEarned + ' / ' + totalMarks + ' <span style="font-size:1rem;color:#a8b8ae;">(' + pct + '%)</span></div>' +
+          '<table style="width:100%;border-collapse:collapse;margin-top:12px;"><thead><tr><th style="border-bottom:1px solid #28362e;padding:8px 10px;text-align:left;color:#8ee6ae;">Section</th><th style="border-bottom:1px solid #28362e;padding:8px 10px;text-align:left;color:#8ee6ae;">Marks</th><th style="border-bottom:1px solid #28362e;padding:8px 10px;text-align:left;color:#8ee6ae;">Max</th></tr></thead><tbody>' + secStats.map(function (s) {
+            return '<tr><td style="border-bottom:1px solid #28362e;padding:8px 10px;">' + escHtml(s.name) + '</td><td style="border-bottom:1px solid #28362e;padding:8px 10px;">' + s.earned + '</td><td style="border-bottom:1px solid #28362e;padding:8px 10px;">' + s.max + '</td></tr>';
+          }).join('') + '</tbody></table>' +
+          '<button type="button" id="ip-save-report" style="margin-top:12px;background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Save to Board Report Card</button>';
+        resEl.scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('ip-save-report').onclick = function () {
+          let sc = {};
+          try { sc = JSON.parse(localStorage.getItem('sb_board_scores') || '{}'); } catch (e) {}
+          sc[key] = { title: paper.title || key, earned: totalEarned, max: totalMarks, pct: Number(pct), date: new Date().toISOString() };
+          try { localStorage.setItem('sb_board_scores', JSON.stringify(sc)); } catch (e) {}
+          alert('Saved! ' + totalEarned + '/' + totalMarks);
+        };
+      };
 
+      renderQuestions();
+    }).catch(function (err) {
+      content.innerHTML = '<div class="section-card"><p>Error: ' + err.message + '</p></div>';
+    });
+  };
 
+  window.openFullMockInPage = function (file, key) {
+    const content = document.getElementById('content') || document.getElementById('study-content');
+    if (!content) return;
+    content.innerHTML = '<div class="section-card"><p>Loading mock test...</p></div>';
 
+    loadScriptOnce(file).then(function () {
+      const paper = window[key];
+      if (!paper) {
+        content.innerHTML = '<div class="section-card"><p>Mock data not found: ' + key + '</p></div>';
+        return;
+      }
+      content.innerHTML = '<div class="section-card" style="padding:20px;">' +
+        '<button type="button" id="ip-fm-back" style="margin-bottom:12px;background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Back to Dashboard</button>' +
+        '<h2>' + escHtml(paper.title || key) + '</h2>' +
+        '<p><em>' + escHtml(paper.disclaimer || '') + '</em></p>' +
+        '<p><strong>Total Marks:</strong> ' + (paper.totalMarks || 80) + ' | <strong>Time:</strong> ' + (paper.durationMinutes || 180) + ' minutes</p>' +
+        '<button type="button" id="ip-fm-start" style="background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Start Paper</button>' +
+        '<div id="ip-fm-timer" style="font-weight:bold;margin:10px 0;"></div><div id="ip-fm-body"></div></div>';
+      document.getElementById('ip-fm-back').onclick = function () {
+        if (typeof switchLevel === 'function') switchLevel('class', 'class10');
+        else if (typeof renderClassView === 'function') renderClassView();
+      };
+      const startBtn = document.getElementById('ip-fm-start');
+      const timerEl = document.getElementById('ip-fm-timer');
+      const bodyEl = document.getElementById('ip-fm-body');
+      let timeLeft = (paper.durationMinutes || 180) * 60;
+      let timerId = null;
+      startBtn.onclick = function () {
+        startBtn.style.display = 'none';
+        timerEl.textContent = 'Time left: ' + Math.floor(timeLeft / 60) + ':' + String(timeLeft % 60).padStart(2, '0');
+        timerId = setInterval(function () {
+          timeLeft--;
+          timerEl.textContent = 'Time left: ' + Math.floor(timeLeft / 60) + ':' + String(timeLeft % 60).padStart(2, '0');
+          if (timeLeft <= 0) clearInterval(timerId);
+        }, 1000);
+        let html = '';
+        const allQ = [];
+        (paper.sections || []).forEach(function (sec) {
+          html += '<div class="section-card" style="margin-bottom:20px;"><h3>' + escHtml(sec.name || '') + '</h3>';
+          (sec.questions || []).forEach(function (q, i) {
+            allQ.push(q);
+            html += '<div class="quiz-item" data-qidx="' + (allQ.length - 1) + '" style="margin-bottom:14px;"><p class="question"><strong>' + (i + 1) + '.</strong> ' + escHtml(q.question || '') + ' <em>(' + (q.marks || 1) + ' mark)</em></p>';
+            if (Array.isArray(q.options) && q.options.length) {
+              html += '<div class="quiz-options">' + q.options.map(function (o, oi) {
+                return '<button type="button" class="mcq-option" data-oi="' + oi + '">' + escHtml(o) + '</button>';
+              }).join('') + '</div><div class="fill-result"></div>';
+            } else {
+              html += '<div style="margin-top:6px;"><button type="button" class="ip-fm-showans" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;">Show Model Answer</button><div class="fill-result" style="white-space:pre-line;margin-top:6px;"></div></div>';
+            }
+            html += '</div>';
+          });
+          html += '</div>';
+        });
+        html += '<button type="button" id="ip-fm-submit" style="background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Submit Mock</button>';
+        bodyEl.innerHTML = html;
+        bodyEl.querySelectorAll('.mcq-option').forEach(function (b) {
+          b.onclick = function () {
+            const item = b.closest('.quiz-item');
+            item.querySelectorAll('.mcq-option').forEach(function (x) { x.classList.remove('selected'); });
+            b.classList.add('selected');
+          };
+        });
+        bodyEl.querySelectorAll('.ip-fm-showans').forEach(function (b) {
+          b.onclick = function () {
+            const item = b.closest('.quiz-item');
+            const idx = Number(item.dataset.qidx);
+            const fb = item.querySelector('.fill-result');
+            fb.textContent = (allQ[idx] && allQ[idx].answer) || 'No model answer.';
+          };
+        });
+        document.getElementById('ip-fm-submit').onclick = function () {
+          if (timerId) clearInterval(timerId);
+          let score = 0;
+          bodyEl.querySelectorAll('.quiz-item').forEach(function (item) {
+            const idx = Number(item.dataset.qidx);
+            const q = allQ[idx];
+            const sel = item.querySelector('.mcq-option.selected');
+            const fb = item.querySelector('.fill-result');
+            if (q && Array.isArray(q.options) && q.options.length) {
+              if (sel) {
+                const oi = Number(sel.dataset.oi);
+                if (oi === Number(q.correct)) { score += (q.marks || 1); fb.className = 'fill-result correct'; fb.textContent = '✅ Correct! ' + (q.explanation || ''); }
+                else { fb.className = 'fill-result wrong'; fb.textContent = '❌ Wrong. ' + (q.explanation || ''); }
+              }
+            }
+          });
+          timerEl.textContent = 'Auto-scored MCQ marks: ' + score;
+        };
+      };
+    }).catch(function (err) {
+      content.innerHTML = '<div class="section-card"><p>Error: ' + err.message + '</p></div>';
+    });
+  };
 
-
-
-
-
-
-
-
-
+  console.log('StudyBridge in-page runners READY:', typeof window.openBoardExamInPage, typeof window.openFullMockInPage);
+})();
