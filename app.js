@@ -855,11 +855,11 @@ document.addEventListener('DOMContentLoaded', () => {
         const u = new URL(m.href, 'http://x/');
         const file = u.searchParams.get('file');
         const key = u.searchParams.get('key');
-        return '<a href="javascript:void(0)" onclick="openBoardExamInPage(\'' + file + '\',\'' + key + '\')" class="entity-card" style="border:2px solid #4fd37a;background:rgba(79,211,122,0.08);text-decoration:none;cursor:pointer;">' +
+        return '<a href="javascript:void(0)" onclick="openBoardExamInPage(\'' + file + '\',\'' + key + '\')" class="entity-card" style="border:2px solid #f5b942;background:rgba(245,185,66,0.08);text-decoration:none;cursor:pointer;">' +
           '<div class="entity-emoji" style="font-size:42px;">' + m.emoji + '</div>' +
-          '<div class="entity-name" style="color:#4fd37a;">' + m.name + '</div>' +
-          '<div class="entity-status" style="color:#4fd37a;">' + m.sub + '</div>' +
-          '<div style="margin-top:10px;"><span class="start-btn" style="display:inline-block;background:#4fd37a;color:#111;padding:6px 14px;border-radius:6px;font-weight:bold;">Start Board Paper</span></div>' +
+          '<div class="entity-name" style="color:#f5b942;">' + m.name + '</div>' +
+          '<div class="entity-status" style="color:#f5b942;">' + m.sub + '</div>' +
+          '<div style="margin-top:10px;"><span class="start-btn" style="display:inline-block;background:#f5b942;color:#16120a;padding:6px 14px;border-radius:6px;font-weight:bold;">Start Board Paper</span></div>' +
           '</a>';
       }).join('');
 
@@ -882,9 +882,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const grand = theoryTotal + internalScore;
         const grandMax = maxTheory + internalMax;
         boardReport.style.display = 'block';
-        boardReport.innerHTML = '<div class="section-card" style="border:1px solid #4fd37a;background:#141b17;padding:16px;border-radius:12px;">' +
-          '<h3 style="margin:0 0 8px;color:#4fd37a;">📊 My Board Report Card</h3>' +
-          '<div style="font-size:1.4rem;font-weight:700;color:#4fd37a;margin:6px 0;">' + grand + ' / ' + grandMax + ' Marks</div>' +
+        boardReport.innerHTML = '<div class="section-card" style="border:1px solid #f5b942;background:#1a160e;padding:16px;border-radius:12px;">' +
+          '<h3 style="margin:0 0 8px;color:#f5b942;">📊 My Board Report Card</h3>' +
+          '<div style="font-size:1.4rem;font-weight:700;color:#f5b942;margin:6px 0;">' + grand + ' / ' + grandMax + ' Marks</div>' +
           '<div style="color:#a8b8ae;font-size:0.9rem;">Theory saved: ' + theoryTotal + '/' + maxTheory + ' • Internal Practice: ' + internalScore + '/' + internalMax + '</div>' +
           '</div>';
       }
@@ -3745,14 +3745,17 @@ function renderClass10FullMock(container) {
           let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><span style="font-weight:700;color:#4fd37a;">Q ' + q.uid.replace('_', '.') + '</span><span style="background:#223128;color:#8ee6ae;border-radius:6px;padding:2px 8px;font-size:0.8rem;">' + (q.marks || 1) + ' Marks</span></div><div style="white-space:pre-line;font-size:1rem;line-height:1.55;margin-bottom:12px;color:#e8f1eb;">' + escHtml(q.question || '') + '</div>';
           if (isMCQ) {
             const correctIdx = Number(q.answer);
+            const submitted = !!state.submitted;
             html += '<div style="display:grid;gap:8px;">' + q.options.map(function (o, oi) {
               let st = 'text-align:left;background:#1b241f;border:1px solid #2d3e34;color:#d6e6dc;padding:10px 14px;border-radius:8px;cursor:pointer;font-size:0.95rem;';
-              if (qState.selected !== undefined) {
+              if (submitted) {
                 if (oi === correctIdx) st = 'text-align:left;background:#173a24;border:1px solid #4fd37a;color:#8ee6ae;font-weight:600;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
                 else if (oi === qState.selected) st = 'text-align:left;background:#3a1717;border:1px solid #ff5252;color:#ff9b9b;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
                 else st = 'text-align:left;background:#1b241f;border:1px solid #2d3e34;color:#d6e6dc;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
+              } else if (qState.selected === oi) {
+                st = 'text-align:left;background:#173a24;border:1px solid #4fd37a;color:#8ee6ae;font-weight:600;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
               }
-              return '<button type="button" data-oi="' + oi + '"' + (qState.selected !== undefined ? ' disabled' : '') + ' style="' + st + '">' + String.fromCharCode(65 + oi) + '. ' + escHtml(o) + '</button>';
+              return '<button type="button" data-oi="' + oi + '"' + (submitted ? ' disabled' : '') + ' style="' + st + '">' + String.fromCharCode(65 + oi) + '. ' + escHtml(o) + '</button>';
             }).join('') + '</div>';
           } else {
             html += '<textarea placeholder="Write your answer here..." style="width:100%;min-height:90px;background:#101512;border:1px solid #2e3d34;color:#e8f1eb;border-radius:8px;padding:10px;font-family:inherit;font-size:0.95rem;box-sizing:border-box;">' + escHtml(qState.text || '') + '</textarea>' +
@@ -3766,11 +3769,10 @@ function renderClass10FullMock(container) {
           if (isMCQ) {
             card.querySelectorAll('button[data-oi]').forEach(function (btn) {
               btn.onclick = function () {
-                if (qState.selected !== undefined) return;
+                if (state.submitted) return;
                 const oi = Number(btn.dataset.oi);
-                const ok = oi === Number(q.answer);
                 state.answers = state.answers || {};
-                state.answers[q.uid] = { selected: oi, earned: ok ? (Number(q.marks) || 1) : 0 };
+                state.answers[q.uid] = Object.assign(state.answers[q.uid] || {}, { selected: oi });
                 saveState(); renderQuestions();
               };
             });
@@ -3852,6 +3854,17 @@ function renderClass10FullMock(container) {
       document.getElementById('ip-submit').onclick = function () {
         if (!confirm('Submit board paper now?')) return;
         clearInterval(timerId);
+        state.submitted = true;
+        state.answers = state.answers || {};
+        questions.forEach(function (q) {
+          const a = state.answers[q.uid] || {};
+          if (Array.isArray(q.options) && q.options.length && a.selected !== undefined) {
+            a.earned = (a.selected === Number(q.answer)) ? (Number(q.marks) || 1) : 0;
+            state.answers[q.uid] = a;
+          }
+        });
+        saveState();
+        renderQuestions();
         const resEl = document.getElementById('ip-result');
         let totalEarned = 0;
         const secStats = tabs.map(function (t, si) {
@@ -3869,12 +3882,58 @@ function renderClass10FullMock(container) {
         });
         const pct = totalMarks ? ((totalEarned / totalMarks) * 100).toFixed(1) : '0.0';
         resEl.style.display = 'block';
+        const weak = secStats.slice().sort(function (a, b) {
+          return (a.max ? a.earned / a.max : 0) - (b.max ? b.earned / b.max : 0);
+        });
         resEl.innerHTML = '<h2 style="margin:0 0 6px;color:#4fd37a;">Board Paper Result</h2><div style="font-size:2.2rem;font-weight:800;color:#4fd37a;margin:6px 0;">' + totalEarned + ' / ' + totalMarks + ' <span style="font-size:1rem;color:#a8b8ae;">(' + pct + '%)</span></div>' +
           '<table style="width:100%;border-collapse:collapse;margin-top:12px;"><thead><tr><th style="border-bottom:1px solid #28362e;padding:8px 10px;text-align:left;color:#8ee6ae;">Section</th><th style="border-bottom:1px solid #28362e;padding:8px 10px;text-align:left;color:#8ee6ae;">Marks</th><th style="border-bottom:1px solid #28362e;padding:8px 10px;text-align:left;color:#8ee6ae;">Max</th></tr></thead><tbody>' + secStats.map(function (s) {
             return '<tr><td style="border-bottom:1px solid #28362e;padding:8px 10px;">' + escHtml(s.name) + '</td><td style="border-bottom:1px solid #28362e;padding:8px 10px;">' + s.earned + '</td><td style="border-bottom:1px solid #28362e;padding:8px 10px;">' + s.max + '</td></tr>';
           }).join('') + '</tbody></table>' +
-          '<button type="button" id="ip-save-report" style="margin-top:12px;background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Save to Board Report Card</button>';
+          '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">' +
+          '<button type="button" id="ip-save-report" style="background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Save to Board Report Card</button>' +
+          '<button type="button" id="ip-review-btn" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">🔍 Review Answers &amp; Weak Areas</button>' +
+          '</div>';
         resEl.scrollIntoView({ behavior: 'smooth' });
+
+        document.getElementById('ip-review-btn').onclick = function () {
+          const old = document.getElementById('ip-review-box');
+          if (old) { old.remove(); return; }
+          const box = document.createElement('div');
+          box.id = 'ip-review-box';
+          box.style.cssText = 'margin-top:18px;background:#111813;border:1px solid #2b3a31;border-radius:12px;padding:16px;';
+          let html = '<h3 style="color:#4fd37a;margin:0 0 8px;">Weak Section Priority</h3><ul style="color:#cfe3d6;margin:0 0 16px;padding-left:20px;">';
+          weak.forEach(function (s) {
+            const pctSec = s.max ? ((s.earned / s.max) * 100).toFixed(0) : 0;
+            html += '<li>' + escHtml(s.name) + ' — ' + s.earned + '/' + s.max + ' (' + pctSec + '%)</li>';
+          });
+          html += '</ul><h3 style="color:#4fd37a;margin:0 0 8px;">Question-by-Question Review</h3>';
+          questions.forEach(function (q) {
+            const st = (state.answers || {})[q.uid] || {};
+            const isMCQ = Array.isArray(q.options) && q.options.length;
+            const correctIdx = Number(q.answer);
+            let status = 'Not attempted';
+            if (isMCQ && st.selected !== undefined) {
+              status = st.selected === correctIdx ? '✅ Correct' : '❌ Wrong (you chose ' + String.fromCharCode(65 + st.selected) + ', correct ' + String.fromCharCode(65 + correctIdx) + ')';
+            } else if (!isMCQ && typeof st.selfMarks === 'number') {
+              status = 'Self-evaluated: ' + st.selfMarks + '/' + (q.marks || 1);
+            }
+            html += '<div style="border-top:1px solid #28362e;padding:12px 0;">' +
+              '<div style="font-weight:700;color:#4fd37a;">Q ' + q.uid.replace('_', '.') + ' [' + (q.marks || 1) + 'M] — ' + status + '</div>' +
+              '<div style="white-space:pre-line;margin:6px 0;color:#e8f1eb;">' + escHtml(q.question || '') + '</div>';
+            if (isMCQ) {
+              html += '<div style="color:#cfe3d6;">Correct answer: <b>' + String.fromCharCode(65 + correctIdx) + '. ' + escHtml(q.options[correctIdx]) + '</b></div>';
+              if (q.explanation) html += '<div style="color:#a8b8ae;margin-top:4px;">Explanation: ' + escHtml(q.explanation) + '</div>';
+            } else {
+              if (st.text && st.text.trim()) html += '<div style="color:#cfe3d6;margin-top:6px;"><b>Your answer:</b>\n' + escHtml(st.text) + '</div>';
+              if (q.modelAnswer) html += '<div style="white-space:pre-line;color:#cfe3d6;margin-top:6px;"><b>Model Answer:</b>\n' + escHtml(q.modelAnswer) + '</div>';
+              if (q.rubric) html += '<div style="white-space:pre-line;color:#a8b8ae;margin-top:4px;"><b>Rubric:</b>\n' + escHtml(Array.isArray(q.rubric) ? q.rubric.join('\n') : q.rubric) + '</div>';
+            }
+            html += '</div>';
+          });
+          box.innerHTML = html;
+          resEl.appendChild(box);
+          box.scrollIntoView({ behavior: 'smooth' });
+        };
         document.getElementById('ip-save-report').onclick = function () {
           let sc = {};
           try { sc = JSON.parse(localStorage.getItem('sb_board_scores') || '{}'); } catch (e) {}
