@@ -433,13 +433,37 @@ document.addEventListener('DOMContentLoaded', () => {
     return '';
   }
 
-  function switchLevel(level, classId, subjectId, unitId) {
+  function buildHash(level, classId, subjectId, unitId) {
+    if (level === 'home') return '#home';
+    const p = [];
+    if (classId) p.push('class=' + encodeURIComponent(classId));
+    if (subjectId) p.push('subject=' + encodeURIComponent(subjectId));
+    if ((level === 'unit' || level === 'study') && unitId) p.push('unit=' + encodeURIComponent(unitId));
+    return '#' + p.join('&');
+  }
+
+  function parseHash() {
+    const h = (location.hash || '').replace(/^#/, '');
+    if (!h || h === 'home') return { level: 'home' };
+    const params = {};
+    h.split('&').forEach(kv => {
+      const i = kv.indexOf('=');
+      if (i > 0) params[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1));
+    });
+    if (params.board) return { level: 'board', file: params.board, key: params.boardKey || '' };
+    if (params.mock) return { level: 'mock', file: params.mock, key: params.mockKey || '' };
+    if (params.unit) return { level: 'unit', classId: params.class, subjectId: params.subject, unitId: params.unit };
+    if (params.subject) return { level: 'subject', classId: params.class, subjectId: params.subject };
+    if (params.class) return { level: 'class', classId: params.class };
+    return { level: 'home' };
+  }
+
+  function switchLevel(level, classId, subjectId, unitId, skipPush) {
     currentLevel = level;
     currentClassId = classId || null;
     currentSubjectId = subjectId || null;
     currentUnitId = unitId || null;
 
-    // Load this unit's data and per-unit progress from localStorage
     if (level === 'unit' || level === 'study') {
       loadUnitData(currentUnitId || 'unit-1');
       loadState(currentUnitId || 'unit-1');
@@ -448,7 +472,52 @@ document.addEventListener('DOMContentLoaded', () => {
     updateBreadcrumb();
     updatePageTitle();
     renderCurrentLevel();
+
+    if (!skipPush) {
+      const h = buildHash(level, classId, subjectId, unitId);
+      if (location.hash !== h) {
+        try { history.pushState({ level, classId, subjectId, unitId }, '', h); } catch (e) {}
+      }
+    }
   }
+
+  function applyHashState(st) {
+    if (!st || !st.level) st = parseHash();
+    if (st.level === 'home') {
+      switchLevel('home', null, null, null, true);
+    } else if (st.level === 'class') {
+      switchLevel('class', st.classId, null, null, true);
+    } else if (st.level === 'subject') {
+      switchLevel('subject', st.classId, st.subjectId, null, true);
+    } else if (st.level === 'unit' || st.level === 'study') {
+      switchLevel('unit', st.classId, st.subjectId, st.unitId, true);
+    } else if (st.level === 'board' && st.file && st.key) {
+      if (typeof window.openBoardExamInPage === 'function') {
+        const origPush = history.pushState;
+        history.pushState = function () {};
+        window.openBoardExamInPage(st.file, st.key);
+        history.pushState = origPush;
+      }
+    } else if (st.level === 'mock' && st.file && st.key) {
+      if (typeof window.openFullMockInPage === 'function') {
+        const origPush = history.pushState;
+        history.pushState = function () {};
+        window.openFullMockInPage(st.file, st.key);
+        history.pushState = origPush;
+      }
+    }
+  }
+
+  window.addEventListener('popstate', function (e) {
+    applyHashState(e.state || parseHash());
+  });
+
+  // Restore view from hash on initial load (after initial home render)
+  setTimeout(function () {
+    if (location.hash && location.hash !== '#home') {
+      applyHashState(parseHash());
+    }
+  }, 60);
 
   function goBack() {
     if (currentLevel === 'study') {
@@ -3548,6 +3617,7 @@ function renderClass10FullMock(container) {
   window.openBoardExamInPage = function (file, key) {
     const content = document.getElementById('content') || document.getElementById('study-content');
     if (!content) return;
+    try { history.pushState({ level: 'board', file, key }, '', '#board=' + encodeURIComponent(file) + '&boardKey=' + encodeURIComponent(key)); } catch (e) {}
     content.innerHTML = '<div class="section-card"><p>Loading board paper...</p></div>';
 
     loadScriptOnce(file).then(function () {
@@ -3823,6 +3893,7 @@ function renderClass10FullMock(container) {
   window.openFullMockInPage = function (file, key) {
     const content = document.getElementById('content') || document.getElementById('study-content');
     if (!content) return;
+    try { history.pushState({ level: 'mock', file, key }, '', '#mock=' + encodeURIComponent(file) + '&mockKey=' + encodeURIComponent(key)); } catch (e) {}
     content.innerHTML = '<div class="section-card"><p>Loading mock test...</p></div>';
 
     loadScriptOnce(file).then(function () {
