@@ -138,11 +138,4 @@ window.class10ScienceCh3Exam4 = {
       ]
     }
   ]
-};
-
-if (typeof window !== 'undefined') {
-  window.class10ScienceCh3Exam4 = class10ScienceCh3Exam4;
-}
-if (typeof module !== 'undefined' && module.exports) {
-  module.exports = class10ScienceCh3Exam4;
 }
