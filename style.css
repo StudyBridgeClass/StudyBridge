@@ -2621,3 +2621,96 @@ body.dark .tab-disclaimer { color: #8a8f98; }
     padding: 14px !important;
   }
 }
+
+/* ===== Board paper mobile layout (ip-board-layout from app.js) ===== */
+@media screen and (max-width: 768px) {
+  .ip-board-layout {
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+  .ip-board-layout > aside {
+    width: 100% !important;
+    flex: 0 0 auto !important;
+    position: static !important;
+    top: auto !important;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+  }
+  .ip-board-layout > div {
+    width: 100% !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  /* Question palette grid: compact on mobile */
+  #ip-qgrid {
+    grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)) !important;
+  }
+
+  /* Timer: bigger, centered */
+  #ip-timer {
+    font-size: 1.35rem !important;
+    padding: 8px 18px !important;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  /* Header row (title + timer + buttons): stack */
+  .ip-board-layout > div > div:first-child {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+  }
+  .ip-board-layout > div > div:first-child > div:last-child {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .ip-board-layout > div > div:first-child > div:last-child > button {
+    flex: 1 1 auto;
+    min-width: 120px;
+  }
+
+  /* Section tabs scroll horizontally */
+  #ip-tabs {
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: nowrap !important;
+  }
+  #ip-tabs > * {
+    flex: 0 0 auto;
+  }
+
+  /* Question cards padding tighter */
+  .ip-board-layout .section-card {
+    padding: 14px !important;
+  }
+}
+
+/* ===== Global mobile polish ===== */
+@media screen and (max-width: 768px) {
+  html, body {
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
+  }
+  .tab-bar {
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    flex-wrap: nowrap;
+  }
+  .tab-bar .tab-btn {
+    flex: 0 0 auto;
+  }
+  svg {
+    max-width: 100%;
+    height: auto;
+  }
+  .section-card {
+    padding: 14px;
+  }
+  .word-meanings {
+    grid-template-columns: 1fr !important;
+  }
+}
