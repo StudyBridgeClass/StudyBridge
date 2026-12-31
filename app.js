@@ -3490,12 +3490,20 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
   // ============ INIT ============
   loadUnitData('ch1');
   loadState('ch1');
+  // Hide content briefly to avoid Home flash on reload
+  var _contentEl = document.getElementById('content');
+  if (_contentEl) _contentEl.style.visibility = 'hidden';
+  var _reveal = function () {
+    if (_contentEl) _contentEl.style.visibility = '';
+  };
   if (!location.hash || location.hash === '#home') {
     switchLevel('home');
+    requestAnimationFrame(_reveal);
   } else {
     _restoreFromHash();
+    requestAnimationFrame(function () { requestAnimationFrame(_reveal); });
   }
-  window.addEventListener('load', function () { _restoreFromHash(); });
+  window.addEventListener('load', function () { _restoreFromHash(); _reveal(); });
 });
 
 
