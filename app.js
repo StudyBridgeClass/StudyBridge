@@ -135,6 +135,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <nav class="tab-bar" role="tablist" aria-label="Study sections">
         ${items}
       </nav>
+      <div class="tab-disclaimer">*Note: Diagrams shown in this chapter are for concept reference only. Please refer to your textbook for exact figures.</div>
       <div class="container">
         <main id="study-content" role="tabpanel"></main>
       </div>
