@@ -3,88 +3,132 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>StudyBridge — Full Mock Paper 1 (Class 10 Science)</title>
+<title>StudyBridge — Mock / Board Paper</title>
 <link rel="stylesheet" href="style.css">
 <style>
-  body { background: #121212 !important; background-image: none !important; }
-
-  body.light h1, body.light h2, body.light h3, body.light h4, body.light p, body.light strong, body.light em { color: #111 !important; }
-  body.light .question { color: #111 !important; }
-  body.light .model-ans { background: rgba(34,197,94,0.12) !important; color: #111 !important; }
-  body.light .fill-result.correct { color: #0a5c2b !important; }
-  body.light .fill-result.wrong { color: #8a1111 !important; }
-  body.light #fm_timer { color: #111 !important; }
-  body.light .quiz-item { border-color: #ddd !important; }
+  body { background: #121212 !important; background-image: none !important; margin:0; }
+  body.light { background: #f5f5f0 !important; color:#111 !important; }
+  body.sepia { background:#f4ecd8 !important; color:#3a2d1b !important; }
+  body.light .section-card, body.sepia .section-card { background:#fff !important; border-color:#ddd !important; color:#111 !important; }
+  body.light .quiz-item, body.sepia .quiz-item { background:#fafafa !important; color:#111 !important; border-color:#ddd !important; }
+  body.light .mcq-option, body.sepia .mcq-option { background:#eee !important; color:#111 !important; border-color:#ccc !important; }
+  body.light .mcq-option.selected, body.sepia .mcq-option.selected { background:#22c55e !important; color:#000 !important; }
+  body.light .mcq-option.correct, body.sepia .mcq-option.correct { background:#16a34a !important; color:#fff !important; }
+  body.light .mcq-option.wrong, body.sepia .mcq-option.wrong { background:#dc2626 !important; color:#fff !important; }
+  body.light h1,body.light h2,body.light h3,body.light p,body.light strong,
+  body.sepia h1,body.sepia h2,body.sepia h3,body.sepia p,body.sepia strong { color:#111 !important; }
+  body.light .model-ans, body.sepia .model-ans { background:rgba(34,197,94,0.12) !important; color:#111 !important; }
+  body.light .fill-result.correct, body.sepia .fill-result.correct { color:#0a5c2b !important; }
+  body.light .fill-result.wrong, body.sepia .fill-result.wrong { color:#8a1111 !important; }
+  header.sb-fm-header { display:flex; align-items:center; gap:12px; padding:12px 20px; border-bottom:1px solid #333; background:#121212; flex-wrap:wrap; }
+  body.light header.sb-fm-header { background:#fff; border-color:#ddd; color:#111; }
+  body.sepia header.sb-fm-header { background:#fff8e8; border-color:#e2d3b0; color:#3a2d1b; }
+  body.light header.sb-fm-header a, body.sepia header.sb-fm-header a { color:#1f7a3f !important; }
+  @media (max-width: 768px) {
+    html, body { overflow-x: hidden !important; }
+    body { padding: 6px !important; }
+    #fullmock-root { max-width:100% !important; width:100% !important; margin:0 auto !important; padding:8px !important; }
+    header.sb-fm-header { padding:10px 12px !important; font-size:13px !important; gap:8px !important; }
+    h1,h2,h3 { font-size:18px !important; word-break:break-word; }
+    .section-card { padding:10px !important; margin-bottom:12px !important; }
+    .quiz-item { padding:10px !important; }
+    .quiz-options { display:flex !important; flex-wrap:wrap !important; gap:8px !important; }
+    .mcq-option { flex:1 1 100% !important; width:100% !important; text-align:left !important; padding:10px !important; font-size:14px !important; white-space:normal !important; }
+    button, .btn, .start-btn { width:100% !important; margin-top:6px !important; padding:10px !important; font-size:14px !important; }
+    .model-ans { font-size:13px !important; padding:8px !important; }
+    table { width:100% !important; display:block; overflow-x:auto; }
+    pre, code { white-space:pre-wrap !important; word-break:break-word; }
+  }
 </style>
 </head>
-<body class="dark">
-<header style="display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid #333;background:#121212;">
+<body>
+<header class="sb-fm-header">
   <a href="index.html" style="color:#4fd37a;text-decoration:none;font-weight:bold;">← StudyBridge</a>
-  <span style="color:#888;">| Full Mock Paper 1</span>
-  <button type="button" id="fm-theme-toggle" style="margin-left:auto;background:#222;color:#eee;border:1px solid #444;border-radius:6px;padding:6px 12px;cursor:pointer;">🌙 Theme</button>
+  <span style="color:#888;">| Mock / Board Paper</span>
+  <button type="button" id="fm-theme-toggle" style="margin-left:auto;background:#222;color:#eee;border:1px solid #444;border-radius:6px;padding:6px 12px;cursor:pointer;">🎨 Theme</button>
 </header>
-<div id="fullmock-root" style="max-width:1000px;margin:20px auto;padding:16px;"></div>
+<div id="fullmock-root" style="max-width:1000px;margin:20px auto;padding:16px;">
+  <p style="color:#888;">Loading paper...</p>
+</div>
 
 <script>
 (function(){
-  const params = new URLSearchParams(location.search);
-  const file = params.get('file');
-  const key = params.get('key');
-  if (file && key) {
-    window._FULLMOCK_KEY = key;
-    const s = document.createElement('script');
-    s.src = file;
-    s.onload = function(){
-      const r = document.createElement('script');
-      r.src = 'fullmock.js';
-      document.body.appendChild(r);
-    };
-    document.body.appendChild(s);
-  } else {
-    window._FULLMOCK_KEY = "class10ScienceFullMock1";
-    const s1 = document.createElement('script');
-    s1.src = 'data/class10/science-fullmock1.js';
-    s1.onload = function(){
-      const r = document.createElement('script');
-      r.src = 'fullmock.js';
-      document.body.appendChild(r);
-    };
-    document.body.appendChild(s1);
+  // ALLOWLIST — only these files can be loaded via ?file=
+  var ALLOW = {
+    'data/class10/science-fullmock1.js': 'class10ScienceFullMock1',
+    'data/class10/science-fullmock2.js': 'class10ScienceFullMock2',
+    'data/class10/maths-fullmock1.js': 'class10MathsFullMock1',
+    'data/class10/maths-fullmock2.js': 'class10MathsFullMock2',
+    'data/class10/english-fullmock1.js': 'class10EnglishFullMock1',
+    'data/class10/english-fullmock2.js': 'class10EnglishFullMock2',
+    'data/class10/hindi-fullmock1.js': 'class10HindiFullMock1',
+    'data/class10/hindi-fullmock2.js': 'class10HindiFullMock2',
+    'data/class10/sst-fullmock1.js': 'class10SstFullMock1',
+    'data/class10/sst-fullmock2.js': 'class10SstFullMock2',
+    'data/class10/english-grammar-mock.js': 'class10EnglishGrammarMock1',
+    'data/class10/english-firstflight-test.js': 'class10EnglishFirstFlightTest',
+    'data/class10/english-footprints-test.js': 'class10EnglishFootprintsTest',
+    'data/class10/hindi-sparsh-test.js': 'class10HindiSparshTest',
+    'data/class10/hindi-sanchayan-test.js': 'class10HindiSanchayanTest',
+    'data/class10/sst-history-test.js': 'class10SstHistoryTest',
+    'data/class10/sst-geography-test.js': 'class10SstGeographyTest',
+    'data/class10/sst-political-test.js': 'class10SstPoliticalTest',
+    'data/class10/sst-economics-test.js': 'class10SstEconomicsTest',
+    'data/class10/board-maths.js': 'class10BoardMaths',
+    'data/class10/board-science.js': 'class10BoardScience',
+    'data/class10/board-english.js': 'class10BoardEnglish',
+    'data/class10/board-hindi.js': 'class10BoardHindi',
+    'data/class10/board-sst.js': 'class10BoardSst',
+    'data/class10/board-internal.js': 'class10BoardInternal'
+  };
+
+  var params = new URLSearchParams(location.search);
+  var file = params.get('file') || 'data/class10/science-fullmock1.js';
+  var key = params.get('key') || ALLOW[file] || 'class10ScienceFullMock1';
+
+  if (!ALLOW[file]) {
+    document.getElementById('fullmock-root').innerHTML =
+      '<div class="section-card"><p>❌ Paper not found or not allowed: <code>' + file + '</code></p><p><a href="index.html">← Back to StudyBridge</a></p></div>';
+    return;
   }
-})();
-</script>
-<script src="fullmock.js"></script>
 
-<style>
-  body.light { background: #f5f5f0 !important; color: #111 !important; }
-  body.light .section-card { background: #ffffff !important; border-color: #ddd !important; color: #111 !important; }
-  body.light .quiz-item { background: #fafafa !important; color: #111 !important; }
-  body.light .mcq-option { background: #eee !important; color: #111 !important; border-color: #ccc !important; }
-  body.light .mcq-option.selected { background: #22c55e !important; color: #000 !important; }
-  body.light .mcq-option.correct { background: #16a34a !important; color: #fff !important; }
-  body.light .mcq-option.wrong { background: #dc2626 !important; color: #fff !important; }
-  body.light .fill-result { color: #111 !important; }
-  body.light .fill-result.correct { background: rgba(34,197,94,0.15) !important; }
-  body.light .fill-result.wrong { background: rgba(220,38,38,0.12) !important; }
-  body.light #fullmock-root { color: #111 !important; }
-</style>
-<script>
+  window._FULLMOCK_KEY = ALLOW[file] || key;
+
+  var s = document.createElement('script');
+  s.src = file;
+  s.onerror = function(){
+    document.getElementById('fullmock-root').innerHTML =
+      '<div class="section-card"><p>❌ Failed to load paper data: <code>' + file + '</code></p><p><a href="index.html">← Back to StudyBridge</a></p></div>';
+  };
+  s.onload = function(){
+    var r = document.createElement('script');
+    r.src = 'fullmock.js';
+    r.onerror = function(){
+      document.getElementById('fullmock-root').innerHTML =
+        '<div class="section-card"><p>❌ Failed to load fullmock.js</p></div>';
+    };
+    document.body.appendChild(r);
+  };
+  document.body.appendChild(s);
+})();
+
 (function(){
-  const btn = document.getElementById('fm-theme-toggle');
   function applyTheme(){
-    const t = localStorage.getItem('sb_theme') || 'dark';
-    if (t === 'light') { document.body.classList.add('light'); if(btn) btn.textContent = '☀️ Light'; }
-    else { document.body.classList.remove('light'); if(btn) btn.textContent = '🌙 Dark'; }
+    var t = localStorage.getItem('sb_theme') || 'dark';
+    document.body.classList.remove('light','dark','sepia');
+    if (t === 'light') document.body.classList.add('light');
+    else if (t === 'sepia') document.body.classList.add('sepia');
+    else document.body.classList.add('dark');
   }
   applyTheme();
+  var btn = document.getElementById('fm-theme-toggle');
   if (btn) btn.addEventListener('click', function(){
-    const cur = localStorage.getItem('sb_theme') || 'dark';
-    localStorage.setItem('sb_theme', cur === 'dark' ? 'light' : 'dark');
+    var cur = localStorage.getItem('sb_theme') || 'dark';
+    var next = cur === 'dark' ? 'light' : (cur === 'light' ? 'sepia' : 'dark');
+    localStorage.setItem('sb_theme', next);
     applyTheme();
   });
 })();
 </script>
-
 </body>
 </html>
-

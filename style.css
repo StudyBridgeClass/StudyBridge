@@ -2714,3 +2714,64 @@ body.dark .tab-disclaimer { color: #8a8f98; }
     grid-template-columns: 1fr !important;
   }
 }
+
+@media (max-width: 768px) { .quiz-options { flex-wrap: wrap !important; } .mcq-option { flex: 1 1 100% !important; width: 100% !important; text-align: left !important; } .section-card { padding: 10px !important; } .tab-nav, .tabs { flex-wrap: wrap !important; } }
+/* StudyBridge mobile fixes for in-page board/mock papers */
+@media (max-width: 768px) {
+  .ip-board-layout {
+    display: block !important;
+    flex-direction: column !important;
+  }
+  .ip-board-layout > aside {
+    width: 100% !important;
+    flex: none !important;
+    position: static !important;
+    margin-bottom: 12px !important;
+    order: 2 !important;
+  }
+  .ip-board-layout > div {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  #ip-qgrid {
+    grid-template-columns: repeat(8, 1fr) !important;
+  }
+  #ip-questions .quiz-item, #ip-fm-body .quiz-item {
+    padding: 10px !important;
+    margin-bottom: 12px !important;
+  }
+  .quiz-options {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+  .mcq-option {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    text-align: left !important;
+    padding: 10px !important;
+    font-size: 14px !important;
+    white-space: normal !important;
+  }
+  .section-card {
+    padding: 10px !important;
+    margin-bottom: 12px !important;
+  }
+  #ip-timer {
+    font-size: 1rem !important;
+    padding: 4px 10px !important;
+  }
+  #ip-tabs button, #ip-tabs .ip-tab {
+    flex: 1 1 45% !important;
+  }
+  .content-area, #content, #study-content {
+    padding: 8px !important;
+    overflow-x: hidden !important;
+  }
+  .level-header h1, .level-view h1 {
+    font-size: 1.2rem !important;
+  }
+  /* full mock inline */
+  #ip-fm-body .mcq-option { font-size: 14px !important; }
+  #ip-fm-timer { font-size: 0.95rem !important; }
+}
