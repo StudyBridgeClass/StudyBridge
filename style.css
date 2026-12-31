@@ -2546,3 +2546,13 @@ body.dark .svg-note { color: #8a8f98; }
   font-style: italic;
 }
 body.dark .tab-disclaimer { color: #8a8f98; }
+
+/* Prevent Home flash on reload: hide content until JS marks ready */
+#content:not(.sb-ready) {
+  visibility: hidden;
+  opacity: 0;
+}
+#content.sb-ready {
+  visibility: visible;
+  opacity: 1;
+}

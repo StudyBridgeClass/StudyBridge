@@ -3490,11 +3490,10 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
   // ============ INIT ============
   loadUnitData('ch1');
   loadState('ch1');
-  // Hide content briefly to avoid Home flash on reload
+  // Reveal content once restored (CSS hides it until .sb-ready is added)
   var _contentEl = document.getElementById('content');
-  if (_contentEl) _contentEl.style.visibility = 'hidden';
   var _reveal = function () {
-    if (_contentEl) _contentEl.style.visibility = '';
+    if (_contentEl) _contentEl.classList.add('sb-ready');
   };
   if (!location.hash || location.hash === '#home') {
     switchLevel('home');
