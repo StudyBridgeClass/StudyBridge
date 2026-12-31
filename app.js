@@ -516,7 +516,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Restore view from hash on initial load (after initial home render)
   // Restore view from hash on initial load (robust, retries)
+  let _restoredOnce = false;
   function _restoreFromHash() {
+    if (_restoredOnce) return;
     let h = location.hash;
     if (!h || h === '#home') {
       try { h = localStorage.getItem('sb_last_hash') || ''; } catch (e) { h = ''; }
@@ -534,11 +536,9 @@ document.addEventListener('DOMContentLoaded', () => {
     else if (m.class) st.level = 'class';
     else st.level = 'home';
     st.classId = m.class; st.subjectId = m.subject; st.unitId = m.unit;
-    if (st.level !== 'home') applyHashState(st);
+    if (st.level !== 'home') { _restoredOnce = true; applyHashState(st); }
   }
-  setTimeout(_restoreFromHash, 250);
-  setTimeout(_restoreFromHash, 900);
-  window.addEventListener('load', function () { setTimeout(_restoreFromHash, 150); });
+
 
   function goBack() {
     if (currentLevel === 'study') {
@@ -3490,7 +3490,12 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
   // ============ INIT ============
   loadUnitData('ch1');
   loadState('ch1');
-  if (!location.hash || location.hash === '#home') switchLevel('home');
+  if (!location.hash || location.hash === '#home') {
+    switchLevel('home');
+  } else {
+    _restoreFromHash();
+  }
+  window.addEventListener('load', function () { _restoreFromHash(); });
 });
 
 
