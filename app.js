@@ -3494,6 +3494,8 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
   var _contentEl = document.getElementById('content');
   var _reveal = function () {
     if (_contentEl) _contentEl.classList.add('sb-ready');
+    document.documentElement.style.visibility = 'visible';
+    document.body.style.visibility = 'visible';
   };
   if (!location.hash || location.hash === '#home') {
     switchLevel('home');
