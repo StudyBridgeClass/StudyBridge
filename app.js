@@ -3490,7 +3490,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
   // ============ INIT ============
   loadUnitData('ch1');
   loadState('ch1');
-  switchLevel('home');
+  if (!location.hash || location.hash === '#home') switchLevel('home');
 });
 
 
