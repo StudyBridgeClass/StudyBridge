@@ -476,7 +476,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!skipPush) {
       const h = buildHash(level, classId, subjectId, unitId);
       if (location.hash !== h) {
-        try { history.pushState({ level, classId, subjectId, unitId }, '', h); } catch (e) {}
+        try { history.pushState({ level, classId, subjectId, unitId }, '', h); } catch (e) { try { location.hash = h; } catch (e2) {} }
+        try { localStorage.setItem('sb_last_hash', h); } catch (e) {}
       }
     }
   }
@@ -514,7 +515,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Restore view from hash on initial load (after initial home render)
   setTimeout(function () {
-    if (location.hash && location.hash !== '#home') {
+    let h = location.hash;
+    if (!h || h === '#home') {
+      try { h = localStorage.getItem('sb_last_hash') || ''; } catch (e) { h = ''; }
+    }
+    if (h && h !== '#home') {
+      try { history.replaceState(null, '', h); } catch (e) {}
       applyHashState(parseHash());
     }
   }, 60);
