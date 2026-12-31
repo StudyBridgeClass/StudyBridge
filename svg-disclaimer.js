@@ -104,3 +104,38 @@
     if (ut0) new MutationObserver(function () { injectTabDisclaimer(); }).observe(ut0, { childList: true, subtree: false });
   }
 
+  // ====== V2: Global tab disclaimer below .tab-bar ======
+  function injectTabDisclaimerV2() {
+    var tabBar = document.querySelector('.tab-bar');
+    if (!tabBar) return;
+    if (tabBar.nextElementSibling && tabBar.nextElementSibling.classList && tabBar.nextElementSibling.classList.contains('tab-disclaimer')) return;
+
+    var note = document.createElement('div');
+    note.className = 'tab-disclaimer';
+    note.textContent = '*Note: Diagrams shown in this chapter are for concept reference only. Please refer to your textbook for exact figures.';
+
+    // Insert right after the tab-bar (before .container inside #unit-tabs)
+    tabBar.insertAdjacentElement('afterend', note);
+  }
+
+  // Run on ready + every DOM change (throttled)
+  var _tabTimer = null;
+  function scheduleTabDisclaimer() {
+    if (_tabTimer) return;
+    _tabTimer = setTimeout(function () {
+      _tabTimer = null;
+      injectTabDisclaimerV2();
+    }, 80);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () {
+      injectTabDisclaimerV2();
+      new MutationObserver(scheduleTabDisclaimer).observe(document.body, { childList: true, subtree: true });
+    });
+  } else {
+    injectTabDisclaimerV2();
+    new MutationObserver(scheduleTabDisclaimer).observe(document.body, { childList: true, subtree: true });
+  }
+  document.addEventListener('click', scheduleTabDisclaimer);
+

@@ -18,7 +18,7 @@ const bptSvg = `
   <text x="176" y="140" fill="#f5c542" font-size="18">D</text>
   <text x="430" y="140" fill="#f5c542" font-size="18">E</text>
   <text x="310" y="278" fill="#4fd37a" font-size="15" text-anchor="middle">DE ∥ BC  ⟹  AD/DB = AE/EC  (BPT / Thales)</text>
-</svg>`;
+<text x="310" y="294" fill="#999" font-size="11" text-anchor="middle">*Note: Concept diagram only. Refer to textbook image.</text></svg>`;
 
 const similarTrianglesSvg = `
 <svg viewBox="0 0 620 260" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;background:#1e1e1e;border-radius:8px;">
@@ -35,8 +35,9 @@ const similarTrianglesSvg = `
   <path d="M 118 92 A 30 30 0 0 1 162 92" fill="none" stroke="#4da3ff" stroke-width="2"/>
   <path d="M 430 92 A 30 30 0 0 1 490 92" fill="none" stroke="#ff6b6b" stroke-width="2"/>
   <text x="310" y="135" fill="#4fd37a" font-size="14" text-anchor="middle">AA / SSS / SAS</text>
-</svg>`;
+<text x="310" y="294" fill="#999" font-size="11" text-anchor="middle">*Note: Concept diagram only. Refer to textbook image.</text></svg>`;
 
 if (window.class10MathsCh6.understand && window.class10MathsCh6.understand[1]) window.class10MathsCh6.understand[1].svg = bptSvg;
 if (window.class10MathsCh6.understand && window.class10MathsCh6.understand[2]) window.class10MathsCh6.understand[2].svg = similarTrianglesSvg;
 if (window.class10MathsCh6.examples && window.class10MathsCh6.examples[0]) window.class10MathsCh6.examples[0].svg = bptSvg;
+
