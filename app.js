@@ -515,29 +515,30 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Restore view from hash on initial load (after initial home render)
-  setTimeout(function () {
+  // Restore view from hash on initial load (robust, retries)
+  function _restoreFromHash() {
     let h = location.hash;
     if (!h || h === '#home') {
       try { h = localStorage.getItem('sb_last_hash') || ''; } catch (e) { h = ''; }
     }
-    if (h && h !== '#home') {
-      try { history.replaceState(null, '', h); } catch (e) {}
-      const m = h.replace(/^#/, '').split('&').reduce((acc, kv) => {
-        const parts = kv.split('=');
-        acc[parts[0]] = decodeURIComponent(parts[1] || '');
-        return acc;
-      }, {});
-      const st = {};
-      if (m.unit && m.subject && m.class) st.level = 'unit';
-      else if (m.subject && m.class) st.level = 'subject';
-      else if (m.class) st.level = 'class';
-      else st.level = 'home';
-      st.classId = m.class;
-      st.subjectId = m.subject;
-      st.unitId = m.unit;
-      if (st.level !== 'home') applyHashState(st);
-    }
-  }, 200);
+    if (!h || h === '#home') return;
+    try { history.replaceState(null, '', h); } catch (e) {}
+    const m = h.replace(/^#/, '').split('&').reduce((acc, kv) => {
+      const parts = kv.split('=');
+      acc[parts[0]] = decodeURIComponent(parts[1] || '');
+      return acc;
+    }, {});
+    const st = {};
+    if (m.unit && m.subject && m.class) st.level = 'unit';
+    else if (m.subject && m.class) st.level = 'subject';
+    else if (m.class) st.level = 'class';
+    else st.level = 'home';
+    st.classId = m.class; st.subjectId = m.subject; st.unitId = m.unit;
+    if (st.level !== 'home') applyHashState(st);
+  }
+  setTimeout(_restoreFromHash, 250);
+  setTimeout(_restoreFromHash, 900);
+  window.addEventListener('load', function () { setTimeout(_restoreFromHash, 150); });
 
   function goBack() {
     if (currentLevel === 'study') {
