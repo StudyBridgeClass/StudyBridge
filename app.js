@@ -3683,7 +3683,7 @@ function renderClass10FullMock(container) {
       function saveState() { try { localStorage.setItem(stateKey, JSON.stringify(state)); } catch (e) {} }
 
       content.innerHTML =
-        '<div style="display:flex;gap:16px;align-items:flex-start;">' +
+        '<div class="ip-board-layout" style="display:flex;gap:16px;align-items:flex-start;">' +
           '<aside style="width:230px;flex:0 0 230px;position:sticky;top:12px;background:#141b17;border:1px solid #2b3a31;border-radius:12px;padding:12px;">' +
             '<div style="font-size:0.82rem;text-transform:uppercase;color:#8ee6ae;margin:0 0 8px;font-weight:700;">Progress</div>' +
             '<div style="height:8px;background:#23322a;border-radius:6px;overflow:hidden;margin-bottom:6px;"><div id="ip-fill" style="height:100%;background:#4fd37a;width:0%;"></div></div>' +
