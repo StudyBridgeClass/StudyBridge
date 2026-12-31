@@ -77,3 +77,30 @@
   // Extra scan on navigation/tab clicks (covers delayed renders)
   document.addEventListener("click", function () { setTimeout(() => scan(document), 150); });
 })();
+
+  // ---- Section-level disclaimer below the tab bar (Class 10 chapters) ----
+  function injectTabDisclaimer() {
+    var unitTabs = document.getElementById('unit-tabs');
+    if (!unitTabs) return;
+    if (unitTabs.querySelector('.tab-disclaimer')) return;
+    var tabBar = unitTabs.querySelector('.tab-bar');
+    if (!tabBar) return;
+    var note = document.createElement('div');
+    note.className = 'tab-disclaimer';
+    note.textContent = '*Note: Diagrams shown in this chapter are for concept reference only. Please refer to your textbook for exact figures.';
+    tabBar.insertAdjacentElement('afterend', note);
+  }
+
+  // run now + whenever #unit-tabs changes
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () {
+      injectTabDisclaimer();
+      var ut = document.getElementById('unit-tabs');
+      if (ut) new MutationObserver(function () { injectTabDisclaimer(); }).observe(ut, { childList: true, subtree: false });
+    });
+  } else {
+    injectTabDisclaimer();
+    var ut0 = document.getElementById('unit-tabs');
+    if (ut0) new MutationObserver(function () { injectTabDisclaimer(); }).observe(ut0, { childList: true, subtree: false });
+  }
+

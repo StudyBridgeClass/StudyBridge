@@ -2536,3 +2536,13 @@ body.sepia .toast-notification {
   line-height: 1.3;
 }
 body.dark .svg-note { color: #8a8f98; }
+
+/* Section-level diagram disclaimer under tabs */
+.tab-disclaimer {
+  font-size: 12px;
+  color: #999;
+  margin: 6px 4px 10px 4px;
+  line-height: 1.4;
+  font-style: italic;
+}
+body.dark .tab-disclaimer { color: #8a8f98; }
