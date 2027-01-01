@@ -2913,3 +2913,57 @@ body.light .board-shell button:not([style*="#4fd37a"]):not(.active),
 body.sepia .board-shell button:not([style*="#4fd37a"]):not(.active) {
   color: var(--text-color) !important;
 }
+
+/* ================================================================
+   HOME CLASS GRID — 2-column compact layout on mobile
+   (overrides earlier 1-column rules)
+   ================================================================ */
+@media screen and (max-width: 768px) {
+  .class-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10px !important;
+  }
+
+  .class-card {
+    padding: 12px 10px !important;
+    min-height: 0 !important;
+    border-radius: 12px !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 6px !important;
+  }
+
+  .class-card .card-emoji {
+    font-size: 28px !important;
+    margin: 0 !important;
+  }
+
+  .class-card .card-name {
+    font-size: 0.95rem !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+  }
+
+  .class-card .card-status {
+    font-size: 0.72rem !important;
+    opacity: 0.8 !important;
+  }
+
+  .class-card .card-arrow {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .class-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  .class-card {
+    padding: 10px 8px !important;
+  }
+  .class-card .card-name {
+    font-size: 0.88rem !important;
+  }
+}
