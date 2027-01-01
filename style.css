@@ -3000,3 +3000,66 @@ body.sepia .board-shell button:not([style*="#4fd37a"]):not(.active) {
     margin-bottom: 8px !important;
   }
 }
+
+/* ================================================================
+   INNER PAGES (Subjects / Units / Mock Tests) — 2-column compact grid on mobile
+   Overrides earlier 1-column rules for .entity-grid
+   ================================================================ */
+@media screen and (max-width: 768px) {
+  .entity-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10px !important;
+  }
+
+  .entity-card {
+    padding: 12px 10px !important;
+    border-radius: 12px !important;
+    min-height: 0 !important;
+    text-align: center !important;
+  }
+
+  .entity-card .entity-emoji {
+    font-size: 30px !important;
+    margin-bottom: 6px !important;
+  }
+
+  .entity-card .entity-name {
+    font-size: 0.92rem !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+  }
+
+  .entity-card .entity-status {
+    font-size: 0.72rem !important;
+    margin-top: 4px !important;
+    opacity: 0.85 !important;
+  }
+
+  .entity-card .start-btn {
+    font-size: 0.78rem !important;
+    padding: 5px 10px !important;
+    margin-top: 6px !important;
+  }
+
+  /* Progress badge on unit cards — compact */
+  .entity-card .progress-badge {
+    font-size: 0.68rem !important;
+    padding: 3px 6px !important;
+    margin-top: 6px !important;
+    line-height: 1.2 !important;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .entity-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+  }
+  .entity-card {
+    padding: 10px 8px !important;
+  }
+  .entity-card .entity-name {
+    font-size: 0.85rem !important;
+  }
+}
