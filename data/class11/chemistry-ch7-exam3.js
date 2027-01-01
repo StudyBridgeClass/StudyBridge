@@ -1,0 +1,7 @@
+window.class11ChemistryCh7Exam3 = {
+  assertionReason: [
+    { assertion: "In a redox reaction, the total increase in oxidation number equals the total decrease.", reason: "Electrons lost during oxidation equal electrons gained during reduction.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Conservation of electrons → total oxidation = total reduction." },
+    { assertion: "The oxidation state of oxygen is −2 in most compounds but −1 in peroxides.", reason: "In peroxides, each oxygen atom is bonded to another oxygen atom, giving an O–O linkage with oxidation state −1.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "O–O bond in peroxides results in each O being −1, unlike −2 in normal oxides." },
+    { assertion: "KMnO₄ acts as an oxidising agent in acidic medium.", reason: "In acidic medium, MnO₄⁻ accepts 5 electrons to form Mn²⁺.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O — the 5e⁻ gain makes it a strong oxidant." }
+  ]
+};

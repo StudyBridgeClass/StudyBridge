@@ -1,0 +1,27 @@
+window.class11ChemistryCh7Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The oxidation state of Cr in K₂Cr₂O₇ is:", options: ["+3", "+6", "+7", "−2"], correct: 1, explanation: "2(+1) + 2x + 7(−2) = 0 → 2x = 12 → x = +6." },
+    { question: "In the reaction 2Na + Cl₂ → 2NaCl, the reducing agent is:", options: ["Na", "Cl₂", "NaCl", "Na⁺"], correct: 0, explanation: "Na goes from 0 to +1 → oxidised → reducing agent." },
+    { question: "The oxidation number of oxygen in OF₂ is:", options: ["−2", "−1", "0", "+2"], correct: 3, explanation: "F is more electronegative (−1); O must be +2 to balance 2(−1) + x = 0." },
+    { question: "Which of the following is NOT a redox reaction?", options: ["2H₂ + O₂ → 2H₂O", "Zn + 2HCl → ZnCl₂ + H₂", "NaOH + HCl → NaCl + H₂O", "2KClO₃ → 2KCl + 3O₂"], correct: 2, explanation: "NaOH + HCl → NaCl + H₂O is a neutralisation reaction (no oxidation number changes)." },
+    { question: "The number of electrons involved in the reduction of MnO₄⁻ to Mn²⁺ in acidic medium is:", options: ["3", "4", "5", "6"], correct: 2, explanation: "Mn goes from +7 to +2 → 5 electrons gained." },
+    { question: "The oxidation state of N in NH₄⁺ is:", options: ["−3", "+3", "+5", "−5"], correct: 0, explanation: "x + 4(+1) = +1 → x = −3." },
+    { question: "Which species acts as both oxidising and reducing agent?", options: ["H₂O₂", "KMnO₄", "H₂SO₄", "Cl₂"], correct: 0, explanation: "H₂O₂ can be oxidised to O₂ or reduced to H₂O." },
+    { question: "In acidic medium, Cr₂O₇²⁻ is reduced to:", options: ["Cr³⁺", "Cr²⁺", "Cr", "CrO₄²⁻"], correct: 0, explanation: "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O." }
+  ],
+  assertionReason: [
+    { assertion: "In a redox reaction, oxidation and reduction occur simultaneously.", reason: "Electrons lost by one species must be gained by another species.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Electron conservation means oxidation and reduction always occur together." },
+    { assertion: "Fluorine always shows an oxidation state of −1 in its compounds.", reason: "Fluorine is the most electronegative element and cannot have a positive oxidation state.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "F has the highest electronegativity; it always attracts electrons and is −1." },
+    { assertion: "Disproportionation is a special type of redox reaction.", reason: "In disproportionation, the same element is simultaneously oxidised and reduced.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Disproportionation has both oxidation and reduction of the same element — a special redox case." }
+  ],
+  shortAnswers: [
+    { question: "Define oxidation and reduction in terms of electrons.", answer: "Oxidation is the loss of electrons by a species (increase in oxidation number). Reduction is the gain of electrons by a species (decrease in oxidation number)." },
+    { question: "What is an oxidising agent? Give two examples.", answer: "An oxidising agent is a substance that accepts electrons and oxidises another substance while itself getting reduced. Examples: KMnO₄, K₂Cr₂O₇, Cl₂." },
+    { question: "Explain the term disproportionation with an example.", answer: "Disproportionation is a redox reaction in which the same element undergoes both oxidation and reduction simultaneously. Example: 2H₂O₂ → 2H₂O + O₂ (O goes from −1 to −2 and 0)." }
+  ],
+  longAnswers: [
+    { question: "Explain the half-reaction method for balancing redox reactions in acidic medium.", answer: "Steps: (1) Split the reaction into oxidation and reduction half-reactions. (2) Balance all atoms except H and O. (3) Balance O by adding H₂O. (4) Balance H by adding H⁺. (5) Balance charge by adding electrons (e⁻). (6) Multiply half-reactions so electrons are equal. (7) Add the half-reactions and cancel common species.\nExample: MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺.\nReduction half: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O.\nOxidation half: Fe²⁺ → Fe³⁺ + e⁻ (×5).\nFinal: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺.", markingPoints: ["Splits into half reactions", "Balances O with H₂O and H with H⁺", "Balances charge with e⁻", "Equalises electrons and adds"] },
+    { question: "Discuss the types of redox reactions with examples.", answer: "1. Combination: two or more substances combine to form one compound; e.g. 2Mg + O₂ → 2MgO.\n2. Decomposition: a compound breaks into simpler substances; e.g. 2KClO₃ → 2KCl + 3O₂.\n3. Displacement (single): an element displaces another from its compound; e.g. Zn + CuSO₄ → ZnSO₄ + Cu.\n4. Double displacement: exchange of ions between compounds; e.g. AgNO₃ + NaCl → AgCl + NaNO₃.\n5. Disproportionation: same element oxidised and reduced; e.g. 2H₂O₂ → 2H₂O + O₂.\n6. Comproportionation: reverse of disproportionation.", markingPoints: ["Combination with example", "Decomposition and displacement with examples", "Double displacement example", "Disproportionation example"] }
+  ]
+};

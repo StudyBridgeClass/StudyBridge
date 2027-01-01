@@ -1,0 +1,7 @@
+window.class11MathsCh2Exam3 = {
+  assertionReason: [
+    { assertion: "Every relation from A to B need not be a function.", reason: "A relation may assign two different outputs to the same input, which a function cannot do.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "A function requires each input to have exactly one output; a general relation does not." },
+    { assertion: "The range of a function is always a subset of its codomain.", reason: "The range consists of actual images f(x), all of which belong to the codomain B.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "By definition f(x) ∈ B for all x ∈ A, so range ⊆ codomain." },
+    { assertion: "The relation R = {(1,2),(2,3),(3,1)} on A = {1,2,3} is a function.", reason: "Each element of A appears exactly once as a first coordinate.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Each input 1, 2, 3 has exactly one output (2, 3, 1 respectively), so R is a function." }
+  ]
+};

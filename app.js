@@ -2106,6 +2106,19 @@ function renderSubjectView() {
     if (currentTab === 'mymistakes') renderMyMistakes(document.getElementById('study-content'));
   }
 
+  function shuffleOptionsSeeded(opts, seedStr) {
+    if (!Array.isArray(opts) || opts.length <= 1) return opts.map((t, i) => ({ t, i }));
+    let h = 2166136261;
+    for (let i = 0; i < seedStr.length; i++) { h ^= seedStr.charCodeAt(i); h = Math.imul(h, 16777619); }
+    const arr = opts.map((t, i) => ({ t, i }));
+    for (let i = arr.length - 1; i > 0; i--) {
+      h = Math.imul(h ^ (h >>> 15), 2246822507);
+      h = Math.imul(h ^ (h >>> 13), 3266489909);
+      const j = (h >>> 0) % (i + 1);
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
   function renderMathQuiz(container) {
     try {
       const items = (mathQuizItems && mathQuizItems()) || [];
@@ -2130,7 +2143,7 @@ function renderSubjectView() {
               const q = item.q || item.question || '';
               const opts = Array.isArray(item.options) ? item.options : [];
               if (opts.length === 0) return '';
-              const correctIdx = typeof item.correct === 'number' ? item.correct : opts.indexOf(item.answer);
+              let correctIdx = typeof item.correct === 'number' ? item.correct : opts.indexOf(item.answer); if (typeof shuffleOptionsSeeded === 'function') { const _s = shuffleOptionsSeeded(opts, (item.q || item.question || '') + '::' + correctIdx); for (let _i = 0; _i < opts.length; _i++) opts[_i] = _s[_i].t; correctIdx = _s.findIndex(x => x.i === correctIdx); }
               const explanation = item.explanation || '';
               const userAnswer = mcqAnswers[i];
               const isAnswered = userAnswer !== undefined;
@@ -2148,7 +2161,7 @@ function renderSubjectView() {
                   </div>
                   ${isAnswered ? `
                     <div class="fill-result ${userAnswer === correctIdx ? 'correct' : 'wrong'}">
-                      ${userAnswer === correctIdx ? '✅ Correct!' : '❌ Wrong'}
+                      ${userAnswer === correctIdx ? '✅ Correct!' : '❌ Wrong. Correct answer: ' + escapeHtml(opts[correctIdx])}
                       <br>Explanation: ${escapeHtml(explanation)}
                     </div>
                   ` : `<div class="fill-result" id="math_mcq_fb_${i}"></div>`}
@@ -2803,8 +2816,18 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
     const pyqSaved = JSON.parse(localStorage.getItem(pyqStoreKey) || '{}');
     window._c10PyqSaved = pyqSaved;
 
-    const allMcqs = (pyq.mcqs || []).concat(exam2.mcqs || []);
-    const allAr = (pyq.assertionReason || []).concat(exam3.assertionReason || []);
+    const allMcqsRaw = (pyq.mcqs || []).concat(exam2.mcqs || []);
+    const allArRaw = (pyq.assertionReason || []).concat(exam3.assertionReason || []);
+    const _shuffleExam = (arr, seedPrefix) => arr.map((m, idx) => {
+      const rawOpts = Array.isArray(m.options) ? m.options : [];
+      const origCorrect = typeof m.correct === 'number' ? m.correct : rawOpts.indexOf(m.answer);
+      if (typeof shuffleOptionsSeeded !== 'function' || rawOpts.length <= 1) return Object.assign({}, m, { correct: origCorrect, options: rawOpts.slice() });
+      const seed = (seedPrefix + '::' + idx + '::' + (m.question || m.assertion || ''));
+      const sh = shuffleOptionsSeeded(rawOpts, seed);
+      return Object.assign({}, m, { options: sh.map(x => x.t), correct: sh.findIndex(x => x.i === origCorrect) });
+    });
+    const allMcqs = _shuffleExam(allMcqsRaw, 'mcq');
+    const allAr = _shuffleExam(allArRaw, 'ar');
     const allShort = (pyq.shortAnswers || []).concat(exam4.shortAnswers || []);
     const allLong = (pyq.longAnswers || []).concat(exam4.longAnswers || []);
     const answeredCount = Object.keys(pyqSaved).filter(k => k.startsWith('mcq_') || k.startsWith('ar_')).length;
@@ -2886,7 +2909,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
       b.disabled = true;
     });
     res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
-    res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. ') + (m.explanation || '');
+    res.textContent = (isCorrect ? '✅ Correct! ' : '❌ Wrong. Correct answer: ' + (m.options && m.options[m.correct] !== undefined ? m.options[m.correct] : '') + '. ') + (m.explanation || '');
   });
   allAr.forEach((ar, i) => {
     const ans = pyqSaved['ar_' + i];
@@ -2919,7 +2942,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
             res.textContent = '✅ Correct! ' + (item.explanation || '');
           } else {
             res.className = 'fill-result wrong';
-            res.textContent = '❌ Wrong. ' + (item.explanation || ''); addMistake('Exam-Style', item.question || item.q || '', item.options[optIndex], item.options[item.correct], item.explanation || '');
+            res.textContent = '❌ Wrong. Correct answer: ' + (item.options && item.options[item.correct] !== undefined ? item.options[item.correct] : '') + '. ' + (item.explanation || ''); addMistake('Exam-Style', item.question || item.q || '', item.options[optIndex], item.options[item.correct], item.explanation || '');
           }
           btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
           optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.correct) b.classList.add('correct'); });
@@ -2945,7 +2968,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
             res.textContent = '✅ Correct! ' + (item.explanation || '');
           } else {
             res.className = 'fill-result wrong';
-            res.textContent = '❌ Wrong. ' + (item.explanation || ''); addMistake('Exam-Style', item.question || item.q || '', item.options[optIndex], item.options[item.correct], item.explanation || '');
+            res.textContent = '❌ Wrong. Correct answer: ' + (item.options && item.options[item.correct] !== undefined ? item.options[item.correct] : '') + '. ' + (item.explanation || ''); addMistake('Exam-Style', item.question || item.q || '', item.options[optIndex], item.options[item.correct], item.explanation || '');
           }
           btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
           optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.correct) b.classList.add('correct'); });
@@ -4102,6 +4125,9 @@ function renderClass10FullMock(container) {
 
   console.log('StudyBridge in-page runners READY:', typeof window.openBoardExamInPage, typeof window.openFullMockInPage);
 })();
+
+
+
 
 
 

@@ -1,0 +1,7 @@
+window.class11ChemistryCh5Exam3 = {
+  assertionReason: [
+    { assertion: "The enthalpy of an element in its standard state is taken as zero.", reason: "By convention, the standard enthalpy of formation of an element in its most stable form is zero.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "ΔH_f° of an element in its standard state is defined as zero." },
+    { assertion: "For a spontaneous reaction, the total entropy change of the universe is positive.", reason: "The second law of thermodynamics states that entropy of the universe always increases in a spontaneous process.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Second law: ΔS_universe > 0 for spontaneous processes." },
+    { assertion: "Work done by a gas during free expansion into vacuum is zero.", reason: "There is no external pressure opposing the expansion (P_ext = 0).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "w = −P_ext ΔV = 0 when P_ext = 0." }
+  ]
+};

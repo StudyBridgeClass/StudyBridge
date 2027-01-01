@@ -1,0 +1,7 @@
+window.class11BiologyCh1Exam3 = {
+  assertionReason: [
+    { assertion: "Consciousness is the most obvious characteristic of living organisms.", reason: "Living organisms respond to external stimuli, showing awareness of their surroundings.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Response to stimuli is the basis of consciousness." },
+    { assertion: "Species is the basic unit of classification.", reason: "Individuals of a species share fundamental similarities and can interbreed.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Species is the lowest taxonomic category with interbreeding individuals." },
+    { assertion: "Binomial nomenclature was introduced by Carolus Linnaeus.", reason: "Linnaeus gave each organism a two-part scientific name: genus + species.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Linnaeus introduced the two-word naming system." }
+  ]
+};

@@ -48,10 +48,12 @@ const curriculum = {
       { id: "class10-science-ch10", name: "Ch 10: The Human Eye and the Colourful World", dataFile: "data/class10/science-ch10.js", dataRef: "class10ScienceCh10", available: true },
       { id: "class10-science-ch11", name: "Ch 11: Electricity", dataFile: "data/class10/science-ch11.js", dataRef: "class10ScienceCh11", available: true },
       { id: "class10-science-ch12", name: "Ch 12: Magnetic Effects of Electric Current", dataFile: "data/class10/science-ch12.js", dataRef: "class10ScienceCh12", available: true },
-      { id: "class10-science-ch13", name: "Ch 13: Our Environment", dataFile: "data/class10/science-ch13.js", dataRef: "class10ScienceCh13", available: true },
+      { id: "class10-science-ch13", name: "Ch 13: Our Environment", dataFile: "data/class10/science-ch13.js", dataRef: "class10ScienceCh13", available: true }
+,
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes']
-        },
+        }
+,
       {
         id: 'maths10',
         name: 'Maths (Class 10)',
@@ -564,7 +566,15 @@ const curriculum = {
           emoji: '🧪',
           available: true,
           units: [
-            { id: 'class11-chemistry-ch1', name: 'Ch 1: Some Basic Concepts of Chemistry', dataFile: 'data/class11/chemistry-ch1.js', dataRef: 'class11ChemistryCh1', available: true }
+            { id: 'class11-chemistry-ch1', name: 'Ch 1: Some Basic Concepts of Chemistry', dataFile: 'data/class11/chemistry-ch1.js', dataRef: 'class11ChemistryCh1', available: true },
+            { id: 'class11-chemistry-ch2', name: 'Ch 2: Structure of Atom', dataFile: 'data/class11/chemistry-ch2.js', dataRef: 'class11ChemistryCh2', available: true },
+            { id: 'class11-chemistry-ch3', name: 'Ch 3: Classification of Elements and Periodicity in Properties', dataFile: 'data/class11/chemistry-ch3.js', dataRef: 'class11ChemistryCh3', available: true },
+            { id: 'class11-chemistry-ch4', name: 'Ch 4: Chemical Bonding and Molecular Structure', dataFile: 'data/class11/chemistry-ch4.js', dataRef: 'class11ChemistryCh4', available: true },
+            { id: 'class11-chemistry-ch5', name: 'Ch 5: Thermodynamics', dataFile: 'data/class11/chemistry-ch5.js', dataRef: 'class11ChemistryCh5', available: true },
+            { id: 'class11-chemistry-ch6', name: 'Ch 6: Equilibrium', dataFile: 'data/class11/chemistry-ch6.js', dataRef: 'class11ChemistryCh6', available: true },
+            { id: 'class11-chemistry-ch7', name: 'Ch 7: Redox Reactions', dataFile: 'data/class11/chemistry-ch7.js', dataRef: 'class11ChemistryCh7', available: true },
+            { id: 'class11-chemistry-ch8', name: 'Ch 8: Organic Chemistry — Some Basic Principles and Techniques', dataFile: 'data/class11/chemistry-ch8.js', dataRef: 'class11ChemistryCh8', available: true },
+            { id: 'class11-chemistry-ch9', name: 'Ch 9: Hydrocarbons', dataFile: 'data/class11/chemistry-ch9.js', dataRef: 'class11ChemistryCh9', available: true }
           ],
           tabs: [
             { id: 'startfromzero', label: 'Start From Zero' },
@@ -576,9 +586,86 @@ const curriculum = {
             { id: 'mymistakes', label: 'My Mistakes' }
           ]
         },
-        { id: 'maths11', name: 'Maths', emoji: '📐', available: false, units: [] },
-        { id: 'biology11', name: 'Biology', emoji: '🧬', available: false, units: [] },
-        { id: 'accountancy11', name: 'Accountancy', emoji: '💼', available: false, units: [] },
+        {
+          id: 'maths11',
+          name: 'Maths',
+          emoji: '📐',
+          available: true,
+          units: [
+            { id: 'class11-maths-ch1', name: 'Ch 1: Sets', dataFile: 'data/class11/maths-ch1.js', dataRef: 'class11MathsCh1', available: true },
+            { id: 'class11-maths-ch2', name: 'Ch 2: Relations and Functions', dataFile: 'data/class11/maths-ch2.js', dataRef: 'class11MathsCh2', available: true },
+            { id: 'class11-maths-ch3', name: 'Ch 3: Trigonometric Functions', dataFile: 'data/class11/maths-ch3.js', dataRef: 'class11MathsCh3', available: true },
+            { id: 'class11-maths-ch4', name: 'Ch 4: Principle of Mathematical Induction', dataFile: 'data/class11/maths-ch4.js', dataRef: 'class11MathsCh4', available: true },
+            { id: 'class11-maths-ch5', name: 'Ch 5: Complex Numbers and Quadratic Equations', dataFile: 'data/class11/maths-ch5.js', dataRef: 'class11MathsCh5', available: true },
+            { id: 'class11-maths-ch6', name: 'Ch 6: Linear Inequalities', dataFile: 'data/class11/maths-ch6.js', dataRef: 'class11MathsCh6', available: true },
+            { id: 'class11-maths-ch7', name: 'Ch 7: Permutations and Combinations', dataFile: 'data/class11/maths-ch7.js', dataRef: 'class11MathsCh7', available: true },
+            { id: 'class11-maths-ch8', name: 'Ch 8: Binomial Theorem', dataFile: 'data/class11/maths-ch8.js', dataRef: 'class11MathsCh8', available: true },
+            { id: 'class11-maths-ch9', name: 'Ch 9: Sequences and Series', dataFile: 'data/class11/maths-ch9.js', dataRef: 'class11MathsCh9', available: true },
+            { id: 'class11-maths-ch10', name: 'Ch 10: Straight Lines', dataFile: 'data/class11/maths-ch10.js', dataRef: 'class11MathsCh10', available: true },
+            { id: 'class11-maths-ch11', name: 'Ch 11: Conic Sections', dataFile: 'data/class11/maths-ch11.js', dataRef: 'class11MathsCh11', available: true },
+            { id: 'class11-maths-ch12', name: 'Ch 12: Introduction to 3D Geometry', dataFile: 'data/class11/maths-ch12.js', dataRef: 'class11MathsCh12', available: true },
+            { id: 'class11-maths-ch13', name: 'Ch 13: Limits and Derivatives', dataFile: 'data/class11/maths-ch13.js', dataRef: 'class11MathsCh13', available: true },
+            { id: 'class11-maths-ch14', name: 'Ch 14: Probability', dataFile: 'data/class11/maths-ch14.js', dataRef: 'class11MathsCh14', available: true },
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+                {
+          id: 'biology11',
+          name: 'Biology',
+          emoji: '🧬',
+          available: true,
+          units: [
+            { id: 'class11-biology-ch1', name: 'Ch 1: The Living World', dataFile: 'data/class11/biology-ch1.js', dataRef: 'class11BiologyCh1', available: true },
+            { id: 'class11-biology-ch2', name: 'Ch 2: Biological Classification', dataFile: 'data/class11/biology-ch2.js', dataRef: 'class11BiologyCh2', available: true },
+            { id: 'class11-biology-ch3', name: 'Ch 3: Plant Kingdom', dataFile: 'data/class11/biology-ch3.js', dataRef: 'class11BiologyCh3', available: true },
+            { id: 'class11-biology-ch4', name: 'Ch 4: Animal Kingdom', dataFile: 'data/class11/biology-ch4.js', dataRef: 'class11BiologyCh4', available: true },
+            { id: 'class11-biology-ch5', name: 'Ch 5: Morphology of Flowering Plants', dataFile: 'data/class11/biology-ch5.js', dataRef: 'class11BiologyCh5', available: true },
+            { id: 'class11-biology-ch6', name: 'Ch 6: Anatomy of Flowering Plants', dataFile: 'data/class11/biology-ch6.js', dataRef: 'class11BiologyCh6', available: true },
+            { id: 'class11-biology-ch7', name: 'Ch 7: Structural Organisation in Animals', dataFile: 'data/class11/biology-ch7.js', dataRef: 'class11BiologyCh7', available: true },
+            { id: 'class11-biology-ch8', name: 'Ch 8: Cell: The Unit of Life', dataFile: 'data/class11/biology-ch8.js', dataRef: 'class11BiologyCh8', available: true },
+            { id: 'class11-biology-ch9', name: 'Ch 9: Biomolecules', dataFile: 'data/class11/biology-ch9.js', dataRef: 'class11BiologyCh9', available: true },
+            { id: 'class11-biology-ch10', name: 'Ch 10: Cell Cycle and Cell Division', dataFile: 'data/class11/biology-ch10.js', dataRef: 'class11BiologyCh10', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+                {
+          id: 'accountancy11',
+          name: 'Accountancy',
+          emoji: '💼',
+          available: true,
+          units: [
+            { id: 'class11-accountancy-ch1', name: 'Ch 1: Introduction to Accounting', dataFile: 'data/class11/accountancy-ch1.js', dataRef: 'class11AccountancyCh1', available: true },
+            { id: 'class11-accountancy-ch2', name: 'Ch 2: Theory Base of Accounting', dataFile: 'data/class11/accountancy-ch2.js', dataRef: 'class11AccountancyCh2', available: true },
+            { id: 'class11-accountancy-ch3', name: 'Ch 3: Recording of Transactions — I', dataFile: 'data/class11/accountancy-ch3.js', dataRef: 'class11AccountancyCh3', available: true },
+            { id: 'class11-accountancy-ch4', name: 'Ch 4: Recording of Transactions — II', dataFile: 'data/class11/accountancy-ch4.js', dataRef: 'class11AccountancyCh4', available: true },
+            { id: 'class11-accountancy-ch5', name: 'Ch 5: Bank Reconciliation Statement', dataFile: 'data/class11/accountancy-ch5.js', dataRef: 'class11AccountancyCh5', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
         { id: 'business11', name: 'Business Studies', emoji: '📊', available: false, units: [] },
         { id: 'economics11', name: 'Economics', emoji: '💹', available: false, units: [] },
         { id: 'history11', name: 'History', emoji: '🏛️', available: false, units: [] },
@@ -597,6 +684,43 @@ const curriculum = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = curriculum;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

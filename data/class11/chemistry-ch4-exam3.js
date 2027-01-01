@@ -1,0 +1,7 @@
+window.class11ChemistryCh4Exam3 = {
+  assertionReason: [
+    { assertion: "CO₂ is non-polar even though it contains polar C=O bonds.", reason: "CO₂ is linear, so the two bond dipoles cancel each other.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Linear geometry → equal and opposite bond dipoles cancel → net dipole moment zero." },
+    { assertion: "The bond order of N₂ is 3 and it is diamagnetic.", reason: "N₂ has a triple bond with all electrons paired in bonding orbitals.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "N₂ MO: all electrons paired → diamagnetic; bond order = 3." },
+    { assertion: "The bond angle of H₂O is smaller than that of NH₃.", reason: "H₂O has two lone pairs on oxygen while NH₃ has only one lone pair on nitrogen.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "More lone pairs → stronger LP–BP repulsion → smaller bond angle (104.5° vs 107°)." }
+  ]
+};

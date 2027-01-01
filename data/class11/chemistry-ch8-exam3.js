@@ -1,0 +1,7 @@
+window.class11ChemistryCh8Exam3 = {
+  assertionReason: [
+    { assertion: "Alkanes show only substitution reactions.", reason: "Alkanes are saturated hydrocarbons with only σ bonds, so they cannot undergo addition reactions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Only σ bonds are present — no π electrons for addition — so alkanes undergo substitution." },
+    { assertion: "Carbon shows catenation.", reason: "Carbon atoms can form strong covalent bonds with other carbon atoms.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Catenation is the self-linking of carbon atoms via C–C bonds." },
+    { assertion: "The inductive effect is a permanent effect.", reason: "It operates through σ bonds and depends on the electronegativity difference between atoms.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Inductive effect is permanent polarisation along σ bonds due to electronegativity differences." }
+  ]
+};

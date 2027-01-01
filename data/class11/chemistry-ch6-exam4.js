@@ -1,0 +1,11 @@
+window.class11ChemistryCh6Exam4 = {
+  shortAnswers: [
+    { question: "Define pH and pOH. Write the relation between them at 25 °C.", answer: "pH = −log[H⁺] and pOH = −log[OH⁻]. At 25 °C, pH + pOH = 14 (since K_w = [H⁺][OH⁻] = 10⁻¹⁴)." },
+    { question: "What is meant by solubility product (K_sp)?", answer: "For a sparingly soluble salt AₓBᵧ that dissolves in water, the solubility product is the product of the concentrations of the ions at saturation, each raised to its stoichiometric coefficient: K_sp = [A]^x[B]^y." },
+    { question: "Explain the common ion effect with an example.", answer: "Addition of an ion already present in the equilibrium suppresses the dissociation of a weak electrolyte (or reduces solubility of a sparingly soluble salt). Example: adding HCl to CH₃COOH solution decreases its degree of dissociation due to excess H⁺." }
+  ],
+  longAnswers: [
+    { question: "Explain ionic equilibrium in weak acids and bases. Derive Ostwald's dilution law.", answer: "Weak acids and bases dissociate partially in solution. For a weak acid HA: HA ⇌ H⁺ + A⁻. If initial concentration is c and degree of dissociation is α: [H⁺] = [A⁻] = cα, [HA] = c(1−α).\nKa = [H⁺][A⁻]/[HA] = c²α²/[c(1−α)] = cα²/(1−α).\nFor weak acids α ≪ 1 → (1−α) ≈ 1 → Ka ≈ cα² → α = √(Ka/c). This is Ostwald's dilution law. Similarly, for a weak base: α = √(Kb/c).", markingPoints: ["Writes equilibrium for weak acid", "Defines α and concentrations cα, c(1−α)", "Derives Ka = cα²/(1−α)", "Approximates to α = √(Ka/c)"] },
+    { question: "What is a buffer solution? Explain the mechanism of an acidic buffer.", answer: "A buffer is a solution that resists change in pH on addition of small amounts of acid or base.\nAcidic buffer: made from a weak acid (e.g. CH₃COOH) and its salt with a strong base (e.g. CH₃COONa). In solution, CH₃COOH ⇌ CH₃COO⁻ + H⁺; CH₃COONa → CH₃COO⁻ + Na⁺ (complete).\nMechanism: Added H⁺ reacts with CH₃COO⁻ to form CH₃COOH (weak acid) → pH almost unchanged. Added OH⁻ reacts with CH₃COOH to form CH₃COO⁻ + H₂O → pH almost unchanged.\npH = pKa + log([salt]/[acid]) (Henderson–Hasselbalch).", markingPoints: ["Defines buffer", "Acidic buffer: weak acid + salt with strong base", "Mechanism: added H⁺/OH⁻ absorbed by conjugate pair", "Henderson–Hasselbalch equation"] }
+  ]
+};

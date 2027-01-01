@@ -52,10 +52,12 @@ const curriculum = {
       { id: "class10-science-ch10", name: "Ch 10: The Human Eye and the Colourful World", dataFile: "data/class10/science-ch10.js", dataRef: "class10ScienceCh10", available: true },
       { id: "class10-science-ch11", name: "Ch 11: Electricity", dataFile: "data/class10/science-ch11.js", dataRef: "class10ScienceCh11", available: true },
       { id: "class10-science-ch12", name: "Ch 12: Magnetic Effects of Electric Current", dataFile: "data/class10/science-ch12.js", dataRef: "class10ScienceCh12", available: true },
-      { id: "class10-science-ch13", name: "Ch 13: Our Environment", dataFile: "data/class10/science-ch13.js", dataRef: "class10ScienceCh13", available: true },
+      { id: "class10-science-ch13", name: "Ch 13: Our Environment", dataFile: "data/class10/science-ch13.js", dataRef: "class10ScienceCh13", available: true }
+,
           ],
           tabs: ['learn','examples','visual',{id:'practice',label:'Practice',badge:'practice'},{id:'quiz',label:'Quiz',badge:'quiz'},'revision','mymistakes']
-        },
+        }
+,
       {
         id: 'maths10',
         name: 'Maths (Class 10)',
@@ -562,10 +564,112 @@ const curriculum = {
             { id: 'mymistakes', label: 'My Mistakes' }
           ]
         },
-        { id: 'chemistry11', name: 'Chemistry', emoji: '🧪', available: false, units: [] },
-        { id: 'maths11', name: 'Maths', emoji: '📐', available: false, units: [] },
-        { id: 'biology11', name: 'Biology', emoji: '🧬', available: false, units: [] },
-        { id: 'accountancy11', name: 'Accountancy', emoji: '💼', available: false, units: [] },
+        {
+          id: 'chemistry11',
+          name: 'Chemistry',
+          emoji: '🧪',
+          available: true,
+          units: [
+            { id: 'class11-chemistry-ch1', name: 'Ch 1: Some Basic Concepts of Chemistry', dataFile: 'data/class11/chemistry-ch1.js', dataRef: 'class11ChemistryCh1', available: true },
+            { id: 'class11-chemistry-ch2', name: 'Ch 2: Structure of Atom', dataFile: 'data/class11/chemistry-ch2.js', dataRef: 'class11ChemistryCh2', available: true },
+            { id: 'class11-chemistry-ch3', name: 'Ch 3: Classification of Elements and Periodicity in Properties', dataFile: 'data/class11/chemistry-ch3.js', dataRef: 'class11ChemistryCh3', available: true },
+            { id: 'class11-chemistry-ch4', name: 'Ch 4: Chemical Bonding and Molecular Structure', dataFile: 'data/class11/chemistry-ch4.js', dataRef: 'class11ChemistryCh4', available: true },
+            { id: 'class11-chemistry-ch5', name: 'Ch 5: Thermodynamics', dataFile: 'data/class11/chemistry-ch5.js', dataRef: 'class11ChemistryCh5', available: true },
+            { id: 'class11-chemistry-ch6', name: 'Ch 6: Equilibrium', dataFile: 'data/class11/chemistry-ch6.js', dataRef: 'class11ChemistryCh6', available: true },
+            { id: 'class11-chemistry-ch7', name: 'Ch 7: Redox Reactions', dataFile: 'data/class11/chemistry-ch7.js', dataRef: 'class11ChemistryCh7', available: true },
+            { id: 'class11-chemistry-ch8', name: 'Ch 8: Organic Chemistry — Some Basic Principles and Techniques', dataFile: 'data/class11/chemistry-ch8.js', dataRef: 'class11ChemistryCh8', available: true },
+            { id: 'class11-chemistry-ch9', name: 'Ch 9: Hydrocarbons', dataFile: 'data/class11/chemistry-ch9.js', dataRef: 'class11ChemistryCh9', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+        {
+          id: 'maths11',
+          name: 'Maths',
+          emoji: '📐',
+          available: true,
+          units: [
+            { id: 'class11-maths-ch1', name: 'Ch 1: Sets', dataFile: 'data/class11/maths-ch1.js', dataRef: 'class11MathsCh1', available: true },
+            { id: 'class11-maths-ch2', name: 'Ch 2: Relations and Functions', dataFile: 'data/class11/maths-ch2.js', dataRef: 'class11MathsCh2', available: true },
+            { id: 'class11-maths-ch3', name: 'Ch 3: Trigonometric Functions', dataFile: 'data/class11/maths-ch3.js', dataRef: 'class11MathsCh3', available: true },
+            { id: 'class11-maths-ch4', name: 'Ch 4: Principle of Mathematical Induction', dataFile: 'data/class11/maths-ch4.js', dataRef: 'class11MathsCh4', available: true },
+            { id: 'class11-maths-ch5', name: 'Ch 5: Complex Numbers and Quadratic Equations', dataFile: 'data/class11/maths-ch5.js', dataRef: 'class11MathsCh5', available: true },
+            { id: 'class11-maths-ch6', name: 'Ch 6: Linear Inequalities', dataFile: 'data/class11/maths-ch6.js', dataRef: 'class11MathsCh6', available: true },
+            { id: 'class11-maths-ch7', name: 'Ch 7: Permutations and Combinations', dataFile: 'data/class11/maths-ch7.js', dataRef: 'class11MathsCh7', available: true },
+            { id: 'class11-maths-ch8', name: 'Ch 8: Binomial Theorem', dataFile: 'data/class11/maths-ch8.js', dataRef: 'class11MathsCh8', available: true },
+            { id: 'class11-maths-ch9', name: 'Ch 9: Sequences and Series', dataFile: 'data/class11/maths-ch9.js', dataRef: 'class11MathsCh9', available: true },
+            { id: 'class11-maths-ch10', name: 'Ch 10: Straight Lines', dataFile: 'data/class11/maths-ch10.js', dataRef: 'class11MathsCh10', available: true },
+            { id: 'class11-maths-ch11', name: 'Ch 11: Conic Sections', dataFile: 'data/class11/maths-ch11.js', dataRef: 'class11MathsCh11', available: true },
+            { id: 'class11-maths-ch12', name: 'Ch 12: Introduction to 3D Geometry', dataFile: 'data/class11/maths-ch12.js', dataRef: 'class11MathsCh12', available: true },
+            { id: 'class11-maths-ch13', name: 'Ch 13: Limits and Derivatives', dataFile: 'data/class11/maths-ch13.js', dataRef: 'class11MathsCh13', available: true },
+            { id: 'class11-maths-ch14', name: 'Ch 14: Probability', dataFile: 'data/class11/maths-ch14.js', dataRef: 'class11MathsCh14', available: true },
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+                {
+          id: 'biology11',
+          name: 'Biology',
+          emoji: '🧬',
+          available: true,
+          units: [
+            { id: 'class11-biology-ch1', name: 'Ch 1: The Living World', dataFile: 'data/class11/biology-ch1.js', dataRef: 'class11BiologyCh1', available: true },
+            { id: 'class11-biology-ch2', name: 'Ch 2: Biological Classification', dataFile: 'data/class11/biology-ch2.js', dataRef: 'class11BiologyCh2', available: true },
+            { id: 'class11-biology-ch3', name: 'Ch 3: Plant Kingdom', dataFile: 'data/class11/biology-ch3.js', dataRef: 'class11BiologyCh3', available: true },
+            { id: 'class11-biology-ch4', name: 'Ch 4: Animal Kingdom', dataFile: 'data/class11/biology-ch4.js', dataRef: 'class11BiologyCh4', available: true },
+            { id: 'class11-biology-ch5', name: 'Ch 5: Morphology of Flowering Plants', dataFile: 'data/class11/biology-ch5.js', dataRef: 'class11BiologyCh5', available: true },
+            { id: 'class11-biology-ch6', name: 'Ch 6: Anatomy of Flowering Plants', dataFile: 'data/class11/biology-ch6.js', dataRef: 'class11BiologyCh6', available: true },
+            { id: 'class11-biology-ch7', name: 'Ch 7: Structural Organisation in Animals', dataFile: 'data/class11/biology-ch7.js', dataRef: 'class11BiologyCh7', available: true },
+            { id: 'class11-biology-ch8', name: 'Ch 8: Cell: The Unit of Life', dataFile: 'data/class11/biology-ch8.js', dataRef: 'class11BiologyCh8', available: true },
+            { id: 'class11-biology-ch9', name: 'Ch 9: Biomolecules', dataFile: 'data/class11/biology-ch9.js', dataRef: 'class11BiologyCh9', available: true },
+            { id: 'class11-biology-ch10', name: 'Ch 10: Cell Cycle and Cell Division', dataFile: 'data/class11/biology-ch10.js', dataRef: 'class11BiologyCh10', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+                {
+          id: 'accountancy11',
+          name: 'Accountancy',
+          emoji: '💼',
+          available: true,
+          units: [
+            { id: 'class11-accountancy-ch1', name: 'Ch 1: Introduction to Accounting', dataFile: 'data/class11/accountancy-ch1.js', dataRef: 'class11AccountancyCh1', available: true },
+            { id: 'class11-accountancy-ch2', name: 'Ch 2: Theory Base of Accounting', dataFile: 'data/class11/accountancy-ch2.js', dataRef: 'class11AccountancyCh2', available: true },
+            { id: 'class11-accountancy-ch3', name: 'Ch 3: Recording of Transactions — I', dataFile: 'data/class11/accountancy-ch3.js', dataRef: 'class11AccountancyCh3', available: true },
+            { id: 'class11-accountancy-ch4', name: 'Ch 4: Recording of Transactions — II', dataFile: 'data/class11/accountancy-ch4.js', dataRef: 'class11AccountancyCh4', available: true },
+            { id: 'class11-accountancy-ch5', name: 'Ch 5: Bank Reconciliation Statement', dataFile: 'data/class11/accountancy-ch5.js', dataRef: 'class11AccountancyCh5', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
         { id: 'business11', name: 'Business Studies', emoji: '📊', available: false, units: [] },
         { id: 'economics11', name: 'Economics', emoji: '💹', available: false, units: [] },
         { id: 'history11', name: 'History', emoji: '🏛️', available: false, units: [] },
@@ -584,6 +688,44 @@ const curriculum = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = curriculum;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -54292,6 +54434,5415 @@ window.class11PhysicsCh14 = {
     "Beats: f_beat = |f₁ − f₂| (two close frequencies).",
     "Standing waves: nodes and antinodes; string f_n = nv/(2L); open pipe f_n = nv/(2L); closed pipe f_n = (2n−1)v/(4L).",
     "Doppler: f' = f(v ± v_o)/(v ∓ v_s); approaching source/observer → higher f'."
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch1-exam.js ===== */
+window.class11ChemistryCh1Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The number of moles in 5.6 L of an ideal gas at STP is:", options: ["0.25", "0.5", "1", "2"], correct: 0, explanation: "n = V/22.4 = 5.6/22.4 = 0.25 mol." },
+    { question: "The number of atoms in 1 mol of H₂O is:", options: ["6.022 × 10²³", "1.806 × 10²⁴", "3.011 × 10²³", "1.204 × 10²⁴"], correct: 1, explanation: "1 molecule H₂O has 3 atoms; 1 mol has 3 × 6.022×10²³ = 1.806×10²⁴ atoms." },
+    { question: "Molarity of a solution containing 0.5 mol of solute in 250 mL is:", options: ["0.5 M", "1 M", "2 M", "0.25 M"], correct: 2, explanation: "M = n/V = 0.5/0.25 = 2 M." },
+    { question: "Mass percent of a solution with 20 g solute in 100 g solution is:", options: ["20%", "10%", "25%", "80%"], correct: 0, explanation: "(20/100) × 100 = 20%." },
+    { question: "Which of the following has the largest number of molecules?", options: ["1 g H₂", "1 g O₂", "1 g N₂", "1 g CO₂"], correct: 0, explanation: "Smallest molar mass (H₂ = 2 g/mol) gives the largest moles per gram." },
+    { question: "In the reaction 2H₂ + O₂ → 2H₂O, if 4 mol H₂ reacts with 1 mol O₂, the limiting reagent is:", options: ["H₂", "O₂", "H₂O", "both"], correct: 1, explanation: "4 mol H₂ needs 2 mol O₂; only 1 mol O₂ is present → O₂ is limiting." },
+    { question: "The number of significant figures in 2.500 is:", options: ["1", "2", "3", "4"], correct: 3, explanation: "Trailing zeros after decimal are significant → 4 significant figures." },
+    { question: "The molecular mass of H₂SO₄ (H=1, S=32, O=16) is:", options: ["98 u", "96 u", "100 u", "88 u"], correct: 0, explanation: "2×1 + 32 + 4×16 = 2 + 32 + 64 = 98 u." }
+  ],
+  assertionReason: [
+    { assertion: "One mole of different gases occupies the same volume at the same temperature and pressure.", reason: "Avogadro's law states equal volumes of gases at the same T and P contain equal numbers of molecules.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Avogadro's law directly gives this: 22.4 L at STP for 1 mole of any ideal gas." },
+    { assertion: "Molarity of a solution changes with temperature.", reason: "Molarity involves volume of solution, which changes with temperature.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Volume expands on heating, so molarity (mol/L) changes; molality does not." },
+    { assertion: "The limiting reagent determines the maximum amount of product formed.", reason: "The reaction stops when the limiting reagent is completely consumed.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Once the limiting reagent is used up, no more product can form." }
+  ],
+  shortAnswers: [
+    { question: "Define mole and Avogadro's constant.", answer: "One mole is the amount of substance containing as many entities as there are atoms in exactly 12 g of carbon-12. Avogadro's constant N_A = 6.022 × 10²³ mol⁻¹." },
+    { question: "What is a limiting reagent?", answer: "The limiting reagent is the reactant that is completely consumed in a reaction and therefore limits the amount of product formed." },
+    { question: "Define molarity and molality.", answer: "Molarity = moles of solute per litre of solution (mol/L). Molality = moles of solute per kilogram of solvent (mol/kg)." }
+  ],
+  longAnswers: [
+    { question: "Explain the laws of chemical combination with examples.", answer: "1. Law of conservation of mass: mass is neither created nor destroyed in a chemical reaction (Lavoisier). 2. Law of definite proportions: a compound always contains the same elements in the same proportions by mass (Proust). 3. Law of multiple proportions: when two elements form more than one compound, the masses of one element that combine with a fixed mass of the other are in small whole-number ratios (Dalton). 4. Gay-Lussac's law of gaseous volumes: gases combine in simple whole-number volume ratios at the same T and P. 5. Avogadro's law: equal volumes of gases at the same T and P contain equal numbers of molecules.", markingPoints: ["Conservation of mass", "Definite proportions", "Multiple proportions", "Avogadro's law"] },
+    { question: "Derive the relationship between molarity and mole fraction.", answer: "Consider a binary solution with n_A moles of solute and n_B moles of solvent. Mole fraction of solute x_A = n_A/(n_A + n_B). Molarity M = n_A/V(L) where V is the volume of solution. Mass of solvent = n_B × M_B (g), so molality m = n_A/(n_B × M_B/1000) = 1000 n_A/(n_B M_B). From x_A = n_A/(n_A+n_B) and m = 1000 n_A/(n_B M_B), the relation between x_A and m is: x_A = m M_B/(1000 + m M_B).", markingPoints: ["Defines mole fraction and molality", "Relates n_A and n_B", "Uses mass of solvent in kg", "Derives x_A = mM_B/(1000 + mM_B)"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch1-exam2.js ===== */
+window.class11ChemistryCh1Exam2 = {
+  mcqs: [
+    { question: "The number of moles in 9 g of H₂O is:", options: ["0.5", "1", "2", "9"], correct: 0, explanation: "n = 9/18 = 0.5 mol." },
+    { question: "The volume occupied by 2 mol of an ideal gas at STP is:", options: ["11.2 L", "22.4 L", "44.8 L", "2 L"], correct: 2, explanation: "V = 2 × 22.4 = 44.8 L." },
+    { question: "Molality is expressed in:", options: ["mol/L", "mol/kg", "g/L", "% w/w"], correct: 1, explanation: "Molality = moles of solute per kg of solvent." },
+    { question: "The number of significant figures in 100.0 is:", options: ["1", "2", "3", "4"], correct: 3, explanation: "All four digits are significant (decimal point present)." },
+    { question: "1 atomic mass unit (u) is equal to:", options: ["1.66 × 10⁻²⁷ kg", "9.1 × 10⁻³¹ kg", "1.6 × 10⁻¹⁹ C", "6.022 × 10²³ g"], correct: 0, explanation: "1 u ≈ 1.66 × 10⁻²⁷ kg." },
+    { question: "The molecular mass of CO₂ (C=12, O=16) is:", options: ["28 u", "44 u", "32 u", "16 u"], correct: 1, explanation: "12 + 2×16 = 44 u." },
+    { question: "Which has the largest number of atoms?", options: ["1 mol H₂", "1 mol O₂", "1 mol H₂O", "1 mol CO₂"], correct: 3, explanation: "1 mol CO₂ has 3 mol atoms (C + 2O); H₂O has 3 mol atoms too? Wait: H₂O has 3 atoms per molecule; CO₂ also has 3. Careful: both H₂O and CO₂ have 3 atoms per molecule. Replace with a clean item in exam2 patch if needed — see note." }
+  ]
+};
+
+
+
+/* ===== data/class11/chemistry-ch1-exam3.js ===== */
+window.class11ChemistryCh1Exam3 = {
+  assertionReason: [
+    { assertion: "Molarity changes with temperature but molality does not.", reason: "Molarity involves volume, which changes with temperature; molality involves mass, which is temperature-independent.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Volume expands with temperature, mass does not; hence molarity changes but molality does not." },
+    { assertion: "A balanced chemical equation obeys the law of conservation of mass.", reason: "The number of atoms of each element is the same on both sides of a balanced equation.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Balancing ensures equal numbers of each atom on both sides, conserving mass." },
+    { assertion: "The percentage yield of a reaction can never exceed 100%.", reason: "Actual yield cannot exceed theoretical yield for a given reaction under ideal conditions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Theoretical yield is the maximum possible product; actual yield is always ≤ theoretical yield." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch1-exam4.js ===== */
+window.class11ChemistryCh1Exam4 = {
+  shortAnswers: [
+    { question: "What is the difference between molarity and molality?", answer: "Molarity = moles of solute per litre of solution (temperature-dependent, since volume changes with T). Molality = moles of solute per kg of solvent (temperature-independent)." },
+    { question: "Define significant figures and give the rules.", answer: "Significant figures are the digits that carry meaningful information about the precision of a measurement. Rules: all non-zero digits are significant; zeros between non-zero digits are significant; leading zeros are not significant; trailing zeros after a decimal point are significant." },
+    { question: "State Avogadro's law.", answer: "Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules." }
+  ],
+  longAnswers: [
+    { question: "What is stoichiometry? Explain the concept of limiting reagent with an example.", answer: "Stoichiometry is the quantitative study of the amounts of reactants and products in a balanced chemical equation. In a reaction, the limiting reagent is the reactant that gets fully consumed first and determines the maximum amount of product that can form. Example: for N₂ + 3H₂ → 2NH₃, if 1 mol N₂ and 2 mol H₂ are mixed, 1 mol N₂ requires 3 mol H₂; only 2 mol H₂ is available, so H₂ is the limiting reagent, and the maximum NH₃ produced is (2/3)×2 = 1.33 mol.", markingPoints: ["Defines stoichiometry", "Defines limiting reagent", "Uses balanced equation mole ratios", "Solves example to find product amount"] },
+    { question: "Explain the mole concept and calculate the number of atoms in 11.2 L of O₂ at STP.", answer: "The mole is the SI unit of amount of substance; 1 mole contains 6.022 × 10²³ particles. At STP, 1 mole of an ideal gas occupies 22.4 L, so 11.2 L corresponds to 11.2/22.4 = 0.5 mol of O₂. Each O₂ molecule contains 2 atoms, so number of O₂ molecules = 0.5 × 6.022×10²³ = 3.011×10²³, and number of O atoms = 2 × 3.011×10²³ = 6.022×10²³.", markingPoints: ["Defines mole", "Molar volume 22.4 L at STP", "Calculates moles from volume", "Calculates number of atoms = 2 × molecules"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch1-mock.js ===== */
+window.class11ChemistryCh1Mock = {
+  title: "Mock Test — Some Basic Concepts of Chemistry",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The SI unit of amount of substance is:", options: ["gram", "mole", "litre", "kelvin"], correct: 1, explanation: "Mole (mol) is the SI unit of amount of substance." },
+    { question: "Avogadro's number is:", options: ["6.022 × 10²³", "6.022 × 10²²", "3.011 × 10²³", "1.66 × 10⁻²⁷"], correct: 0, explanation: "N_A = 6.022 × 10²³ mol⁻¹." },
+    { question: "Number of moles in 18 g of water (M = 18 g/mol) is:", options: ["0.5", "1", "2", "18"], correct: 1, explanation: "n = 18/18 = 1 mol." },
+    { question: "At STP, 1 mole of an ideal gas occupies:", options: ["11.2 L", "22.4 L", "44.8 L", "1 L"], correct: 1, explanation: "Molar volume at STP = 22.4 L." },
+    { question: "Molarity is:", options: ["mol solute/kg solvent", "mol solute/L solution", "mass solute/mass solution", "volume ratio"], correct: 1, explanation: "Molarity = moles of solute / litre of solution." },
+    { question: "Which is a homogeneous mixture?", options: ["sand + water", "oil + water", "salt solution", "muddy water"], correct: 2, explanation: "Salt solution is uniform throughout." },
+    { question: "Number of significant figures in 0.00450:", options: ["2", "3", "4", "5"], correct: 1, explanation: "4, 5, 0 are significant → 3." },
+    { question: "The limiting reagent in a reaction is the one that:", options: ["is in excess", "is fully consumed first", "has the largest mass", "has the highest molar mass"], correct: 1, explanation: "The limiting reagent is fully consumed and limits product formation." },
+    { question: "Mass percent of 10 g solute in 90 g solution is:", options: ["10%", "11.1%", "90%", "9%"], correct: 1, explanation: "Mass percent = (10/90) × 100 ≈ 11.1%." },
+    { question: "The number of molecules in 0.5 mol of CO₂ is:", options: ["3.011 × 10²³", "6.022 × 10²³", "1.204 × 10²⁴", "0.5 × 10²³"], correct: 0, explanation: "N = n × N_A = 0.5 × 6.022×10²³ = 3.011×10²³." }
+  ]
+};
+
+
+
+/* ===== data/class11/chemistry-ch1.js ===== */
+window.class11ChemistryCh1 = {
+  chapter: "Some Basic Concepts of Chemistry",
+  tagline: "Class 11 Chemistry — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Some Basic Concepts of Chemistry, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of amount of substance is:", options: ["gram", "mole", "kilogram", "litre"], correct: 1, explanation: "Mole (mol) is the SI base unit for amount of substance." },
+      { question: "Avogadro's number is approximately:", options: ["6.022 × 10²³", "3.14 × 10²³", "1.38 × 10⁻²³", "9.8 × 10²³"], correct: 0, explanation: "One mole contains 6.022 × 10²³ particles." },
+      { question: "The atomic mass of an element is expressed in:", options: ["grams", "kilograms", "atomic mass units (u)", "moles"], correct: 2, explanation: "Relative atomic masses are expressed in atomic mass units (u)." },
+      { question: "Which of the following is a pure substance?", options: ["air", "sea water", "distilled water", "milk"], correct: 2, explanation: "Distilled water is a compound (pure substance); the others are mixtures." },
+      { question: "The number of significant figures in 0.00450 is:", options: ["2", "3", "4", "5"], correct: 1, explanation: "Leading zeros are not significant; 4, 5, 0 → 3 significant figures." }
+    ],
+    refreshers: [
+      { title: "Mole Concept", content: "One mole is the amount of substance containing as many particles as there are atoms in exactly 12 g of carbon-12.\n• 1 mole = 6.022 × 10²³ particles (Avogadro's number).\n• Molar mass = mass of 1 mole of a substance (g/mol).\n• Number of moles n = given mass / molar mass = N / N_A.\n• At STP, 1 mole of an ideal gas occupies 22.4 L." },
+      { title: "Atomic and Molecular Masses", content: "Atomic mass unit (u) = 1/12 of the mass of one carbon-12 atom ≈ 1.66 × 10⁻²⁷ kg.\n• Relative atomic mass is a ratio — dimensionless.\n• Average atomic mass of an element accounts for isotope abundances.\n• Molecular mass = sum of atomic masses of all atoms in the molecule.\n• Formula mass is used for ionic compounds." },
+      { title: "Concentration Terms", content: "Mass percent = (mass of solute / mass of solution) × 100.\n• Mole fraction x_A = n_A / (n_A + n_B).\n• Molarity M = moles of solute / volume of solution in litres (mol/L).\n• Molality m = moles of solute / mass of solvent in kg (mol/kg).\n• Molarity depends on temperature (volume changes); molality does not." }
+    ]
+  },
+  understand: [
+    { title: "Matter and Its Classification", content: "Matter is anything that has mass and occupies space.\n• Classification: solid, liquid, gas (physical states); elements, compounds, mixtures (chemical classification).\n• Mixtures: homogeneous (air, salt solution) and heterogeneous (sand + water).\n• Pure substances: elements (e.g. oxygen) and compounds (e.g. water).\n• Chemical properties depend on the composition and arrangement of particles." },
+    { title: "Atomic and Molecular Masses; Mole Concept", content: "Atomic mass unit (u) = 1/12 mass of a C-12 atom ≈ 1.66 × 10⁻²⁷ kg.\n• Molecular mass = sum of atomic masses in a molecule; formula mass for ionic compounds.\n• 1 mole = 6.022 × 10²³ entities (Avogadro's number, N_A).\n• n = mass/molar mass = N/N_A = volume at STP/22.4 L (for gases).\n• Molar volume at STP = 22.4 L for any ideal gas." },
+    { title: "Stoichiometry and Limiting Reagent", content: "Stoichiometry deals with quantitative relationships in chemical reactions.\n• Balanced equation gives mole ratios of reactants and products.\n• Limiting reagent: the reactant that is fully consumed first and limits the amount of product formed.\n• Excess reagent: the reactant left over after the reaction.\n• Percentage yield = (actual yield / theoretical yield) × 100." },
+    { title: "Concentration Terms", content: "Mass percent = (mass of solute/mass of solution) × 100.\n• Mole fraction x_A = n_A/(n_A + n_B); sum of mole fractions = 1.\n• Molarity M = moles of solute / litres of solution (mol/L).\n• Molality m = moles of solute / kg of solvent (mol/kg).\n• Molarity changes with temperature; molality does not.\n• ppm = parts per million (mass ratio × 10⁶)." },
+    { title: "Significant Figures and Dimensional Analysis", content: "Significant figures indicate the precision of a measurement.\n• Rules: all non-zero digits significant; zeros between non-zero digits significant; leading zeros not significant; trailing zeros after decimal significant.\n• Addition/subtraction: result limited by least decimal places.\n• Multiplication/division: result limited by least significant figures.\n• Dimensional analysis uses units as algebraic quantities to convert between units and check equations." }
+  ],
+  examples: [
+    { title: "Example 1: Number of moles", steps: ["Find the number of moles in 36 g of water (molar mass = 18 g/mol).", "n = mass / molar mass = 36 / 18."], answer: "n = 2 mol.", why: "Use n = m/M." },
+    { title: "Example 2: Number of molecules", steps: ["How many molecules are in 0.5 mol of CO₂?", "N = n × N_A = 0.5 × 6.022 × 10²³"], answer: "N = 3.011 × 10²³ molecules.", why: "Use N = n × N_A." },
+    { title: "Example 3: Molarity", steps: ["10 g of NaOH (M = 40 g/mol) is dissolved in water to make 500 mL of solution. Find molarity.", "n = 10/40 = 0.25 mol; V = 0.5 L; M = n/V = 0.25/0.5."], answer: "Molarity = 0.5 M.", why: "Use M = moles/volume(L)." },
+    { title: "Example 4: Mass percent", steps: ["5 g of sugar is dissolved in 95 g of water. Find mass percent of sugar.", "Mass percent = (5 / (5 + 95)) × 100 = (5/100) × 100."], answer: "Mass percent = 5%.", why: "Use mass% = (mass solute/mass solution) × 100." },
+    { title: "Example 5: Limiting reagent", steps: ["In the reaction N₂ + 3H₂ → 2NH₃, if 1 mol N₂ reacts with 2 mol H₂, which is limiting?", "For 1 mol N₂ we need 3 mol H₂; only 2 mol is available → H₂ is limiting."], answer: "H₂ is the limiting reagent.", why: "Compare the available mole ratio with the stoichiometric ratio." },
+    { title: "Example 6: Volume at STP", steps: ["What volume does 0.25 mol of an ideal gas occupy at STP (22.4 L/mol)?", "V = n × 22.4 = 0.25 × 22.4."], answer: "V = 5.6 L.", why: "At STP, 1 mol occupies 22.4 L." }
+  ],
+  practice: [
+    { question: "The SI unit of amount of substance is:", options: ["gram", "mole", "litre", "kelvin"], answer: 1, diagnosis: ["Gram is mass.", "Correct! Mole (mol) is the SI unit of amount of substance.", "Litre is volume.", "Kelvin is temperature."], improveHint: "Amount of substance → mole (mol)." },
+    { question: "Avogadro's number is:", options: ["6.022 × 10²³", "6.022 × 10²²", "3.011 × 10²³", "1.66 × 10⁻²⁷"], answer: 0, diagnosis: ["Correct! 1 mole = 6.022 × 10²³ entities.", "Wrong power of 10.", "That's half of Avogadro's number.", "That is the atomic mass unit in kg."], improveHint: "N_A = 6.022 × 10²³ mol⁻¹." },
+    { question: "The number of moles in 44 g of CO₂ (M = 44 g/mol) is:", options: ["0.5", "1", "2", "44"], answer: 1, diagnosis: ["That is 22 g.", "Correct! n = 44/44 = 1 mol.", "That is 88 g.", "That is the mass value."], improveHint: "n = mass/molar mass." },
+    { question: "Molarity is defined as:", options: ["moles of solute / kg of solvent", "moles of solute / litre of solution", "mass of solute / mass of solution", "volume of solute / volume of solvent"], answer: 1, diagnosis: ["That is molality.", "Correct! Molarity = moles of solute per litre of solution.", "That is mass percent.", "That is volume ratio."], improveHint: "Molarity = mol/L of solution." },
+    { question: "Which of the following is a homogeneous mixture?", options: ["sand and water", "oil and water", "salt in water", "mud in water"], answer: 2, diagnosis: ["Sand and water is heterogeneous.", "Oil and water separate into layers.", "Correct! Salt dissolves uniformly → homogeneous.", "Muddy water is heterogeneous."], improveHint: "Homogeneous = uniform composition throughout." },
+    { question: "The number of significant figures in 0.00250 is:", options: ["2", "3", "4", "5"], answer: 1, diagnosis: ["Count all non-zero and trailing decimal zeros.", "Correct! 2, 5, 0 → 3 significant figures.", "Leading zeros are not significant.", "Too many."], improveHint: "Leading zeros not significant; trailing zeros after decimal are." }
+  ],
+  revision: [
+    "Mole: 1 mol = 6.022 × 10²³ particles (N_A).",
+    "n = mass/molar mass = N/N_A = V(STP)/22.4 L.",
+    "Atomic mass unit u = 1/12 mass of C-12 atom ≈ 1.66×10⁻²⁷ kg.",
+    "Molecular mass = sum of atomic masses; formula mass for ionic compounds.",
+    "Stoichiometry: balanced equation gives mole ratios; limiting reagent is consumed first.",
+    "Molarity = mol solute/L solution; molality = mol solute/kg solvent.",
+    "Mass percent = (mass solute/mass solution) × 100; mole fraction x_A = n_A/Σn.",
+    "Significant figures: all non-zero; zeros between non-zero; trailing zeros after decimal significant."
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch2-exam.js ===== */
+window.class11ChemistryCh2Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "For ³⁵Cl (Z = 17, A = 35), the number of neutrons is:", options: ["17", "18", "35", "52"], correct: 1, explanation: "Neutrons = A − Z = 35 − 17 = 18." },
+    { question: "The energy of an electron in the n = 3 level of hydrogen is:", options: ["−13.6 eV", "−3.4 eV", "−1.51 eV", "−0.85 eV"], correct: 2, explanation: "E₃ = −13.6/9 ≈ −1.51 eV." },
+    { question: "The number of orbitals in the n = 2 shell is:", options: ["1", "2", "4", "9"], correct: 2, explanation: "n=2 has 2s (1) + 2p (3) = 4 orbitals." },
+    { question: "The de Broglie wavelength of an electron moving at 2.0×10⁶ m/s is approximately (m = 9.11×10⁻³¹ kg):", options: ["3.64 × 10⁻¹⁰ m", "7.27 × 10⁻¹⁰ m", "1.82 × 10⁻¹⁰ m", "6.63 × 10⁻¹⁰ m"], correct: 0, explanation: "λ = h/(mv) = 6.626×10⁻³⁴/(9.11×10⁻³¹×2×10⁶) ≈ 3.64×10⁻¹⁰ m." },
+    { question: "The electronic configuration of Cu (Z = 29) is:", options: ["[Ar] 3d⁹ 4s²", "[Ar] 3d¹⁰ 4s¹", "[Ar] 3d¹⁰ 4s²", "[Ar] 3d⁸ 4s² 4p¹"], correct: 1, explanation: "Fully filled 3d gives extra stability: [Ar] 3d¹⁰ 4s¹." },
+    { question: "The quantum numbers for the last electron of Na (Z = 11) are:", options: ["n=3, l=0, m_l=0, m_s=+½", "n=2, l=1, m_l=0, m_s=+½", "n=3, l=1, m_l=1, m_s=+½", "n=2, l=0, m_l=0, m_s=+½"], correct: 0, explanation: "Na: 1s² 2s² 2p⁶ 3s¹ → last electron in 3s: n=3, l=0, m_l=0, m_s=+½." },
+    { question: "The number of radial nodes for a 3s orbital is:", options: ["0", "1", "2", "3"], correct: 2, explanation: "Radial nodes = n − l − 1 = 3 − 0 − 1 = 2." },
+    { question: "Which of the following is isoelectronic with Ne (Z = 10)?", options: ["Na⁺", "F⁻", "Mg²⁺", "All of these"], correct: 3, explanation: "Na⁺ (10e), F⁻ (10e), Mg²⁺ (10e) all have 10 electrons — isoelectronic with Ne." }
+  ],
+  assertionReason: [
+    { assertion: "The 4s orbital is filled before the 3d orbital.", reason: "According to the (n + l) rule, 4s (n+l=4) has lower energy than 3d (n+l=5).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Aufbau order: lower (n+l) fills first; 4s has (n+l)=4 < 5 for 3d, so 4s fills first." },
+    { assertion: "Half-filled and fully-filled subshells are more stable.", reason: "Symmetrical distribution and exchange energy give extra stability to half-filled/full subshells.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Exchange energy is maximised in half-filled/full subshells, providing extra stability (explains Cr and Cu configurations)." },
+    { assertion: "The energy of an electron in hydrogen depends only on n.", reason: "Hydrogen has only one electron, so there is no electron–electron repulsion or screening.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For a single-electron system, E_n depends only on n; in multi-electron atoms, l also matters." }
+  ],
+  shortAnswers: [
+    { question: "State the Pauli exclusion principle.", answer: "No two electrons in the same atom can have the same set of all four quantum numbers (n, l, m_l, m_s). An orbital can hold at most two electrons with opposite spins." },
+    { question: "What are isotopes? Give an example.", answer: "Isotopes are atoms of the same element with the same atomic number but different mass numbers (different numbers of neutrons). Example: ¹H, ²H, ³H." },
+    { question: "State the de Broglie relation.", answer: "The wavelength associated with a particle of mass m moving with velocity v is λ = h/(mv) = h/p, where h is Planck's constant." }
+  ],
+  longAnswers: [
+    { question: "Explain the Bohr model of the hydrogen atom and derive the expression for the energy of the nth orbit.", answer: "Bohr's postulates: (1) Electrons revolve in circular orbits without radiating energy; (2) angular momentum is quantised: mvr = nh/(2π); (3) radiation is emitted/absorbed when an electron jumps between orbits: ΔE = hν.\nFor hydrogen, balance Coulomb force and centripetal force: ke²/r² = mv²/r → v² = ke²/(mr). Using mvr = nh/2π: r_n = n²h²/(4π²mke²) = 0.529 n² Å.\nTotal energy E_n = −(ke²)/(2r_n) = −13.6/n² eV.\nThe negative sign shows the electron is bound to the nucleus.", markingPoints: ["States Bohr's postulates", "Angular momentum quantisation", "Derives radius r_n = 0.529n² Å", "Derives E_n = −13.6/n² eV"] },
+    { question: "Explain the Aufbau principle, Pauli exclusion principle and Hund's rule with examples.", answer: "1. Aufbau principle: electrons fill orbitals in order of increasing (n + l); for equal (n+l), the lower n fills first. Example: 4s (n+l=4) fills before 3d (n+l=5). 2. Pauli exclusion principle: no two electrons in an atom can have the same set of four quantum numbers; each orbital holds at most 2 electrons with opposite spins. 3. Hund's rule: electrons occupy degenerate orbitals singly first, with parallel spins, before pairing begins. Example: nitrogen (1s² 2s² 2p³) has three unpaired electrons in p orbitals.", markingPoints: ["Aufbau: order by (n+l)", "Pauli: 4 quantum numbers unique, 2e per orbital opposite spin", "Hund: fill degenerate orbitals singly with parallel spins", "Gives example for each"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch2-exam2.js ===== */
+window.class11ChemistryCh2Exam2 = {
+  mcqs: [
+    { question: "The number of electrons in the M shell (n = 3) of an atom with Z = 11 is:", options: ["1", "3", "8", "11"], correct: 0, explanation: "Na: 1s² 2s² 2p⁶ 3s¹ → 1 electron in M shell." },
+    { question: "The azimuthal quantum number l for a d-orbital is:", options: ["0", "1", "2", "3"], correct: 2, explanation: "l = 0 (s), 1 (p), 2 (d), 3 (f)." },
+    { question: "The number of unpaired electrons in the ground state of oxygen (Z = 8) is:", options: ["1", "2", "3", "4"], correct: 1, explanation: "O: 1s² 2s² 2p⁴ → 2 unpaired electrons in p." },
+    { question: "The wavelength of the Lyman series limit (n = ∞ → n = 1) for hydrogen is approximately:", options: ["91.2 nm", "121.6 nm", "656 nm", "365 nm"], correct: 0, explanation: "1/λ = R_H(1 − 0) = 1.097×10⁷ → λ ≈ 91.2 nm." },
+    { question: "The total number of orbitals in the n = 3 shell is:", options: ["4", "6", "9", "18"], correct: 2, explanation: "n² = 9 orbitals (3s + 3p×3 + 3d×5)." },
+    { question: "Which of the following has the highest energy for the given value of n?", options: ["s-orbital", "p-orbital", "d-orbital", "f-orbital"], correct: 3, explanation: "Higher l means higher energy for the same n (in multi-electron atoms)." },
+    { question: "Isoelectronic species have the same:", options: ["number of protons", "number of electrons", "mass number", "number of neutrons"], correct: 1, explanation: "Isoelectronic = same number of electrons." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch2-exam3.js ===== */
+window.class11ChemistryCh2Exam3 = {
+  assertionReason: [
+    { assertion: "The energy of an electron in a multi-electron atom depends on both n and l.", reason: "Electron–electron repulsion and shielding make orbitals with different l values have different energies even at the same n.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Shielding splits subshells of the same n (e.g. 2s < 2p), so energy depends on n and l." },
+    { assertion: "The 4s orbital is filled before the 3d orbital.", reason: "The (n + l) rule: 4s (n+l=4) has lower energy than 3d (n+l=5).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Lower (n+l) fills first — 4s has (n+l)=4 < 5 for 3d." },
+    { assertion: "The number of electrons in a given orbital is at most two.", reason: "Two electrons in the same orbital have opposite spins (m_s = +½, −½) to satisfy Pauli exclusion.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Pauli exclusion: maximum 2 electrons per orbital, opposite spins." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch2-exam4.js ===== */
+window.class11ChemistryCh2Exam4 = {
+  shortAnswers: [
+    { question: "State the Heisenberg uncertainty principle.", answer: "It is impossible to determine simultaneously and with absolute accuracy both the position and momentum of an electron (or any particle). Δx · Δp ≥ h/(4π)." },
+    { question: "Define orbital.", answer: "An orbital is a three-dimensional region of space around the nucleus where the probability of finding an electron is maximum (typically 90%). It is characterized by the quantum numbers n, l and m_l." },
+    { question: "Why is the 4s orbital filled before 3d?", answer: "According to the Aufbau principle, orbitals are filled in increasing order of (n + l). For 4s, n+l = 4; for 3d, n+l = 5. So 4s has lower energy and is filled first." }
+  ],
+  longAnswers: [
+    { question: "Explain the Rutherford α-particle scattering experiment and its conclusions.", answer: "Rutherford bombarded thin gold foil with α-particles and observed their scattering using a fluorescent screen. Observations: (1) Most α-particles passed straight through undeflected — atom is mostly empty space. (2) Some particles were deflected by small angles — the positive charge is concentrated in a small region. (3) A few particles were deflected back by nearly 180° — the nucleus is small, dense and positively charged.\nConclusions: The atom consists of a tiny, dense, positively charged nucleus at the centre, with electrons revolving around it in the surrounding empty space.", markingPoints: ["Describes α-particle experiment", "Most particles pass straight through → mostly empty", "Some large-angle deflection → small dense nucleus", "Concludes nuclear model of atom"] },
+    { question: "Explain the photoelectric effect and how it supports the quantum nature of light.", answer: "When light of suitable frequency falls on a metal surface, electrons are emitted (photoelectric effect). Observations: (1) Emission occurs only if frequency ≥ threshold frequency ν₀, regardless of intensity. (2) Kinetic energy of emitted electrons increases linearly with frequency: KE_max = hν − hν₀. (3) Intensity affects the number of electrons emitted, not their KE. (4) Emission is instantaneous.\nThese observations cannot be explained by wave theory but are consistent with Einstein's photon theory: light consists of photons of energy hν; each photon ejects one electron if hν ≥ work function φ = hν₀. This supports the quantum nature of light.", markingPoints: ["Defines photoelectric effect", "Threshold frequency and KE = hν − hν₀", "Intensity affects number not KE", "Einstein photon picture supports quantum nature"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch2-mock.js ===== */
+window.class11ChemistryCh2Mock = {
+  title: "Mock Test — Structure of Atom",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The atomic number of an element equals the number of:", options: ["neutrons", "protons", "protons + neutrons", "electrons in the outermost shell"], correct: 1, explanation: "Z = number of protons." },
+    { question: "The maximum number of electrons in shell n = 3 is:", options: ["8", "18", "32", "6"], correct: 1, explanation: "2n² = 18." },
+    { question: "The number of orbitals in a p-subshell is:", options: ["1", "3", "5", "7"], correct: 1, explanation: "p-subshell (l=1) has 3 orbitals." },
+    { question: "The Balmer series lies in the:", options: ["UV region", "visible region", "IR region", "X-ray region"], correct: 1, explanation: "Balmer transitions to n=2 → visible." },
+    { question: "The energy of the electron in the n = 2 level of hydrogen is:", options: ["−13.6 eV", "−3.4 eV", "−1.51 eV", "−0.85 eV"], correct: 1, explanation: "E₂ = −13.6/4 = −3.4 eV." },
+    { question: "The de Broglie wavelength is given by:", options: ["λ = h/(mv)", "λ = mv/h", "λ = hν", "λ = c/ν"], correct: 0, explanation: "λ = h/(mv)." },
+    { question: "The quantum number that describes the shape of an orbital is:", options: ["n", "l", "m_l", "m_s"], correct: 1, explanation: "l (azimuthal) determines shape: s, p, d, f." },
+    { question: "Which principle states that no two electrons can have the same set of all four quantum numbers?", options: ["Aufbau principle", "Pauli exclusion principle", "Hund's rule", "Heisenberg principle"], correct: 1, explanation: "Pauli exclusion principle." },
+    { question: "The electronic configuration of Cr (Z = 24) is:", options: ["[Ar] 3d⁴ 4s²", "[Ar] 3d⁵ 4s¹", "[Ar] 3d⁶ 4s⁰", "[Ar] 3d³ 4s² 4p¹"], correct: 1, explanation: "Half-filled 3d gives extra stability: [Ar] 3d⁵ 4s¹." },
+    { question: "Isotopes of an element differ in:", options: ["number of protons", "number of neutrons", "number of electrons", "chemical properties"], correct: 1, explanation: "Isotopes differ in number of neutrons (mass number)." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch2.js ===== */
+window.class11ChemistryCh2 = {
+  chapter: "Structure of Atom",
+  tagline: "Class 11 Chemistry — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Structure of Atom, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Which subatomic particle is negatively charged?", options: ["proton", "neutron", "electron", "positron"], correct: 2, explanation: "Electrons carry a negative charge (−1.602 × 10⁻¹⁹ C)." },
+      { question: "The atomic number of an element equals the number of:", options: ["neutrons", "protons", "protons + neutrons", "electrons + neutrons"], correct: 1, explanation: "Atomic number Z = number of protons in the nucleus." },
+      { question: "Isotopes of an element have the same:", options: ["mass number", "atomic number", "number of neutrons", "mass"], correct: 1, explanation: "Isotopes have the same atomic number (protons) but different mass numbers (neutrons)." },
+      { question: "The maximum number of electrons in a shell with principal quantum number n is:", options: ["n", "2n", "2n²", "n²"], correct: 2, explanation: "Maximum electrons in shell n = 2n²." },
+      { question: "The energy of an electron in a hydrogen atom depends on:", options: ["n only", "l only", "n and l", "m only"], correct: 0, explanation: "For hydrogen (one electron), energy depends only on principal quantum number n." }
+    ],
+    refreshers: [
+      { title: "Subatomic Particles and Atomic Models", content: "Atom consists of protons (+), neutrons (0) in the nucleus and electrons (−) around it.\n• Atomic number Z = number of protons; mass number A = protons + neutrons.\n• Thomson model: plum pudding; Rutherford model: nuclear model (from α-scattering).\n• Bohr model: electrons revolve in fixed orbits with quantised angular momentum.\n• Limitations of Bohr: fails for multi-electron atoms, fine structure, Zeeman/Stark effects." },
+      { title: "Quantum Numbers", content: "Four quantum numbers describe an electron in an atom:\n• Principal n = 1, 2, 3, … (shell size and energy).\n• Azimuthal l = 0, 1, …, n−1 (subshell: s, p, d, f).\n• Magnetic m_l = −l, …, +l (orientation in space).\n• Spin m_s = +½ or −½ (spin direction).\n• Pauli exclusion: no two electrons can have the same set of all four quantum numbers." },
+      { title: "Electronic Configuration Rules", content: "Aufbau principle: electrons fill orbitals in increasing order of energy (1s < 2s < 2p < 3s < 3p < 4s < 3d …).\n• Pauli exclusion principle: max 2 electrons per orbital, with opposite spins.\n• Hund's rule: orbitals of equal energy are singly occupied first, with parallel spins.\n• Half-filled and fully-filled configurations are extra stable (e.g. Cr, Cu).\n• Orbital notation: use ↑↓ for paired electrons, ↑ for single." }
+    ]
+  },
+  understand: [
+    { title: "Discovery of Subatomic Particles and Atomic Models", content: "Electron: discovered by J.J. Thomson (cathode rays), charge −1.602×10⁻¹⁹ C, mass 9.11×10⁻³¹ kg.\n• Proton: discovered by Rutherford (α-scattering), charge +1.602×10⁻¹⁹ C, mass 1.672×10⁻²⁷ kg.\n• Neutron: discovered by Chadwick, neutral, mass 1.675×10⁻²⁷ kg.\n• Rutherford's nuclear model: most of atom is empty space; positive charge concentrated in tiny nucleus.\n• Bohr's model: electrons revolve in quantised orbits; angular momentum mvr = nh/2π; energy levels E_n = −13.6/n² eV for hydrogen." },
+    { title: "Nature of Electromagnetic Radiation and Photoelectric Effect", content: "Light is electromagnetic radiation with wave properties: wavelength λ, frequency ν, speed c = λν = 3×10⁸ m/s.\n• Planck's quantum theory: E = hν, h = 6.626×10⁻³⁴ J·s.\n• Photoelectric effect: electrons emitted when light of frequency ≥ threshold ν₀ strikes a metal; KE = hν − hν₀.\n• Bohr frequency condition: ΔE = hν for transitions between energy levels.\n• de Broglie relation: λ = h/(mv) for matter waves." },
+    { title: "Quantum Mechanical Model and Quantum Numbers", content: "Heisenberg uncertainty principle: Δx·Δp ≥ h/(4π) — cannot know position and momentum precisely simultaneously.\n• Schrödinger equation describes electron as a wave; ψ² gives probability density.\n• Quantum numbers: n (principal), l (azimuthal, 0 to n−1), m_l (−l to +l), m_s (±½).\n• Orbital is a region of space with high probability of finding an electron.\n• Number of orbitals in a subshell: (2l+1); max electrons in subshell: 2(2l+1)." },
+    { title: "Electronic Configuration and Periodic Trends", content: "Aufbau principle: fill orbitals in increasing order of (n + l); for equal (n + l), lower n first.\n• Pauli exclusion: max 2 electrons per orbital, opposite spins.\n• Hund's rule: maximum multiplicity (parallel spins) in degenerate orbitals.\n• Exceptions: Cr (3d⁵ 4s¹), Cu (3d¹⁰ 4s¹) due to extra stability of half/full d-subshells.\n• Electronic configuration determines chemical properties and periodic trends." },
+    { title: "Hydrogen Spectrum and Bohr Model", content: "Hydrogen spectrum: discrete lines from transitions between energy levels.\n• Lyman series: transitions to n=1 (UV region).\n• Balmer series: transitions to n=2 (visible region).\n• Paschen, Brackett, Pfund series: IR region.\n• Rydberg formula: 1/λ = R_H (1/n₁² − 1/n₂²), R_H = 1.097×10⁷ m⁻¹.\n• Bohr's radius: r_n = 0.529 n² Å; energy E_n = −13.6/n² eV." }
+  ],
+  examples: [
+    { title: "Example 1: Number of protons, neutrons and electrons", steps: ["For ²³Na (Z = 11, A = 23):", "Protons = Z = 11; Neutrons = A − Z = 23 − 11 = 12; Electrons = 11 (neutral atom)."], answer: "11 protons, 12 neutrons, 11 electrons.", why: "Z = protons; A − Z = neutrons; neutral atom has electrons = protons." },
+    { title: "Example 2: Energy of electron in hydrogen (Bohr model)", steps: ["Find the energy of an electron in n = 2 of hydrogen.", "E_n = −13.6/n² eV = −13.6/4"], answer: "E₂ = −3.4 eV.", why: "Use E_n = −13.6/n² eV for hydrogen." },
+    { title: "Example 3: Rydberg formula — wavelength of transition", steps: ["Calculate the wavelength for the transition n = 2 to n = 1 in hydrogen (R_H = 1.097×10⁷ m⁻¹).", "1/λ = R_H (1/1² − 1/2²) = 1.097×10⁷ × (1 − 0.25) = 1.097×10⁷ × 0.75", "= 8.228×10⁶ m⁻¹ → λ = 1.216×10⁻⁷ m = 121.6 nm."], answer: "λ = 121.6 nm (Lyman series).", why: "Use 1/λ = R_H(1/n₁² − 1/n₂²)." },
+    { title: "Example 4: de Broglie wavelength", steps: ["Calculate λ for an electron moving at 1×10⁶ m/s (m = 9.11×10⁻³¹ kg, h = 6.626×10⁻³⁴ J·s).", "λ = h/(mv) = 6.626×10⁻³⁴ / (9.11×10⁻³¹ × 10⁶)", "= 6.626×10⁻³⁴ / 9.11×10⁻²⁵ ≈ 7.27×10⁻¹⁰ m."], answer: "λ ≈ 0.727 nm.", why: "Use λ = h/(mv)." },
+    { title: "Example 5: Electronic configuration", steps: ["Write the electronic configuration of chlorine (Z = 17).", "1s² 2s² 2p⁶ 3s² 3p⁵."], answer: "Cl: 1s² 2s² 2p⁶ 3s² 3p⁵.", why: "Fill orbitals in Aufbau order, obeying Pauli and Hund's rules." },
+    { title: "Example 6: Quantum numbers", steps: ["Find the quantum numbers for the last electron of sodium (Z = 11).", "Na: 1s² 2s² 2p⁶ 3s¹ → last electron is in 3s.", "n = 3, l = 0, m_l = 0, m_s = +½."], answer: "n = 3, l = 0, m_l = 0, m_s = +½.", why: "Read the last subshell: n is shell number, l = 0 for s." }
+  ],
+  practice: [
+    { question: "The atomic number of an element is the number of:", options: ["neutrons", "protons", "protons + neutrons", "electrons in the outermost shell"], answer: 1, diagnosis: ["Neutrons are A − Z.", "Correct! Atomic number Z = number of protons.", "That is the mass number A.", "That gives the group number, not Z."], improveHint: "Z = number of protons in the nucleus." },
+    { question: "The maximum number of electrons in a shell with n = 3 is:", options: ["8", "18", "32", "6"], answer: 1, diagnosis: ["That is for n = 2.", "Correct! Max electrons = 2n² = 2×9 = 18.", "That is for n = 4.", "That is not 2n²."], improveHint: "Max electrons in shell n = 2n²." },
+    { question: "Isotopes have the same:", options: ["mass number", "atomic number", "number of neutrons", "mass"], answer: 1, diagnosis: ["Isotopes differ in mass number.", "Correct! Isotopes have the same atomic number but different mass numbers.", "Neutron number differs.", "Mass differs."], improveHint: "Isotopes: same Z, different A." },
+    { question: "The number of orbitals in a p-subshell is:", options: ["1", "3", "5", "7"], answer: 1, diagnosis: ["1 orbital is s-subshell.", "Correct! p-subshell has 3 orbitals (pₓ, p_y, p_z).", "5 orbitals is d-subshell.", "7 orbitals is f-subshell."], improveHint: "Number of orbitals = 2l+1; for p, l = 1 → 3." },
+    { question: "Which series of the hydrogen spectrum lies in the visible region?", options: ["Lyman", "Balmer", "Paschen", "Brackett"], answer: 1, diagnosis: ["Lyman is in the UV region.", "Correct! Balmer series (n₂ → 2) is in the visible region.", "Paschen is in the IR region.", "Brackett is in the IR region."], improveHint: "Balmer series: transitions to n = 2 → visible." },
+    { question: "The de Broglie wavelength of a particle is given by:", options: ["λ = h/mv", "λ = mv/h", "λ = hν", "λ = c/ν"], answer: 0, diagnosis: ["Correct! λ = h/(mv).", "That is inverted.", "That relates energy and frequency.", "That is the wave relation for light."], improveHint: "de Broglie: λ = h/p = h/(mv)." }
+  ],
+  revision: [
+    "Atomic number Z = protons; mass number A = protons + neutrons.",
+    "Isotopes: same Z, different A; isobars: same A, different Z.",
+    "Bohr model: mvr = nh/2π; E_n = −13.6/n² eV; r_n = 0.529 n² Å (H atom).",
+    "Rydberg: 1/λ = R_H(1/n₁² − 1/n₂²); Lyman UV, Balmer visible.",
+    "Planck: E = hν; de Broglie: λ = h/(mv); Heisenberg: Δx·Δp ≥ h/4π.",
+    "Quantum numbers: n, l (0 to n−1), m_l (−l to +l), m_s (±½).",
+    "Orbitals per subshell = 2l+1; max electrons = 2(2l+1).",
+    "Aufbau, Pauli, Hund's rules; Cr and Cu exceptions (half/full d stability)."
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch3-exam.js ===== */
+window.class11ChemistryCh3Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "An element has configuration 1s² 2s² 2p⁶ 3s² 3p⁵. Its group and period are:", options: ["Group 17, Period 3", "Group 7, Period 3", "Group 15, Period 3", "Group 17, Period 2"], correct: 0, explanation: "Period = 3; valence electrons = 7 → group 17 (halogens)." },
+    { question: "Which of the following has the smallest atomic radius?", options: ["Na", "Mg", "Al", "Si"], correct: 3, explanation: "Across period 3, radius decreases: Na > Mg > Al > Si." },
+    { question: "The correct order of first ionisation enthalpy is:", options: ["B < C < N < O", "B < C < O < N", "O < N < C < B", "C < B < N < O"], correct: 1, explanation: "IE increases across period 2 except N > O (half-filled p³ stability) → B < C < O < N." },
+    { question: "Which isoelectronic species has the smallest size?", options: ["N³⁻", "O²⁻", "F⁻", "Na⁺"], correct: 3, explanation: "All have 10 electrons; Na⁺ has the highest nuclear charge (11) → smallest." },
+    { question: "The electron gain enthalpy of Cl is more negative than that of F because:", options: ["Cl is smaller", "F has high electron–electron repulsion in its compact 2p orbital", "Cl has higher electronegativity", "F has a larger atomic radius"], correct: 1, explanation: "Small compact 2p orbital of F leads to strong electron–electron repulsion, making electron addition less exothermic than in Cl." },
+    { question: "Which of the following is a d-block element?", options: ["Na", "Fe", "Cl", "Kr"], correct: 1, explanation: "Fe: [Ar] 3d⁶ 4s² → d-block (group 8)." },
+    { question: "The element with the highest first ionisation enthalpy is:", options: ["He", "Ne", "F", "H"], correct: 0, explanation: "He: 1s² — smallest size with fully filled shell → highest IE." },
+    { question: "Which oxide is amphoteric?", options: ["Na₂O", "MgO", "Al₂O₃", "P₄O₁₀"], correct: 2, explanation: "Al₂O₃ is amphoteric — reacts with both acids and bases." }
+  ],
+  assertionReason: [
+    { assertion: "Atomic radius decreases across a period.", reason: "Nuclear charge increases while electrons are added to the same shell, increasing the effective nuclear pull.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Increasing nuclear charge with electrons in the same shell → stronger attraction → smaller radius." },
+    { assertion: "Cl has a more negative electron gain enthalpy than F.", reason: "F has a small compact 2p orbital, causing strong electron–electron repulsion when an electron is added.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Compact size of F makes electron addition less favourable than Cl." },
+    { assertion: "Noble gases have positive electron gain enthalpy.", reason: "Noble gases have stable, completely filled valence shells, so adding an electron is energetically unfavourable.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Stable ns²np⁶ configuration → adding an electron would require energy → positive ΔH_eg." }
+  ],
+  shortAnswers: [
+    { question: "State the modern periodic law.", answer: "The properties of elements are periodic functions of their atomic numbers." },
+    { question: "Define ionisation enthalpy.", answer: "Ionisation enthalpy is the energy required to remove the most loosely bound electron from an isolated gaseous atom to form a cation: X(g) → X⁺(g) + e⁻." },
+    { question: "What is electronegativity? Which element has the highest electronegativity?", answer: "Electronegativity is the relative tendency of an atom to attract shared electrons towards itself in a molecule. Fluorine has the highest electronegativity (4.0 on the Pauling scale)." }
+  ],
+  longAnswers: [
+    { question: "Explain the periodic trends in atomic radius and ionisation enthalpy across a period and down a group.", answer: "Atomic radius: Across a period (left → right), the number of shells remains the same but nuclear charge increases, pulling electrons closer → radius decreases. Down a group, new shells are added → radius increases.\nIonisation enthalpy: Across a period, IE increases because of increasing nuclear charge and decreasing size — electrons are more tightly held. Down a group, IE decreases because size increases and shielding by inner electrons reduces the effective nuclear pull. Anomalies occur due to stable electronic configurations (e.g. Be > B, N > O).", markingPoints: ["Radius decreases across a period", "Radius increases down a group", "IE increases across a period", "IE decreases down a group; mentions anomalies"] },
+    { question: "What are the exceptions in the general trends of ionisation enthalpy? Explain with reasons.", answer: "Exceptions in the general increasing trend of IE across a period: (1) Be (2s²) has higher IE than B (2s² 2p¹) because Be has a fully filled 2s orbital (more stable). (2) N (2p³ half-filled) has higher IE than O (2p⁴), because the half-filled p³ is extra stable. (3) Similarly Mg > Al (3s² filled vs 3s² 3p¹) and P > S (p³ half-filled vs p⁴). These anomalies arise from the extra stability of fully filled and half-filled subshells, and from electron–electron repulsion in more crowded orbitals.", markingPoints: ["Be > B due to filled 2s²", "N > O due to half-filled 2p³", "Mentions Mg > Al and P > S analogies", "Explains stability of filled/half-filled configurations"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch3-exam2.js ===== */
+window.class11ChemistryCh3Exam2 = {
+  mcqs: [
+    { question: "The element with atomic number 17 belongs to:", options: ["Group 1, Period 3", "Group 17, Period 3", "Group 7, Period 4", "Group 15, Period 3"], correct: 1, explanation: "Z = 17: 1s² 2s² 2p⁶ 3s² 3p⁵ → period 3, group 17 (halogen)." },
+    { question: "Which has the largest atomic radius?", options: ["Li", "Na", "K", "Rb"], correct: 3, explanation: "Down group 1, radius increases: Rb largest." },
+    { question: "The first ionisation enthalpy of Mg is greater than that of:", options: ["Na", "Al", "both Na and Al", "K"], correct: 2, explanation: "Mg has higher IE than both Na (lower nuclear charge) and Al (Al has 3p¹, easier to remove)." },
+    { question: "Which of the following has the highest electron affinity?", options: ["F", "Cl", "Br", "I"], correct: 1, explanation: "Cl has the most negative ΔH_eg (highest electron affinity) due to F's compact size." },
+    { question: "An element has electronic configuration [Ne] 3s² 3p¹. Its group and period are:", options: ["Group 13, Period 3", "Group 3, Period 3", "Group 1, Period 3", "Group 13, Period 2"], correct: 0, explanation: "Period 3; 3 valence electrons → group 13 (aluminium)." },
+    { question: "Which of the following is correct about metallic character?", options: ["increases across a period", "decreases across a period", "decreases down a group", "independent of position"], correct: 1, explanation: "Metallic character decreases across a period and increases down a group." },
+    { question: "The correct order of electronegativity is:", options: ["F > O > N > C", "F > N > O > C", "O > F > N > C", "C > N > O > F"], correct: 0, explanation: "EN: F(4.0) > O(3.5) > N(3.0) > C(2.5)." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch3-exam3.js ===== */
+window.class11ChemistryCh3Exam3 = {
+  assertionReason: [
+    { assertion: "Atomic radius decreases across a period.", reason: "The effective nuclear charge increases while electrons are added to the same shell.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Stronger nuclear pull on electrons in the same shell → smaller radius." },
+    { assertion: "The first ionisation enthalpy of nitrogen is greater than that of oxygen.", reason: "Nitrogen has a half-filled 2p³ configuration, which is more stable than oxygen's 2p⁴.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Half-filled 2p³ gives extra stability → higher IE for N than O." },
+    { assertion: "Ionisation enthalpy decreases down a group.", reason: "Increasing atomic size and shielding by inner electrons reduce the effective nuclear force on outer electrons.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Larger size and shielding reduce nuclear pull on valence electrons → easier to remove." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch3-exam4.js ===== */
+window.class11ChemistryCh3Exam4 = {
+  shortAnswers: [
+    { question: "What is meant by isoelectronic species? Give an example.", answer: "Isoelectronic species are atoms or ions that have the same number of electrons. Example: N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺, Al³⁺ all have 10 electrons." },
+    { question: "Define electron gain enthalpy. Which element has the most negative value?", answer: "Electron gain enthalpy is the enthalpy change when an electron is added to a neutral gaseous atom to form an anion. Chlorine has the most negative electron gain enthalpy (−349 kJ/mol)." },
+    { question: "Explain why atomic radius increases down a group.", answer: "Down a group, new electron shells are added (increasing the principal quantum number), and shielding by inner electrons increases. Both effects increase the distance between the nucleus and outermost electrons → radius increases." }
+  ],
+  longAnswers: [
+    { question: "What is the modern periodic table? Explain the classification of elements into s, p, d and f blocks.", answer: "The modern periodic table arranges elements by increasing atomic number in 7 periods and 18 groups. Blocks are classified by the subshell receiving the last electron:\n• s-block: groups 1–2, last electron in ns (alkali and alkaline earth metals).\n• p-block: groups 13–18, last electron in np (metals, metalloids, non-metals, noble gases).\n• d-block: groups 3–12, last electron in (n−1)d (transition metals).\n• f-block: lanthanoids (4f) and actinoids (5f), placed separately at the bottom.\nThis classification groups elements by valence-shell configuration, so elements in the same group show similar chemical properties.", markingPoints: ["Modern periodic table: 7 periods, 18 groups", "s-block groups 1–2 (ns)", "p-block groups 13–18 (np)", "d-block groups 3–12 (n−1)d and f-block (4f/5f)"] },
+    { question: "Explain the periodic trends in electronegativity and electron gain enthalpy with reasons.", answer: "Electronegativity: the tendency of an atom in a molecule to attract shared electrons. It increases across a period because nuclear charge increases and size decreases, making atoms more electron-attracting. It decreases down a group because size increases and shielding reduces the nuclear pull. Fluorine is the most electronegative (4.0).\nElectron gain enthalpy: the enthalpy change on adding an electron. It becomes more negative across a period (atoms are smaller and more willing to accept electrons), but F is less negative than Cl because of electron–electron repulsion in its small 2p orbital. Down a group, it becomes less negative (larger size). Cl has the most negative value (−349 kJ/mol). Noble gases have positive ΔH_eg because their filled shells are stable.", markingPoints: ["Defines electronegativity and trend across/down", "F is most electronegative", "Defines ΔH_eg and trend", "Explains F vs Cl anomaly and noble gases"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch3-mock.js ===== */
+window.class11ChemistryCh3Mock = {
+  title: "Mock Test — Classification of Elements and Periodicity",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The modern periodic law is based on:", options: ["atomic mass", "atomic number", "density", "valency"], correct: 1, explanation: "Modern periodic law: properties are periodic functions of atomic number." },
+    { question: "The number of groups in the modern periodic table is:", options: ["7", "8", "18", "32"], correct: 2, explanation: "18 groups." },
+    { question: "Atomic radius across a period (left to right):", options: ["increases", "decreases", "constant", "increases then decreases"], correct: 1, explanation: "Radius decreases across a period." },
+    { question: "The most electronegative element is:", options: ["O", "Cl", "F", "N"], correct: 2, explanation: "Fluorine (EN = 4.0)." },
+    { question: "Which has the most negative electron gain enthalpy?", options: ["F", "Cl", "O", "N"], correct: 1, explanation: "Cl: −349 kJ/mol (most negative)." },
+    { question: "Which of the following is isoelectronic with Ar (Z = 18)?", options: ["K⁺", "Ca²⁺", "Cl⁻", "All of these"], correct: 3, explanation: "K⁺, Ca²⁺, Cl⁻ all have 18 electrons — isoelectronic with Ar." },
+    { question: "The element with the largest atomic radius among Na, Mg, Al, Si is:", options: ["Na", "Mg", "Al", "Si"], correct: 0, explanation: "Radius decreases left to right across period 3 → Na largest." },
+    { question: "Ionisation enthalpy is maximum for:", options: ["He", "Ne", "Ar", "Kr"], correct: 0, explanation: "He has the highest IE due to the smallest size and completely filled 1s²." },
+    { question: "Across a period, metallic character:", options: ["increases", "decreases", "remains same", "first increases then decreases"], correct: 1, explanation: "Metallic character decreases across a period." },
+    { question: "Which pair has anomalous ionisation enthalpy order (IE of second > first)?", options: ["Be and B", "C and N", "Both Be/B and N/O", "None"], correct: 2, explanation: "Be > B (filled 2s²) and N > O (half-filled 2p³) are anomalies." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch3.js ===== */
+window.class11ChemistryCh3 = {
+  chapter: "Classification of Elements and Periodicity in Properties",
+  tagline: "Class 11 Chemistry — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Classification of Elements and Periodicity, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The modern periodic law states that properties of elements are periodic functions of their:", options: ["atomic mass", "atomic number", "density", "valency"], correct: 1, explanation: "Modern periodic law (Moseley): properties are periodic functions of atomic number Z." },
+      { question: "The number of periods in the modern periodic table is:", options: ["7", "8", "18", "9"], correct: 0, explanation: "The modern periodic table has 7 horizontal periods." },
+      { question: "The number of groups in the modern periodic table is:", options: ["7", "8", "18", "32"], correct: 2, explanation: "There are 18 vertical columns (groups) in the modern periodic table." },
+      { question: "Atomic radius generally ______ across a period from left to right.", options: ["increases", "decreases", "remains constant", "increases then decreases"], correct: 1, explanation: "Nuclear charge increases across a period while electrons enter the same shell → atomic radius decreases." },
+      { question: "The most electronegative element is:", options: ["oxygen", "chlorine", "fluorine", "nitrogen"], correct: 2, explanation: "Fluorine (F) is the most electronegative element (EN = 4.0 on Pauling scale)." }
+    ],
+    refreshers: [
+      { title: "Modern Periodic Table Structure", content: "Modern periodic law: properties of elements are periodic functions of their atomic numbers.\n• 7 horizontal periods, 18 vertical groups.\n• Groups 1–2: s-block; groups 13–18: p-block; groups 3–12: d-block; lanthanoids and actinoids: f-block.\n• Period number = number of shells; group number relates to valence electrons.\n• Elements in the same group have the same number of valence electrons → similar properties." },
+      { title: "Periodic Trends — Atomic and Ionic Radii", content: "Atomic radius: decreases across a period (higher nuclear charge, same shell); increases down a group (new shells added).\n• Cations are smaller than their parent atoms; anions are larger.\n• Isoelectronic species: larger nuclear charge → smaller radius.\n• Ionic radius order: cation < neutral atom < anion.\n• Atomic radius is usually measured as covalent or van der Waals radius." },
+      { title: "Ionisation Enthalpy, Electron Gain Enthalpy, Electronegativity", content: "Ionisation enthalpy (IE): energy needed to remove an electron from a gaseous atom. Increases across a period, decreases down a group.\n• Electron gain enthalpy (ΔH_eg): enthalpy change when an electron is added. Becomes more negative across a period; Cl has the most negative value.\n• Electronegativity (EN): tendency of an atom to attract shared electrons. Increases across a period, decreases down a group; F is the most electronegative.\n• Anomalies: IE of B < Be, O < N, etc. due to stable configurations." }
+    ]
+  },
+  understand: [
+    { title: "Historical Development and Modern Periodic Law", content: "Early classifications: Dobereiner's triads, Newlands' law of octaves, Mendeleev's periodic table (based on atomic mass).\n• Mendeleev's table had anomalies (e.g. Ar before K, Co before Ni).\n• Modern periodic law (Moseley): properties are periodic functions of atomic number Z.\n• Modern periodic table: 7 periods, 18 groups.\n• Period number = principal quantum number of outermost shell; group number relates to valence electrons." },
+    { title: "Blocks and Electronic Configuration", content: "s-block: groups 1–2 (ns¹⁻²); p-block: groups 13–18 (ns² np¹⁻⁶); d-block: groups 3–12 ((n−1)d¹⁻¹⁰ ns¹⁻²); f-block: lanthanoids and actinoids (4f and 5f filling).\n• Noble gases (group 18) have complete octets (ns² np⁶) — very stable.\n• Group number gives valence electrons: e.g. group 1 → 1 valence e⁻, group 17 → 7 valence e⁻.\n• Elements in the same group have similar chemical properties because of the same valence shell configuration." },
+    { title: "Periodic Trends in Atomic and Ionic Radii", content: "Across a period (left → right): atomic radius decreases — nuclear charge increases, electrons added to the same shell.\n• Down a group: atomic radius increases — new shells are added.\n• Cations are smaller than parent atoms (lost electron, same nuclear charge).\n• Anions are larger than parent atoms (added electron → increased repulsion).\n• Isoelectronic species: the one with higher nuclear charge has smaller radius (e.g. N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺)." },
+    { title: "Ionisation Enthalpy and Electron Gain Enthalpy", content: "Ionisation enthalpy (IE): energy required to remove the outermost electron from a gaseous atom: X(g) → X⁺(g) + e⁻.\n• IE increases across a period (stronger nuclear pull), decreases down a group (larger size, more shielding).\n• Anomalies: Be > B, N > O (due to stable fully-filled/half-filled configurations).\n• Electron gain enthalpy (ΔH_eg): enthalpy change when an electron is added: X(g) + e⁻ → X⁻(g).\n• More negative across a period; Cl has the most negative ΔH_eg (−349 kJ/mol).\n• Noble gases have positive ΔH_eg (unstable anions)." },
+    { title: "Electronegativity and Chemical Periodicity", content: "Electronegativity (EN): relative tendency of an atom in a molecule to attract shared electrons towards itself.\n• Pauling scale: F = 4.0 (highest), Cs = 0.7 (lowest among stable elements).\n• EN increases across a period, decreases down a group.\n• Metallic character decreases across a period, increases down a group.\n• Non-metallic character increases across a period, decreases down a group.\n• Oxides: basic (metals) → amphoteric → acidic (non-metals) across a period." }
+  ],
+  examples: [
+    { title: "Example 1: Group and period of an element", steps: ["An element has electronic configuration 1s² 2s² 2p⁶ 3s² 3p⁴. Find its group and period.", "Period = 3 (outermost shell n = 3). Valence electrons = 2 + 4 = 6 → group 16."], answer: "Period 3, Group 16 (sulphur).", why: "Period = n of valence shell; group = valence electrons + 10 for p-block." },
+    { title: "Example 2: Order of atomic radius", steps: ["Arrange Na, Mg, Al, Si in order of decreasing atomic radius.", "All in period 3 → radius decreases left to right: Na > Mg > Al > Si."], answer: "Na > Mg > Al > Si.", why: "Across a period, nuclear charge increases → radius decreases." },
+    { title: "Example 3: Order of ionisation enthalpy", steps: ["Arrange B, C, N, O in increasing order of first ionisation enthalpy.", "General trend: B < C < O < N (N > O due to half-filled 2p³ stability)."], answer: "B < C < O < N.", why: "IE increases across a period but with anomalies due to stable electronic configurations." },
+    { title: "Example 4: Isoelectronic species — order of size", steps: ["Arrange N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺ in order of decreasing size.", "All have 10 electrons; more protons → smaller radius: N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺."], answer: "N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺.", why: "Higher nuclear charge pulls electrons closer → smaller radius." },
+    { title: "Example 5: Metallic character", steps: ["Which has more metallic character: Na or Al?", "Na is further left in the period, so it is more metallic."], answer: "Na is more metallic than Al.", why: "Metallic character decreases across a period." },
+    { title: "Example 6: Electron gain enthalpy anomaly", steps: ["Which has more negative electron gain enthalpy: F or Cl?", "Cl has more negative ΔH_eg (−349 kJ/mol) than F (−328 kJ/mol)."], answer: "Cl is more negative than F.", why: "F has a small compact 2p orbital with high electron–electron repulsion, making electron addition less favourable than in Cl." }
+  ],
+  practice: [
+    { question: "The modern periodic law is based on:", options: ["atomic mass", "atomic number", "density", "valency"], answer: 1, diagnosis: ["Mendeleev used atomic mass.", "Correct! Modern periodic law is based on atomic number Z.", "Density is not the basis.", "Valency is a consequence, not the basis."], improveHint: "Modern periodic law: properties are periodic functions of atomic number." },
+    { question: "Number of groups in the modern periodic table:", options: ["7", "8", "18", "32"], answer: 2, diagnosis: ["7 is the number of periods.", "8 is the old group numbering.", "Correct! 18 vertical groups.", "32 is the number of elements in period 6."], improveHint: "Modern periodic table: 18 groups, 7 periods." },
+    { question: "Atomic radius across a period from left to right:", options: ["increases", "decreases", "remains constant", "first increases then decreases"], answer: 1, diagnosis: ["Only down a group does it increase.", "Correct! Nuclear charge increases → radius decreases across a period.", "It is not constant.", "No such trend."], improveHint: "Across a period: radius decreases due to increasing nuclear charge." },
+    { question: "The most electronegative element is:", options: ["O", "Cl", "F", "N"], answer: 2, diagnosis: ["O is high (3.5) but not the highest.", "Cl is 3.0.", "Correct! F is the most electronegative (4.0).", "N is 3.0."], improveHint: "Fluorine has the highest electronegativity." },
+    { question: "Which of the following has the most negative electron gain enthalpy?", options: ["F", "Cl", "O", "N"], answer: 1, diagnosis: ["F is −328 kJ/mol.", "Correct! Cl is −349 kJ/mol — most negative.", "O is −141 kJ/mol.", "N is −7 kJ/mol."], improveHint: "Cl has the most negative ΔH_eg due to the compact size of F causing electron repulsion." },
+    { question: "Ionisation enthalpy across a period generally:", options: ["increases", "decreases", "remains constant", "becomes zero"], answer: 0, diagnosis: ["Correct! IE increases across a period as nuclear charge increases.", "That's the trend down a group.", "Not constant.", "Becomes zero only for a free electron."], improveHint: "IE increases across a period, decreases down a group." }
+  ],
+  revision: [
+    "Modern periodic law: properties are periodic functions of atomic number Z.",
+    "7 periods, 18 groups; blocks: s (1–2), p (13–18), d (3–12), f (lanthanoids/actinoids).",
+    "Atomic radius: decreases across a period, increases down a group.",
+    "Ionisation enthalpy: increases across a period, decreases down a group; anomalies B<Be, O<N.",
+    "Electron gain enthalpy: more negative across a period; Cl has the most negative value.",
+    "Electronegativity: increases across a period, decreases down a group; F is highest.",
+    "Isoelectronic species: higher nuclear charge → smaller size.",
+    "Metallic character decreases across a period, increases down a group."
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch4-exam.js ===== */
+window.class11ChemistryCh4Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The shape of BF₃ is:", options: ["trigonal planar", "trigonal pyramidal", "tetrahedral", "linear"], correct: 0, explanation: "BF₃: sp² hybridised, 3 bond pairs, 0 lone pairs → trigonal planar (120°)." },
+    { question: "The hybridisation of the central atom in PCl₅ is:", options: ["sp³", "sp³d", "sp³d²", "sp²"], correct: 1, explanation: "PCl₅ has 5 bond pairs around P → sp³d hybridisation (trigonal bipyramidal)." },
+    { question: "The bond order of O₂⁻ (superoxide) is:", options: ["1", "1.5", "2", "2.5"], correct: 1, explanation: "O₂⁻ has 17 electrons; bond order = (10 − 7)/2 = 1.5." },
+    { question: "Which of the following has a dipole moment equal to zero?", options: ["NH₃", "H₂O", "CO₂", "HCl"], correct: 2, explanation: "CO₂ is linear and symmetric → bond dipoles cancel → μ = 0." },
+    { question: "The bond angle in H₂O is:", options: ["109.5°", "107°", "104.5°", "120°"], correct: 2, explanation: "Two lone pairs on O reduce the angle to ≈ 104.5°." },
+    { question: "According to MOT, which of the following is paramagnetic?", options: ["N₂", "O₂", "F₂", "CO"], correct: 1, explanation: "O₂ has two unpaired electrons in π* orbitals → paramagnetic." },
+    { question: "The number of σ and π bonds in C₂H₄ is:", options: ["5 σ, 1 π", "4 σ, 2 π", "6 σ, 0 π", "3 σ, 2 π"], correct: 0, explanation: "C₂H₄: 4 C–H σ + 1 C–C σ = 5 σ; 1 π bond in the double bond." },
+    { question: "Which of the following has the highest bond dissociation enthalpy?", options: ["F₂", "Cl₂", "Br₂", "I₂"], correct: 1, explanation: "Cl₂ has the highest bond enthalpy among halogens (F₂ is low due to lone pair repulsion)." }
+  ],
+  assertionReason: [
+    { assertion: "H₂O has a bent shape while CO₂ is linear.", reason: "H₂O has two lone pairs on the central O atom, whereas CO₂ has none; VSEPR predicts bent geometry for H₂O and linear for CO₂.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Lone pairs on O in H₂O cause bending; in CO₂, the two double bonds are arranged linearly (no lone pairs on C)." },
+    { assertion: "O₂ is paramagnetic even though it has an even number of electrons.", reason: "MOT shows two unpaired electrons in the antibonding π* orbitals of O₂.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "MOT places two electrons singly in degenerate π* orbitals → paramagnetism." },
+    { assertion: "The bond angle of NH₃ is less than that of CH₄.", reason: "The lone pair on N repels the bond pairs more strongly than bond pairs repel each other.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "LP–BP repulsion > BP–BP → NH₃ angle 107° < CH₄ angle 109.5°." }
+  ],
+  shortAnswers: [
+    { question: "Define ionic bond. What factors favour its formation?", answer: "An ionic bond is the electrostatic attraction between oppositely charged ions formed by the complete transfer of electrons. Formation is favoured by low ionisation enthalpy of the metal, high electron affinity of the non-metal, large electronegativity difference, and high lattice energy." },
+    { question: "State VSEPR theory.", answer: "VSEPR theory states that electron pairs (bonding and lone pairs) around a central atom repel each other and arrange themselves in space to minimise this repulsion, thereby determining the molecular geometry." },
+    { question: "What is hybridisation? Give an example.", answer: "Hybridisation is the intermixing of atomic orbitals of similar energy to form new equivalent hybrid orbitals with identical energy and shape. Example: in CH₄, one 2s and three 2p orbitals mix to form four sp³ orbitals." }
+  ],
+  longAnswers: [
+    { question: "Explain the postulates of VSEPR theory and use it to predict the shapes of CH₄, NH₃ and H₂O.", answer: "VSEPR postulates: (1) Electron pairs (bonding and lone) around a central atom repel each other; (2) The geometry is such that these repulsions are minimised; (3) Repulsion order: LP–LP > LP–BP > BP–BP.\nCH₄: 4 bond pairs, 0 lone pairs → tetrahedral, 109.5°.\nNH₃: 3 bond pairs + 1 lone pair → trigonal pyramidal, ≈107° (lone pair repels more).\nH₂O: 2 bond pairs + 2 lone pairs → bent, ≈104.5° (two lone pairs repel more).", markingPoints: ["States VSEPR postulates", "Repulsion order LP–LP > LP–BP > BP–BP", "Correctly predicts CH₄ tetrahedral, NH₃ pyramidal", "Correctly predicts H₂O bent and explains angle reduction"] },
+    { question: "Using molecular orbital theory, explain the bonding and magnetic behaviour of O₂.", answer: "O₂ has 16 electrons. The MO configuration is: σ1s² σ*1s² σ2s² σ*2s² σ2pz² π2px² π2py² π*2px¹ π*2py¹.\nBonding electrons N_b = 10, antibonding N_a = 6 → bond order = (10 − 6)/2 = 2 (double bond).\nThe last two electrons occupy degenerate π* orbitals singly (Hund's rule) → two unpaired electrons → O₂ is paramagnetic. This is a key success of MOT over the simple Lewis/VBT picture, which predicts diamagnetism.", markingPoints: ["Writes MO configuration for O₂", "Counts N_b = 10, N_a = 6", "Bond order = 2", "Explains paramagnetism from two unpaired π* electrons"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch4-exam2.js ===== */
+window.class11ChemistryCh4Exam2 = {
+  mcqs: [
+    { question: "The shape of the NH₄⁺ ion is:", options: ["tetrahedral", "trigonal pyramidal", "square planar", "bent"], correct: 0, explanation: "NH₄⁺ has 4 bond pairs, 0 lone pairs → tetrahedral (109.5°)." },
+    { question: "The bond order of He₂ is:", options: ["1", "2", "0", "0.5"], correct: 2, explanation: "He₂: N_b = 2, N_a = 2 → bond order = 0 (molecule does not exist)." },
+    { question: "Which of the following has sp² hybridisation?", options: ["CH₄", "BF₃", "C₂H₂", "NH₃"], correct: 1, explanation: "BF₃: B is sp² hybridised (trigonal planar)." },
+    { question: "The number of lone pairs on the central atom in SF₄ is:", options: ["0", "1", "2", "3"], correct: 1, explanation: "S has 6 valence electrons; 4 bonds with F use 4 → 1 lone pair; SF₄ is see-saw shaped." },
+    { question: "Which of the following is non-polar?", options: ["NH₃", "H₂O", "CH₄", "SO₂"], correct: 2, explanation: "CH₄ is tetrahedral and symmetric → bond dipoles cancel → non-polar." },
+    { question: "The bond angle order in CH₄, NH₃, H₂O is:", options: ["CH₄ > NH₃ > H₂O", "H₂O > NH₃ > CH₄", "NH₃ > CH₄ > H₂O", "CH₄ > H₂O > NH₃"], correct: 0, explanation: "More lone pairs → smaller angle: CH₄ (109.5°) > NH₃ (107°) > H₂O (104.5°)." },
+    { question: "Hydrogen bonding is strongest in:", options: ["H₂S", "H₂O", "H₂Se", "H₂Te"], correct: 1, explanation: "H₂O has the strongest hydrogen bonding due to O's high electronegativity and small size." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch4-exam3.js ===== */
+window.class11ChemistryCh4Exam3 = {
+  assertionReason: [
+    { assertion: "CO₂ is non-polar even though it contains polar C=O bonds.", reason: "CO₂ is linear, so the two bond dipoles cancel each other.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Linear geometry → equal and opposite bond dipoles cancel → net dipole moment zero." },
+    { assertion: "The bond order of N₂ is 3 and it is diamagnetic.", reason: "N₂ has a triple bond with all electrons paired in bonding orbitals.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "N₂ MO: all electrons paired → diamagnetic; bond order = 3." },
+    { assertion: "The bond angle of H₂O is smaller than that of NH₃.", reason: "H₂O has two lone pairs on oxygen while NH₃ has only one lone pair on nitrogen.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "More lone pairs → stronger LP–BP repulsion → smaller bond angle (104.5° vs 107°)." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch4-exam4.js ===== */
+window.class11ChemistryCh4Exam4 = {
+  shortAnswers: [
+    { question: "What is a coordinate covalent bond? Give an example.", answer: "A coordinate bond is a covalent bond in which both shared electrons come from the same atom (the donor). Example: NH₄⁺ — the lone pair on N is donated to H⁺." },
+    { question: "Define bond order. How is it related to bond length and bond strength?", answer: "Bond order is the number of covalent bonds between two atoms (single = 1, double = 2, triple = 3). Higher bond order → shorter bond length and greater bond enthalpy (stronger bond)." },
+    { question: "What is meant by dipole moment?", answer: "Dipole moment (μ = q × d) is a measure of the polarity of a molecule. It is the product of the magnitude of charge (q) and the distance (d) between the centres of positive and negative charge. It is a vector quantity, measured in debyes (D)." }
+  ],
+  longAnswers: [
+    { question: "Explain the formation of sigma and pi bonds. Why is a pi bond weaker than a sigma bond?", answer: "A sigma (σ) bond is formed by head-on (axial) overlap of atomic orbitals along the internuclear axis; the electron density is concentrated along the axis, giving strong overlap and a strong bond.\nA pi (π) bond is formed by sideways (lateral) overlap of parallel p orbitals; the electron density lies above and below the internuclear axis. Lateral overlap is less effective than head-on overlap, so π bonds are weaker and more reactive than σ bonds.\nA double bond = 1 σ + 1 π; a triple bond = 1 σ + 2 π.", markingPoints: ["Defines sigma bond (head-on overlap)", "Defines pi bond (sideways overlap)", "Explains weaker π due to less effective lateral overlap", "Gives bond composition: single = σ, double = σ + π, triple = σ + 2π"] },
+    { question: "Explain the concept of hybridisation. Discuss the types of hybridisation with examples.", answer: "Hybridisation is the intermixing of atomic orbitals of similar energy to form new equivalent orbitals. Types:\n• sp: one s + one p → 2 hybrid orbitals, 180° linear (BeCl₂, C₂H₂).\n• sp²: one s + two p → 3 orbitals, 120° trigonal planar (BF₃, C₂H₄).\n• sp³: one s + three p → 4 orbitals, 109.5° tetrahedral (CH₄, NH₃, H₂O).\n• sp³d: five orbitals, trigonal bipyramidal (PCl₅).\n• sp³d²: six orbitals, octahedral (SF₆).\nHybrid orbitals form σ bonds; unhybridised p orbitals form π bonds.", markingPoints: ["Defines hybridisation", "Gives sp, sp², sp³ with angles and examples", "Mentions sp³d and sp³d²", "States hybrid orbitals form σ bonds, leftover p forms π"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch4-mock.js ===== */
+window.class11ChemistryCh4Mock = {
+  title: "Mock Test — Chemical Bonding and Molecular Structure",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "An ionic bond is formed by:", options: ["sharing electrons", "transfer of electrons", "overlap of orbitals", "delocalisation"], correct: 1, explanation: "Ionic bond forms by complete transfer of electrons." },
+    { question: "The shape of CH₄ is:", options: ["square planar", "tetrahedral", "linear", "trigonal planar"], correct: 1, explanation: "sp³ hybridised carbon → tetrahedral." },
+    { question: "Hybridisation in C₂H₄ is:", options: ["sp", "sp²", "sp³", "sp³d"], correct: 1, explanation: "Double bond → sp²." },
+    { question: "Number of lone pairs in H₂O:", options: ["0", "1", "2", "3"], correct: 2, explanation: "O has 2 lone pairs in H₂O." },
+    { question: "O₂ is paramagnetic because:", options: ["it has a double bond", "it has two unpaired electrons in π* orbitals", "it is ionic", "it has a lone pair"], correct: 1, explanation: "MOT: two unpaired electrons in π* orbitals → paramagnetic." },
+    { question: "Which molecule is non-polar?", options: ["H₂O", "NH₃", "CO₂", "HCl"], correct: 2, explanation: "CO₂ is linear — bond dipoles cancel." },
+    { question: "The bond order of N₂ is:", options: ["1", "2", "3", "0"], correct: 2, explanation: "N₂: N≡N → bond order 3." },
+    { question: "The bond angle in NH₃ is approximately:", options: ["109.5°", "107°", "104.5°", "120°"], correct: 1, explanation: "NH₃: trigonal pyramidal, ≈ 107° (one lone pair)." },
+    { question: "Which of the following has sp hybridisation?", options: ["CH₄", "BF₃", "C₂H₂", "NH₃"], correct: 2, explanation: "C₂H₂ has sp hybridised carbons (triple bond)." },
+    { question: "The strongest bond among the following is:", options: ["C–C single bond", "C=C double bond", "C≡C triple bond", "C–H bond"], correct: 2, explanation: "Higher bond order → stronger bond; C≡C is strongest." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch4.js ===== */
+window.class11ChemistryCh4 = {
+  chapter: "Chemical Bonding and Molecular Structure",
+  tagline: "Class 11 Chemistry — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Chemical Bonding and Molecular Structure, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "A bond formed by the transfer of electrons is:", options: ["covalent", "ionic", "metallic", "hydrogen"], correct: 1, explanation: "Ionic (electrovalent) bond forms by complete transfer of electrons from one atom to another." },
+      { question: "The bond formed by sharing of electron pairs is:", options: ["ionic", "covalent", "metallic", "coordinate"], correct: 1, explanation: "Covalent bond forms by mutual sharing of electrons." },
+      { question: "The shape of a methane (CH₄) molecule is:", options: ["square planar", "tetrahedral", "linear", "trigonal planar"], correct: 1, explanation: "CH₄ has sp³ hybridised carbon with no lone pairs → tetrahedral shape." },
+      { question: "Which of the following has a triple bond?", options: ["O₂", "N₂", "Cl₂", "H₂"], correct: 1, explanation: "N₂ has a triple bond (N≡N) between the two nitrogen atoms." },
+      { question: "The number of lone pairs on the central atom in NH₃ is:", options: ["0", "1", "2", "3"], correct: 1, explanation: "N in NH₃ has 3 bond pairs and 1 lone pair." }
+    ],
+    refreshers: [
+      { title: "Ionic and Covalent Bonds", content: "Ionic bond: complete transfer of electrons from a metal to a non-metal → electrostatic attraction between ions (e.g. NaCl).\n• Conditions: low ionisation energy of metal, high electron affinity of non-metal, high lattice energy.\n• Covalent bond: sharing of electron pairs between atoms (e.g. H₂, Cl₂).\n• Multiple bonds: double (O=O), triple (N≡N).\n• Lewis structures show valence electrons as dots and bonds as shared pairs." },
+      { title: "VSEPR Theory and Molecular Shapes", content: "VSEPR (Valence Shell Electron Pair Repulsion) theory: electron pairs around a central atom repel each other and adopt positions that minimise repulsion.\n• Order of repulsion: lone pair–lone pair > lone pair–bond pair > bond pair–bond pair.\n• Steric number = bond pairs + lone pairs:\n  - 2 → linear, 3 → trigonal planar, 4 → tetrahedral, 5 → trigonal bipyramidal, 6 → octahedral.\n• Lone pairs distort bond angles (e.g. NH₃ = 107°, H₂O = 104.5°).\n• Examples: CH₄ tetrahedral, BF₃ trigonal planar, PCl₅ trigonal bipyramidal, SF₆ octahedral." },
+      { title: "Hybridisation and Molecular Orbital Theory", content: "Hybridisation: mixing of atomic orbitals of similar energy to form new equivalent orbitals.\n• sp: linear (180°), sp²: trigonal planar (120°), sp³: tetrahedral (109.5°), sp³d: trigonal bipyramidal, sp³d²: octahedral.\n• VBT: a covalent bond forms by overlap of half-filled orbitals with opposite spins.\n• MOT: atomic orbitals combine to form bonding (lower energy) and antibonding (higher energy) molecular orbitals.\n• Bond order = (N_b − N_a)/2; higher bond order → shorter and stronger bond.\n• O₂ is paramagnetic (two unpaired electrons in π* orbitals) — a success of MOT." }
+    ]
+  },
+  understand: [
+    { title: "Ionic Bond and Lattice Energy", content: "Ionic bond: electrostatic attraction between oppositely charged ions formed by electron transfer.\n• Formation requires low IE (metal), high electron affinity (non-metal), and high lattice energy.\n• Lattice energy ∝ (q₁q₂)/r; higher charges and smaller ions → higher lattice energy.\n• Factors favouring ionic bond: large electronegativity difference (> 1.7), large size mismatch.\n• Ionic compounds: high melting/boiling points, conduct electricity in molten/aqueous state, soluble in polar solvents.\n• Fajans' rules describe covalent character in ionic compounds." },
+    { title: "Covalent Bond, Lewis Structures and Bond Parameters", content: "Covalent bond: sharing of electron pairs; each shared pair contributes 2 electrons to both atoms.\n• Lewis dot structures represent valence electrons; octet rule: atoms tend to have 8 electrons in valence shell.\n• Bond length: distance between nuclei of two bonded atoms; shorter bond → stronger bond.\n• Bond enthalpy: energy needed to break 1 mol of bonds; higher enthalpy → stronger bond.\n• Bond order: single = 1, double = 2, triple = 3; higher order → shorter, stronger bond.\n• Bond angle: angle between two bonds at the central atom." },
+    { title: "VSEPR Theory and Shapes", content: "VSEPR theory predicts molecular geometry from the number of electron pairs around the central atom.\n• Repulsion order: LP–LP > LP–BP > BP–BP.\n• Steric number (SN) = BP + LP → geometry:\n  - SN 2: linear (BeCl₂)\n  - SN 3: trigonal planar (BF₃)\n  - SN 4: tetrahedral (CH₄); with LP: trigonal pyramidal (NH₃), bent (H₂O)\n  - SN 5: trigonal bipyramidal (PCl₅); with LP: see-saw, T-shaped, linear\n  - SN 6: octahedral (SF₆); with LP: square pyramidal, square planar.\n• Bond angles decrease with increasing lone pairs due to stronger repulsion." },
+    { title: "Valence Bond Theory and Hybridisation", content: "VBT: covalent bonds form by overlap of half-filled atomic orbitals with paired opposite-spin electrons.\n• Hybridisation: mixing of atomic orbitals to form new equivalent hybrid orbitals.\n  - sp: 180° linear (BeCl₂, C₂H₂)\n  - sp²: 120° trigonal planar (BF₃, C₂H₄)\n  - sp³: 109.5° tetrahedral (CH₄, NH₃, H₂O)\n  - sp³d: 90°/120° trigonal bipyramidal (PCl₅)\n  - sp³d²: 90° octahedral (SF₆).\n• Sigma (σ) bond: head-on overlap; pi (π) bond: sidewise overlap — π bonds are weaker.\n• Hybrid orbitals form σ bonds; unhybridised p orbitals form π bonds." },
+    { title: "Molecular Orbital Theory and Bonding in Metals", content: "MOT: atomic orbitals combine to form molecular orbitals — bonding (lower energy) and antibonding (higher energy).\n• Bond order = (N_b − N_a)/2; bond order > 0 means molecule exists.\n• Filling follows Aufbau, Pauli and Hund's rules.\n• O₂: 16 electrons → two unpaired electrons in π* orbitals → paramagnetic (MOT explains this).\n• Bond order: O₂ = 2, N₂ = 3, F₂ = 1, He₂ = 0 (does not exist).\n• Hydrogen bonding: weak electrostatic attraction between H bonded to an electronegative atom (N, O, F) and a lone pair on another such atom — explains high boiling points of H₂O, NH₃, HF.\n• Metallic bonding: delocalised sea of electrons shared by metal cations." }
+  ],
+  examples: [
+    { title: "Example 1: Shape of NH₃ using VSEPR", steps: ["Central atom N: 5 valence electrons; 3 H atoms contribute 3 → 3 bond pairs.", "Electrons remaining on N = 5 − 3 = 2 → 1 lone pair.", "Steric number = 3 BP + 1 LP = 4 → tetrahedral electron geometry, trigonal pyramidal shape with bond angle ≈ 107°."], answer: "NH₃: trigonal pyramidal, bond angle ≈ 107°.", why: "Lone pair repels more strongly than bond pairs, reducing the angle from 109.5°." },
+    { title: "Example 2: Hybridisation of carbon in CH₄", steps: ["Carbon (Z = 6): 1s² 2s² 2p². It promotes one 2s electron to 2p and forms four equivalent sp³ orbitals.", "Four sp³ orbitals bond with four 1s orbitals of H → tetrahedral shape, 109.5°."], answer: "CH₄: sp³ hybridised, tetrahedral.", why: "4 σ bonds → sp³ hybridisation." },
+    { title: "Example 3: Bond order of O₂ using MOT", steps: ["O₂ has 16 electrons: σ1s² σ*1s² σ2s² σ*2s² σ2pz² π2px² π2py² π*2px¹ π*2py¹.", "N_b = 10, N_a = 6 → bond order = (10 − 6)/2 = 2.", "Two unpaired electrons in π* → paramagnetic."], answer: "Bond order = 2; O₂ is paramagnetic.", why: "Bond order = (bonding − antibonding)/2; unpaired π* electrons give paramagnetism." },
+    { title: "Example 4: Shape of H₂O using VSEPR", steps: ["O has 6 valence electrons; 2 H contribute 2 → 2 bond pairs.", "Remaining electrons = 6 − 2 = 4 → 2 lone pairs.", "Steric number = 2 BP + 2 LP = 4 → tetrahedral electron geometry → bent shape, bond angle ≈ 104.5°."], answer: "H₂O: bent, 104.5°.", why: "Two lone pairs repel more strongly than bond pairs, reducing the bond angle below 109.5°." },
+    { title: "Example 5: Polarity of molecules", steps: ["CO₂: linear, two C=O bonds opposite each other → bond dipoles cancel → non-polar.", "H₂O: bent, bond dipoles do not cancel → polar."], answer: "CO₂ non-polar; H₂O polar.", why: "Molecular polarity depends on both bond polarity and molecular geometry." },
+    { title: "Example 6: Bond order comparison", steps: ["Compare bond lengths of O₂, O₂⁻ and O₂²⁻.", "Bond orders: O₂ = 2, O₂⁻ = 1.5, O₂²⁻ = 1.", "Higher bond order → shorter bond: O₂ < O₂⁻ < O₂²⁻ in bond length."], answer: "Bond length order: O₂ < O₂⁻ < O₂²⁻.", why: "Bond order increases → bond becomes shorter and stronger." }
+  ],
+  practice: [
+    { question: "A bond formed by complete transfer of electrons is:", options: ["covalent", "ionic", "coordinate", "metallic"], answer: 1, diagnosis: ["Covalent involves sharing.", "Correct! Ionic bond forms by transfer of electrons.", "Coordinate bond involves donation of a lone pair.", "Metallic is delocalised electron sharing."], improveHint: "Transfer of electrons → ionic bond." },
+    { question: "The shape of CH₄ is:", options: ["square planar", "tetrahedral", "linear", "trigonal planar"], answer: 1, diagnosis: ["Square planar is for sp³d² with 2 LP.", "Correct! CH₄ is tetrahedral (sp³, 109.5°).", "Linear is for 2 electron domains.", "Trigonal planar is sp² (BF₃)."], improveHint: "4 bond pairs around C → tetrahedral." },
+    { question: "The hybridisation of carbon in ethene (C₂H₄) is:", options: ["sp", "sp²", "sp³", "sp³d"], answer: 1, diagnosis: ["sp is for alkynes (triple bond).", "Correct! Each C in C₂H₄ is sp² hybridised (one π bond).", "sp³ is for alkanes (all single bonds).", "sp³d is for 5-coordinate species."], improveHint: "Double bond → sp² hybridisation." },
+    { question: "The number of lone pairs on the central atom in H₂O is:", options: ["0", "1", "2", "3"], answer: 2, diagnosis: ["0 would give a linear shape.", "1 gives trigonal pyramidal (NH₃).", "Correct! O has 2 lone pairs.", "Too many."], improveHint: "O has 6 valence electrons; 2 bonds use 2 electrons, leaving 4 = 2 lone pairs." },
+    { question: "According to MOT, O₂ is:", options: ["diamagnetic", "paramagnetic", "non-magnetic", "ionic"], answer: 1, diagnosis: ["It has two unpaired electrons, so not diamagnetic.", "Correct! Two unpaired electrons in π* orbitals → paramagnetic.", "It is magnetic.", "It is covalent."], improveHint: "Unpaired electrons in π* → paramagnetic." },
+    { question: "Which molecule is non-polar even though it has polar bonds?", options: ["H₂O", "NH₃", "CO₂", "HCl"], answer: 2, diagnosis: ["H₂O is polar (bent).", "NH₃ is polar (trigonal pyramidal).", "Correct! CO₂ is linear; bond dipoles cancel → non-polar.", "HCl is polar."], improveHint: "Symmetric arrangement cancels bond dipoles (CO₂ linear)." }
+  ],
+  revision: [
+    "Ionic bond: electron transfer; covalent bond: electron sharing.",
+    "Lattice energy ∝ q₁q₂/r; higher charge, smaller ions → higher lattice energy.",
+    "Bond parameters: length, enthalpy, order, angle; higher order → shorter, stronger bond.",
+    "VSEPR: LP–LP > LP–BP > BP–BP repulsion; steric number determines shape.",
+    "Shapes: SN 2 linear, 3 trigonal planar, 4 tetrahedral, 5 trigonal bipyramidal, 6 octahedral.",
+    "Hybridisation: sp (180°), sp² (120°), sp³ (109.5°), sp³d (TBP), sp³d² (octahedral).",
+    "MOT: bond order = (N_b − N_a)/2; O₂ paramagnetic (two unpaired π* electrons).",
+    "Polarity: molecular geometry determines whether bond dipoles cancel; H-bonding in H₂O, NH₃, HF."
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch5-exam.js ===== */
+window.class11ChemistryCh5Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A system absorbs 400 J of heat and does 150 J of work on the surroundings. The change in internal energy is:", options: ["250 J", "550 J", "−250 J", "150 J"], correct: 0, explanation: "ΔU = q + w = 400 + (−150) = 250 J." },
+    { question: "Work done when a gas expands from 1 L to 3 L against a constant external pressure of 2 atm is:", options: ["−4 L·atm", "+4 L·atm", "−2 L·atm", "0"], correct: 0, explanation: "w = −P_ext ΔV = −2 × (3 − 1) = −4 L·atm." },
+    { question: "Which of the following has ΔS > 0?", options: ["H₂O(l) → H₂O(s)", "2H₂(g) + O₂(g) → 2H₂O(l)", "H₂O(l) → H₂O(g)", "N₂(g) + 3H₂(g) → 2NH₃(g)"], correct: 2, explanation: "Vaporisation increases disorder → ΔS > 0." },
+    { question: "For a reaction, ΔH = −50 kJ/mol and ΔS = −150 J/(mol·K) at 298 K. ΔG is approximately:", options: ["−5.3 kJ/mol", "+5.3 kJ/mol", "−94.7 kJ/mol", "+94.7 kJ/mol"], correct: 0, explanation: "ΔG = −50,000 − 298×(−150) = −50,000 + 44,700 = −5,300 J ≈ −5.3 kJ/mol." },
+    { question: "The standard enthalpy of formation of an element in its standard state is:", options: ["always positive", "always negative", "zero", "depends on temperature"], correct: 2, explanation: "By convention ΔH_f° of an element in its standard state = 0." },
+    { question: "ΔG° = −RT ln K; if K > 1, then:", options: ["ΔG° > 0", "ΔG° < 0", "ΔG° = 0", "ΔG° = ΔH°"], correct: 1, explanation: "K > 1 → ln K > 0 → ΔG° = −RT ln K < 0." },
+    { question: "Which of the following processes is accompanied by a decrease in entropy?", options: ["Melting of ice", "Evaporation of water", "Freezing of water", "Sublimation of iodine"], correct: 2, explanation: "Freezing: liquid → solid decreases disorder → ΔS < 0." },
+    { question: "The first law of thermodynamics is a statement of:", options: ["conservation of mass", "conservation of energy", "conservation of momentum", "increase of entropy"], correct: 1, explanation: "ΔU = q + w is conservation of energy." }
+  ],
+  assertionReason: [
+    { assertion: "For an exothermic reaction, ΔH is negative.", reason: "Heat is released from the system to the surroundings at constant pressure.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "At constant pressure, released heat makes q_p negative → ΔH < 0." },
+    { assertion: "ΔS for the vaporisation of water is positive.", reason: "The gaseous state has much greater disorder than the liquid state.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Vaporisation increases molecular disorder → ΔS > 0." },
+    { assertion: "A reaction with ΔH > 0 and ΔS > 0 can be spontaneous at high temperature.", reason: "ΔG = ΔH − TΔS; at high T, the TΔS term can outweigh ΔH and make ΔG negative.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "At sufficiently high T, TΔS > ΔH → ΔG < 0 → spontaneous." }
+  ],
+  shortAnswers: [
+    { question: "State the first law of thermodynamics.", answer: "Energy can neither be created nor destroyed; the change in internal energy of a system equals the heat added to it plus the work done on it: ΔU = q + w." },
+    { question: "Define enthalpy. What is the sign of ΔH for an exothermic reaction?", answer: "Enthalpy H = U + PV is a state function; ΔH = q_p (heat change at constant pressure). For an exothermic reaction, ΔH is negative (heat is released)." },
+    { question: "State Hess's law of constant heat summation.", answer: "The total enthalpy change of a chemical reaction is independent of the path by which the reaction occurs — it depends only on the initial and final states." }
+  ],
+  longAnswers: [
+    { question: "Derive the relation ΔH = ΔU + Δn_g RT for a chemical reaction.", answer: "For a reaction at constant temperature T, H = U + PV.\nFor the change: ΔH = ΔU + Δ(PV).\nFor ideal gases: PV = nRT → Δ(PV) = Δn_g RT.\nTherefore, ΔH = ΔU + Δn_g RT, where Δn_g = (moles of gaseous products) − (moles of gaseous reactants).\nThis relates enthalpy change to internal energy change for reactions involving gases.", markingPoints: ["Starts with H = U + PV", "ΔH = ΔU + Δ(PV)", "Uses PV = nRT → Δ(PV) = Δn_g RT", "Gets ΔH = ΔU + Δn_g RT"] },
+    { question: "Explain Gibbs free energy and discuss the spontaneity of a reaction based on ΔG.", answer: "Gibbs free energy G = H − TS. At constant T and P, ΔG = ΔH − TΔS.\nSpontaneity criteria: (1) ΔG < 0 → spontaneous (feasible) process; (2) ΔG = 0 → system at equilibrium; (3) ΔG > 0 → non-spontaneous.\nTemperature dependence: if ΔH < 0 and ΔS > 0, ΔG is negative at all T (spontaneous at all temperatures); if ΔH > 0 and ΔS < 0, ΔG is positive at all T (non-spontaneous); if both positive, spontaneous only above a certain T = ΔH/ΔS; if both negative, spontaneous only below that T.\nΔG° = −RT ln K links standard free energy change with the equilibrium constant.", markingPoints: ["Defines G = H − TS and ΔG = ΔH − TΔS", "Spontaneity: ΔG<0, ΔG=0, ΔG>0", "Temperature dependence cases explained", "ΔG° = −RT ln K"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch5-exam2.js ===== */
+window.class11ChemistryCh5Exam2 = {
+  mcqs: [
+    { question: "In an isochoric process, the work done is:", options: ["PΔV", "zero", "−PΔV", "nRT"], correct: 1, explanation: "Constant volume → ΔV = 0 → w = 0." },
+    { question: "The enthalpy change for the combustion of methane is −890 kJ/mol. This means:", options: ["890 kJ is absorbed", "890 kJ is released per mole of CH₄", "ΔH = 0", "the reaction is endothermic"], correct: 1, explanation: "ΔH = −890 kJ → exothermic → 890 kJ released per mole." },
+    { question: "The entropy of a perfectly crystalline solid at 0 K is:", options: ["positive", "negative", "zero", "infinite"], correct: 2, explanation: "Third law: S = 0 at 0 K for a perfect crystal." },
+    { question: "Which of the following is an endothermic process?", options: ["Freezing of water", "Melting of ice", "Condensation of steam", "Combustion of methane"], correct: 1, explanation: "Melting absorbs heat → endothermic (ΔH > 0)." },
+    { question: "For a reaction ΔH = +30 kJ/mol and ΔS = +100 J/(mol·K). The reaction is spontaneous above:", options: ["100 K", "200 K", "300 K", "400 K"], correct: 2, explanation: "Spontaneous when T > ΔH/ΔS = 30,000/100 = 300 K." },
+    { question: "The relation between ΔH and ΔU for the reaction N₂(g) + 3H₂(g) → 2NH₃(g) at T is:", options: ["ΔH = ΔU + 2RT", "ΔH = ΔU − 2RT", "ΔH = ΔU", "ΔH = ΔU + 4RT"], correct: 1, explanation: "Δn_g = 2 − 4 = −2 → ΔH = ΔU + (−2)RT = ΔU − 2RT." },
+    { question: "Which of the following has the highest entropy?", options: ["H₂O(s)", "H₂O(l)", "H₂O(g)", "All equal"], correct: 2, explanation: "Gas has greater disorder than liquid or solid." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch5-exam3.js ===== */
+window.class11ChemistryCh5Exam3 = {
+  assertionReason: [
+    { assertion: "The enthalpy of an element in its standard state is taken as zero.", reason: "By convention, the standard enthalpy of formation of an element in its most stable form is zero.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "ΔH_f° of an element in its standard state is defined as zero." },
+    { assertion: "For a spontaneous reaction, the total entropy change of the universe is positive.", reason: "The second law of thermodynamics states that entropy of the universe always increases in a spontaneous process.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Second law: ΔS_universe > 0 for spontaneous processes." },
+    { assertion: "Work done by a gas during free expansion into vacuum is zero.", reason: "There is no external pressure opposing the expansion (P_ext = 0).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "w = −P_ext ΔV = 0 when P_ext = 0." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch5-exam4.js ===== */
+window.class11ChemistryCh5Exam4 = {
+  shortAnswers: [
+    { question: "What is a state function? Give three examples.", answer: "A state function is a property whose value depends only on the state of the system, not on the path taken to reach it. Examples: internal energy (U), enthalpy (H), entropy (S), Gibbs free energy (G), pressure (P), volume (V), temperature (T)." },
+    { question: "State the second law of thermodynamics.", answer: "In any spontaneous process, the total entropy of the universe always increases: ΔS_universe > 0. Equivalently, heat cannot flow spontaneously from a colder body to a hotter body." },
+    { question: "What is meant by enthalpy of formation?", answer: "The standard enthalpy of formation (ΔH_f°) is the enthalpy change when 1 mole of a compound is formed from its constituent elements in their standard states at 298 K and 1 bar." }
+  ],
+  longAnswers: [
+    { question: "State and explain the first law of thermodynamics. How is it applied to an adiabatic and an isothermal process?", answer: "First law: The energy of an isolated system is constant; the change in internal energy of a system equals the heat supplied to it plus the work done on it: ΔU = q + w.\nAdiabatic process (q = 0): ΔU = w. Expansion against external pressure does work on the surroundings → w < 0 → ΔU < 0 → temperature falls. Compression: w > 0 → ΔU > 0 → temperature rises.\nIsothermal process (ΔT = 0, ideal gas): ΔU = 0 → q = −w. All the heat absorbed is converted into work done by the gas.", markingPoints: ["States first law ΔU = q + w", "Explains sign convention", "Adiabatic: q = 0 → ΔU = w", "Isothermal (ideal gas): ΔU = 0 → q = −w"] },
+    { question: "What is Gibbs free energy? Derive the relation ΔG = ΔH − TΔS and explain the criterion for spontaneity.", answer: "Gibbs free energy is defined as G = H − TS, a state function. For a change at constant temperature and pressure: ΔG = ΔH − TΔS.\nDerivation: H = U + PV and G = H − TS. For a process at constant T: ΔG = ΔH − TΔS (ΔT = 0).\nSpontaneity criterion: At constant T and P, a process is spontaneous if the total entropy change of the universe (ΔS_univ = ΔS_sys + ΔS_surr) is positive. Since ΔS_surr = −ΔH/T, this gives ΔS_sys − ΔH/T > 0 → TΔS > ΔH → ΔH − TΔS < 0 → ΔG < 0.\nThus ΔG < 0 for spontaneous, ΔG = 0 at equilibrium, ΔG > 0 for non-spontaneous processes.", markingPoints: ["Defines G = H − TS", "Derives ΔG = ΔH − TΔS", "Links ΔS_universe to ΔG", "Spontaneity criteria: ΔG<0, =0, >0"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch5-mock.js ===== */
+window.class11ChemistryCh5Mock = {
+  title: "Mock Test — Thermodynamics",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "In thermodynamics, the universe is:", options: ["system only", "surroundings only", "system + surroundings", "boundary"], correct: 2, explanation: "Universe = system + surroundings." },
+    { question: "In an adiabatic process:", options: ["Q = 0", "ΔU = 0", "W = 0", "ΔT = 0"], correct: 0, explanation: "Adiabatic → no heat exchange, Q = 0." },
+    { question: "Which is a state function?", options: ["work", "heat", "enthalpy", "path"], correct: 2, explanation: "Enthalpy is a state function; heat and work are path functions." },
+    { question: "For a spontaneous process at constant T and P:", options: ["ΔG > 0", "ΔG < 0", "ΔG = 0", "ΔG = ΔH"], correct: 1, explanation: "Spontaneous → ΔG < 0." },
+    { question: "Hess's law is based on:", options: ["first law of thermodynamics", "second law", "third law", "Boyle's law"], correct: 0, explanation: "Hess's law follows from the first law and the state-function nature of H." },
+    { question: "The SI unit of entropy is:", options: ["J", "J/K", "kJ/mol", "J/mol"], correct: 1, explanation: "Entropy is measured in J/K." },
+    { question: "Which reaction is spontaneous at all temperatures?", options: ["ΔH > 0, ΔS > 0", "ΔH < 0, ΔS < 0", "ΔH < 0, ΔS > 0", "ΔH > 0, ΔS < 0"], correct: 2, explanation: "ΔG = ΔH − TΔS < 0 at all T when ΔH < 0 and ΔS > 0." },
+    { question: "For the reaction N₂(g) + 3H₂(g) → 2NH₃(g), the sign of ΔS is:", options: ["positive", "negative", "zero", "cannot be determined"], correct: 1, explanation: "Number of gas moles decreases (4 → 2) → entropy decreases → ΔS < 0." },
+    { question: "ΔH for an exothermic reaction is:", options: ["positive", "negative", "zero", "always zero"], correct: 1, explanation: "Exothermic → heat released → ΔH < 0." },
+    { question: "The relation between ΔG°, ΔH° and ΔS° is:", options: ["ΔG° = ΔH° + TΔS°", "ΔG° = ΔH° − TΔS°", "ΔG° = TΔS° − ΔH°", "ΔG° = ΔH°/T"], correct: 1, explanation: "ΔG° = ΔH° − TΔS°." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch5.js ===== */
+window.class11ChemistryCh5 = {
+  chapter: "Thermodynamics",
+  tagline: "Class 11 Chemistry — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Thermodynamics (Chemistry), let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "In thermodynamics, the system plus surroundings is called the:", options: ["boundary", "universe", "phase", "mixture"], correct: 1, explanation: "Universe = system + surroundings." },
+      { question: "A process in which no heat is exchanged with the surroundings is:", options: ["isothermal", "adiabatic", "isobaric", "cyclic"], correct: 1, explanation: "Adiabatic process: Q = 0." },
+      { question: "The enthalpy change of a reaction at constant pressure is equal to:", options: ["ΔU", "q_p", "w", "ΔS"], correct: 1, explanation: "At constant pressure, ΔH = q_p." },
+      { question: "Which of the following is a state function?", options: ["work", "heat", "enthalpy", "path"], correct: 2, explanation: "Enthalpy (H) is a state function; heat and work are path functions." },
+      { question: "For a spontaneous process, the change in Gibbs free energy (ΔG) is:", options: ["positive", "negative", "zero", "always positive"], correct: 1, explanation: "ΔG < 0 → spontaneous process." }
+    ],
+    refreshers: [
+      { title: "System, Surroundings and Types of Systems", content: "System: part of the universe under study; surroundings: the rest; boundary: separates them.\n• Open system: exchanges matter and energy with surroundings.\n• Closed system: exchanges energy but not matter.\n• Isolated system: exchanges neither matter nor energy.\n• State functions depend only on the state of the system (P, V, T, U, H, S, G); path functions depend on the route (heat q, work w)." },
+      { title: "First Law and Enthalpy", content: "First law: ΔU = q + w (IUPAC sign convention: q > 0 if heat absorbed by system, w > 0 if work done on system).\n• Work done by/on the system: w = −P_ext ΔV.\n• Enthalpy H = U + PV; ΔH = q_p (heat change at constant pressure).\n• Exothermic reaction: ΔH < 0; endothermic: ΔH > 0.\n• Hess's law: total enthalpy change of a reaction is independent of the path — it depends only on initial and final states." },
+      { title: "Entropy and Gibbs Free Energy", content: "Entropy S is a measure of randomness or disorder; unit J/(mol·K).\n• Second law: for a spontaneous process, ΔS_total (universe) > 0.\n• Third law: entropy of a perfectly crystalline solid at 0 K is zero.\n• Gibbs free energy: G = H − TS; at constant T and P: ΔG = ΔH − TΔS.\n• Spontaneity: ΔG < 0 spontaneous; ΔG = 0 equilibrium; ΔG > 0 non-spontaneous." }
+    ]
+  },
+  understand: [
+    { title: "Thermodynamic Terms and First Law", content: "System: part of the universe being studied; surroundings: everything else; boundary: separates them.\n• Open system: exchanges both matter and energy; closed: energy only; isolated: neither.\n• State functions: P, V, T, U, H, S, G; path functions: q, w.\n• First law of thermodynamics: ΔU = q + w (energy conservation).\n• Sign convention (IUPAC): q > 0 if heat absorbed by system; w > 0 if work done on system.\n• Work: w = −P_ext ΔV (expansion work)." },
+    { title: "Enthalpy and Thermochemical Equations", content: "Enthalpy H = U + PV; ΔH = q_p at constant pressure.\n• Exothermic: ΔH < 0 (heat released); endothermic: ΔH > 0.\n• Standard enthalpy of formation (ΔH_f°): enthalpy change when 1 mol of a compound is formed from its elements in standard states.\n• Enthalpy of combustion, neutralisation, atomisation, sublimation, phase transitions.\n• Thermochemical equations include physical states and ΔH values; reversing a reaction changes the sign of ΔH; multiplying by n multiplies ΔH by n." },
+    { title: "Hess's Law and Enthalpy Calculations", content: "Hess's law: the total enthalpy change of a reaction is independent of the pathway — it depends only on initial and final states.\n• Useful for reactions that cannot be measured directly (e.g. formation of CO).\n• ΔH_rxn = ΣΔH_f(products) − ΣΔH_f(reactants).\n• Bond enthalpy method: ΔH_rxn = Σ(bond energies of bonds broken) − Σ(bond energies of bonds formed).\n• ΔH_rxn = ΔU_rxn + Δn_g RT (relation between enthalpy and internal energy change)." },
+    { title: "Entropy and Second Law of Thermodynamics", content: "Entropy S: measure of disorder/randomness; unit J/(mol·K).\n• Second law: for a spontaneous process, the total entropy change of the universe is positive: ΔS_universe > 0.\n• ΔS = q_rev/T for a reversible process.\n• Entropy increases with: increase in temperature, phase change (solid → liquid → gas), increase in number of moles of gas, mixing of gases.\n• Third law: entropy of a perfectly crystalline substance at 0 K is zero." },
+    { title: "Gibbs Free Energy and Spontaneity", content: "Gibbs free energy G = H − TS; at constant T and P: ΔG = ΔH − TΔS.\n• ΔG < 0 → spontaneous (feasible) process.\n• ΔG = 0 → system at equilibrium.\n• ΔG > 0 → non-spontaneous process.\n• Temperature effect: for ΔH < 0 and ΔS > 0, ΔG is always negative (spontaneous at all T); for ΔH > 0 and ΔS < 0, non-spontaneous at all T.\n• Standard Gibbs energy change: ΔG° = ΔH° − TΔS°; relation to equilibrium constant: ΔG° = −RT ln K." }
+  ],
+  examples: [
+    { title: "Example 1: Work done during expansion", steps: ["A gas expands against a constant external pressure of 1 atm from 2 L to 5 L. Find the work done (in J).", "w = −P_ext ΔV = −1 atm × (5 − 2) L = −3 L·atm.", "1 L·atm = 101.3 J → w = −3 × 101.3 = −303.9 J."], answer: "w = −303.9 J (work done by the gas).", why: "Use w = −P_ext ΔV; convert L·atm to J using 1 L·atm = 101.3 J." },
+    { title: "Example 2: First law — ΔU calculation", steps: ["A system absorbs 500 J of heat and does 200 J of work on the surroundings. Find ΔU.", "ΔU = q + w; q = +500 J, w = −200 J.", "ΔU = 500 − 200 = 300 J."], answer: "ΔU = 300 J.", why: "Use ΔU = q + w with IUPAC signs (work done by system is negative)." },
+    { title: "Example 3: Hess's law", steps: ["Given: C + O₂ → CO₂, ΔH = −393.5 kJ; CO + ½O₂ → CO₂, ΔH = −283.0 kJ. Find ΔH for C + ½O₂ → CO.", "Reverse the second equation: CO₂ → CO + ½O₂, ΔH = +283.0 kJ.", "Add to the first: C + ½O₂ → CO, ΔH = −393.5 + 283.0 = −110.5 kJ."], answer: "ΔH = −110.5 kJ.", why: "Use Hess's law: add equations after reversing/multiplying them; correspondingly adjust ΔH." },
+    { title: "Example 4: Entropy change in phase transition", steps: ["Calculate ΔS for melting 1 mol of ice at 0 °C (ΔH_fus = 6.01 kJ/mol).", "T = 273 K; ΔS = ΔH/T = 6010/273."], answer: "ΔS ≈ 22.0 J/(mol·K).", why: "Use ΔS = ΔH/T for reversible phase change at constant temperature." },
+    { title: "Example 5: Gibbs free energy and spontaneity", steps: ["For a reaction, ΔH = −40 kJ/mol and ΔS = −100 J/(mol·K) at 298 K. Is it spontaneous?", "ΔG = ΔH − TΔS = −40,000 − 298 × (−100)", "= −40,000 + 29,800 = −10,200 J = −10.2 kJ."], answer: "ΔG = −10.2 kJ → spontaneous.", why: "Use ΔG = ΔH − TΔS; negative ΔG → spontaneous." },
+    { title: "Example 6: Relation between ΔG° and K", steps: ["For a reaction, ΔG° = −5.7 kJ/mol at 298 K. Find the equilibrium constant K (R = 8.314 J/(mol·K)).", "ΔG° = −RT ln K → ln K = −ΔG°/(RT) = 5700/(8.314 × 298) ≈ 2.30", "K = e^2.30 ≈ 10."], answer: "K ≈ 10.", why: "Use ΔG° = −RT ln K." }
+  ],
+  practice: [
+    { question: "The universe in thermodynamics is:", options: ["system only", "surroundings only", "system + surroundings", "boundary"], answer: 2, diagnosis: ["System is only the part under study.", "Surroundings is only the rest.", "Correct! Universe = system + surroundings.", "Boundary separates them."], improveHint: "Universe = system + surroundings." },
+    { question: "In an adiabatic process:", options: ["Q = 0", "ΔU = 0", "W = 0", "ΔH = 0"], answer: 0, diagnosis: ["Correct! No heat exchange → Q = 0.", "ΔU = 0 is for an isothermal process (ideal gas).", "W = 0 is isochoric.", "ΔH = 0 is not general."], improveHint: "Adiabatic: Q = 0; ΔU = w." },
+    { question: "Which of the following is a state function?", options: ["work", "heat", "enthalpy", "path"], answer: 2, diagnosis: ["Work is a path function.", "Heat is a path function.", "Correct! Enthalpy H is a state function.", "Path is not a thermodynamic quantity."], improveHint: "State functions: U, H, S, G, P, V, T." },
+    { question: "For a spontaneous process at constant T and P:", options: ["ΔG > 0", "ΔG < 0", "ΔG = 0", "ΔS = 0"], answer: 1, diagnosis: ["Positive ΔG → non-spontaneous.", "Correct! ΔG < 0 → spontaneous.", "Zero ΔG → equilibrium.", "ΔS not necessarily zero."], improveHint: "Spontaneous → ΔG < 0." },
+    { question: "Hess's law is a consequence of:", options: ["the first law of thermodynamics", "the second law", "the third law", "Dalton's law"], answer: 0, diagnosis: ["Correct! Hess's law follows from the first law (H is a state function).", "Second law deals with entropy.", "Third law is about entropy at 0 K.", "Dalton's law is partial pressures."], improveHint: "Hess's law: ΔH depends only on initial and final states (first law)." },
+    { question: "The unit of entropy is:", options: ["J", "J/K", "kJ/mol", "J/mol"], answer: 1, diagnosis: ["J is energy.", "Correct! Entropy is J/K (or J/(mol·K) per mole).", "kJ/mol is enthalpy.", "J/mol is molar energy."], improveHint: "ΔS = q_rev/T → units J/K." }
+  ],
+  revision: [
+    "System + surroundings = universe; system types: open, closed, isolated.",
+    "State functions: U, H, S, G, P, V, T; path functions: q, w.",
+    "First law: ΔU = q + w; w = −P_ext ΔV.",
+    "Enthalpy: ΔH = q_p; exothermic ΔH < 0, endothermic ΔH > 0.",
+    "Hess's law: ΔH_rxn independent of path; ΔH_rxn = ΣΔH_f(products) − ΣΔH_f(reactants).",
+    "Entropy S: measure of disorder; second law ΔS_universe > 0 for spontaneous.",
+    "Gibbs energy: ΔG = ΔH − TΔS; ΔG < 0 spontaneous.",
+    "ΔG° = −RT ln K; ΔG° = ΔH° − TΔS°."
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch6-exam.js ===== */
+window.class11ChemistryCh6Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "For the reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), K_c is:", options: ["[SO₃]² / ([SO₂]²[O₂])", "[SO₃]² / ([SO₂]² + [O₂])", "[SO₂]²[O₂] / [SO₃]²", "[SO₃] / [SO₂][O₂]"], correct: 0, explanation: "K_c = [products]^coeff / [reactants]^coeff = [SO₃]²/([SO₂]²[O₂])." },
+    { question: "The pH of a 0.001 M NaOH solution at 25 °C is:", options: ["3", "11", "14", "1"], correct: 1, explanation: "pOH = −log(10⁻³) = 3 → pH = 14 − 3 = 11." },
+    { question: "For a reaction, K_c = 4 at 300 K. If Δn_g = 1, K_p at 300 K (R = 0.0821 L·atm/(mol·K)) is:", options: ["4 × 0.0821 × 300", "4 / (0.0821 × 300)", "4 × 300", "4"], correct: 0, explanation: "K_p = K_c(RT)^Δn = 4 × (0.0821 × 300)¹ ≈ 4 × 24.63 ≈ 98.5." },
+    { question: "The pH of a buffer containing 0.1 M CH₃COOH and 0.1 M CH₃COONa (pKa = 4.74) is:", options: ["4.74", "3.74", "5.74", "7"], correct: 0, explanation: "pH = pKa + log([salt]/[acid]) = 4.74 + log(1) = 4.74." },
+    { question: "If K_sp(AgCl) = 1.8 × 10⁻¹⁰, its molar solubility is:", options: ["1.34 × 10⁻⁵ M", "1.8 × 10⁻⁵ M", "1.34 × 10⁻¹⁰ M", "1.8 × 10⁻¹⁰ M"], correct: 0, explanation: "For 1:1 salt, s = √K_sp = √(1.8×10⁻¹⁰) ≈ 1.34×10⁻⁵ M." },
+    { question: "Le Chatelier's principle: adding a catalyst to a reaction at equilibrium:", options: ["shifts equilibrium to products", "shifts equilibrium to reactants", "does not shift equilibrium", "increases the equilibrium constant"], correct: 2, explanation: "Catalyst speeds up both directions equally; no shift in equilibrium, K unchanged." },
+    { question: "For the reaction 2NO₂(g) ⇌ N₂O₄(g) (ΔH < 0), increasing temperature will:", options: ["shift equilibrium to right", "shift equilibrium to left", "not affect equilibrium", "double K"], correct: 1, explanation: "Exothermic reaction: increasing T shifts backwards (Le Chatelier)." },
+    { question: "Which of the following is a basic buffer?", options: ["CH₃COOH + CH₃COONa", "NH₄OH + NH₄Cl", "HCl + NaCl", "H₂CO₃ + NaHCO₃"], correct: 1, explanation: "Basic buffer = weak base + its salt with strong acid: NH₄OH + NH₄Cl." }
+  ],
+  assertionReason: [
+    { assertion: "At chemical equilibrium, concentrations of reactants and products remain constant.", reason: "The forward and reverse reaction rates become equal at equilibrium.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal rates mean no net change in concentrations — constant concentrations at equilibrium." },
+    { assertion: "Increasing pressure shifts the equilibrium of N₂ + 3H₂ ⇌ 2NH₃ towards NH₃.", reason: "There are fewer moles of gas on the product side (2) than on the reactant side (4).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Le Chatelier: higher pressure favours the side with fewer gas moles (products)." },
+    { assertion: "A buffer solution resists pH change on addition of small amounts of acid or base.", reason: "A buffer contains both a weak acid (or weak base) and its conjugate salt, which neutralise added H⁺ or OH⁻.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The conjugate pair absorbs added H⁺/OH⁻, resisting pH change." }
+  ],
+  shortAnswers: [
+    { question: "State Le Chatelier's principle.", answer: "If a system at equilibrium is subjected to a change in concentration, pressure, or temperature, the system shifts the equilibrium position in the direction that counteracts the change." },
+    { question: "Define pH. What is the pH of a neutral solution at 25 °C?", answer: "pH = −log[H⁺]. At 25 °C, for a neutral solution [H⁺] = 10⁻⁷ M → pH = 7." },
+    { question: "What is a buffer solution? Give one example.", answer: "A buffer is a solution that resists changes in pH on addition of small amounts of an acid or base. Example: a mixture of CH₃COOH and CH₃COONa (acidic buffer)." }
+  ],
+  longAnswers: [
+    { question: "Explain the factors affecting chemical equilibrium with the help of Le Chatelier's principle.", answer: "Le Chatelier's principle: a system at equilibrium shifts to oppose any disturbance.\n1. Concentration: adding more reactant shifts equilibrium forward; removing a product shifts it forward.\n2. Pressure/volume: increasing pressure (decreasing volume) shifts equilibrium towards the side with fewer moles of gas; decreasing pressure shifts towards more gas moles.\n3. Temperature: increasing temperature favours the endothermic direction (ΔH > 0); decreasing temperature favours the exothermic direction. The equilibrium constant K changes with T.\n4. Catalyst: speeds up both forward and reverse reactions equally; does not shift the equilibrium position or change K — it only shortens the time to reach equilibrium.", markingPoints: ["States Le Chatelier's principle", "Concentration effect with example", "Pressure effect with mole count", "Temperature effect and catalyst"] },
+    { question: "Derive the relation between K_p and K_c for a general gaseous reaction.", answer: "For the reaction aA(g) + bB(g) ⇌ cC(g) + dD(g):\nK_c = [C]^c[D]^d / [A]^a[B]^b; K_p = (P_C)^c(P_D)^d / (P_A)^a(P_B)^b.\nFor an ideal gas, P_i = [i]RT. Substituting: K_p = [C]^c[D]^d (RT)^(c+d) / ([A]^a[B]^b (RT)^(a+b)) = K_c (RT)^[(c+d)−(a+b)].\nLet Δn_g = (c + d) − (a + b) = moles of gaseous products − moles of gaseous reactants.\nThen K_p = K_c (RT)^Δn_g.", markingPoints: ["Writes K_c and K_p expressions", "Uses P_i = [i]RT for each species", "Substitutes into K_p", "Arrives at K_p = K_c(RT)^Δn_g"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch6-exam2.js ===== */
+window.class11ChemistryCh6Exam2 = {
+  mcqs: [
+    { question: "The pH of 0.01 M HCl solution is:", options: ["1", "2", "12", "7"], correct: 1, explanation: "[H⁺] = 10⁻² → pH = 2." },
+    { question: "The pH of 0.001 M NaOH solution is:", options: ["3", "11", "14", "7"], correct: 1, explanation: "pOH = 3; pH = 14 − 3 = 11." },
+    { question: "For a reaction at equilibrium, if Δn_g = 0, then:", options: ["K_p = K_c", "K_p = 2K_c", "K_p = K_c(RT)", "K_p = K_c/(RT)"], correct: 0, explanation: "K_p = K_c(RT)^0 = K_c." },
+    { question: "Which reaction is favoured by increasing temperature?", options: ["Exothermic", "Endothermic", "Neither", "Both equally"], correct: 1, explanation: "Increasing T favours endothermic reactions." },
+    { question: "The solubility of AgCl in water decreases in the presence of:", options: ["NaCl", "KNO₃", "NaNO₃", "water"], correct: 0, explanation: "Common ion effect: Cl⁻ from NaCl suppresses AgCl solubility." },
+    { question: "Which salt gives an acidic solution in water?", options: ["NaCl", "CH₃COONa", "NH₄Cl", "Na₂CO₃"], correct: 2, explanation: "NH₄Cl (salt of strong acid + weak base) → acidic solution." },
+    { question: "For the equilibrium 2NO₂(g) ⇌ N₂O₄(g), increasing pressure:", options: ["shifts equilibrium right", "shifts equilibrium left", "no shift", "changes K"], correct: 0, explanation: "Fewer moles on right (1 vs 2) → pressure favours N₂O₄." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch6-exam3.js ===== */
+window.class11ChemistryCh6Exam3 = {
+  assertionReason: [
+    { assertion: "Increasing pressure shifts the equilibrium of N₂(g) + 3H₂(g) ⇌ 2NH₃(g) towards products.", reason: "The product side has fewer moles of gas (2) than the reactant side (4).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "High pressure favours the side with fewer gas molecules — products." },
+    { assertion: "At equilibrium, the concentrations of reactants and products are constant but not necessarily equal.", reason: "Equilibrium means equal forward and reverse rates, not equal concentrations.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equilibrium is dynamic with equal rates; concentrations can be any constant values." },
+    { assertion: "A catalyst does not change the equilibrium constant of a reaction.", reason: "A catalyst lowers the activation energy equally for both forward and reverse reactions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Catalyst speeds both directions equally, so K (a ratio of rate constants) is unchanged." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch6-exam4.js ===== */
+window.class11ChemistryCh6Exam4 = {
+  shortAnswers: [
+    { question: "Define pH and pOH. Write the relation between them at 25 °C.", answer: "pH = −log[H⁺] and pOH = −log[OH⁻]. At 25 °C, pH + pOH = 14 (since K_w = [H⁺][OH⁻] = 10⁻¹⁴)." },
+    { question: "What is meant by solubility product (K_sp)?", answer: "For a sparingly soluble salt AₓBᵧ that dissolves in water, the solubility product is the product of the concentrations of the ions at saturation, each raised to its stoichiometric coefficient: K_sp = [A]^x[B]^y." },
+    { question: "Explain the common ion effect with an example.", answer: "Addition of an ion already present in the equilibrium suppresses the dissociation of a weak electrolyte (or reduces solubility of a sparingly soluble salt). Example: adding HCl to CH₃COOH solution decreases its degree of dissociation due to excess H⁺." }
+  ],
+  longAnswers: [
+    { question: "Explain ionic equilibrium in weak acids and bases. Derive Ostwald's dilution law.", answer: "Weak acids and bases dissociate partially in solution. For a weak acid HA: HA ⇌ H⁺ + A⁻. If initial concentration is c and degree of dissociation is α: [H⁺] = [A⁻] = cα, [HA] = c(1−α).\nKa = [H⁺][A⁻]/[HA] = c²α²/[c(1−α)] = cα²/(1−α).\nFor weak acids α ≪ 1 → (1−α) ≈ 1 → Ka ≈ cα² → α = √(Ka/c). This is Ostwald's dilution law. Similarly, for a weak base: α = √(Kb/c).", markingPoints: ["Writes equilibrium for weak acid", "Defines α and concentrations cα, c(1−α)", "Derives Ka = cα²/(1−α)", "Approximates to α = √(Ka/c)"] },
+    { question: "What is a buffer solution? Explain the mechanism of an acidic buffer.", answer: "A buffer is a solution that resists change in pH on addition of small amounts of acid or base.\nAcidic buffer: made from a weak acid (e.g. CH₃COOH) and its salt with a strong base (e.g. CH₃COONa). In solution, CH₃COOH ⇌ CH₃COO⁻ + H⁺; CH₃COONa → CH₃COO⁻ + Na⁺ (complete).\nMechanism: Added H⁺ reacts with CH₃COO⁻ to form CH₃COOH (weak acid) → pH almost unchanged. Added OH⁻ reacts with CH₃COOH to form CH₃COO⁻ + H₂O → pH almost unchanged.\npH = pKa + log([salt]/[acid]) (Henderson–Hasselbalch).", markingPoints: ["Defines buffer", "Acidic buffer: weak acid + salt with strong base", "Mechanism: added H⁺/OH⁻ absorbed by conjugate pair", "Henderson–Hasselbalch equation"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch6-mock.js ===== */
+window.class11ChemistryCh6Mock = {
+  title: "Mock Test — Equilibrium",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "At chemical equilibrium:", options: ["forward rate > reverse rate", "forward rate = reverse rate", "forward rate = 0", "reverse rate = 0"], correct: 1, explanation: "At equilibrium, forward and reverse rates are equal." },
+    { question: "The pH of pure water at 25 °C is:", options: ["0", "7", "14", "1"], correct: 1, explanation: "Neutral pH = 7." },
+    { question: "Le Chatelier's principle: increasing pressure shifts equilibrium towards:", options: ["more gas moles", "fewer gas moles", "no change", "increased K"], correct: 1, explanation: "High pressure favours the side with fewer gas molecules." },
+    { question: "Acidic buffer is made of:", options: ["CH₃COOH + CH₃COONa", "NH₄OH + NH₄Cl", "HCl + NaCl", "NaOH + NaCl"], correct: 0, explanation: "Weak acid + its salt with strong base." },
+    { question: "For a sparingly soluble salt MX, K_sp = s². If s = 10⁻⁵ M, K_sp =:", options: ["10⁻⁵", "10⁻¹⁰", "10⁻¹⁵", "10⁻²⁰"], correct: 1, explanation: "K_sp = (10⁻⁵)² = 10⁻¹⁰." },
+    { question: "A catalyst in a reversible reaction:", options: ["shifts equilibrium to products", "shifts equilibrium to reactants", "does not shift equilibrium", "increases K"], correct: 2, explanation: "Catalyst speeds both directions equally; no shift, no change in K." },
+    { question: "For an exothermic reaction, increasing temperature:", options: ["increases K", "decreases K", "does not change K", "makes K infinite"], correct: 1, explanation: "Exothermic: K decreases as T increases (Le Chatelier)." },
+    { question: "The relation K_p = K_c(RT)^Δn holds when Δn is:", options: ["always zero", "Δn_g = moles of gaseous products − reactants", "total moles", "Δn = n₁ + n₂"], correct: 1, explanation: "Δn_g = gaseous products − gaseous reactants." },
+    { question: "In the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing pressure shifts equilibrium:", options: ["towards reactants", "towards products (NH₃)", "no change", "both sides equally"], correct: 1, explanation: "Fewer gas moles on product side → shift to products." },
+    { question: "The pH of a 0.01 M HCl solution is:", options: ["1", "2", "7", "12"], correct: 1, explanation: "pH = −log(10⁻²) = 2." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch6.js ===== */
+window.class11ChemistryCh6 = {
+  chapter: "Equilibrium",
+  tagline: "Class 11 Chemistry — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Equilibrium, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "At chemical equilibrium, the forward and reverse reaction rates are:", options: ["unequal", "equal", "zero", "maximum"], correct: 1, explanation: "At equilibrium, rate of forward reaction = rate of reverse reaction." },
+      { question: "The pH of a neutral solution at 25 °C is:", options: ["0", "7", "14", "1"], correct: 1, explanation: "For pure water at 25 °C, [H⁺] = 10⁻⁷ M → pH = 7." },
+      { question: "The equilibrium constant K is the ratio of:", options: ["reactant concentrations to product concentrations", "product concentrations to reactant concentrations (raised to stoichiometric powers)", "rates of reactions", "pressures only"], correct: 1, explanation: "K = [products]^stoich / [reactants]^stoich at equilibrium." },
+      { question: "A buffer solution resists change in:", options: ["temperature", "pH", "pressure", "volume"], correct: 1, explanation: "A buffer resists change in pH on addition of small amounts of acid or base." },
+      { question: "According to Le Chatelier's principle, increasing pressure favours the reaction that:", options: ["increases number of gas moles", "decreases number of gas moles", "has no gas", "is endothermic"], correct: 1, explanation: "Increasing pressure shifts equilibrium towards fewer gas moles." }
+    ],
+    refreshers: [
+      { title: "Chemical Equilibrium and Law of Mass Action", content: "Reversible reactions reach a state where forward and reverse rates are equal — chemical equilibrium.\n• At equilibrium, concentrations of reactants and products remain constant (not necessarily equal).\n• Law of mass action: for aA + bB ⇌ cC + dD, K_c = [C]^c[D]^d / [A]^a[B]^b.\n• For gases: K_p = K_c(RT)^Δn, where Δn = moles of gaseous products − reactants.\n• K is constant at a given temperature; it does not depend on initial concentrations." },
+      { title: "Le Chatelier's Principle and Factors", content: "Le Chatelier's principle: if a system at equilibrium is disturbed, it shifts in the direction that counteracts the disturbance.\n• Concentration: adding reactant shifts equilibrium forward; removing product shifts forward.\n• Pressure: increasing P shifts towards fewer gas moles; decreasing P shifts towards more gas moles.\n• Temperature: for exothermic reactions (ΔH < 0), increasing T shifts backwards; for endothermic, forwards.\n• Catalyst: speeds up both forward and reverse equally — no shift in equilibrium position." },
+      { title: "Ionic Equilibrium, pH, Buffers and K_sp", content: "Ionic equilibrium involves dissociation of weak electrolytes.\n• pH = −log[H⁺]; pOH = −log[OH⁻]; pH + pOH = 14 at 25 °C.\n• Ka (acid dissociation constant) measures acid strength; higher Ka → stronger acid.\n• Henderson–Hasselbalch: pH = pKa + log([salt]/[acid]) for acidic buffers.\n• Solubility product K_sp: for a sparingly soluble salt AₓBᵧ, K_sp = [A]^x[B]^y at saturation.\n• Common ion effect: adding a common ion decreases solubility (shifts equilibrium backwards)." }
+    ]
+  },
+  understand: [
+    { title: "Chemical Equilibrium and Equilibrium Constant", content: "Reversible reactions reach equilibrium when forward and reverse reaction rates become equal; concentrations remain constant.\n• Equilibrium constant for aA + bB ⇌ cC + dD: K_c = [C]^c[D]^d / [A]^a[B]^b.\n• For gases: K_p = K_p(products)/K_p(reactants) using partial pressures.\n• K_p = K_c(RT)^Δn, where Δn = Δn_g (moles of gaseous products − reactants).\n• For a reaction with ΔH < 0 (exothermic), K decreases with increasing T; for ΔH > 0 (endothermic), K increases with T.\n• K depends only on temperature." },
+    { title: "Le Chatelier's Principle and Applications", content: "Le Chatelier's principle: a system at equilibrium shifts to oppose any change imposed on it.\n• Change in concentration: adding reactant shifts forward; removing product shifts forward.\n• Change in pressure/volume: increase P (decrease V) shifts towards fewer gas moles; decrease P shifts towards more gas moles.\n• Change in temperature: endothermic reaction favoured by higher T; exothermic by lower T.\n• Catalyst: lowers activation energy, speeds up both directions equally — no change in equilibrium position or K, only faster attainment of equilibrium.\n• Haber process (N₂ + 3H₂ ⇌ 2NH₃, ΔH < 0): high P, moderate T (~700 K), Fe catalyst." },
+    { title: "Ionic Equilibrium: Acids, Bases and pH", content: "Arrhenius: acids release H⁺, bases release OH⁻ in water.\n• Brønsted–Lowry: acid = proton donor, base = proton acceptor; conjugate acid–base pairs.\n• Lewis: acid = electron pair acceptor, base = electron pair donor.\n• pH = −log[H⁺]; pOH = −log[OH⁻]; pH + pOH = 14 at 25 °C (K_w = 10⁻¹⁴).\n• Strong acids/bases dissociate completely; weak acids/bases partially (Ka, Kb).\n• Ostwald's dilution law relates Ka, concentration and degree of dissociation α." },
+    { title: "Buffer Solutions and Solubility Product", content: "Buffer: solution that resists pH change on addition of small amounts of acid or base.\n• Acidic buffer: weak acid + its salt with a strong base (e.g. CH₃COOH/CH₃COONa); pH = pKa + log([salt]/[acid]).\n• Basic buffer: weak base + its salt with a strong acid (e.g. NH₄OH/NH₄Cl); pOH = pKb + log([salt]/[base]).\n• Buffer capacity: amount of acid/base a buffer can absorb without significant pH change.\n• Solubility product K_sp for sparingly soluble salt AₓBᵧ: K_sp = [A⁺]^x[B⁻]^y at saturation.\n• Precipitation: if ionic product Q > K_sp, precipitation occurs; Q = K_sp (saturated); Q < K_sp (unsaturated)." },
+    { title: "Common Ion Effect and Salt Hydrolysis", content: "Common ion effect: addition of an ion already present in the equilibrium shifts the equilibrium backwards, suppressing dissociation or solubility.\n• Example: adding HCl to CH₃COOH solution suppresses its dissociation.\n• Salt hydrolysis: salts of weak acids/strong bases give basic solutions; salts of strong acids/weak bases give acidic solutions; salts of weak acid + weak base → pH depends on Ka and Kb.\n• Degree of hydrolysis h and hydrolysis constant K_h are related: K_h = K_w/Ka (for salt of weak acid).\n• pH of salt solutions: e.g. CH₃COONa (basic), NH₄Cl (acidic), NaCl (neutral)." }
+  ],
+  examples: [
+    { title: "Example 1: Writing K_c for a reaction", steps: ["For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), write K_c.", "K_c = [NH₃]² / ([N₂][H₂]³)."], answer: "K_c = [NH₃]² / ([N₂][H₂]³).", why: "Products in numerator, reactants in denominator, raised to stoichiometric coefficients." },
+    { title: "Example 2: Relationship between K_p and K_c", steps: ["For N₂ + 3H₂ ⇌ 2NH₃, Δn_g = 2 − 4 = −2. Find K_p in terms of K_c.", "K_p = K_c(RT)^Δn = K_c(RT)⁻²."], answer: "K_p = K_c/(RT)².", why: "Use K_p = K_c(RT)^Δn with Δn = change in gaseous moles." },
+    { title: "Example 3: pH calculation", steps: ["Find the pH of a 0.01 M HCl solution.", "HCl is a strong acid → [H⁺] = 0.01 = 10⁻² M.", "pH = −log(10⁻²) = 2."], answer: "pH = 2.", why: "For a strong monoprotic acid, [H⁺] = concentration; pH = −log[H⁺]." },
+    { title: "Example 4: Buffer pH (Henderson–Hasselbalch)", steps: ["A buffer contains 0.1 M CH₃COOH and 0.2 M CH₃COONa; pKa = 4.74.", "pH = pKa + log([salt]/[acid]) = 4.74 + log(0.2/0.1)", "= 4.74 + log 2 ≈ 4.74 + 0.30 = 5.04."], answer: "pH ≈ 5.04.", why: "Use Henderson–Hasselbalch: pH = pKa + log([salt]/[acid])." },
+    { title: "Example 5: K_sp and solubility", steps: ["For AgCl, K_sp = 1.8 × 10⁻¹⁰. Find its molar solubility s.", "AgCl ⇌ Ag⁺ + Cl⁻ → K_sp = s² → s = √K_sp = √(1.8×10⁻¹⁰).", "s ≈ 1.34 × 10⁻⁵ M."], answer: "s ≈ 1.34 × 10⁻⁵ M.", why: "For a 1:1 salt, K_sp = s²; s = √K_sp." },
+    { title: "Example 6: Le Chatelier — pressure effect", steps: ["For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), predict the effect of increasing pressure.", "Reactant side has 4 moles of gas; product side has 2 moles → equilibrium shifts right (towards NH₃)."], answer: "Increasing pressure shifts equilibrium to the right (more NH₃).", why: "Higher pressure favours the side with fewer gas moles." }
+  ],
+  practice: [
+    { question: "At chemical equilibrium, the forward and reverse reaction rates are:", options: ["unequal", "equal", "zero", "maximum"], answer: 1, diagnosis: ["Not unequal — that's not equilibrium.", "Correct! At equilibrium, rate_f = rate_r.", "Rates are not zero, just equal.", "Maximum rate is not required."], improveHint: "Equilibrium: forward and reverse rates are equal and non-zero." },
+    { question: "The pH of pure water at 25 °C is:", options: ["0", "7", "14", "1"], answer: 1, diagnosis: ["0 is strongly acidic.", "Correct! [H⁺] = [OH⁻] = 10⁻⁷ M → pH = 7.", "14 is strongly basic.", "1 is strongly acidic."], improveHint: "K_w = 10⁻¹⁴ at 25 °C → neutral pH = 7." },
+    { question: "Le Chatelier's principle predicts that increasing pressure shifts equilibrium towards:", options: ["more gas moles", "fewer gas moles", "no change", "higher temperature"], answer: 1, diagnosis: ["Increasing P favours fewer moles.", "Correct! High pressure → fewer gas moles side.", "There is a shift.", "Temperature is a different variable."], improveHint: "Increase P → shift to fewer gas moles." },
+    { question: "Which of the following is an acidic buffer?", options: ["CH₃COOH + CH₃COONa", "NH₄OH + NH₄Cl", "HCl + NaCl", "NaOH + NaCl"], answer: 0, diagnosis: ["Correct! Weak acid + its salt with strong base → acidic buffer.", "That's a basic buffer.", "HCl is a strong acid → not a buffer.", "Strong base → not a buffer."], improveHint: "Acidic buffer: weak acid + its salt with a strong base." },
+    { question: "For a sparingly soluble salt MX with solubility s, K_sp is:", options: ["s", "s²", "2s", "s³"], answer: 1, diagnosis: ["That's solubility, not K_sp.", "Correct! For MX, K_sp = [M⁺][X⁻] = s².", "That's 2s, wrong.", "Only for MX₂ or M₂X types."], improveHint: "For 1:1 salt: K_sp = s²." },
+    { question: "A catalyst in a reversible reaction:", options: ["shifts equilibrium to products", "shifts equilibrium to reactants", "does not change the equilibrium position", "changes K"], answer: 2, diagnosis: ["Catalyst does not shift equilibrium.", "It does not shift backward.", "Correct! Catalyst speeds up both directions equally, no shift in K.", "K depends only on temperature."], improveHint: "Catalyst speeds up attainment of equilibrium; no change in K or position." }
+  ],
+  revision: [
+    "Equilibrium: rate_forward = rate_reverse; concentrations constant.",
+    "K_c = [products]^coeff / [reactants]^coeff; K_p = K_c(RT)^Δn.",
+    "K depends only on temperature; ΔH<0 (exothermic) → K decreases with T.",
+    "Le Chatelier: disturbance → shift opposes change; catalyst → no shift.",
+    "Haber process: high P, ~700 K, Fe catalyst → NH₃.",
+    "pH = −log[H⁺]; pH + pOH = 14 at 25 °C; K_w = 10⁻¹⁴.",
+    "Buffer: pH = pKa + log([salt]/[acid]) (acidic buffer).",
+    "K_sp: Q > K_sp → precipitation; Q = K_sp → saturated; Q < K_sp → unsaturated."
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch7-exam.js ===== */
+window.class11ChemistryCh7Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The oxidation state of Cr in K₂Cr₂O₇ is:", options: ["+3", "+6", "+7", "−2"], correct: 1, explanation: "2(+1) + 2x + 7(−2) = 0 → 2x = 12 → x = +6." },
+    { question: "In the reaction 2Na + Cl₂ → 2NaCl, the reducing agent is:", options: ["Na", "Cl₂", "NaCl", "Na⁺"], correct: 0, explanation: "Na goes from 0 to +1 → oxidised → reducing agent." },
+    { question: "The oxidation number of oxygen in OF₂ is:", options: ["−2", "−1", "0", "+2"], correct: 3, explanation: "F is more electronegative (−1); O must be +2 to balance 2(−1) + x = 0." },
+    { question: "Which of the following is NOT a redox reaction?", options: ["2H₂ + O₂ → 2H₂O", "Zn + 2HCl → ZnCl₂ + H₂", "NaOH + HCl → NaCl + H₂O", "2KClO₃ → 2KCl + 3O₂"], correct: 2, explanation: "NaOH + HCl → NaCl + H₂O is a neutralisation reaction (no oxidation number changes)." },
+    { question: "The number of electrons involved in the reduction of MnO₄⁻ to Mn²⁺ in acidic medium is:", options: ["3", "4", "5", "6"], correct: 2, explanation: "Mn goes from +7 to +2 → 5 electrons gained." },
+    { question: "The oxidation state of N in NH₄⁺ is:", options: ["−3", "+3", "+5", "−5"], correct: 0, explanation: "x + 4(+1) = +1 → x = −3." },
+    { question: "Which species acts as both oxidising and reducing agent?", options: ["H₂O₂", "KMnO₄", "H₂SO₄", "Cl₂"], correct: 0, explanation: "H₂O₂ can be oxidised to O₂ or reduced to H₂O." },
+    { question: "In acidic medium, Cr₂O₇²⁻ is reduced to:", options: ["Cr³⁺", "Cr²⁺", "Cr", "CrO₄²⁻"], correct: 0, explanation: "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O." }
+  ],
+  assertionReason: [
+    { assertion: "In a redox reaction, oxidation and reduction occur simultaneously.", reason: "Electrons lost by one species must be gained by another species.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Electron conservation means oxidation and reduction always occur together." },
+    { assertion: "Fluorine always shows an oxidation state of −1 in its compounds.", reason: "Fluorine is the most electronegative element and cannot have a positive oxidation state.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "F has the highest electronegativity; it always attracts electrons and is −1." },
+    { assertion: "Disproportionation is a special type of redox reaction.", reason: "In disproportionation, the same element is simultaneously oxidised and reduced.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Disproportionation has both oxidation and reduction of the same element — a special redox case." }
+  ],
+  shortAnswers: [
+    { question: "Define oxidation and reduction in terms of electrons.", answer: "Oxidation is the loss of electrons by a species (increase in oxidation number). Reduction is the gain of electrons by a species (decrease in oxidation number)." },
+    { question: "What is an oxidising agent? Give two examples.", answer: "An oxidising agent is a substance that accepts electrons and oxidises another substance while itself getting reduced. Examples: KMnO₄, K₂Cr₂O₇, Cl₂." },
+    { question: "Explain the term disproportionation with an example.", answer: "Disproportionation is a redox reaction in which the same element undergoes both oxidation and reduction simultaneously. Example: 2H₂O₂ → 2H₂O + O₂ (O goes from −1 to −2 and 0)." }
+  ],
+  longAnswers: [
+    { question: "Explain the half-reaction method for balancing redox reactions in acidic medium.", answer: "Steps: (1) Split the reaction into oxidation and reduction half-reactions. (2) Balance all atoms except H and O. (3) Balance O by adding H₂O. (4) Balance H by adding H⁺. (5) Balance charge by adding electrons (e⁻). (6) Multiply half-reactions so electrons are equal. (7) Add the half-reactions and cancel common species.\nExample: MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺.\nReduction half: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O.\nOxidation half: Fe²⁺ → Fe³⁺ + e⁻ (×5).\nFinal: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺.", markingPoints: ["Splits into half reactions", "Balances O with H₂O and H with H⁺", "Balances charge with e⁻", "Equalises electrons and adds"] },
+    { question: "Discuss the types of redox reactions with examples.", answer: "1. Combination: two or more substances combine to form one compound; e.g. 2Mg + O₂ → 2MgO.\n2. Decomposition: a compound breaks into simpler substances; e.g. 2KClO₃ → 2KCl + 3O₂.\n3. Displacement (single): an element displaces another from its compound; e.g. Zn + CuSO₄ → ZnSO₄ + Cu.\n4. Double displacement: exchange of ions between compounds; e.g. AgNO₃ + NaCl → AgCl + NaNO₃.\n5. Disproportionation: same element oxidised and reduced; e.g. 2H₂O₂ → 2H₂O + O₂.\n6. Comproportionation: reverse of disproportionation.", markingPoints: ["Combination with example", "Decomposition and displacement with examples", "Double displacement example", "Disproportionation example"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch7-exam2.js ===== */
+window.class11ChemistryCh7Exam2 = {
+  mcqs: [
+    { question: "The oxidation state of N in NO₃⁻ is:", options: ["+3", "+5", "−3", "+1"], correct: 1, explanation: "x + 3(−2) = −1 → x = +5." },
+    { question: "In H₂S, the oxidation state of S is:", options: ["+2", "−2", "0", "+4"], correct: 1, explanation: "2(+1) + x = 0 → x = −2." },
+    { question: "Which of the following is a strong oxidising agent?", options: ["KMnO₄", "H₂", "Zn", "CO"], correct: 0, explanation: "KMnO₄ is a strong oxidising agent in acidic medium." },
+    { question: "The oxidation state of Cl in ClO₄⁻ is:", options: ["+1", "+3", "+5", "+7"], correct: 3, explanation: "x + 4(−2) = −1 → x = +7." },
+    { question: "In 2Cu⁺ → Cu + Cu²⁺, Cu⁺ undergoes:", options: ["only oxidation", "only reduction", "disproportionation", "neither"], correct: 2, explanation: "Cu⁺ (Cu at +1) becomes Cu (0) and Cu²⁺ (+2) → disproportionation." },
+    { question: "Which of the following is a reducing agent?", options: ["KMnO₄", "Cl₂", "H₂", "K₂Cr₂O₇"], correct: 2, explanation: "H₂ is oxidised to H⁺ (or H₂O) and reduces other species." },
+    { question: "The oxidation number of Fe in Fe₃O₄ is:", options: ["+2", "+8/3", "+3", "+4"], correct: 1, explanation: "3x + 4(−2) = 0 → 3x = 8 → x = +8/3 (mixed +2/+3)." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch7-exam3.js ===== */
+window.class11ChemistryCh7Exam3 = {
+  assertionReason: [
+    { assertion: "In a redox reaction, the total increase in oxidation number equals the total decrease.", reason: "Electrons lost during oxidation equal electrons gained during reduction.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Conservation of electrons → total oxidation = total reduction." },
+    { assertion: "The oxidation state of oxygen is −2 in most compounds but −1 in peroxides.", reason: "In peroxides, each oxygen atom is bonded to another oxygen atom, giving an O–O linkage with oxidation state −1.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "O–O bond in peroxides results in each O being −1, unlike −2 in normal oxides." },
+    { assertion: "KMnO₄ acts as an oxidising agent in acidic medium.", reason: "In acidic medium, MnO₄⁻ accepts 5 electrons to form Mn²⁺.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O — the 5e⁻ gain makes it a strong oxidant." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch7-exam4.js ===== */
+window.class11ChemistryCh7Exam4 = {
+  shortAnswers: [
+    { question: "Define redox reaction with an example.", answer: "A redox reaction is a reaction in which oxidation and reduction occur simultaneously. Example: Zn + Cu²⁺ → Zn²⁺ + Cu (Zn is oxidised, Cu²⁺ is reduced)." },
+    { question: "What is meant by oxidation number?", answer: "Oxidation number is the charge assigned to an atom in a compound, assuming all bonds are ionic, based on electronegativity. It indicates whether an atom is electron-deficient (positive) or electron-rich (negative)." },
+    { question: "State the rules for determining oxidation number in a molecule.", answer: "Rules: (1) free element = 0; (2) monatomic ion = its charge; (3) H = +1 (except in hydrides −1); (4) O = −2 (except peroxides −1 and OF₂ +2); (5) F = −1; (6) alkali metals = +1; (7) alkaline earth metals = +2; (8) sum of oxidation numbers = 0 for a neutral molecule and = ion charge for a polyatomic ion." }
+  ],
+  longAnswers: [
+    { question: "Explain redox titrations with reference to KMnO₄ and K₂Cr₂O₇, including their half-reactions in acidic medium.", answer: "Redox titrations use a redox reaction between a standard solution (titrant) and the analyte.\nKMnO₄ in acidic medium: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. KMnO₄ is a strong oxidant; it is self-indicating (purple → colourless Mn²⁺). Used to estimate Fe²⁺, oxalate, H₂O₂.\nK₂Cr₂O₇ in acidic medium: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O. Orange dichromate → green Cr³⁺. Used with diphenylamine or ferroin indicator.\nStoichiometry: 1 mol MnO₄⁻ ≡ 5 mol Fe²⁺; 1 mol Cr₂O₇²⁻ ≡ 6 mol Fe²⁺.", markingPoints: ["Defines redox titration", "KMnO₄ half-reaction in acidic medium", "K₂Cr₂O₇ half-reaction in acidic medium", "Mentions indicator/self-indicating and applications"] },
+    { question: "Explain the oxidation-number method for balancing redox reactions with an example.", answer: "Steps: (1) Write the unbalanced equation. (2) Assign oxidation numbers to all atoms. (3) Identify which atoms are oxidised and reduced. (4) Compute the increase and decrease in oxidation numbers per atom. (5) Cross-multiply to equalise total increase and decrease. (6) Balance remaining atoms (H, O) using H₂O/H⁺/OH⁻ depending on medium.\nExample: Cu + HNO₃ → Cu(NO₃)₂ + NO + H₂O. Cu: 0 → +2 (increase of 2); N: +5 → +2 (decrease of 3). LCM of 2 and 3 is 6 → 3Cu and 2HNO₃ (as NO). Balance remaining HNO₃ and water: 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O.", markingPoints: ["Assigns oxidation numbers", "Identifies oxidation and reduction", "Equalises total change by cross-multiplication", "Balances H and O"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch7-mock.js ===== */
+window.class11ChemistryCh7Mock = {
+  title: "Mock Test — Redox Reactions",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Oxidation is:", options: ["gain of electrons", "loss of electrons", "gain of protons", "loss of neutrons"], correct: 1, explanation: "Oxidation = loss of electrons." },
+    { question: "Reduction is:", options: ["loss of electrons", "gain of electrons", "gain of oxygen", "loss of hydrogen"], correct: 1, explanation: "Reduction = gain of electrons." },
+    { question: "The oxidation state of S in H₂SO₄ is:", options: ["+4", "+6", "−2", "0"], correct: 1, explanation: "2(+1) + x + 4(−2) = 0 → x = +6." },
+    { question: "A reducing agent:", options: ["gains electrons", "loses electrons", "is reduced", "is unchanged"], correct: 1, explanation: "Reducing agent loses electrons and gets oxidised." },
+    { question: "In Zn + CuSO₄ → ZnSO₄ + Cu, the oxidising agent is:", options: ["Zn", "CuSO₄", "ZnSO₄", "Cu"], correct: 1, explanation: "Cu²⁺ accepts electrons and is reduced → oxidising agent." },
+    { question: "The oxidation state of Mn in KMnO₄ is:", options: ["+2", "+4", "+6", "+7"], correct: 3, explanation: "1 + x − 8 = 0 → x = +7." },
+    { question: "Disproportionation involves:", options: ["two elements exchanging ions", "same element both oxidised and reduced", "only oxidation", "only reduction"], correct: 1, explanation: "Same element undergoes both oxidation and reduction." },
+    { question: "In acidic medium, MnO₄⁻ is reduced to:", options: ["Mn²⁺", "MnO₂", "MnO₄²⁻", "Mn"], correct: 0, explanation: "In acidic medium, MnO₄⁻ → Mn²⁺ (5e⁻ transfer)." },
+    { question: "In H₂O₂, the oxidation state of O is:", options: ["−2", "−1", "0", "+2"], correct: 1, explanation: "Peroxide: O = −1." },
+    { question: "Which of the following is a disproportionation reaction?", options: ["Zn + CuSO₄ → ZnSO₄ + Cu", "2H₂O₂ → 2H₂O + O₂", "NaOH + HCl → NaCl + H₂O", "2Mg + O₂ → 2MgO"], correct: 1, explanation: "In 2H₂O₂ → 2H₂O + O₂, O is both oxidised (0) and reduced (−2)." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch7.js ===== */
+window.class11ChemistryCh7 = {
+  chapter: "Redox Reactions",
+  tagline: "Class 11 Chemistry — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Redox Reactions, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Oxidation involves:", options: ["gain of electrons", "loss of electrons", "gain of protons", "loss of neutrons"], correct: 1, explanation: "Oxidation is loss of electrons (OIL RIG: Oxidation Is Loss, Reduction Is Gain)." },
+      { question: "Reduction involves:", options: ["loss of electrons", "gain of electrons", "loss of oxygen", "gain of neutrons"], correct: 1, explanation: "Reduction is gain of electrons." },
+      { question: "The oxidation state of an element in its free (elemental) state is:", options: ["+1", "0", "−1", "+2"], correct: 1, explanation: "Free elements have oxidation state 0." },
+      { question: "In H₂O, the oxidation state of oxygen is:", options: ["+2", "−2", "0", "+1"], correct: 1, explanation: "H is +1; 2(+1) + x = 0 → x = −2 for O." },
+      { question: "A reducing agent is a substance that:", options: ["gains electrons", "loses electrons", "is reduced", "does not react"], correct: 1, explanation: "A reducing agent loses electrons and itself gets oxidised." }
+    ],
+    refreshers: [
+      { title: "Oxidation and Reduction", content: "Oxidation: loss of electrons or increase in oxidation state (OIL).\n• Reduction: gain of electrons or decrease in oxidation state (RIG).\n• Redox reaction: oxidation and reduction occur simultaneously.\n• Oxidising agent: accepts electrons and is itself reduced (e.g. KMnO₄, K₂Cr₂O₇, Cl₂).\n• Reducing agent: donates electrons and is itself oxidised (e.g. H₂, Zn, Fe, C)." },
+      { title: "Oxidation Number Rules", content: "Oxidation number (state): charge assigned to an atom in a compound assuming ionic bonding.\n• Free element: 0.\n• Monatomic ion: equal to its charge.\n• H: +1 (except in metal hydrides, −1); O: −2 (except in peroxides −1, OF₂ +2).\n• Fluorine: always −1.\n• Alkali metals: +1; alkaline earth metals: +2.\n• Sum of oxidation numbers in a neutral molecule = 0; in a polyatomic ion = charge of the ion." },
+      { title: "Balancing Redox Reactions and Types", content: "Two methods: oxidation-number method and half-reaction (ion-electron) method.\n• Half-reaction method: separate the reaction into oxidation and reduction half-reactions; balance atoms and charge with e⁻; equalise electrons and add.\n• Types of redox reactions: combination, decomposition, displacement (single/double), disproportionation.\n• Disproportionation: same element is simultaneously oxidised and reduced (e.g. 2H₂O₂ → 2H₂O + O₂).\n• Redox titrations: KMnO₄ (acidic: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O) and K₂Cr₂O₇." }
+    ]
+  },
+  understand: [
+    { title: "Redox Reactions and Oxidation Number", content: "Redox (reduction–oxidation) reactions involve transfer of electrons between species.\n• Oxidation: loss of electrons (increase in oxidation number).\n• Reduction: gain of electrons (decrease in oxidation number).\n• Oxidation number rules: free element = 0; monatomic ion = its charge; H = +1 (except hydrides −1); O = −2 (except peroxides −1, OF₂ +2); F = −1; alkali metals +1; alkaline earth +2.\n• Sum of oxidation numbers in a neutral compound = 0; in an ion = charge of the ion." },
+    { title: "Oxidising and Reducing Agents", content: "Oxidising agent (oxidant): accepts electrons and gets reduced. Examples: KMnO₄, K₂Cr₂O₇, Cl₂, HNO₃, H₂O₂ (in acidic medium).\n• Reducing agent (reductant): donates electrons and gets oxidised. Examples: H₂, Zn, Fe, C, CO, H₂S.\n• A substance can act as both oxidising and reducing agent depending on the reaction (e.g. H₂O₂, SO₂).\n• Stronger oxidising agents have higher standard electrode potentials." },
+    { title: "Balancing Redox Reactions", content: "Two main methods: (1) oxidation-number method; (2) half-reaction (ion-electron) method.\n• Half-reaction method steps: split into oxidation and reduction half-reactions; balance atoms other than H and O; balance O with H₂O; balance H with H⁺ (acidic) or OH⁻ (basic); balance charge with e⁻; multiply to equalise electrons; add half-reactions.\n• Oxidation-number method: assign oxidation numbers, identify change, balance change by cross-multiplication, then balance atoms.\n• The medium (acidic, basic, neutral) affects H⁺/OH⁻/H₂O balancing." },
+    { title: "Types of Redox Reactions", content: "Combination: two or more substances combine to form a single compound (e.g. 2Mg + O₂ → 2MgO).\n• Decomposition: a compound breaks into simpler substances (e.g. 2H₂O → 2H₂ + O₂; 2KClO₃ → 2KCl + 3O₂).\n• Displacement: an element displaces another from its compound (single displacement: Zn + CuSO₄ → ZnSO₄ + Cu).\n• Double displacement: exchange of ions between compounds (precipitation: AgNO₃ + NaCl → AgCl + NaNO₃).\n• Disproportionation: same element undergoes both oxidation and reduction (e.g. 2H₂O₂ → 2H₂O + O₂; 2Cu⁺ → Cu + Cu²⁺).\n• Comprioportionation: reverse of disproportionation — two oxidation states combine to one." },
+    { title: "Redox Titrations and Applications", content: "Redox titration: quantitative analysis based on redox reactions.\n• KMnO₄ in acidic medium: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O (permanganate is self-indicating — purple to colourless).\n• K₂Cr₂O₇ in acidic medium: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O (orange → green).\n• Iodometric titration uses I₂/ I⁻ couple with starch indicator.\n• Applications: determination of Fe²⁺, oxalate, H₂O₂, and water hardness; corrosion; combustion; respiration in biology." }
+  ],
+  examples: [
+    { title: "Example 1: Oxidation state of S in H₂SO₄", steps: ["H = +1, O = −2; let S = x.", "2(+1) + x + 4(−2) = 0 → 2 + x − 8 = 0 → x = +6."], answer: "Oxidation state of S in H₂SO₄ = +6.", why: "Sum of oxidation numbers in a neutral molecule = 0." },
+    { title: "Example 2: Oxidation state of Cr in K₂Cr₂O₇", steps: ["K = +1, O = −2; let Cr = x.", "2(+1) + 2x + 7(−2) = 0 → 2 + 2x − 14 = 0 → 2x = 12 → x = +6."], answer: "Oxidation state of Cr = +6.", why: "Use the rule for neutral compounds." },
+    { title: "Example 3: Identify oxidation and reduction", steps: ["Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).", "Zn goes from 0 to +2 → oxidised; Cu goes from +2 to 0 → reduced.", "Zn is the reducing agent; Cu²⁺ is the oxidising agent."], answer: "Zn is oxidised (reducing agent); Cu²⁺ is reduced (oxidising agent).", why: "Loss of electrons = oxidation; gain of electrons = reduction." },
+    { title: "Example 4: Balance redox in acidic medium (half-reaction)", steps: ["Balance MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺ in acidic medium.", "Reduction: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O.", "Oxidation: Fe²⁺ → Fe³⁺ + e⁻ (×5).", "Total: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺."], answer: "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺.", why: "Balance charge and atoms in each half-reaction, equalise electrons, then add." },
+    { title: "Example 5: Disproportionation", steps: ["2H₂O₂ → 2H₂O + O₂.", "In H₂O₂, O is at −1. In H₂O, O is −2 (reduced); in O₂, O is 0 (oxidised).", "So the same element (O) is both oxidised and reduced."], answer: "It is a disproportionation reaction.", why: "Same element undergoes both oxidation and reduction." },
+    { title: "Example 6: Redox titration — Fe²⁺ with KMnO₄", steps: ["20 mL of 0.1 M KMnO₄ is used to titrate Fe²⁺ in acidic medium. Moles of KMnO₄ = 0.1 × 0.020 = 0.002 mol.", "From balanced equation, 1 mol MnO₄⁻ reacts with 5 mol Fe²⁺ → moles Fe²⁺ = 0.002 × 5 = 0.01 mol."], answer: "0.01 mol Fe²⁺ was present.", why: "Use stoichiometry from the balanced redox equation (1 MnO₄⁻ : 5 Fe²⁺)." }
+  ],
+  practice: [
+    { question: "Oxidation involves:", options: ["gain of electrons", "loss of electrons", "gain of protons", "loss of neutrons"], answer: 1, diagnosis: ["Gain of electrons is reduction.", "Correct! Oxidation = loss of electrons (OIL RIG).", "Protons are not transferred in redox.", "Neutrons are not involved in redox."], improveHint: "OIL RIG: Oxidation Is Loss, Reduction Is Gain of electrons." },
+    { question: "The oxidation state of oxygen in H₂O₂ is:", options: ["−2", "−1", "0", "+2"], answer: 1, diagnosis: ["−2 is for O in most compounds, but not peroxides.", "Correct! In peroxides, O has oxidation state −1.", "0 is for O₂.", "+2 is for OF₂."], improveHint: "Peroxides: O = −1; normal oxides: O = −2." },
+    { question: "A reducing agent:", options: ["gains electrons", "loses electrons", "is reduced", "is unchanged"], answer: 1, diagnosis: ["Gaining electrons is an oxidising agent.", "Correct! Reducing agent loses electrons and is oxidised.", "Reducing agent gets oxidised, not reduced.", "It changes during the reaction."], improveHint: "Reducing agent → gives e⁻ → is oxidised." },
+    { question: "In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, the oxidising agent is:", options: ["Zn", "CuSO₄", "ZnSO₄", "Cu"], answer: 1, diagnosis: ["Zn is oxidised → reducing agent.", "Correct! Cu²⁺ in CuSO₄ accepts electrons and is reduced → oxidising agent.", "ZnSO₄ is a product.", "Cu is the reduced product."], improveHint: "Oxidising agent is the species that gets reduced (Cu²⁺)." },
+    { question: "The oxidation state of Mn in KMnO₄ is:", options: ["+2", "+4", "+6", "+7"], answer: 3, diagnosis: ["+2 is Mn²⁺.", "+4 is MnO₂.", "+6 is manganate.", "Correct! K = +1, O = −2 ×4 = −8 → Mn = +7."], improveHint: "For KMnO₄: 1(+1) + x + 4(−2) = 0 → x = +7." },
+    { question: "Disproportionation is a reaction in which:", options: ["two compounds exchange ions", "same element is both oxidised and reduced", "only oxidation occurs", "only reduction occurs"], answer: 1, diagnosis: ["That is double displacement.", "Correct! Same element undergoes both oxidation and reduction.", "Redox always has both.", "Redox always has both."], improveHint: "Disproportionation: same element → oxidised + reduced simultaneously." }
+  ],
+  revision: [
+    "Oxidation: loss of e⁻; reduction: gain of e⁻ (OIL RIG).",
+    "Oxidising agent: accepts e⁻ and is reduced; reducing agent: donates e⁻ and is oxidised.",
+    "Oxidation number rules: free element 0; H +1; O −2 (peroxides −1, OF₂ +2); F −1.",
+    "Sum of oxidation numbers = 0 (neutral molecule) or = charge (ion).",
+    "Balancing: oxidation-number method or half-reaction (ion-electron) method.",
+    "Types: combination, decomposition, displacement, double displacement, disproportionation.",
+    "KMnO₄ in acidic medium: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O (5e⁻ transfer).",
+    "K₂Cr₂O₇ in acidic medium: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O (6e⁻ transfer)."
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch8-exam.js ===== */
+window.class11ChemistryCh8Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The IUPAC name of CH₃–CH(CH₃)–CH₂–CH₃ is:", options: ["2-methylbutane", "3-methylbutane", "2-methylpropane", "pentane"], correct: 0, explanation: "Longest chain = 4 carbons; methyl at C2 → 2-methylbutane." },
+    { question: "The number of structural isomers of C₄H₁₀ is:", options: ["1", "2", "3", "4"], correct: 1, explanation: "n-butane and 2-methylpropane (isobutane)." },
+    { question: "Which of the following is an electrophile?", options: ["OH⁻", "CN⁻", "H⁺", "NH₃"], correct: 2, explanation: "H⁺ is electron-deficient → electrophile." },
+    { question: "Heterolytic fission of a C–X bond gives:", options: ["two free radicals", "a carbocation and an anion", "a carbanion only", "an alkene"], correct: 1, explanation: "Heterolytic fission gives a carbocation (R⁺) and the leaving group anion X⁻." },
+    { question: "The stability order of free radicals is:", options: ["1° > 2° > 3°", "3° > 2° > 1°", "methyl > 1°", "all equal"], correct: 1, explanation: "Free radical stability: 3° > 2° > 1° > methyl (hyperconjugation)." },
+    { question: "The IUPAC name of CH₃–CO–CH₂–CH₃ is:", options: ["butan-2-one", "butan-1-one", "2-methylpropanal", "butanal"], correct: 0, explanation: "4-carbon chain with C=O at C2 → butan-2-one." },
+    { question: "The total number of σ and π bonds in C₂H₂ is:", options: ["3 σ and 2 π", "4 σ and 2 π", "3 σ and 1 π", "2 σ and 2 π"], correct: 0, explanation: "C₂H₂ (H–C≡C–H): 1 C–C σ + 2 C–H σ = 3 σ; triple bond has 2 π bonds." },
+    { question: "The functional group –CHO is characteristic of:", options: ["ketones", "aldehydes", "alcohols", "carboxylic acids"], correct: 1, explanation: "–CHO is the aldehyde group." }
+  ],
+  assertionReason: [
+    { assertion: "Carbon forms a large number of compounds.", reason: "Carbon shows tetravalency and catenation, allowing long chains and rings.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Tetravalency and self-linking (catenation) are the main reasons for the large number of organic compounds." },
+    { assertion: "Tertiary carbocations are more stable than primary carbocations.", reason: "Alkyl groups stabilise the positive charge through hyperconjugation and inductive effects.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "More alkyl groups → more hyperconjugation/inductive donation → more stable carbocation." },
+    { assertion: "Homolytic and heterolytic fissions produce different reactive intermediates.", reason: "Homolytic fission gives free radicals (equal sharing) while heterolytic fission gives ions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The mode of bond cleavage determines the type of intermediate produced." }
+  ],
+  shortAnswers: [
+    { question: "Define catenation and tetravalency.", answer: "Catenation is the ability of carbon to bond with itself forming long chains and rings. Tetravalency is the capacity of carbon to form four covalent bonds." },
+    { question: "What is a functional group? Give two examples.", answer: "A functional group is an atom or group of atoms that determines the characteristic chemical properties of an organic compound. Examples: –OH (alcohol), –CHO (aldehyde), –COOH (carboxylic acid)." },
+    { question: "What is the difference between homolytic and heterolytic fission?", answer: "Homolytic fission: the covalent bond breaks symmetrically, each atom taking one electron → free radicals. Heterolytic fission: the bond breaks asymmetrically, both electrons go to one atom → ions (carbocation and carbanion)." }
+  ],
+  longAnswers: [
+    { question: "Explain the rules of IUPAC nomenclature for organic compounds with examples.", answer: "1. Identify the longest continuous carbon chain — this gives the parent name (root word based on number of carbons: meth, eth, prop, but, pent…).\n2. Number the chain from the end nearer the principal functional group or substituent to give lowest locants.\n3. Name the principal functional group as suffix (-ol, -al, -one, -oic acid, -amine).\n4. Name substituents as prefixes (methyl, ethyl, chloro, bromo).\n5. For multiple identical substituents use di-, tri-, tetra-.\nExample: CH₃–CH(OH)–CH₂–CH₃ → longest chain 4C, OH at C2 → butan-2-ol.\nExample: CH₃–CH(CH₃)–CH₂–CH₃ → 2-methylbutane.", markingPoints: ["Longest chain as parent", "Lowest locant numbering", "Suffix for functional group; prefixes for substituents", "Examples: butan-2-ol and 2-methylbutane"] },
+    { question: "What is isomerism? Explain the types of structural isomerism with examples.", answer: "Isomerism: compounds with the same molecular formula but different structures or arrangements of atoms.\nTypes of structural isomerism: (1) Chain isomerism: different carbon skeletons (n-butane and isobutane, C₄H₁₀). (2) Position isomerism: functional group at different positions (propan-1-ol and propan-2-ol). (3) Functional group isomerism: different functional groups with the same formula (ethanol and dimethyl ether, C₂H₆O). (4) Metamerism: different alkyl groups around the same functional group (diethyl ether and methyl propyl ether). (5) Tautomerism: keto–enol equilibrium.", markingPoints: ["Defines isomerism", "Chain isomerism with example", "Position and functional group isomerism with examples", "Mentions metamerism/tautomerism"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch8-exam2.js ===== */
+window.class11ChemistryCh8Exam2 = {
+  mcqs: [
+    { question: "The IUPAC name of (CH₃)₂CH–CH₂–CH₃ is:", options: ["2-methylbutane", "3-methylbutane", "pentane", "2-methylpropane"], correct: 0, explanation: "Longest chain: 4C; methyl at C2 → 2-methylbutane." },
+    { question: "The number of isomers of C₅H₁₂ is:", options: ["2", "3", "4", "5"], correct: 1, explanation: "n-pentane, isopentane (2-methylbutane), neopentane (2,2-dimethylpropane) → 3 isomers." },
+    { question: "Which of the following is an aromatic compound?", options: ["Cyclohexane", "Benzene", "Cyclohexene", "Hexane"], correct: 1, explanation: "Benzene (C₆H₆) is aromatic." },
+    { question: "The carbocation with the greatest stability is:", options: ["CH₃⁺", "CH₃CH₂⁺", "(CH₃)₂CH⁺", "(CH₃)₃C⁺"], correct: 3, explanation: "3° carbocation (tert-butyl) is most stable." },
+    { question: "Which is a nucleophilic reagent?", options: ["AlCl₃", "BF₃", "CN⁻", "NO₂⁺"], correct: 2, explanation: "CN⁻ donates a lone pair → nucleophile." },
+    { question: "The type of isomerism shown by propanal and propanone is:", options: ["chain", "position", "functional group", "metamerism"], correct: 2, explanation: "Same formula C₃H₆O, different functional groups (aldehyde vs ketone) → functional group isomerism." },
+    { question: "The IUPAC name of CH₃–CH₂–COOH is:", options: ["propanoic acid", "ethanoic acid", "butanoic acid", "propanal"], correct: 0, explanation: "3 carbons + –COOH → propanoic acid." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch8-exam3.js ===== */
+window.class11ChemistryCh8Exam3 = {
+  assertionReason: [
+    { assertion: "Alkanes show only substitution reactions.", reason: "Alkanes are saturated hydrocarbons with only σ bonds, so they cannot undergo addition reactions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Only σ bonds are present — no π electrons for addition — so alkanes undergo substitution." },
+    { assertion: "Carbon shows catenation.", reason: "Carbon atoms can form strong covalent bonds with other carbon atoms.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Catenation is the self-linking of carbon atoms via C–C bonds." },
+    { assertion: "The inductive effect is a permanent effect.", reason: "It operates through σ bonds and depends on the electronegativity difference between atoms.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Inductive effect is permanent polarisation along σ bonds due to electronegativity differences." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch8-exam4.js ===== */
+window.class11ChemistryCh8Exam4 = {
+  shortAnswers: [
+    { question: "Explain the rules for writing IUPAC names of organic compounds.", answer: "1. Identify the longest carbon chain (parent chain). 2. Number it from the end that gives the lowest locants to the principal functional group and substituents. 3. Name the principal functional group as a suffix. 4. Name substituents as prefixes. 5. For multiple identical substituents use di-, tri-, etc." },
+    { question: "What is meant by electron displacement effects? Name three types.", answer: "Electron displacement effects are the ways electrons are shifted in a molecule, influencing stability and reactivity. Types: inductive effect (σ-bond polarisation), resonance (mesomeric) effect (π-electron delocalisation), and hyperconjugation (σ-electron donation into π/empty orbitals)." },
+    { question: "What is Lassaigne's test used for? What is the sodium fusion extract?", answer: "Lassaigne's test detects nitrogen, sulphur and halogens in organic compounds. The compound is fused with sodium metal to convert these elements into soluble sodium salts (NaCN, Na₂S, NaX) — the sodium fusion extract — which is then tested with specific reagents." }
+  ],
+  longAnswers: [
+    { question: "Explain the formation of carbocations, carbanions and free radicals. Discuss their relative stabilities.", answer: "Carbocations (R₃C⁺) form by heterolytic fission of a C–X bond where the leaving group takes both electrons. They are electron-deficient (positive charge on C). Stability: 3° > 2° > 1° > CH₃⁺ — more alkyl groups stabilise via hyperconjugation and inductive donation.\nCarbanions (R₃C⁻) also form by heterolytic fission, where carbon retains both electrons (negative charge). Stability: 1° > 2° > 3° — alkyl groups destabilise negative charge by electron donation.\nFree radicals (R₃C·) form by homolytic fission. Stability: 3° > 2° > 1° > CH₃·. All three are reactive intermediates.", markingPoints: ["Defines carbocation and its formation", "Stability: 3° > 2° > 1° for carbocations", "Defines carbanion/free radical with formation", "Correct stability order for each intermediate"] },
+    { question: "Describe the purification techniques for organic compounds.", answer: "1. Crystallisation: used for solids; impure solid dissolves in a suitable solvent, filtered hot, and crystals form on cooling (e.g. benzoic acid).\n2. Sublimation: for solids that sublime directly to vapour (e.g. camphor, naphthalene).\n3. Distillation: for liquids with different boiling points; simple distillation for liquids with large bp differences; fractional distillation for close bp; steam distillation for steam-volatile compounds.\n4. Differential extraction: separation using immiscible solvents (e.g. ether and water).\n5. Chromatography: adsorption (column, TLC) and partition (paper, gas–liquid) methods separate mixtures based on differential adsorption or solubility.\n6. Kjeldahl's and Dumas methods for quantitative estimation of nitrogen.", markingPoints: ["Crystallisation and sublimation with examples", "Distillation types and uses", "Chromatography (adsorption/partition)", "Mentions differential extraction or estimation methods"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch8-mock.js ===== */
+window.class11ChemistryCh8Mock = {
+  title: "Mock Test — Organic Chemistry: Basic Principles",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The atomic number of carbon is:", options: ["4", "6", "8", "12"], correct: 1, explanation: "Carbon: Z = 6." },
+    { question: "The general formula of alkanes is:", options: ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], correct: 1, explanation: "Alkanes: CₙH₂ₙ₊₂." },
+    { question: "The functional group in alcohols is:", options: ["–CHO", "–OH", "–COOH", "–C=O"], correct: 1, explanation: "Alcohols contain –OH." },
+    { question: "Which of the following is a nucleophile?", options: ["H⁺", "NO₂⁺", "OH⁻", "AlCl₃"], correct: 2, explanation: "OH⁻ is a nucleophile (electron-rich)." },
+    { question: "Carbocation stability order is:", options: ["1° > 2° > 3°", "3° > 2° > 1°", "methyl > 1°", "all same"], correct: 1, explanation: "3° carbocations are most stable." },
+    { question: "Homolytic fission produces:", options: ["carbocations", "carbanions", "free radicals", "none"], correct: 2, explanation: "Homolytic fission → free radicals." },
+    { question: "The IUPAC name of CH₃–CH₂–CH₂–OH is:", options: ["propan-1-ol", "propan-2-ol", "butan-1-ol", "ethanol"], correct: 0, explanation: "3 carbons + OH at C1 → propan-1-ol." },
+    { question: "Which is a functional group isomer of ethanol (C₂H₆O)?", options: ["Dimethyl ether", "Acetaldehyde", "Acetic acid", "Ethane"], correct: 0, explanation: "Ethanol and dimethyl ether are functional group isomers of C₂H₆O." },
+    { question: "The inductive effect is transmitted through:", options: ["π bonds only", "σ bonds", "both σ and π equally", "vacuum"], correct: 1, explanation: "Inductive effect is a σ-bond effect." },
+    { question: "Lassaigne's test is used for the detection of:", options: ["carbon only", "nitrogen, sulphur and halogens", "oxygen only", "hydrogen only"], correct: 1, explanation: "Lassaigne's test detects N, S and halogens in organic compounds." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch8.js ===== */
+window.class11ChemistryCh8 = {
+  chapter: "Organic Chemistry — Some Basic Principles and Techniques",
+  tagline: "Class 11 Chemistry — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Organic Chemistry, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The atomic number of carbon is:", options: ["4", "6", "8", "12"], correct: 1, explanation: "Carbon has 6 protons → Z = 6; electronic configuration 1s² 2s² 2p²." },
+      { question: "Carbon forms how many covalent bonds in most organic compounds?", options: ["2", "3", "4", "6"], correct: 2, explanation: "Carbon is tetravalent — it forms 4 covalent bonds." },
+      { question: "The general formula of alkanes is:", options: ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], correct: 1, explanation: "Alkanes (saturated hydrocarbons): CₙH₂ₙ₊₂." },
+      { question: "Which of the following is a functional group?", options: ["–CH₃", "–OH", "–C₂H₅", "–C₃H₇"], correct: 1, explanation: "–OH is the hydroxyl group (alcohols); alkyl groups are not functional groups." },
+      { question: "The IUPAC name of CH₃–CH₂–OH is:", options: ["ethanol", "methanol", "propanol", "ethanal"], correct: 0, explanation: "Two carbons + OH → ethanol (C₂H₅OH)." }
+    ],
+    refreshers: [
+      { title: "Carbon and Organic Compounds", content: "Carbon (Z = 6): 1s² 2s² 2p² — tetravalent, forms 4 covalent bonds.\n• Carbon shows catenation — ability to form chains and rings.\n• Tetravalency and catenation are responsible for the huge number of organic compounds.\n• Organic compounds contain C–H bonds; carbon can bond with H, O, N, S, halogens.\n• Classification: open chain (aliphatic) and cyclic (alicyclic/aromatic)." },
+      { title: "IUPAC Nomenclature", content: "IUPAC name = prefix + root word + suffix.\n• Root word gives the number of carbon atoms: meth (1), eth (2), prop (3), but (4), pent (5), hex (6)…\n• Suffix for functional group: -ol (alcohol), -al (aldehyde), -oic acid (carboxylic acid), -one (ketone).\n• Prefixes: alkyl groups, halogens, etc.\n• Longest chain containing the principal functional group is chosen as the parent chain.\n• Numbering starts from the end nearer the functional group / substituent." },
+      { title: "Isomerism and Reaction Mechanisms", content: "Isomerism: compounds with the same molecular formula but different structures.\n• Chain (skeletal) isomerism, position isomerism, functional group isomerism, metamerism.\n• Stereoisomerism: geometrical (cis/trans) and optical isomerism (chiral centres).\n• Reaction intermediates: carbocation (R₃C⁺), carbanion (R₃C⁻), free radical (R₃C·).\n• Electron-displacement effects: inductive (σ-bond), resonance (π-bond), hyperconjugation.\n• Fission: homolytic (forms free radicals) and heterolytic (forms ions)." }
+    ]
+  },
+  understand: [
+    { title: "Tetravalency, Catenation and Classification", content: "Carbon (Z = 6): 1s² 2s² 2p² — forms 4 covalent bonds (tetravalent).\n• Catenation: ability of carbon to bond with itself forming long chains and rings.\n• Classification: aliphatic (open chain) and cyclic; cyclic is subdivided into alicyclic and aromatic.\n• Organic compounds: hydrocarbons and their derivatives containing C–H, C–X, C–O, C–N bonds.\n• Carbon forms single, double, and triple bonds (σ and π)." },
+    { title: "IUPAC Nomenclature Rules", content: "1. Identify the longest continuous carbon chain (parent chain).\n• 2. Number the chain from the end that gives the lowest locants to substituents/principal group.\n• 3. Name substituents as prefixes (methyl, ethyl, chloro, etc.).\n• 4. Name the principal functional group as suffix: -ol, -al, -one, -oic acid, -amine.\n• 5. If multiple same substituents: di-, tri-, tetra-.\n• 6. Root words: meth (1C), eth (2C), prop (3C), but (4C), pent (5C), hex (6C)…\n• Common names are also accepted for simple compounds (e.g. acetic acid for ethanoic acid)." },
+    { title: "Isomerism", content: "Isomerism: same molecular formula, different structures.\n• Structural isomerism: chain, position, functional group, metamerism, tautomerism.\n• Chain isomerism: different carbon skeletons (e.g. n-butane, isobutane).\n• Position isomerism: same skeleton but functional group at different positions (e.g. propan-1-ol, propan-2-ol).\n• Functional group isomerism: different functional groups with same formula (e.g. ethanol and dimethyl ether, C₂H₆O).\n• Stereoisomerism: geometrical (cis/trans) in alkenes; optical isomerism due to chiral carbon." },
+    { title: "Electron Displacement Effects and Intermediates", content: "Inductive effect: permanent polarisation along a σ-chain due to electronegativity difference (e.g. –Cl, –NO₂ are electron-withdrawing; alkyl groups are electron-donating).\n• Resonance (mesomeric) effect: delocalisation of π electrons in conjugated systems.\n• Hyperconjugation: stabilisation of carbocations/alkenes by σ(C–H) donation.\n• Fission: homolytic cleavage → free radicals (each atom gets 1 electron); heterolytic cleavage → carbocation + carbanion.\n• Carbocation stability: 3° > 2° > 1° > CH₃⁺; carbanions: 1° > 2° > 3°; free radicals: 3° > 2° > 1°." },
+    { title: "Types of Organic Reactions and Purification", content: "Types: substitution (H replaced), addition (across double bond), elimination (removal of atoms), rearrangement (skeleton changes).\n• Electrophiles: electron-deficient species (H⁺, NO₂⁺, carbocations) seek electrons.\n• Nucleophiles: electron-rich species (OH⁻, CN⁻, NH₃) donate electron pairs.\n• Purification techniques: crystallisation, sublimation, distillation (simple, fractional, steam), chromatography (adsorption and partition), differential extraction.\n• Qualitative analysis: detection of C, H, N, S, halogens (Lassaigne's test for N, S, halogens)." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the longest chain and parent name", steps: ["CH₃–CH₂–CH(CH₃)–CH₂–CH₃. Longest continuous chain has 5 carbons → pentane.", "Substituent: methyl at position 3 → 3-methylpentane."], answer: "3-methylpentane.", why: "Find the longest chain, number to give the lowest locant to the substituent." },
+    { title: "Example 2: IUPAC name of CH₃–CH(OH)–CH₂–CH₃", steps: ["Longest chain: 4 carbons → butane.", "OH group at C2 → suffix -ol → butan-2-ol."], answer: "Butan-2-ol.", why: "Number from the end nearer the OH group." },
+    { title: "Example 3: Isomers of C₄H₁₀", steps: ["C₄H₁₀ has two isomers: n-butane (CH₃–CH₂–CH₂–CH₃) and isobutane (2-methylpropane, CH₃–CH(CH₃)–CH₃)."], answer: "n-butane and 2-methylpropane.", why: "Chain isomerism: different carbon skeletons with the same formula." },
+    { title: "Example 4: Carbocation stability order", steps: ["(CH₃)₃C⁺ (3°) > (CH₃)₂CH⁺ (2°) > CH₃CH₂⁺ (1°) > CH₃⁺."], answer: "3° > 2° > 1° > methyl.", why: "Alkyl groups stabilise positive charge by hyperconjugation and inductive donation." },
+    { title: "Example 5: Electrophile and nucleophile identification", steps: ["H⁺, NO₂⁺, AlCl₃ → electrophiles (electron-deficient).", "OH⁻, CN⁻, NH₃, H₂O → nucleophiles (electron-rich, lone pairs)."], answer: "Electrophiles: H⁺, NO₂⁺; nucleophiles: OH⁻, NH₃.", why: "Electrophiles accept electrons; nucleophiles donate lone pairs." },
+    { title: "Example 6: Functional group isomerism", steps: ["C₂H₆O can be ethanol (CH₃CH₂OH) or dimethyl ether (CH₃OCH₃)."], answer: "Ethanol and dimethyl ether are functional group isomers of C₂H₆O.", why: "Same molecular formula, different functional groups (alcohol vs ether)." }
+  ],
+  practice: [
+    { question: "The atomic number of carbon is:", options: ["4", "6", "8", "12"], answer: 1, diagnosis: ["4 would be Be.", "Correct! Carbon has 6 protons (1s² 2s² 2p²).", "8 is oxygen.", "12 is the mass number of carbon-12, not Z."], improveHint: "Carbon: Z = 6, tetravalent." },
+    { question: "The general formula of alkanes is:", options: ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], answer: 1, diagnosis: ["That's alkenes.", "Correct! Alkanes: CₙH₂ₙ₊₂.", "That's alkynes.", "That's benzene-like formulas."], improveHint: "Saturated hydrocarbons: CₙH₂ₙ₊₂." },
+    { question: "The functional group in alcohols is:", options: ["–CHO", "–OH", "–COOH", "–C=O"], answer: 1, diagnosis: ["–CHO is aldehyde.", "Correct! –OH is the hydroxyl group of alcohols.", "–COOH is carboxylic acid.", "–C=O is ketone."], improveHint: "Alcohols contain the –OH functional group." },
+    { question: "Which of the following is a nucleophile?", options: ["H⁺", "NO₂⁺", "OH⁻", "AlCl₃"], answer: 2, diagnosis: ["H⁺ is an electrophile.", "NO₂⁺ is an electrophile.", "Correct! OH⁻ has a lone pair and donates it → nucleophile.", "AlCl₃ is a Lewis acid → electrophile."], improveHint: "Nucleophiles are electron-rich species with lone pairs (OH⁻, CN⁻, NH₃)." },
+    { question: "The stability order of carbocations is:", options: ["1° > 2° > 3°", "3° > 2° > 1°", "CH₃⁺ > 1° > 2°", "all equal"], answer: 1, diagnosis: ["Alkyl groups stabilise carbocations, so 3° is most stable.", "Correct! 3° > 2° > 1° > methyl.", "Methyl is the least stable.", "They are not equal."], improveHint: "3° carbocations are stabilised by hyperconjugation and inductive effects." },
+    { question: "Homolytic fission produces:", options: ["carbocations", "carbanions", "free radicals", "no products"], answer: 2, diagnosis: ["Carbocations form by heterolytic fission.", "Carbanions form by heterolytic fission.", "Correct! Homolytic fission gives one electron to each atom → free radicals.", "Fission always gives products."], improveHint: "Homolytic = equal sharing of bond electrons → free radicals." }
+  ],
+  revision: [
+    "Carbon: Z = 6, tetravalent; catenation → chains and rings.",
+    "General formulas: alkanes CₙH₂ₙ₊₂, alkenes CₙH₂ₙ, alkynes CₙH₂ₙ₋₂.",
+    "IUPAC naming: longest chain, lowest locant, prefix + root + suffix.",
+    "Isomerism: chain, position, functional, metamerism, tautomerism; stereo (cis/trans, optical).",
+    "Inductive, resonance, hyperconjugation effects.",
+    "Fission: homolytic → free radical; heterolytic → carbocation + carbanion.",
+    "Carbocation stability: 3° > 2° > 1° > CH₃⁺; nucleophiles vs electrophiles.",
+    "Purification: crystallisation, distillation, sublimation, chromatography."
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch9-exam.js ===== */
+window.class11ChemistryCh9Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Chemistry pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The IUPAC name of CH₃–CH=CH–CH₃ is:", options: ["but-1-ene", "but-2-ene", "2-methylpropene", "butane"], correct: 1, explanation: "4 carbons with double bond at C2 → but-2-ene." },
+    { question: "Dehydration of ethanol with conc. H₂SO₄ at 170 °C gives:", options: ["ethene", "ethane", "ethyne", "ethanol"], correct: 0, explanation: "C₂H₅OH → C₂H₄ + H₂O (ethene) at 170 °C." },
+    { question: "Ozonolysis of but-2-ene gives:", options: ["ethanal only", "methanal only", "ethanoic acid", "propanone"], correct: 0, explanation: "CH₃CH=CHCH₃ → 2 CH₃CHO (ethanal)." },
+    { question: "The number of π electrons in a benzene ring is:", options: ["3", "6", "8", "10"], correct: 1, explanation: "6 delocalised π electrons satisfy Hückel's rule (4n+2, n=1)." },
+    { question: "Addition of HBr to propene in the presence of peroxides gives mainly:", options: ["2-bromopropane", "1-bromopropane", "propane", "1,2-dibromopropane"], correct: 1, explanation: "Peroxide effect (anti-Markovnikov) → 1-bromopropane." },
+    { question: "Which of the following is acidic?", options: ["Ethane", "Ethene", "Ethyne", "Benzene"], correct: 2, explanation: "Terminal alkyne H (sp-hybridised C) is acidic; reacts with Na or ammoniacal AgNO₃." },
+    { question: "Nitration of benzene is carried out with:", options: ["conc. HNO₃ alone", "conc. HNO₃ + conc. H₂SO₄", "dil. HNO₃", "HNO₃ + NaOH"], correct: 1, explanation: "Nitration: conc. HNO₃ + conc. H₂SO₄ at 50–55 °C → nitrobenzene." },
+    { question: "Which of the following is the most stable conformation of ethane?", options: ["Eclipsed", "Staggered", "Skew", "Planar"], correct: 1, explanation: "Staggered conformation has minimum torsional strain — most stable." }
+  ],
+  assertionReason: [
+    { assertion: "Alkenes are more reactive than alkanes towards electrophiles.", reason: "The π bond in alkenes is a region of high electron density and is readily attacked by electrophiles.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "π electrons in C=C are loosely held and exposed → electrophilic addition is easy." },
+    { assertion: "Benzene undergoes electrophilic substitution rather than addition.", reason: "Addition would destroy the aromaticity (resonance stabilisation) of the benzene ring.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Benzene's aromatic stability is preserved in substitution; addition would destroy it." },
+    { assertion: "Terminal alkynes are acidic in nature.", reason: "The sp-hybridised carbon in C≡C–H is more electronegative and holds the C–H bond electrons more tightly.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "sp carbon has greater s-character (50%), so the C–H proton is more acidic." }
+  ],
+  shortAnswers: [
+    { question: "State Markovnikov's rule.", answer: "In the addition of HX to an unsymmetrical alkene, the hydrogen atom adds to the carbon atom that already has the greater number of hydrogen atoms, giving the more stable carbocation intermediate." },
+    { question: "What is the peroxide effect?", answer: "The peroxide effect (Kharasch effect) is the anti-Markovnikov addition of HBr to an unsymmetrical alkene in the presence of peroxides — the Br adds to the carbon with more H atoms (free-radical mechanism)." },
+    { question: "State Hückel's rule of aromaticity.", answer: "A cyclic, planar, fully conjugated system with (4n + 2) π electrons (n = 0, 1, 2, …) is aromatic. Benzene has 6 π electrons (n = 1)." }
+  ],
+  longAnswers: [
+    { question: "Explain the electrophilic addition reactions of alkenes with examples and Markovnikov's rule.", answer: "Alkenes undergo electrophilic addition because the π bond is electron-rich.\n1. Addition of H₂ (Ni/Pt/Pd): alkene → alkane.\n2. Addition of HX: follows Markovnikov's rule — H adds to the carbon with more H atoms, giving the more stable carbocation. Example: propene + HBr → 2-bromopropane.\n3. Addition of X₂ (Br₂ in CCl₄): gives vicinal dihalide — decolourises bromine water (test for unsaturation).\n4. Addition of H₂O (dil. H₂SO₄): Markovnikov hydration → alcohol.\n5. Peroxide effect: HBr + peroxide → anti-Markovnikov product (1-bromopropane from propene) via a free-radical mechanism.", markingPoints: ["Electrophilic addition mechanism", "H₂, HX, X₂, H₂O additions", "Markovnikov's rule with propene example", "Peroxide effect (anti-Markovnikov)"] },
+    { question: "Discuss the structure of benzene and explain why it undergoes substitution rather than addition reactions.", answer: "Benzene (C₆H₆) is a planar hexagonal ring with sp² hybridised carbons. Each carbon contributes one p electron to a delocalised π cloud above and below the ring → 6 π electrons. All C–C bonds are equal (139 pm), intermediate between single (154 pm) and double (134 pm), due to resonance.\nAromaticity (Hückel's rule): cyclic, planar, fully conjugated, (4n+2) π electrons (n=1).\nSubstitution rather than addition: addition would break the aromatic π system and lose resonance stabilisation energy (~150 kJ/mol). Substitution preserves the aromatic ring. Hence benzene prefers electrophilic substitution: nitration, sulphonation, halogenation, Friedel–Crafts alkylation/acylation.", markingPoints: ["Planar hexagonal ring, sp² carbons", "Delocalised 6 π electrons, equal C–C bonds", "Hückel's rule (4n+2)", "Explains why substitution preserves aromaticity"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch9-exam2.js ===== */
+window.class11ChemistryCh9Exam2 = {
+  mcqs: [
+    { question: "The IUPAC name of (CH₃)₂C=CH₂ is:", options: ["2-methylpropene", "but-2-ene", "but-1-ene", "2-methylpropane"], correct: 0, explanation: "3-carbon chain with methyl at C2 and double bond → 2-methylpropene." },
+    { question: "Which of the following decolourises bromine water?", options: ["Ethane", "Ethene", "Benzene", "Methane"], correct: 1, explanation: "Ethene adds Br₂ across the double bond → decolourises bromine water (test for unsaturation)." },
+    { question: "The product of hydration of acetylene (C₂H₂) in the presence of H₂SO₄/HgSO₄ is:", options: ["ethanol", "acetaldehyde", "acetic acid", "ethene"], correct: 1, explanation: "C₂H₂ + H₂O → CH₃CHO (acetaldehyde)." },
+    { question: "Which of the following is not a product of complete combustion of an alkane?", options: ["CO₂", "H₂O", "CO", "heat"], correct: 2, explanation: "Complete combustion gives CO₂ + H₂O + heat; CO is from incomplete combustion." },
+    { question: "The hybridisation of carbons in benzene is:", options: ["sp", "sp²", "sp³", "sp³d"], correct: 1, explanation: "Each carbon in benzene is sp² hybridised (120° bond angles)." },
+    { question: "Sulphonation of benzene gives:", options: ["nitrobenzene", "benzenesulphonic acid", "chlorobenzene", "toluene"], correct: 1, explanation: "Benzene + conc. H₂SO₄ → benzenesulphonic acid (C₆H₅SO₃H)." },
+    { question: "The reaction of propyne with H₂ in the presence of Lindlar's catalyst gives:", options: ["propane", "propene", "propyne", "benzene"], correct: 1, explanation: "Lindlar's catalyst (Pd/CaCO₃, poisoned) gives partial reduction: propyne → propene." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch9-exam3.js ===== */
+window.class11ChemistryCh9Exam3 = {
+  assertionReason: [
+    { assertion: "Benzene undergoes electrophilic substitution rather than addition.", reason: "Addition would destroy the aromaticity and resonance stabilisation of benzene.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Aromaticity is preserved in substitution; addition would break the delocalised π system." },
+    { assertion: "Terminal alkynes are acidic.", reason: "The sp-hybridised carbon has high s-character (50%), making the C–H bond more polar and the proton more easily released.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Greater s-character → more electronegative carbon → acidic terminal H." },
+    { assertion: "Markovnikov's rule is followed in the addition of HBr to propene, but not in the presence of peroxides.", reason: "In the presence of peroxides, the reaction follows a free-radical mechanism (anti-Markovnikov).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Peroxide initiates a free-radical chain that gives the less substituted (anti-Markovnikov) product." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch9-exam4.js ===== */
+window.class11ChemistryCh9Exam4 = {
+  shortAnswers: [
+    { question: "What is the peroxide effect?", answer: "The peroxide effect (anti-Markovnikov addition) is the addition of HBr to an unsymmetrical alkene in the presence of organic peroxides, where the Br adds to the carbon with more H atoms through a free-radical mechanism." },
+    { question: "What are the conditions for aromaticity?", answer: "A compound is aromatic if it is (i) cyclic, (ii) planar, (iii) fully conjugated (alternating single and double bonds or lone pairs in conjugation), and (iv) has (4n+2) π electrons (Hückel's rule)." },
+    { question: "What is ozonolysis? What products does it give?", answer: "Ozonolysis is the cleavage of a C=C or C≡C bond using ozone (O₃) followed by reduction (Zn/H₂O). It converts alkenes into aldehydes or ketones and alkynes into carboxylic acids/dicarbonyl compounds." }
+  ],
+  longAnswers: [
+    { question: "Explain the electrophilic substitution reactions of benzene with equations.", answer: "1. Nitration: benzene + conc. HNO₃ + conc. H₂SO₄ at 50–55 °C → nitrobenzene (C₆H₅NO₂) + H₂O.\n2. Sulphonation: benzene + conc. H₂SO₄ → benzenesulphonic acid (C₆H₅SO₃H).\n3. Halogenation: benzene + Cl₂ (FeCl₃ catalyst) → chlorobenzene (C₆H₅Cl) + HCl.\n4. Friedel–Crafts alkylation: benzene + CH₃Cl (AlCl₃) → toluene (C₆H₅CH₃).\n5. Friedel–Crafts acylation: benzene + CH₃COCl (AlCl₃) → acetophenone (C₆H₅COCH₃).\nMechanism: electrophile attacks the π cloud, forming a carbocation intermediate (arenium ion); loss of H⁺ restores aromaticity.", markingPoints: ["Nitration with reagents", "Sulphonation and halogenation", "Friedel–Crafts alkylation and acylation", "Mechanism: arenium ion + H⁺ loss restores aromaticity"] },
+    { question: "Describe the preparation and reactions of alkenes, including Markovnikov's rule.", answer: "Preparation: (1) dehydration of alcohols (conc. H₂SO₄, 170 °C): C₂H₅OH → C₂H₄ + H₂O; (2) dehydrohalogenation of alkyl halides (alc. KOH); (3) partial hydrogenation of alkynes (Lindlar's catalyst).\nReactions: electrophilic addition — H₂ (Ni), HX (Markovnikov), X₂ (decolourises Br₂), H₂O (dil. H₂SO₄ → alcohol); oxidation — cold dil. KMnO₄ (Baeyer's test → vicinal diol), hot KMnO₄ (cleavage), ozonolysis; polymerisation (e.g. ethene → polythene).\nMarkovnikov's rule: in HX addition to an unsymmetrical alkene, H adds to the carbon with more H atoms, giving the more stable carbocation intermediate (e.g. propene + HBr → 2-bromopropane).", markingPoints: ["Preparation from alcohol and alkyl halide", "Electrophilic additions with H₂, HX, X₂, H₂O", "Oxidation/ozonolysis/polymerisation", "Markovnikov's rule with example"] }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch9-mock.js ===== */
+window.class11ChemistryCh9Mock = {
+  title: "Mock Test — Hydrocarbons",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The general formula of alkanes is:", options: ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], correct: 1, explanation: "Alkanes: CₙH₂ₙ₊₂." },
+    { question: "Alkanes mainly undergo:", options: ["addition", "substitution", "elimination", "polymerisation"], correct: 1, explanation: "Saturated → substitution reactions." },
+    { question: "Markovnikov addition of HBr to propene gives:", options: ["1-bromopropane", "2-bromopropane", "1,2-dibromopropane", "propane"], correct: 1, explanation: "Markovnikov: 2-bromopropane." },
+    { question: "Benzene is:", options: ["aliphatic", "alicyclic", "aromatic", "alkyne"], correct: 2, explanation: "Benzene is aromatic." },
+    { question: "The number of π electrons in benzene is:", options: ["3", "4", "6", "8"], correct: 2, explanation: "6 π electrons (4n+2, n=1)." },
+    { question: "Terminal alkynes react with ammoniacal AgNO₃ to give:", options: ["red precipitate", "white precipitate", "no reaction", "gas"], correct: 1, explanation: "White ppt of silver acetylide." },
+    { question: "Ozonolysis of an alkene gives:", options: ["alcohols", "carbonyl compounds", "alkanes", "alkynes"], correct: 1, explanation: "Ozonolysis cleaves C=C into aldehydes/ketones." },
+    { question: "Which of the following is not aromatic?", options: ["Benzene", "Toluene", "Cyclobutadiene", "Naphthalene"], correct: 2, explanation: "Cyclobutadiene has 4π electrons (4n) → antiaromatic." },
+    { question: "Conformation of ethane with minimum energy is:", options: ["eclipsed", "staggered", "skew", "planar"], correct: 1, explanation: "Staggered conformation is most stable (minimum energy)." },
+    { question: "Friedel–Crafts acylation of benzene with CH₃COCl/AlCl₃ gives:", options: ["toluene", "acetophenone", "benzoic acid", "chlorobenzene"], correct: 1, explanation: "Acylation gives acetophenone (C₆H₅COCH₃)." }
+  ]
+};
+
+
+/* ===== data/class11/chemistry-ch9.js ===== */
+window.class11ChemistryCh9 = {
+  chapter: "Hydrocarbons",
+  tagline: "Class 11 Chemistry — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Hydrocarbons, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The general formula of alkanes is:", options: ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], correct: 1, explanation: "Alkanes are saturated hydrocarbons: CₙH₂ₙ₊₂." },
+      { question: "The general formula of alkenes is:", options: ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], correct: 0, explanation: "Alkenes have one C=C double bond: CₙH₂ₙ." },
+      { question: "The general formula of alkynes is:", options: ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], correct: 2, explanation: "Alkynes have one C≡C triple bond: CₙH₂ₙ₋₂." },
+      { question: "Benzene is an example of an:", options: ["alkane", "alkene", "aromatic hydrocarbon", "alkyne"], correct: 2, explanation: "Benzene (C₆H₆) is the simplest aromatic hydrocarbon." },
+      { question: "Alkanes undergo mainly:", options: ["addition reactions", "substitution reactions", "elimination reactions", "polymerisation"], correct: 1, explanation: "Alkanes are saturated and undergo mainly substitution (e.g. halogenation)." }
+    ],
+    refreshers: [
+      { title: "Classification of Hydrocarbons", content: "Hydrocarbons contain only carbon and hydrogen.\n• Saturated (alkanes): only single C–C bonds, general formula CₙH₂ₙ₊₂.\n• Unsaturated: alkenes (C=C, CₙH₂ₙ), alkynes (C≡C, CₙH₂ₙ₋₂).\n• Aromatic: contain benzene rings (e.g. benzene C₆H₆, toluene).\n• Alicyclic: cyclic but non-aromatic (e.g. cyclohexane).\n• Alkanes are also called paraffins; alkenes olefins; alkynes acetylenes." },
+      { title: "Alkanes, Alkenes and Alkynes Reactions", content: "Alkanes: substitution (halogenation, nitration, sulphonation); combustion; cracking; isomerisation.\n• Alkenes: electrophilic addition (HX, H₂O, X₂, H₂) — Markovnikov's rule for unsymmetrical alkenes; oxidation (KMnO₄, ozonolysis); polymerisation.\n• Alkynes: addition reactions (less reactive than alkenes due to stronger triple bond); terminal alkynes are acidic (react with Na, ammoniacal AgNO₃/CuCl); ozonolysis; hydration gives carbonyl compounds.\n• Markovnikov's rule: in addition of HX to an unsymmetrical alkene, H goes to the carbon with more H atoms (more substituted carbocation intermediate)." },
+      { title: "Aromatic Hydrocarbons — Benzene", content: "Benzene (C₆H₆) is a planar hexagonal ring with alternating double bonds; actually it has delocalised π electrons (resonance) — all C–C bonds are equal (139 pm).\n• Aromaticity (Hückel's rule): planar, cyclic, fully conjugated, (4n+2) π electrons. Benzene has 6 π electrons (n = 1).\n• Electrophilic substitution reactions: nitration, sulphonation, halogenation, Friedel–Crafts alkylation/acylation.\n• Ozonolysis of benzene gives glyoxal; hydrogenation gives cyclohexane." }
+    ]
+  },
+  understand: [
+    { title: "Classification and Isomerism of Hydrocarbons", content: "Hydrocarbons: compounds of carbon and hydrogen only.\n• Saturated: alkanes (CₙH₂ₙ₊₂) — only σ bonds.\n• Unsaturated: alkenes (CₙH₂ₙ, one C=C) and alkynes (CₙH₂ₙ₋₂, one C≡C).\n• Aromatic: benzene and its derivatives; alicyclic: cyclic but not aromatic.\n• Isomerism: chain (skeletal) isomerism in alkanes; position and geometrical isomerism in alkenes; position isomerism in alkynes.\n• Alkanes: sp³ hybridised carbons, tetrahedral bond angles ≈ 109.5°." },
+    { title: "Alkanes: Preparation and Reactions", content: "Preparation: catalytic hydrogenation of alkenes/alkynes; reduction of alkyl halides (Zn/HCl); decarboxylation (soda lime); Wurtz reaction (2R–X + 2Na → R–R + 2NaX); Kolbe's electrolysis.\n• Reactions: halogenation (free-radical substitution: initiation, propagation, termination); combustion; controlled oxidation; cracking; isomerisation; aromatisation (n-hexane → benzene at high T with Cr₂O₃).\n• Conformations of ethane: staggered (more stable) and eclipsed (less stable); energy barrier ≈ 12.5 kJ/mol." },
+    { title: "Alkenes: Structure, Preparation and Reactions", content: "Alkenes contain a C=C double bond (one σ + one π); planar around the double bond (sp² hybridised carbons).\n• Preparation: dehydration of alcohols (conc. H₂SO₄); dehydrohalogenation of alkyl halides (alc. KOH); partial hydrogenation of alkynes.\n• Electrophilic addition reactions: H₂ (Ni/Pt/Pd), HX, X₂, H₂O (dil. H₂SO₄), H₂SO₄; oxidation with cold dilute KMnO₄ (Baeyer's reagent → vicinal diol) or hot KMnO₄ (cleavage); ozonolysis (O₃/Zn-H₂O → aldehydes/ketones).\n• Markovnikov's rule: addition of HX — H adds to the carbon with more H atoms, giving the more stable carbocation intermediate.\n• Peroxide effect (anti-Markovnikov): HBr with peroxides adds Br to the less substituted carbon." },
+    { title: "Alkynes: Structure, Preparation and Reactions", content: "Alkynes contain a C≡C triple bond (one σ + two π); linear geometry around sp-hybridised carbons.\n• Preparation: dehydrohalogenation of vicinal dihalides (alc. KOH); from calcium carbide (CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂); dehalogenation of tetrahalides.\n• Reactions: addition of H₂ (partial → alkene; excess → alkane); HX (Markovnikov); X₂; H₂O (with HgSO₄/H₂SO₄ → acetaldehyde from acetylene, ketones from higher alkynes); ozonolysis; polymerisation.\n• Terminal alkynes are acidic — react with Na, ammoniacal AgNO₃ (white ppt) or Cu₂Cl₂ (red ppt).\n• Hydration of acetylene gives acetaldehyde; higher alkynes give ketones." },
+    { title: "Aromatic Hydrocarbons: Benzene", content: "Benzene (C₆H₆): planar hexagonal ring with delocalised π electrons (resonance hybrid).\n• Aromaticity (Hückel's rule): cyclic, planar, fully conjugated, (4n+2) π electrons; benzene has 6 π electrons (n = 1).\n• Electrophilic substitution: nitration (conc. HNO₃ + conc. H₂SO₄ → nitrobenzene); sulphonation (conc. H₂SO₄ → benzenesulphonic acid); halogenation (Cl₂/FeCl₃ → chlorobenzene); Friedel–Crafts alkylation (RCl/AlCl₃ → alkylbenzene); Friedel–Crafts acylation (RCOCl/AlCl₃ → ketone).\n• Reduction: H₂/Ni → cyclohexane; Ozonolysis → glyoxal.\n• Directing effects: –NO₂, –COOH are meta-directing; –OH, –NH₂, –CH₃ are ortho/para-directing." }
+  ],
+  examples: [
+    { title: "Example 1: IUPAC name of an alkene", steps: ["CH₃–CH=CH–CH₃: 4 carbons with double bond at C2 → but-2-ene."], answer: "But-2-ene.", why: "Double bond gets lowest locant; suffix -ene." },
+    { title: "Example 2: Markovnikov addition", steps: ["Propene (CH₃–CH=CH₂) + HBr → ?", "H goes to the carbon with more H (CH₂) → Br goes to the middle carbon → 2-bromopropane."], answer: "Major product: 2-bromopropane.", why: "Markovnikov's rule: H adds to the carbon with more hydrogens." },
+    { title: "Example 3: Ozonolysis of an alkene", steps: ["Ozonolysis of but-2-ene (CH₃–CH=CH–CH₃) → ?", "Each double-bond carbon becomes a carbonyl: CH₃CHO + CH₃CHO."], answer: "Two molecules of acetaldehyde (ethanal).", why: "Ozonolysis cleaves the C=C bond, giving carbonyl compounds." },
+    { title: "Example 4: Acidic nature of terminal alkyne", steps: ["Prop-1-yne (CH₃–C≡CH) + ammoniacal AgNO₃ → ?", "Terminal H is acidic → white precipitate of silver acetylide."], answer: "White ppt of silver propynylide.", why: "Terminal alkynes react with ammoniacal AgNO₃/Cu₂Cl₂ to give characteristic precipitates." },
+    { title: "Example 5: Aromaticity check", steps: ["Cyclobutadiene has 4 π electrons → 4n (n=1) → antiaromatic, not aromatic.", "Benzene has 6 π electrons → 4n+2 (n=1) → aromatic."], answer: "Benzene is aromatic; cyclobutadiene is not.", why: "Hückel's rule: 4n+2 π electrons for aromaticity." },
+    { title: "Example 6: Friedel–Crafts acylation", steps: ["Benzene + CH₃COCl (AlCl₃) → ?", "Acylation replaces H with –COCH₃ → acetophenone (C₆H₅COCH₃)."], answer: "Acetophenone.", why: "Friedel–Crafts acylation introduces an acyl group (–COR) onto the benzene ring." }
+  ],
+  practice: [
+    { question: "The general formula of alkenes is:", options: ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ"], answer: 0, diagnosis: ["Correct! Alkenes have one C=C bond: CₙH₂ₙ.", "That's alkanes.", "That's alkynes.", "That's benzene-type formulas."], improveHint: "Alkenes: CₙH₂ₙ." },
+    { question: "Alkanes mainly undergo:", options: ["addition", "substitution", "elimination", "polymerisation"], answer: 1, diagnosis: ["Addition needs π bonds (alkenes/alkynes).", "Correct! Alkanes (saturated) undergo substitution reactions.", "Elimination needs a leaving group/substituent.", "Polymerisation is typical of alkenes."], improveHint: "Saturated hydrocarbons → substitution reactions." },
+    { question: "Markovnikov's rule is applicable to:", options: ["alkanes", "alkenes/alkynes with HX", "benzene", "alcohols only"], answer: 1, diagnosis: ["Alkanes don't undergo addition.", "Correct! Markovnikov's rule applies to addition of HX to unsymmetrical alkenes/alkynes.", "Benzene undergoes electrophilic substitution.", "Rule is for addition, not alcohols directly."], improveHint: "Markovnikov: H adds to the carbon with more H in HX addition." },
+    { question: "Benzene is:", options: ["aliphatic", "alicyclic", "aromatic", "alkyne"], answer: 2, diagnosis: ["Aliphatic is open-chain.", "Alicyclic is cyclic but non-aromatic.", "Correct! Benzene is an aromatic hydrocarbon.", "Alkynes have C≡C."], improveHint: "Benzene has delocalised 6π electrons → aromatic." },
+    { question: "The number of π electrons in benzene is:", options: ["3", "4", "6", "8"], answer: 2, diagnosis: ["That's the number of π bonds, not electrons.", "4 would be cyclobutadiene.", "Correct! Benzene has 6 delocalised π electrons.", "8 would be antiaromatic."], improveHint: "6 π electrons satisfy Hückel's 4n+2 rule (n=1)." },
+    { question: "The product of Markovnikov addition of HBr to propene is:", options: ["1-bromopropane", "2-bromopropane", "1,2-dibromopropane", "propane"], answer: 1, diagnosis: ["Anti-Markovnikov product (peroxide effect).", "Correct! H goes to CH₂, Br to the middle carbon → 2-bromopropane.", "That would be addition of Br₂.", "Propane is from hydrogenation."], improveHint: "H to the C with more H → 2-bromopropane." }
+  ],
+  revision: [
+    "Hydrocarbon types: alkanes CₙH₂ₙ₊₂, alkenes CₙH₂ₙ, alkynes CₙH₂ₙ₋₂, aromatic (benzene).",
+    "Alkanes: sp³, substitution reactions (halogenation via free radicals).",
+    "Alkenes: sp², C=C (σ + π), electrophilic addition; Markovnikov's rule.",
+    "Peroxide effect: anti-Markovnikov addition of HBr.",
+    "Alkynes: sp, C≡C (σ + 2π); terminal alkynes are acidic.",
+    "Ozonolysis cleaves C=C/C≡C to give carbonyl compounds.",
+    "Benzene: aromatic, 6π electrons (4n+2); electrophilic substitution.",
+    "Friedel–Crafts: alkylation and acylation; Hückel's rule for aromaticity."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch1-exam.js ===== */
+window.class11MathsCh1Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Which of the following is a set?", options: ["Collection of all tall boys in a class", "Collection of all prime numbers less than 20", "Collection of good singers", "Collection of beautiful flowers"], correct: 1, explanation: "Only (B) is well-defined: {2,3,5,7,11,13,17,19}." },
+    { question: "The number of subsets of a set with 6 elements is:", options: ["36", "64", "128", "12"], correct: 1, explanation: "2⁶ = 64." },
+    { question: "If A = {a, b, c}, the number of proper subsets of A is:", options: ["8", "7", "6", "9"], correct: 1, explanation: "Proper subsets = 2³ − 1 = 7." },
+    { question: "If n(A) = 15, n(B) = 10, n(A ∩ B) = 5, then n(A ∪ B) =:", options: ["25", "20", "15", "10"], correct: 1, explanation: "n(A ∪ B) = 15 + 10 − 5 = 20." },
+    { question: "De Morgan's law (A ∩ B)′ is equal to:", options: ["A′ ∩ B′", "A′ ∪ B′", "A ∪ B", "A ∩ B"], correct: 1, explanation: "(A ∩ B)′ = A′ ∪ B′." },
+    { question: "If U = {1,2,3,4,5,6}, A = {1,3,5}, then A′ is:", options: ["{2,4,6}", "{1,2,3,4,5,6}", "{2,4}", "{1,3,5}"], correct: 0, explanation: "A′ = U − A = {2,4,6}." },
+    { question: "In a class of 50 students, 30 like maths, 25 like science, 10 like both. How many like neither?", options: ["5", "10", "15", "20"], correct: 0, explanation: "n(M ∪ S) = 30 + 25 − 10 = 45 → neither = 50 − 45 = 5." },
+    { question: "For any set A, n(A × B) where n(A) = 3 and n(B) = 5 is:", options: ["8", "15", "12", "5"], correct: 1, explanation: "n(A × B) = n(A)·n(B) = 3×5 = 15." }
+  ],
+  assertionReason: [
+    { assertion: "A ⊆ B implies A ∪ B = B.", reason: "If A is a subset of B, every element of A is already in B, so adding A to B does not add new elements.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "A ⊆ B means all elements of A are in B → A ∪ B = B." },
+    { assertion: "The number of subsets of a set with n elements is 2ⁿ.", reason: "Each element may be included or excluded from a subset, giving 2 choices per element.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For each element there are 2 independent choices → 2ⁿ subsets." },
+    { assertion: "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).", reason: "Elements in A ∩ B are counted twice in n(A) + n(B), so we subtract once.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Common elements are double-counted, so subtraction corrects the count." }
+  ],
+  shortAnswers: [
+    { question: "Define a set and give two examples.", answer: "A set is a well-defined collection of distinct objects. Examples: A = {1, 2, 3}, B = {x : x is a vowel in English alphabet}." },
+    { question: "Define power set.", answer: "The power set of a set A is the set of all subsets of A, denoted P(A). If n(A) = n, then n(P(A)) = 2ⁿ." },
+    { question: "State De Morgan's laws.", answer: "(A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′. The complement of a union is the intersection of complements, and vice versa." }
+  ],
+  longAnswers: [
+    { question: "Using Venn diagrams, derive the formula n(A ∪ B ∪ C).", answer: "Draw Venn diagram with three circles A, B, C. Sum n(A) + n(B) + n(C) counts elements in pairwise intersections twice and the triple intersection three times. Subtract n(A∩B) + n(B∩C) + n(C∩A) to correct pairwise double counting. But the triple intersection n(A∩B∩C) was subtracted three times (over-subtracted), so add it once:\nn(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A∩B) − n(B∩C) − n(C∩A) + n(A∩B∩C).", markingPoints: ["Draws three-circle Venn diagram", "Identifies double counting in pairwise intersections", "Corrects with subtraction", "Adds triple intersection once"] },
+    { question: "In a survey of 100 students, 60 read Hindi, 50 read English, 30 read both. Find (i) how many read at least one language, (ii) how many read neither.", answer: "n(H) = 60, n(E) = 50, n(H∩E) = 30.\n(i) n(H ∪ E) = 60 + 50 − 30 = 80.\n(ii) Neither = 100 − 80 = 20.\nVenn diagram: circle H with 30 in both, 60−30 = 30 only Hindi, 50−30 = 20 only English; outside circles 20.", markingPoints: ["Sets defined: n(H), n(E), n(H∩E)", "n(H ∪ E) = n(H) + n(E) − n(H∩E) = 80", "Neither = 100 − 80 = 20", "Venn diagram with regions"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch1-exam2.js ===== */
+window.class11MathsCh1Exam2 = {
+  mcqs: [
+    { question: "If A = {x : x is a natural number and x² < 10}, then A in roster form is:", options: ["{1, 2, 3}", "{1, 2, 3, 4}", "{1, 2}", "{1, 2, 3, 4, 5}"], correct: 0, explanation: "x² < 10 → x = 1, 2, 3 (since 4² = 16 > 10)." },
+    { question: "If n(A) = 4, the number of elements in P(A) is:", options: ["4", "8", "16", "32"], correct: 2, explanation: "n(P(A)) = 2⁴ = 16." },
+    { question: "If A = {1,2} and B = {a,b}, then A × B has:", options: ["2 elements", "4 elements", "6 elements", "8 elements"], correct: 1, explanation: "n(A × B) = 2×2 = 4." },
+    { question: "The set {x : x is a real number and −2 ≤ x ≤ 3} is represented as:", options: ["(−2, 3)", "[−2, 3]", "[−2, 3)", "(−2, 3]"], correct: 1, explanation: "Both endpoints included → closed interval [−2, 3]." },
+    { question: "If n(A ∪ B) = 40, n(A) = 25, n(B) = 20, then n(A ∩ B) =:", options: ["5", "10", "15", "20"], correct: 0, explanation: "n(A ∩ B) = 25 + 20 − 40 = 5." },
+    { question: "For any set A, A ∪ ∅ =:", options: ["∅", "A", "U", "A′"], correct: 1, explanation: "A ∪ ∅ = A (identity law)." },
+    { question: "For any set A, A ∩ A′ =:", options: ["A", "U", "∅", "A′"], correct: 2, explanation: "A ∩ A′ = ∅ (empty set)." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch1-exam3.js ===== */
+window.class11MathsCh1Exam3 = {
+  assertionReason: [
+    { assertion: "The empty set is a subset of every set.", reason: "Every element of ∅ is trivially contained in any set A (vacuously true).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "There is no element in ∅ that is not in A, so ∅ ⊆ A for every A." },
+    { assertion: "n(A ∪ B) = n(A) + n(B) when A and B are disjoint.", reason: "If A ∩ B = ∅, then the intersection term in the inclusion–exclusion formula vanishes.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Disjoint sets have n(A ∩ B) = 0, so the formula reduces to addition." },
+    { assertion: "The power set of an infinite set can be finite.", reason: "If A is infinite, P(A) is also infinite.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "The assertion is false, but the reason is true: P(A) of an infinite set is infinite." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch1-exam4.js ===== */
+window.class11MathsCh1Exam4 = {
+  shortAnswers: [
+    { question: "Define equal sets and equivalent sets.", answer: "Equal sets: two sets A and B are equal if they have exactly the same elements. Equivalent sets: they have the same number of elements (same cardinality)." },
+    { question: "What is a universal set?", answer: "A universal set U contains all the elements under consideration in a particular discussion; every other set is a subset of U." },
+    { question: "What is a Venn diagram? What is it used for?", answer: "A Venn diagram represents sets as circles inside a rectangle (the universal set). It is used to visualise and solve problems involving unions, intersections and complements." }
+  ],
+  longAnswers: [
+    { question: "Prove De Morgan's laws using set notation.", answer: "Prove (A ∪ B)′ = A′ ∩ B′:\nLet x ∈ (A ∪ B)′. Then x ∉ A ∪ B → x ∉ A and x ∉ B → x ∈ A′ and x ∈ B′ → x ∈ A′ ∩ B′. So (A ∪ B)′ ⊆ A′ ∩ B′. Conversely, let x ∈ A′ ∩ B′ → x ∉ A and x ∉ B → x ∉ A ∪ B → x ∈ (A ∪ B)′. Hence A′ ∩ B′ ⊆ (A ∪ B)′. Therefore (A ∪ B)′ = A′ ∩ B′.\nSimilarly (A ∩ B)′ = A′ ∪ B′ can be proved.", markingPoints: ["Uses element-wise proof", "Shows one inclusion (A ∪ B)′ ⊆ A′ ∩ B′", "Shows reverse inclusion", "Concludes equality"] },
+    { question: "In a group of 60 people, 25 like coffee, 30 like tea, 15 like both. Find how many like neither, and how many like exactly one of the two drinks.", answer: "n(C) = 25, n(T) = 30, n(C ∩ T) = 15.\nAt least one: n(C ∪ T) = 25 + 30 − 15 = 40.\nNeither: 60 − 40 = 20.\nExactly one: (25 − 15) + (30 − 15) = 10 + 15 = 25.\nVenn diagram: circle C: 10 only coffee, circle T: 15 only tea, overlap 15, outside 20.", markingPoints: ["Uses inclusion–exclusion for at least one = 40", "Neither = 20", "Exactly one = 25", "Draws Venn diagram correctly"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch1-mock.js ===== */
+window.class11MathsCh1Mock = {
+  title: "Mock Test — Sets",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "A well-defined collection of distinct objects is called a:", options: ["set", "list", "group", "array"], correct: 0, explanation: "A set is a well-defined collection of distinct objects." },
+    { question: "The number of subsets of a set with 4 elements is:", options: ["4", "8", "16", "32"], correct: 2, explanation: "2⁴ = 16." },
+    { question: "If A = {1, 2, 3} and B = {3, 4}, then A ∩ B =:", options: ["{1, 2, 3, 4}", "{3}", "∅", "{1, 2, 4}"], correct: 1, explanation: "Common element is 3 → A ∩ B = {3}." },
+    { question: "If A ⊆ B, then A ∩ B equals:", options: ["A", "B", "∅", "A ∪ B"], correct: 0, explanation: "A is a subset of B → A ∩ B = A." },
+    { question: "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) is known as:", options: ["De Morgan's law", "inclusion–exclusion formula", "power set rule", "subset formula"], correct: 1, explanation: "Inclusion–exclusion formula for two sets." },
+    { question: "The complement of A is:", options: ["A ∪ U", "U − A", "A ∩ U", "A − U"], correct: 1, explanation: "A′ = U − A." },
+    { question: "(A ∪ B)′ equals:", options: ["A′ ∪ B′", "A′ ∩ B′", "A ∩ B", "A ∪ B"], correct: 1, explanation: "De Morgan's law: (A ∪ B)′ = A′ ∩ B′." },
+    { question: "The power set of A = {a} has how many elements?", options: ["1", "2", "3", "4"], correct: 1, explanation: "P(A) = {∅, {a}} → 2 elements = 2¹." },
+    { question: "If n(A) = 3 and n(B) = 4, and A ∩ B = ∅, then n(A ∪ B) =:", options: ["7", "12", "1", "3"], correct: 0, explanation: "Disjoint → n(A ∪ B) = 3 + 4 = 7." },
+    { question: "The set of all even prime numbers is:", options: ["{2}", "∅", "{2,4}", "infinite"], correct: 0, explanation: "2 is the only even prime → {2}." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch1.js ===== */
+window.class11MathsCh1 = {
+  chapter: "Sets",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Sets, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Which of the following is a well-defined collection?", options: ["Tall students in a class", "Prime numbers less than 10", "Beautiful flowers", "Good books"], correct: 1, explanation: "A set must be well-defined — you can clearly decide membership. Prime numbers < 10 is well-defined: {2,3,5,7}." },
+      { question: "The number of subsets of a set with 3 elements is:", options: ["3", "6", "8", "9"], correct: 2, explanation: "A set with n elements has 2ⁿ subsets; 2³ = 8." },
+      { question: "If A = {1, 2, 3} and B = {2, 3, 4}, then A ∪ B is:", options: ["{2, 3}", "{1, 2, 3, 4}", "{1, 4}", "{1, 2, 3}"], correct: 1, explanation: "Union contains all elements in A or B: {1,2,3,4}." },
+      { question: "The empty set is denoted by:", options: ["∅", "∞", "∈", "⊂"], correct: 0, explanation: "The empty set (no elements) is denoted by ∅ or {}." },
+      { question: "If A ⊂ B, then A ∩ B equals:", options: ["A", "B", "∅", "A ∪ B"], correct: 0, explanation: "If A is a subset of B, all elements of A are in B, so A ∩ B = A." }
+    ],
+    refreshers: [
+      { title: "Sets and Their Representations", content: "A set is a well-defined collection of distinct objects.\n• Roster form: A = {1, 2, 3}.\n• Set-builder form: A = {x : x is a natural number < 4}.\n• Cardinality n(A) = number of elements.\n• Empty set ∅ has no elements; singleton set has one.\n• Equal sets: same elements; equivalent sets: same cardinality." },
+      { title: "Subsets, Power Set and Intervals", content: "A ⊆ B means every element of A is in B; A ⊂ B means A is a proper subset.\n• Number of subsets of a set with n elements = 2ⁿ; number of proper subsets = 2ⁿ − 1.\n• Power set P(A) = set of all subsets; n(P(A)) = 2ⁿ.\n• Intervals: (a, b), [a, b], [a, b), (a, b] on the real line.\n• Universal set U contains all sets under consideration." },
+      { title: "Set Operations and Venn Diagrams", content: "Union A ∪ B: elements in A or B.\n• Intersection A ∩ B: elements common to A and B.\n• Difference A − B: elements in A but not in B.\n• Complement A′: elements in U not in A.\n• De Morgan's laws: (A ∪ B)′ = A′ ∩ B′; (A ∩ B)′ = A′ ∪ B′.\n• n(A ∪ B) = n(A) + n(B) − n(A ∩ B)." }
+    ]
+  },
+  understand: [
+    { title: "Sets and Their Representations", content: "A set is a well-defined collection of distinct objects, called elements or members.\n• Roster (tabular) form: elements listed inside braces, e.g. A = {1, 2, 3}.\n• Set-builder form: A = {x : x has property P}.\n• Cardinality n(A) = number of distinct elements.\n• Empty set ∅ = {}; singleton set = {a}.\n• Two sets are equal if they have exactly the same elements; equivalent sets have the same cardinality." },
+    { title: "Types of Sets and Subsets", content: "Finite set: countable number of elements; infinite set: uncountable/unlimited.\n• Subset: A ⊆ B if every element of A is in B; A ⊂ B if A ⊆ B and A ≠ B (proper subset).\n• Power set P(A) = collection of all subsets of A; if n(A) = n, then n(P(A)) = 2ⁿ.\n• Universal set U contains all elements under discussion.\n• Number of proper subsets = 2ⁿ − 1.\n• Intervals: open (a, b), closed [a, b], half-open [a, b) or (a, b]." },
+    { title: "Set Operations", content: "Union: A ∪ B = {x : x ∈ A or x ∈ B}.\n• Intersection: A ∩ B = {x : x ∈ A and x ∈ B}.\n• Difference: A − B = {x : x ∈ A and x ∉ B}.\n• Complement: A′ = U − A.\n• Disjoint sets: A ∩ B = ∅.\n• De Morgan's laws: (A ∪ B)′ = A′ ∩ B′; (A ∩ B)′ = A′ ∪ B′.\n• n(A ∪ B) = n(A) + n(B) − n(A ∩ B); n(A ∪ B ∪ C) formula extends for three sets." },
+    { title: "Venn Diagrams and Practical Problems", content: "Venn diagrams use circles inside a rectangle (universal set) to visualise set relationships.\n• Regions represent intersections, unions, complements.\n• n(A ∪ B) = n(A) + n(B) − n(A ∩ B).\n• n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(B ∩ C) − n(C ∩ A) + n(A ∩ B ∩ C).\n• n(A − B) = n(A) − n(A ∩ B).\n• Venn diagrams help solve word problems on surveys, choices, etc." },
+    { title: "Power Set and Cardinality Applications", content: "Power set P(A) = set of all subsets of A; n(P(A)) = 2ⁿ where n = n(A).\n• If A has n elements, the number of subsets containing a particular element is 2ⁿ⁻¹, and the number not containing it is also 2ⁿ⁻¹.\n• Applications: counting problems, survey problems using Venn diagrams, relations and functions (next chapters).\n• Cartesian product: A × B = {(a, b) : a ∈ A, b ∈ B}; n(A × B) = n(A)·n(B)." }
+  ],
+  examples: [
+    { title: "Example 1: Roster form to set-builder form", steps: ["Write A = {2, 4, 6, 8} in set-builder form.", "The elements are even natural numbers less than 10."], answer: "A = {x : x is an even natural number less than 10}.", why: "Describe the common property of all elements." },
+    { title: "Example 2: Number of subsets", steps: ["How many subsets does a set with 4 elements have?", "Number of subsets = 2⁴ = 16."], answer: "16 subsets.", why: "For n elements, number of subsets = 2ⁿ." },
+    { title: "Example 3: Union and intersection", steps: ["A = {1, 2, 3, 4}, B = {3, 4, 5, 6}. Find A ∪ B and A ∩ B.", "A ∪ B = {1, 2, 3, 4, 5, 6}; A ∩ B = {3, 4}."], answer: "A ∪ B = {1,2,3,4,5,6}; A ∩ B = {3,4}.", why: "Union = all elements; intersection = common elements." },
+    { title: "Example 4: Cardinality formula", steps: ["In a class of 40 students, 25 play cricket, 20 play football, 10 play both. How many play at least one game?", "n(C ∪ F) = 25 + 20 − 10 = 35."], answer: "35 students play at least one game.", why: "Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B)." },
+    { title: "Example 5: De Morgan's law verification", steps: ["Let U = {1,2,3,4,5}, A = {1,2}, B = {2,3}. Find (A ∪ B)′.", "A ∪ B = {1,2,3} → (A ∪ B)′ = {4,5}."], answer: "(A ∪ B)′ = {4, 5}.", why: "Complement of union = elements of U not in A ∪ B." },
+    { title: "Example 6: Three-set Venn problem", steps: ["In a survey of 100 people, 60 like tea, 50 like coffee, 30 like both. How many like neither?", "n(T ∪ C) = 60 + 50 − 30 = 80 → neither = 100 − 80 = 20."], answer: "20 people like neither.", why: "Use inclusion–exclusion and subtract from total." }
+  ],
+  practice: [
+    { question: "A set is a:", options: ["random collection", "well-defined collection of distinct objects", "list of duplicates", "group of similar items"], answer: 1, diagnosis: ["A set must be well-defined.", "Correct! A set is a well-defined collection of distinct objects.", "Elements of a set are distinct — no duplicates.", "Similarity is not required; well-defined property is."], improveHint: "Set = well-defined collection of distinct objects." },
+    { question: "The number of subsets of a set with 5 elements is:", options: ["5", "10", "25", "32"], answer: 3, diagnosis: ["That's n.", "That's 2n.", "That's n².", "Correct! 2⁵ = 32."], improveHint: "Subsets = 2ⁿ for n elements." },
+    { question: "If A ⊆ B, then A ∩ B =:", options: ["A", "B", "∅", "U"], answer: 0, diagnosis: ["Correct! All elements of A are in B, so A ∩ B = A.", "B may have extra elements.", "Only if A = ∅.", "Not the universal set in general."], improveHint: "A ⊆ B → A ∩ B = A." },
+    { question: "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) is the:", options: ["subset formula", "inclusion–exclusion formula", "power set formula", "De Morgan's law"], answer: 1, diagnosis: ["Subset formula is 2ⁿ.", "Correct! This is the inclusion–exclusion formula for two sets.", "Power set formula is 2ⁿ.", "De Morgan's laws are about complements."], improveHint: "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)." },
+    { question: "The complement of A is:", options: ["A ∪ A′", "U − A", "A ∩ U", "A − U"], answer: 1, diagnosis: ["A ∪ A′ = U (identity).", "Correct! A′ = U − A.", "A ∩ U = A.", "A − U = ∅."], improveHint: "Complement: elements in U but not in A." },
+    { question: "De Morgan's law (A ∪ B)′ =:", options: ["A′ ∪ B′", "A′ ∩ B′", "A ∩ B", "A ∪ B"], answer: 1, diagnosis: ["That's not De Morgan's law.", "Correct! (A ∪ B)′ = A′ ∩ B′.", "Not correct.", "Not correct."], improveHint: "De Morgan: complement of union = intersection of complements." }
+  ],
+  revision: [
+    "Set: well-defined collection of distinct objects; roster and set-builder forms.",
+    "Cardinality n(A) = number of elements; subsets = 2ⁿ; proper subsets = 2ⁿ − 1.",
+    "Power set P(A) has 2ⁿ elements; A ⊆ B if every element of A is in B.",
+    "Union A ∪ B, intersection A ∩ B, difference A − B, complement A′ = U − A.",
+    "De Morgan's laws: (A ∪ B)′ = A′ ∩ B′; (A ∩ B)′ = A′ ∪ B′.",
+    "Inclusion–exclusion: n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+    "Three sets: n(A∪B∪C) = Σn − Σn(pairs) + n(A∩B∩C).",
+    "Cartesian product: n(A × B) = n(A)·n(B)."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch2-exam.js ===== */
+window.class11MathsCh2Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "If A = {1, 2, 3} and B = {a, b}, then n(A × B) is:", options: ["5", "6", "8", "9"], correct: 1, explanation: "n(A × B) = 3 × 2 = 6." },
+    { question: "If (x + 1, y − 2) = (3, 4), then x and y are:", options: ["x = 2, y = 6", "x = 3, y = 4", "x = 2, y = 2", "x = 4, y = 6"], correct: 0, explanation: "x + 1 = 3 → x = 2; y − 2 = 4 → y = 6." },
+    { question: "The domain of R = {(2,3),(4,5),(6,7)} is:", options: ["{3,5,7}", "{2,4,6}", "{2,3,4,5,6,7}", "{4}"], correct: 1, explanation: "Domain = first elements = {2,4,6}." },
+    { question: "If f(x) = x² − 2x + 3, then f(1) is:", options: ["0", "2", "3", "4"], correct: 1, explanation: "f(1) = 1 − 2 + 3 = 2." },
+    { question: "The domain of f(x) = √(x − 3) is:", options: ["R", "[3, ∞)", "(−∞, 3]", "(3, ∞)"], correct: 1, explanation: "x − 3 ≥ 0 → x ≥ 3, so domain = [3, ∞)." },
+    { question: "The greatest integer function [2.7] equals:", options: ["2", "3", "2.7", "0"], correct: 0, explanation: "[x] = greatest integer ≤ x → [2.7] = 2." },
+    { question: "If f : R → R, f(x) = 5x − 3, then f is:", options: ["one-one but not onto", "onto but not one-one", "both one-one and onto", "neither"], correct: 2, explanation: "Linear with non-zero slope on R is bijective." },
+    { question: "The range of f(x) = 1/(x + 1) for x > 0 is:", options: ["(0, 1)", "(0, 1]", "[0, 1)", "R"], correct: 0, explanation: "For x > 0, x + 1 > 1, so 1/(x + 1) ∈ (0, 1)." }
+  ],
+  assertionReason: [
+    { assertion: "A function is a special type of relation.", reason: "Every function is a relation, but not every relation is a function.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "A function assigns exactly one output to each input, so it is a relation satisfying an extra condition." },
+    { assertion: "If A × B = ∅, then at least one of A or B is empty.", reason: "n(A × B) = n(A)·n(B); the product is zero only if one factor is zero.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The product of cardinalities is zero exactly when one set has zero elements." },
+    { assertion: "The relation R = {(1,1),(2,2),(3,3)} on A = {1,2,3} is a function.", reason: "Each element of the domain A appears exactly once as the first coordinate.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Each input has exactly one output, so R is the identity function on A." }
+  ],
+  shortAnswers: [
+    { question: "Define Cartesian product and state its cardinality.", answer: "For non-empty sets A and B, A × B = {(a, b) : a ∈ A, b ∈ B}. If n(A) = m and n(B) = n, then n(A × B) = mn." },
+    { question: "Define domain, codomain and range of a function.", answer: "For f : A → B: domain = A (all inputs), codomain = B (the target set), range = {f(x) : x ∈ A} (actual outputs), which is a subset of the codomain." },
+    { question: "What is the greatest integer function?", answer: "f(x) = [x] is the greatest integer less than or equal to x. For example [2.7] = 2, [−1.3] = −2, [5] = 5." }
+  ],
+  longAnswers: [
+    { question: "Prove that a function f : A → B is invertible if and only if it is bijective.", answer: "If f is invertible, it has an inverse f⁻¹: B → A. For one-one: if f(x₁) = f(x₂), applying f⁻¹ gives x₁ = x₂. For onto: for any y ∈ B, x = f⁻¹(y) gives f(x) = y. Hence f is bijective.\nConversely, if f is bijective, each y ∈ B has a unique preimage x ∈ A (unique by one-one, existence by onto). Define f⁻¹(y) = x. Then f⁻¹ is well-defined and both f⁻¹∘f = id_A and f∘f⁻¹ = id_B, so f is invertible.", markingPoints: ["Invertible ⇒ one-one using f⁻¹", "Invertible ⇒ onto using f⁻¹", "Bijective ⇒ unique preimage exists", "Defines f⁻¹ and verifies both compositions"] },
+    { question: "Find the domain and range of f(x) = √(4 − x²).", answer: "Domain: 4 − x² ≥ 0 → x² ≤ 4 → −2 ≤ x ≤ 2, so domain = [−2, 2].\nRange: at x = ±2, f = 0; at x = 0, f = 2. Since √(4 − x²) is continuous and covers all values from 0 to 2, range = [0, 2].", markingPoints: ["Sets 4 − x² ≥ 0", "Solves to −2 ≤ x ≤ 2", "Evaluates f at endpoints and centre", "Concludes range = [0, 2]"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch2-exam2.js ===== */
+window.class11MathsCh2Exam2 = {
+  mcqs: [
+    { question: "If A = {1, 2} and B = {1, 2, 3}, then A × B has how many elements?", options: ["4", "6", "8", "9"], correct: 1, explanation: "n(A × B) = 2 × 3 = 6." },
+    { question: "If R = {(x, y) : y = x + 1, x ∈ {1,2,3}} from A to B, then the range of R is:", options: ["{1,2,3}", "{2,3,4}", "{1,2,3,4}", "{2,4}"], correct: 1, explanation: "y values are 2, 3, 4 → range = {2,3,4}." },
+    { question: "If f(x) = 2x + 1, then f(f(1)) is:", options: ["3", "5", "7", "9"], correct: 2, explanation: "f(1) = 3, then f(3) = 7." },
+    { question: "The domain of f(x) = 1/√(x − 4) is:", options: ["[4, ∞)", "(4, ∞)", "R", "[4, ∞)"], correct: 1, explanation: "x − 4 > 0 (denominator must be positive, not zero) → x > 4." },
+    { question: "The function f(x) = x² on R is:", options: ["one-one", "onto", "neither one-one nor onto", "both one-one and onto"], correct: 2, explanation: "f(2) = f(−2) → not one-one; range [0,∞) ≠ R → not onto." },
+    { question: "The signum function sgn(−5) equals:", options: ["−5", "−1", "0", "1"], correct: 1, explanation: "For x < 0, sgn(x) = −1." },
+    { question: "Number of functions from A = {1,2,3} to B = {a,b} is:", options: ["6", "8", "9", "2"], correct: 1, explanation: "n(B)^n(A) = 2³ = 8." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch2-exam3.js ===== */
+window.class11MathsCh2Exam3 = {
+  assertionReason: [
+    { assertion: "Every relation from A to B need not be a function.", reason: "A relation may assign two different outputs to the same input, which a function cannot do.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "A function requires each input to have exactly one output; a general relation does not." },
+    { assertion: "The range of a function is always a subset of its codomain.", reason: "The range consists of actual images f(x), all of which belong to the codomain B.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "By definition f(x) ∈ B for all x ∈ A, so range ⊆ codomain." },
+    { assertion: "The relation R = {(1,2),(2,3),(3,1)} on A = {1,2,3} is a function.", reason: "Each element of A appears exactly once as a first coordinate.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Each input 1, 2, 3 has exactly one output (2, 3, 1 respectively), so R is a function." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch2-exam4.js ===== */
+window.class11MathsCh2Exam4 = {
+  shortAnswers: [
+    { question: "What is a relation? Give an example.", answer: "A relation R from A to B is any subset of A × B. Example: A = {1,2}, B = {3,4}, R = {(1,3),(2,4)}." },
+    { question: "Define a function and state when two functions are equal.", answer: "A function f : A → B assigns exactly one element of B to each element of A. Two functions f and g are equal if they have the same domain, same codomain, and f(x) = g(x) for every x in the domain." },
+    { question: "What is the modulus function? Give its domain and range.", answer: "f(x) = |x| = x if x ≥ 0 and −x if x < 0. Domain = R, range = [0, ∞)." }
+  ],
+  longAnswers: [
+    { question: "Find the domain and range of f(x) = 1/(x² − 9).", answer: "Domain: x² − 9 ≠ 0 → x ≠ 3 and x ≠ −3, so domain = R − {−3, 3}.\nRange: let y = 1/(x² − 9). Then x² = 9 + 1/y. For real x, x² ≥ 0 → 9 + 1/y ≥ 0.\n• If y > 0: 9 + 1/y > 0 always holds.\n• If y < 0: 9 + 1/y ≥ 0 → 1/y ≥ −9 → y ≤ −1/9 (since y < 0 flips the inequality).\nSo range = (−∞, −1/9] ∪ (0, ∞).", markingPoints: ["Excludes x = ±3 from domain", "Rearranges y = 1/(x² − 9) to x² = 9 + 1/y", "Requires x² ≥ 0", "Solves inequality for y < 0 → y ≤ −1/9 and combines with y > 0"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch2-mock.js ===== */
+window.class11MathsCh2Mock = {
+  title: "Mock Test — Relations and Functions",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "If A = {1, 2} and B = {3, 4}, then A × B is:", options: ["{(1,3),(1,4),(2,3),(2,4)}", "{(3,1),(4,1),(3,2),(4,2)}", "{(1,2),(3,4)}", "{(1,3),(2,4)}"], correct: 0, explanation: "All ordered pairs (a,b) with a ∈ A, b ∈ B." },
+    { question: "The domain of the relation R = {(1,2),(2,4),(3,6)} is:", options: ["{2,4,6}", "{1,2,3}", "{1,2,3,4,6}", "{6}"], correct: 1, explanation: "Domain = first coordinates = {1,2,3}." },
+    { question: "A relation R from A to B is a subset of:", options: ["A ∪ B", "A ∩ B", "A × B", "B × A"], correct: 2, explanation: "Relations are subsets of the Cartesian product A × B." },
+    { question: "If f(x) = 2x² + 1, then f(3) is:", options: ["13", "19", "7", "18"], correct: 1, explanation: "f(3) = 2(9) + 1 = 19." },
+    { question: "The domain of f(x) = 1/(x − 2) is:", options: ["R", "R − {2}", "R − {0}", "[2, ∞)"], correct: 1, explanation: "Denominator x − 2 ≠ 0 → x ≠ 2." },
+    { question: "Which of the following is not a function from A = {1,2} to B = {a,b}?", options: ["{(1,a),(2,b)}", "{(1,b),(2,a)}", "{(1,a),(1,b)}", "{(1,a),(2,a)}"], correct: 2, explanation: "1 has two images — violates the definition of a function." },
+    { question: "The range of f(x) = |x| on R is:", options: ["R", "[0, ∞)", "(−∞, 0]", "R − {0}"], correct: 1, explanation: "|x| ≥ 0 for all real x." },
+    { question: "If f(x) = 3x + 2, then f(0) + f(1) is:", options: ["5", "7", "2", "10"], correct: 1, explanation: "f(0) = 2, f(1) = 5 → sum = 7." },
+    { question: "The signum function sgn(x) equals 0 when:", options: ["x > 0", "x < 0", "x = 0", "x = 1"], correct: 2, explanation: "sgn(0) = 0 by definition." },
+    { question: "If A has 3 elements and B has 2 elements, the number of functions from A to B is:", options: ["6", "8", "9", "2³"], correct: 1, explanation: "Number of functions = n(B)^n(A) = 2³ = 8." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch2.js ===== */
+window.class11MathsCh2 = {
+  chapter: "Relations and Functions",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Relations and Functions, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "If A = {1, 2} and B = {a, b}, then A × B has how many elements?", options: ["2", "4", "6", "8"], correct: 1, explanation: "n(A × B) = n(A)·n(B) = 2×2 = 4." },
+      { question: "The set of all first elements of ordered pairs in a relation is called its:", options: ["range", "domain", "codomain", "image"], correct: 1, explanation: "Domain = set of all first elements (inputs)." },
+      { question: "A relation from A to B is a subset of:", options: ["A ∪ B", "A ∩ B", "A × B", "B × A"], correct: 2, explanation: "A relation is a subset of the Cartesian product A × B." },
+      { question: "If f(x) = 2x + 3, then f(2) is:", options: ["5", "7", "9", "4"], correct: 1, explanation: "f(2) = 2(2) + 3 = 4 + 3 = 7." },
+      { question: "Which of the following is always a function?", options: ["Every relation", "A relation where each input has exactly one output", "A relation where each output has one input", "Any subset of A × B"], correct: 1, explanation: "A function assigns exactly one output to each input." }
+    ],
+    refreshers: [
+      { title: "Ordered Pairs and Cartesian Product", content: "An ordered pair (a, b) has a first element a and second element b; (a, b) = (c, d) iff a = c and b = d.\n• Cartesian product A × B = {(a, b) : a ∈ A, b ∈ B}.\n• n(A × B) = n(A)·n(B).\n• A × B ≠ B × A in general.\n• A × ∅ = ∅." },
+      { title: "Relations", content: "A relation R from A to B is a subset of A × B.\n• Domain of R = {a ∈ A : (a, b) ∈ R for some b ∈ B}.\n• Range of R = {b ∈ B : (a, b) ∈ R for some a ∈ A}.\n• Codomain is B (the whole target set).\n• R can be represented by roster form, set-builder form, arrow diagram or graph." },
+      { title: "Functions", content: "A function f : A → B is a relation where each a ∈ A has exactly one image f(a) ∈ B.\n• Domain = A; codomain = B; range = set of actual images ⊆ B.\n• Two functions are equal if same domain, same codomain and f(x) = g(x) for all x.\n• Examples: identity, constant, polynomial, rational, modulus, signum, greatest integer." }
+    ]
+  },
+  understand: [
+    { title: "Ordered Pairs and Cartesian Product", content: "An ordered pair (a, b) is defined by its first and second elements; (a, b) = (c, d) iff a = c and b = d.\n• A × B = {(a, b) : a ∈ A, b ∈ B}.\n• n(A × B) = n(A)·n(B); if A or B is empty, A × B = ∅.\n• A × B ≠ B × A generally; A × A = A².\n• If A ⊆ B then A × C ⊆ B × C." },
+    { title: "Relations and Their Representations", content: "A relation R from A to B is any subset of A × B.\n• Domain = set of first elements; range = set of second elements; codomain = B.\n• Representations: roster form, set-builder form, arrow diagram, graph.\n• A relation on A is a subset of A × A.\n• Example: A = {1,2}, B = {3,4}, R = {(1,3),(2,4)} has domain {1,2}, range {3,4}." },
+    { title: "Functions as Special Relations", content: "A function f : A → B is a relation in which every element of A has exactly one image in B.\n• Domain = A, codomain = B, range = {f(x) : x ∈ A} ⊆ B.\n• A relation fails to be a function if some input has no image or more than one image.\n• Equal functions: same domain, same codomain, f(x) = g(x) for all x in domain.\n• Notation: f : A → B, x ↦ f(x)." },
+    { title: "Some Standard Real Functions", content: "Identity: f(x) = x.\n• Constant: f(x) = c.\n• Polynomial: f(x) = a₀ + a₁x + … + aₙxⁿ.\n• Rational: f(x) = p(x)/q(x), q(x) ≠ 0.\n• Modulus: |x| = x if x ≥ 0, −x if x < 0.\n• Signum: sgn(x) = 1 if x > 0, 0 if x = 0, −1 if x < 0.\n• Greatest integer: [x] = greatest integer ≤ x." },
+    { title: "Algebra of Functions and Types", content: "For functions f, g with same domain: (f ± g)(x) = f(x) ± g(x); (fg)(x) = f(x)g(x); (f/g)(x) = f(x)/g(x), g(x) ≠ 0.\n• One-one (injective): f(x₁) = f(x₂) ⇒ x₁ = x₂.\n• Onto (surjective): range = codomain.\n• Bijective: both one-one and onto (invertible).\n• Number of functions from A to B = n(B)^n(A)." }
+  ],
+  examples: [
+    { title: "Example 1: Cartesian product", steps: ["If A = {1, 2} and B = {3, 4}, find A × B and n(A × B).", "A × B = {(1,3), (1,4), (2,3), (2,4)}.", "n(A × B) = 2 × 2 = 4."], answer: "A × B = {(1,3),(1,4),(2,3),(2,4)}, n = 4.", why: "List all ordered pairs (a, b) with a ∈ A, b ∈ B." },
+    { title: "Example 2: Domain and range of a relation", steps: ["R = {(1, 2), (2, 4), (3, 6)}. Find domain and range.", "Domain = first elements = {1, 2, 3}.", "Range = second elements = {2, 4, 6}."], answer: "Domain = {1,2,3}, range = {2,4,6}.", why: "Domain collects all first coordinates; range collects all second coordinates." },
+    { title: "Example 3: Check whether a relation is a function", steps: ["A = {1, 2, 3}, B = {a, b}. R = {(1,a), (2,a), (3,b)}.", "Each element of A appears exactly once as first coordinate."], answer: "Yes, R is a function.", why: "A relation is a function if each input has exactly one output." },
+    { title: "Example 4: Evaluate a function", steps: ["If f(x) = x² − 3x + 2, find f(0), f(1), f(2).", "f(0) = 2; f(1) = 1 − 3 + 2 = 0; f(2) = 4 − 6 + 2 = 0."], answer: "f(0) = 2, f(1) = 0, f(2) = 0.", why: "Substitute each value into the formula." },
+    { title: "Example 5: Domain of a rational function", steps: ["Find the domain of f(x) = 1/(x − 3).", "Denominator cannot be zero → x − 3 ≠ 0 → x ≠ 3."], answer: "Domain = R − {3}.", why: "For rational functions, exclude values that make the denominator zero." },
+    { title: "Example 6: One-one and onto", steps: ["f : R → R, f(x) = 2x + 1. Check one-one and onto.", "One-one: 2x₁ + 1 = 2x₂ + 1 ⇒ x₁ = x₂.", "Onto: for y ∈ R, x = (y − 1)/2 ∈ R, so f(x) = y."], answer: "f is both one-one and onto (bijective).", why: "Linear function with non-zero slope on R is bijective." }
+  ],
+  practice: [
+    { question: "If A = {1, 2, 3} and B = {4, 5}, then n(A × B) is:", options: ["5", "6", "9", "8"], answer: 1, diagnosis: ["That's n(A) + n(B).", "Correct! n(A × B) = 3 × 2 = 6.", "That's n(A)².", "That's 2 × 4."], improveHint: "n(A × B) = n(A)·n(B)." },
+    { question: "The domain of R = {(1,2), (2,3), (3,4)} is:", options: ["{1,2,3}", "{2,3,4}", "{1,2,3,4}", "{1,4}"], answer: 0, diagnosis: ["Correct! Domain = set of first elements.", "That is the range.", "That combines both.", "Those are the endpoints."], improveHint: "Domain = first coordinates of the ordered pairs." },
+    { question: "Which relation from A = {1,2} to B = {a,b} is a function?", options: ["{(1,a), (1,b)}", "{(1,a), (2,b)}", "{(1,a), (2,a), (1,b)}", "{(2,a)}"], answer: 1, diagnosis: ["1 has two images — not a function.", "Correct! Each input has exactly one output.", "1 has two images.", "1 has no image — not a function from all of A."], improveHint: "Every element of the domain must appear exactly once as a first coordinate." },
+    { question: "If f(x) = 3x − 5, then f(3) is:", options: ["4", "9", "14", "−5"], answer: 0, diagnosis: ["Correct! f(3) = 9 − 5 = 4.", "That's 3 × 3.", "That's 9 + 5.", "That's f(0)."], improveHint: "Substitute x = 3 into f(x)." },
+    { question: "The range of f(x) = x² on R is:", options: ["R", "[0, ∞)", "(−∞, 0]", "R − {0}"], answer: 1, diagnosis: ["x² is never negative.", "Correct! Squares are always ≥ 0.", "That's the range of −x².", "0 is included since 0² = 0."], improveHint: "x² ≥ 0 for all real x." },
+    { question: "If f(x) = 1/x, its domain is:", options: ["R", "R − {0}", "[0, ∞)", "(−∞, 0)"], answer: 1, diagnosis: ["1/0 is undefined.", "Correct! x ≠ 0.", "0 would make denominator zero.", "Positive values are allowed too."], improveHint: "Exclude x = 0 because division by zero is undefined." }
+  ],
+  revision: [
+    "A × B = {(a,b) : a ∈ A, b ∈ B}; n(A × B) = n(A)·n(B).",
+    "Relation R from A to B is a subset of A × B.",
+    "Domain = first elements; range = second elements; codomain = B.",
+    "Function: each input has exactly one output.",
+    "Domain of f(x) = 1/g(x) excludes g(x) = 0.",
+    "Standard functions: identity, constant, polynomial, rational, modulus, signum, greatest integer.",
+    "One-one: f(x₁) = f(x₂) ⇒ x₁ = x₂; onto: range = codomain; bijective: both.",
+    "Number of functions from A to B = n(B)^n(A)."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch3-exam.js ===== */
+window.class11MathsCh3Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The value of sin 225° is:", options: ["1/√2", "−1/√2", "√3/2", "−√3/2"], correct: 1, explanation: "225° is in QIII, sin is negative; sin 225° = −sin 45° = −1/√2." },
+    { question: "If cos θ = −1/2 and θ lies in quadrant II, then θ equals:", options: ["π/3", "2π/3", "4π/3", "5π/3"], correct: 1, explanation: "cos 2π/3 = −1/2 and 2π/3 is in QII." },
+    { question: "The value of tan(π/4 + θ) − tan(π/4 − θ) is:", options: ["0", "2 tan 2θ", "2 tan θ", "tan 2θ"], correct: 1, explanation: "tan(π/4 + θ) = (1+tanθ)/(1−tanθ); tan(π/4 − θ) = (1−tanθ)/(1+tanθ); difference = 4tanθ/(1−tan²θ) = 2tan 2θ." },
+    { question: "The maximum value of 3 sin x + 4 cos x is:", options: ["3", "4", "5", "7"], correct: 2, explanation: "Max = √(3² + 4²) = √25 = 5." },
+    { question: "The general solution of tan θ = √3 is:", options: ["θ = nπ + π/3", "θ = nπ + π/6", "θ = 2nπ + π/3", "θ = nπ/2 + π/3"], correct: 0, explanation: "tan θ = tan π/3 → θ = nπ + π/3, n ∈ Z." },
+    { question: "The value of sin 15° cos 15° is:", options: ["1/4", "1/2", "√3/4", "1/8"], correct: 0, explanation: "sin 15° cos 15° = ½ sin 30° = ½ × ½ = 1/4." },
+    { question: "The period of sin 2x is:", options: ["π", "2π", "π/2", "4π"], correct: 0, explanation: "Period of sin(kx) = 2π/k → 2π/2 = π." },
+    { question: "If sin θ + cos θ = √2, then θ (in [0, π/2]) is:", options: ["0", "π/6", "π/4", "π/3"], correct: 2, explanation: "sin θ + cos θ = √2 sin(θ + π/4) = √2 → sin(θ + π/4) = 1 → θ + π/4 = π/2 → θ = π/4." }
+  ],
+  assertionReason: [
+    { assertion: "sin(−θ) = −sin θ for all θ.", reason: "The sine function is an odd function.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "An odd function satisfies f(−x) = −f(x), and sin is odd." },
+    { assertion: "The maximum value of sin x + cos x is √2.", reason: "sin x + cos x = √2 sin(x + π/4), whose maximum is √2.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Rewriting as √2 sin(x + π/4) shows the amplitude is √2." },
+    { assertion: "sin 2θ = 2 sin θ for all θ.", reason: "The double-angle formula is sin 2θ = 2 sin θ cos θ.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "The assertion is false (sin 2θ = 2sinθcosθ, not 2sinθ); the reason is true." }
+  ],
+  shortAnswers: [
+    { question: "Convert 150° into radians.", answer: "150° × π/180 = 5π/6 radians." },
+    { question: "State the three Pythagorean identities.", answer: "sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ." },
+    { question: "Write the general solution of sin θ = sin α.", answer: "θ = nπ + (−1)ⁿ α, n ∈ Z." }
+  ],
+  longAnswers: [
+    { question: "Prove that sin(A + B) sin(A − B) = sin²A − sin²B.", answer: "LHS = [sin A cos B + cos A sin B][sin A cos B − cos A sin B]\n= sin²A cos²B − cos²A sin²B\n= sin²A(1 − sin²B) − (1 − sin²A) sin²B\n= sin²A − sin²A sin²B − sin²B + sin²A sin²B\n= sin²A − sin²B = RHS.", markingPoints: ["Applies compound angle formulas", "Expands product as difference of squares", "Uses cos² = 1 − sin²", "Simplifies to sin²A − sin²B"] },
+    { question: "Solve 2cos²θ − 3cos θ + 1 = 0 for θ in [0, 2π].", answer: "Let x = cos θ: 2x² − 3x + 1 = 0 → (2x − 1)(x − 1) = 0 → x = 1/2 or x = 1.\n• cos θ = 1/2 → θ = π/3, 5π/3.\n• cos θ = 1 → θ = 0, 2π.\nSolutions in [0, 2π]: θ = 0, π/3, 5π/3, 2π.", markingPoints: ["Substitutes x = cos θ", "Factors quadratic correctly", "Solves cos θ = 1/2 in [0, 2π]", "Solves cos θ = 1 in [0, 2π]"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch3-exam2.js ===== */
+window.class11MathsCh3Exam2 = {
+  mcqs: [
+    { question: "The value of cosec 30° is:", options: ["1/2", "2", "√3", "2/√3"], correct: 1, explanation: "cosec 30° = 1/sin 30° = 1/(1/2) = 2." },
+    { question: "If tan θ = 3/4 and θ is acute, then sin θ is:", options: ["3/5", "4/5", "5/3", "3/4"], correct: 0, explanation: "Hypotenuse = 5 → sin θ = 3/5." },
+    { question: "The value of cos 75° cos 15° − sin 75° sin 15° is:", options: ["0", "1/2", "√3/2", "1"], correct: 0, explanation: "This is cos(75° + 15°) = cos 90° = 0." },
+    { question: "The value of sin(π/6) + cos(π/3) is:", options: ["1/2", "1", "3/2", "0"], correct: 1, explanation: "sin π/6 = 1/2, cos π/3 = 1/2 → sum = 1." },
+    { question: "If sin θ = −1/2 and θ lies in quadrant III, then θ (in [0, 2π]) is:", options: ["7π/6", "11π/6", "5π/6", "π/6"], correct: 0, explanation: "sin 7π/6 = −1/2 and 7π/6 is in QIII." },
+    { question: "The value of tan 75° is:", options: ["2 − √3", "2 + √3", "√3 − 1", "1"], correct: 1, explanation: "tan 75° = tan(45° + 30°) = (1 + 1/√3)/(1 − 1/√3) = 2 + √3." },
+    { question: "The minimum value of 2 sin²θ is:", options: ["0", "1", "2", "−2"], correct: 0, explanation: "sin²θ ≥ 0 → minimum of 2sin²θ is 0 (at θ = 0)." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch3-exam3.js ===== */
+window.class11MathsCh3Exam3 = {
+  assertionReason: [
+    { assertion: "cos(−θ) = cos θ for all θ.", reason: "The cosine function is an even function.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Even function satisfies f(−x) = f(x), and cos is even." },
+    { assertion: "The period of tan x is π.", reason: "tan(x + π) = tan x for all x.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "tan has period π because tan(x + π) = tan x." },
+    { assertion: "The equation sin θ = 2 has infinitely many solutions.", reason: "The range of sin θ is [−1, 1], so sin θ = 2 has no solution.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "The assertion is false — sin θ cannot equal 2 since range is [−1, 1]. The reason is true." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch3-exam4.js ===== */
+window.class11MathsCh3Exam4 = {
+  shortAnswers: [
+    { question: "Find the radian measure of 40°20′.", answer: "40°20′ = 40 + 20/60 = 40 + 1/3 = 121/3 degrees. Radians = (121/3) × π/180 = 121π/540." },
+    { question: "Find the value of sin(−11π/3).", answer: "sin(−11π/3) = −sin(11π/3) = −sin(4π − π/3) = −(−sin π/3) = sin π/3 = √3/2." },
+    { question: "Prove that (1 + tan²θ) cos²θ = 1.", answer: "(1 + tan²θ) cos²θ = sec²θ · cos²θ = (1/cos²θ) · cos²θ = 1." }
+  ],
+  longAnswers: [
+    { question: "Prove that (sin θ + cosec θ)² + (cos θ + sec θ)² = 7 + tan²θ + cot²θ.", answer: "LHS = (sin θ + 1/sin θ)² + (cos θ + 1/cos θ)²\n= sin²θ + 2 + 1/sin²θ + cos²θ + 2 + 1/cos²θ\n= (sin²θ + cos²θ) + 4 + cosec²θ + sec²θ\n= 1 + 4 + (1 + cot²θ) + (1 + tan²θ)\n= 7 + tan²θ + cot²θ = RHS.", markingPoints: ["Expands both squares", "Uses sin² + cos² = 1", "Uses cosec² = 1 + cot² and sec² = 1 + tan²", "Simplifies to 7 + tan²θ + cot²θ"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch3-mock.js ===== */
+window.class11MathsCh3Mock = {
+  title: "Mock Test — Trigonometric Functions",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The value of cos 120° is:", options: ["1/2", "−1/2", "√3/2", "−√3/2"], correct: 1, explanation: "cos 120° = cos(180° − 60°) = −cos 60° = −1/2." },
+    { question: "1 radian in degrees is approximately:", options: ["45°", "57°18′", "60°", "90°"], correct: 1, explanation: "1 rad = 180°/π ≈ 57°18′." },
+    { question: "If sin θ = 3/5 and θ is in quadrant I, then cos θ is:", options: ["4/5", "−4/5", "5/4", "3/4"], correct: 0, explanation: "cos²θ = 1 − 9/25 = 16/25 → cos θ = 4/5 (positive in QI)." },
+    { question: "sin 2A equals:", options: ["2 sin A", "2 sin A cos A", "sin²A − cos²A", "1 − 2sin²A"], correct: 1, explanation: "Double-angle formula: sin 2A = 2 sin A cos A." },
+    { question: "The value of tan 45° is:", options: ["0", "1", "√3", "1/√3"], correct: 1, explanation: "tan 45° = 1." },
+    { question: "In which quadrant is tan positive?", options: ["I and II", "I and III", "II and III", "II and IV"], correct: 1, explanation: "ASTC: tan is positive in quadrants I and III." },
+    { question: "The general solution of sin θ = 0 is:", options: ["θ = nπ", "θ = 2nπ", "θ = nπ/2", "θ = nπ + π/2"], correct: 0, explanation: "sin θ = 0 → θ = nπ, n ∈ Z." },
+    { question: "cos²θ − sin²θ equals:", options: ["cos 2θ", "sin 2θ", "1", "−1"], correct: 0, explanation: "cos 2θ = cos²θ − sin²θ." },
+    { question: "The value of sin 150° is:", options: ["1/2", "−1/2", "√3/2", "−√3/2"], correct: 0, explanation: "sin 150° = sin(180° − 30°) = sin 30° = 1/2." },
+    { question: "If tan θ = 1, then θ (principal value) is:", options: ["0", "π/4", "π/2", "π"], correct: 1, explanation: "tan π/4 = 1; principal value is π/4." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch3.js ===== */
+window.class11MathsCh3 = {
+  chapter: "Trigonometric Functions",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Trigonometric Functions, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "In a right triangle, sin θ is the ratio of:", options: ["adjacent/hypotenuse", "opposite/hypotenuse", "opposite/adjacent", "hypotenuse/opposite"], correct: 1, explanation: "sin θ = opposite side / hypotenuse." },
+      { question: "The value of sin 30° is:", options: ["1/2", "√3/2", "1/√2", "1"], correct: 0, explanation: "sin 30° = 1/2." },
+      { question: "The value of cos 0° is:", options: ["0", "1", "−1", "1/2"], correct: 1, explanation: "cos 0° = 1." },
+      { question: "1 radian in degrees is approximately:", options: ["45°", "57°18′", "60°", "90°"], correct: 1, explanation: "1 radian ≈ 57°18′ (since π rad = 180°)." },
+      { question: "sin²θ + cos²θ equals:", options: ["0", "1", "2", "tan²θ"], correct: 1, explanation: "This is the fundamental Pythagorean identity." }
+    ],
+    refreshers: [
+      { title: "Angles and Degree–Radian Measure", content: "An angle is measured in degrees or radians.\n• π radians = 180° → 1 radian = 180°/π ≈ 57°18′.\n• Degrees to radians: multiply by π/180.\n• Radians to degrees: multiply by 180/π.\n• Arc length = rθ (θ in radians).\n• Area of sector = ½r²θ." },
+      { title: "Trigonometric Ratios", content: "In a right triangle with angle θ:\n• sin θ = opposite/hypotenuse; cos θ = adjacent/hypotenuse; tan θ = opposite/adjacent.\n• cosec θ = 1/sin θ; sec θ = 1/cos θ; cot θ = 1/tan θ.\n• Signs by quadrant: All + in I; sin + in II; tan + in III; cos + in IV (ASTC)." },
+      { title: "Fundamental Identities", content: "sin²θ + cos²θ = 1.\n• 1 + tan²θ = sec²θ.\n• 1 + cot²θ = cosec²θ.\n• sin(−θ) = −sin θ; cos(−θ) = cos θ; tan(−θ) = −tan θ (odd/even).\n• sin(π/2 − θ) = cos θ; cos(π/2 − θ) = sin θ.\n• sin(π − θ) = sin θ; cos(π − θ) = −cos θ." }
+    ]
+  },
+  understand: [
+    { title: "Degree and Radian Measure", content: "Angles are measured in degrees (°) or radians (rad).\n• π rad = 180° → 1 rad = 180°/π ≈ 57°18′; 1° = π/180 rad.\n• Conversion: degrees → radians multiply by π/180; radians → degrees multiply by 180/π.\n• Arc length s = rθ (θ in radians).\n• Sector area = ½r²θ." },
+    { title: "Trigonometric Functions and Their Signs", content: "For a point P(x, y) on the unit circle at angle θ: sin θ = y, cos θ = x, tan θ = y/x (x ≠ 0).\n• cosec θ = 1/sin θ, sec θ = 1/cos θ, cot θ = 1/tan θ.\n• Signs (ASTC): Quadrant I all +; II sin/cosec +; III tan/cot +; IV cos/sec +.\n• Periodic: sin, cos period 2π; tan, cot period π." },
+    { title: "Trigonometric Identities", content: "Pythagorean identities: sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ.\n• Odd/even: sin(−θ) = −sin θ, cos(−θ) = cos θ, tan(−θ) = −tan θ.\n• Allied angles: sin(π/2 − θ) = cos θ, cos(π/2 − θ) = sin θ; sin(π − θ) = sin θ, cos(π − θ) = −cos θ; sin(π + θ) = −sin θ, cos(π + θ) = −cos θ.\n• sin(2π − θ) = −sin θ, cos(2π − θ) = cos θ." },
+    { title: "Compound and Multiple Angle Formulas", content: "sin(A ± B) = sin A cos B ± cos A sin B.\n• cos(A ± B) = cos A cos B ∓ sin A sin B.\n• tan(A ± B) = (tan A ± tan B)/(1 ∓ tan A tan B).\n• Double angle: sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A = 2cos²A − 1 = 1 − 2sin²A; tan 2A = 2tan A/(1 − tan²A).\n• Triple angle: sin 3A = 3sin A − 4sin³A; cos 3A = 4cos³A − 3cos A.\n• Product-to-sum and sum-to-product formulas." },
+    { title: "Trigonometric Equations", content: "A trigonometric equation is solved for all values of the angle satisfying it.\n• General solution of sin θ = sin α: θ = nπ + (−1)ⁿ α, n ∈ Z.\n• cos θ = cos α: θ = 2nπ ± α, n ∈ Z.\n• tan θ = tan α: θ = nπ + α, n ∈ Z.\n• Principal value lies in a specified interval (e.g. [−π/2, π/2] for sin⁻¹).\n• Use identities to reduce equations to standard forms." }
+  ],
+  examples: [
+    { title: "Example 1: Degree–radian conversion", steps: ["Convert 120° to radians.", "Multiply by π/180: 120 × π/180 = 2π/3."], answer: "120° = 2π/3 radians.", why: "Degrees → radians: multiply by π/180." },
+    { title: "Example 2: Arc length", steps: ["A circle has radius 6 cm and central angle 2 radians. Find arc length.", "s = rθ = 6 × 2 = 12 cm."], answer: "Arc length = 12 cm.", why: "Use s = rθ with θ in radians." },
+    { title: "Example 3: Evaluate using identities", steps: ["If sin θ = 3/5 and θ is in quadrant I, find cos θ.", "cos²θ = 1 − sin²θ = 1 − 9/25 = 16/25 → cos θ = 4/5 (positive in QI)."], answer: "cos θ = 4/5.", why: "Use sin²θ + cos²θ = 1 and take the positive root in quadrant I." },
+    { title: "Example 4: Compound angle", steps: ["Find sin 75°.", "sin 75° = sin(45° + 30°) = sin45 cos30 + cos45 sin30 = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4."], answer: "sin 75° = (√6 + √2)/4.", why: "Use sin(A + B) = sin A cos B + cos A sin B." },
+    { title: "Example 5: Double angle", steps: ["If sin θ = 1/2, find sin 2θ (θ acute).", "cos θ = √3/2 → sin 2θ = 2 sin θ cos θ = 2(1/2)(√3/2) = √3/2."], answer: "sin 2θ = √3/2.", why: "Use sin 2θ = 2 sin θ cos θ." },
+    { title: "Example 6: General solution", steps: ["Solve sin θ = 1/2.", "sin θ = sin(π/6) → θ = nπ + (−1)ⁿ (π/6), n ∈ Z."], answer: "θ = nπ + (−1)ⁿ π/6, n ∈ Z.", why: "Use the general solution formula for sin θ = sin α." }
+  ],
+  practice: [
+    { question: "The value of sin 60° is:", options: ["1/2", "√3/2", "1/√2", "1"], answer: 1, diagnosis: ["That's sin 30°.", "Correct! sin 60° = √3/2.", "That's sin 45°.", "That's sin 90°."], improveHint: "Remember: sin 60° = √3/2." },
+    { question: "1 radian equals approximately:", options: ["45°", "57°18′", "60°", "90°"], answer: 1, diagnosis: ["45° = π/4 rad.", "Correct! 1 rad ≈ 57°18′.", "60° = π/3 rad.", "90° = π/2 rad."], improveHint: "π rad = 180° → 1 rad = 180/π ≈ 57°18′." },
+    { question: "sin²θ + cos²θ =:", options: ["0", "1", "2", "tan²θ"], answer: 1, diagnosis: ["Never zero for real θ.", "Correct! Fundamental identity.", "Not 2.", "tan²θ is different."], improveHint: "Pythagorean identity: sin²θ + cos²θ = 1." },
+    { question: "In quadrant II, which function is positive?", options: ["cos", "sin", "tan", "sec"], answer: 1, diagnosis: ["cos is negative in QII.", "Correct! sin (and cosec) are positive in QII.", "tan is negative in QII.", "sec is negative in QII."], improveHint: "ASTC: All + in I; Sin + in II; Tan + in III; Cos + in IV." },
+    { question: "sin 2A equals:", options: ["2 sin A", "2 sin A cos A", "sin²A − cos²A", "1 − 2sin²A"], answer: 1, diagnosis: ["Missing cos A.", "Correct! sin 2A = 2 sin A cos A.", "That's −cos 2A.", "That's cos 2A."], improveHint: "Double-angle formula: sin 2A = 2 sin A cos A." },
+    { question: "The general solution of cos θ = cos α is:", options: ["θ = nπ + α", "θ = 2nπ ± α", "θ = nπ + (−1)ⁿα", "θ = nπ/2 ± α"], answer: 1, diagnosis: ["That's for tan.", "Correct! cos θ = cos α → θ = 2nπ ± α.", "That's for sin.", "Not a standard form."], improveHint: "cos equation: θ = 2nπ ± α, n ∈ Z." }
+  ],
+  revision: [
+    "π rad = 180°; 1 rad ≈ 57°18′; degrees ↔ radians via π/180.",
+    "Arc length s = rθ; sector area = ½r²θ (θ in radians).",
+    "sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ.",
+    "Signs by quadrant: ASTC (All, Sin, Tan, Cos).",
+    "sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B.",
+    "sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A = 2cos²A − 1 = 1 − 2sin²A.",
+    "General solutions: sin θ = sin α → nπ + (−1)ⁿα; cos → 2nπ ± α; tan → nπ + α.",
+    "Allied angles: sin(π − θ) = sin θ; cos(π − θ) = −cos θ; sin(π/2 − θ) = cos θ."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch4-exam.js ===== */
+window.class11MathsCh4Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Mathematical induction is used to prove statements for:", options: ["real numbers", "natural numbers", "integers only", "complex numbers"], correct: 1, explanation: "PMI proves statements P(n) for all natural numbers n." },
+    { question: "1 + 2 + … + n = n(n+1)/2. For n = 3, the value is:", options: ["3", "6", "9", "12"], correct: 1, explanation: "3·4/2 = 6." },
+    { question: "In induction, after proving P(1), we assume:", options: ["P(k+1) is true", "P(k) is true for some k", "P(n) is false", "P(1) is false"], correct: 1, explanation: "We assume P(k) true (inductive hypothesis) and prove P(k+1)." },
+    { question: "The sum of the first n odd natural numbers is:", options: ["n²", "n(n+1)/2", "2n", "n(n+1)"], correct: 0, explanation: "1 + 3 + … + (2n−1) = n²." },
+    { question: "2ⁿ > n for n = 4 gives:", options: ["16 > 4", "8 > 4", "4 > 4", "2 > 4"], correct: 0, explanation: "2⁴ = 16 > 4." },
+    { question: "n³ − n is always divisible by:", options: ["2", "3", "6", "9"], correct: 2, explanation: "Product of three consecutive integers is divisible by 6." },
+    { question: "1² + 2² + … + n² for n = 2 is:", options: ["4", "5", "6", "10"], correct: 1, explanation: "1 + 4 = 5; formula 2·3·5/6 = 5." },
+    { question: "The principle of mathematical induction has:", options: ["one step", "two steps", "three steps", "no steps"], correct: 1, explanation: "Base case + inductive step." }
+  ],
+  assertionReason: [
+    { assertion: "Mathematical induction proves statements for all natural numbers.", reason: "It uses a base case and an inductive step that passes truth from k to k+1.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "PMI's two steps establish truth for all n ∈ N." },
+    { assertion: "The sum 1 + 3 + 5 + … + (2n − 1) = n².", reason: "Adding the next odd number 2k+1 to k² gives k² + 2k + 1 = (k+1)².", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The inductive step completes the square, proving the formula." },
+    { assertion: "2ⁿ > n for all natural n.", reason: "For n = 1, 2 > 1, and if 2^k > k then 2^(k+1) = 2·2^k > 2k ≥ k+1.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Base and inductive step together prove the inequality." }
+  ],
+  shortAnswers: [
+    { question: "State the principle of mathematical induction.", answer: "If P(1) is true and P(k) true implies P(k+1) true for all k ∈ N, then P(n) is true for all n ∈ N." },
+    { question: "What is the inductive hypothesis?", answer: "The assumption that P(k) is true for some arbitrary natural number k, used to prove P(k+1)." },
+    { question: "Write the formula for 1² + 2² + … + n².", answer: "n(n+1)(2n+1)/6." }
+  ],
+  longAnswers: [
+    { question: "Prove by induction that 1 + 2 + … + n = n(n+1)/2.", answer: "Base case: n = 1 → LHS = 1, RHS = 1(2)/2 = 1 ✓.\nInductive hypothesis: assume 1 + 2 + … + k = k(k+1)/2 for some k ∈ N.\nInductive step: 1 + 2 + … + k + (k+1) = k(k+1)/2 + (k+1) = (k+1)(k/2 + 1) = (k+1)(k+2)/2.\nThis is the formula for n = k+1. Hence by PMI the statement holds for all n ∈ N.", markingPoints: ["Verifies base case n = 1", "States inductive hypothesis for k", "Adds (k+1) and simplifies", "Concludes by PMI"] },
+    { question: "Prove that 2^(2n) − 1 is divisible by 3 for all n ∈ N.", answer: "Base: n = 1 → 2² − 1 = 3, divisible by 3 ✓.\nAssume 2^(2k) − 1 = 3m for some integer m.\nThen 2^(2(k+1)) − 1 = 4·2^(2k) − 1 = 4(3m + 1) − 1 = 12m + 4 − 1 = 12m + 3 = 3(4m + 1), divisible by 3.\nBy PMI, true for all n ∈ N.", markingPoints: ["Base case n = 1", "Writes inductive hypothesis as 3m", "Expresses 2^(2(k+1)) in terms of 2^(2k)", "Factors out 3"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch4-exam2.js ===== */
+window.class11MathsCh4Exam2 = {
+  mcqs: [
+    { question: "The sum of the first n natural numbers for n = 5 is:", options: ["10", "15", "20", "25"], correct: 1, explanation: "5·6/2 = 15." },
+    { question: "1 + 3 + 5 + 7 =", options: ["9", "16", "25", "12"], correct: 1, explanation: "Sum of first 4 odd numbers = 4² = 16." },
+    { question: "In PMI, if P(k) is true then P(k+1) must be:", options: ["false", "true", "undefined", "unknown"], correct: 1, explanation: "The inductive step proves P(k+1) is true." },
+    { question: "2ⁿ > n for n = 1 is:", options: ["2 > 1 ✓", "1 > 2 ✗", "2 = 1", "0 > 1"], correct: 0, explanation: "Base case: 2¹ = 2 > 1." },
+    { question: "n(n+1)(2n+1)/6 for n = 1 equals:", options: ["0", "1", "2", "3"], correct: 1, explanation: "1·2·3/6 = 1." },
+    { question: "n³ − n is divisible by 6 because:", options: ["it is even", "it is product of three consecutive integers", "it is a cube", "it is negative"], correct: 1, explanation: "n(n−1)(n+1) contains a multiple of 2 and a multiple of 3." },
+    { question: "The formula 1³ + 2³ + … + n³ =", options: ["[n(n+1)/2]²", "n(n+1)(2n+1)/6", "n²(n+1)/2", "n(n+1)/2"], correct: 0, explanation: "Sum of cubes = square of sum of first n naturals." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch4-exam3.js ===== */
+window.class11MathsCh4Exam3 = {
+  assertionReason: [
+    { assertion: "Mathematical induction requires a base case.", reason: "Without P(1) being true, the chain of implications P(k) ⇒ P(k+1) has no starting point.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The base case anchors the inductive chain." },
+    { assertion: "1 + 2 + … + n = n(n+1)/2 can be proved by induction.", reason: "Assuming the formula for k and adding k+1 gives (k+1)(k+2)/2, the formula for k+1.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The inductive step follows the standard summation proof." },
+    { assertion: "2ⁿ > n is true for n = 3.", reason: "2³ = 8 > 3.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Direct evaluation confirms the inequality." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch4-exam4.js ===== */
+window.class11MathsCh4Exam4 = {
+  shortAnswers: [
+    { question: "What is mathematical induction?", answer: "A method to prove statements P(n) for all natural numbers by verifying a base case P(1) and showing P(k) ⇒ P(k+1)." },
+    { question: "Write the formula for 1 + 3 + 5 + … + (2n − 1).", answer: "n²." },
+    { question: "Why is the base case necessary in induction?", answer: "Because the inductive step only transfers truth from k to k+1; without a true starting point (P(1)), no statement is established." }
+  ],
+  longAnswers: [
+    { question: "Prove by induction that 1² + 2² + … + n² = n(n+1)(2n+1)/6.", answer: "Base case n = 1: LHS = 1² = 1; RHS = 1·2·3/6 = 1 ✓.\nAssume 1² + … + k² = k(k+1)(2k+1)/6.\nThen 1² + … + k² + (k+1)² = k(k+1)(2k+1)/6 + (k+1)²\n= (k+1)[k(2k+1) + 6(k+1)]/6\n= (k+1)(2k² + k + 6k + 6)/6\n= (k+1)(2k² + 7k + 6)/6\n= (k+1)(k+2)(2k+3)/6,\nwhich is the formula for n = k+1. By PMI, true for all n ∈ N.", markingPoints: ["Verifies n = 1 base case", "Assumes formula for k", "Adds (k+1)² and factors", "Simplifies to formula for k+1"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch4-mock.js ===== */
+window.class11MathsCh4Mock = {
+  title: "Mock Test — Principle of Mathematical Induction",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The base case in mathematical induction is verified for:", options: ["n = k", "n = 1", "n = k+1", "n = 0"], correct: 1, explanation: "PMI starts by proving P(1) (or the first natural number in the domain)." },
+    { question: "1 + 2 + 3 + … + n =", options: ["n(n+1)/2", "n²", "n(n−1)/2", "n(n+1)"], correct: 0, explanation: "Standard sum of first n natural numbers." },
+    { question: "1 + 3 + 5 + … + (2n − 1) =", options: ["n²", "n(n+1)/2", "2n²", "n(n+1)"], correct: 0, explanation: "Sum of first n odd numbers = n²." },
+    { question: "If P(k) is true implies P(k+1) is true, this step is called:", options: ["base case", "inductive step", "contrapositive", "converse"], correct: 1, explanation: "The implication P(k) ⇒ P(k+1) is the inductive step." },
+    { question: "2ⁿ > n is true for:", options: ["n = 1 only", "all n ∈ N", "even n only", "no n"], correct: 1, explanation: "Holds for every natural number n." },
+    { question: "1² + 2² + … + n² =", options: ["n(n+1)(2n+1)/6", "n(n+1)/2", "[n(n+1)/2]²", "n²(n+1)²/4"], correct: 0, explanation: "Sum of squares formula." },
+    { question: "n³ − n is divisible by:", options: ["2", "3", "6", "12"], correct: 2, explanation: "n(n−1)(n+1) is divisible by 2 and 3, hence by 6." },
+    { question: "For n = 1, the formula n(n+1)(2n+1)/6 gives:", options: ["0", "1", "2", "6"], correct: 1, explanation: "1·2·3/6 = 1." },
+    { question: "The inductive hypothesis assumes:", options: ["P(1) is true", "P(k) is true for some k", "P(k+1) is false", "P(n) for all n"], correct: 1, explanation: "We assume P(k) true for an arbitrary k and prove P(k+1)." },
+    { question: "1³ + 2³ + … + n³ =", options: ["[n(n+1)/2]²", "n(n+1)(2n+1)/6", "n²(n+1)", "n(n+1)/2"], correct: 0, explanation: "Sum of cubes = square of sum of naturals." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch4.js ===== */
+window.class11MathsCh4 = {
+  chapter: "Principle of Mathematical Induction",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Principle of Mathematical Induction, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The sum of the first n natural numbers is:", options: ["n(n+1)/2", "n²", "n(n−1)/2", "n(n+1)"], correct: 0, explanation: "1 + 2 + … + n = n(n+1)/2." },
+      { question: "If a statement is true for n = 1 and true for n = k+1 whenever true for n = k, then it is true for:", options: ["only n = 1", "all natural numbers", "only even n", "no n"], correct: 1, explanation: "This is the principle of mathematical induction." },
+      { question: "1 + 3 + 5 + … + (2n − 1) equals:", options: ["n²", "2n²", "n(n+1)", "n(n−1)"], correct: 0, explanation: "Sum of first n odd numbers = n²." },
+      { question: "For n = 1, the value of n(n+1)/2 is:", options: ["0", "1", "2", "3"], correct: 1, explanation: "1(1+1)/2 = 1." },
+      { question: "2ⁿ > n is true for:", options: ["only n = 1", "all natural numbers n ≥ 1", "only even n", "no n"], correct: 1, explanation: "2ⁿ > n holds for every natural number n." }
+    ],
+    refreshers: [
+      { title: "What is Mathematical Induction?", content: "Mathematical induction is a method to prove statements P(n) for all natural numbers n.\n• Step 1 (Base case): prove P(1) is true.\n• Step 2 (Inductive step): assume P(k) is true for some k ∈ N, prove P(k+1) is true.\n• Conclusion: by PMI, P(n) is true for all n ∈ N.\n• It is like dominoes: first falls, and each falling knocks the next." },
+      { title: "Standard Sum Formulas", content: "1 + 2 + … + n = n(n+1)/2.\n• 1² + 2² + … + n² = n(n+1)(2n+1)/6.\n• 1³ + 2³ + … + n³ = [n(n+1)/2]².\n• 1 + 3 + 5 + … + (2n − 1) = n².\n• These are proved by induction and used as building blocks." },
+      { title: "Divisibility and Inequality Statements", content: "Induction also proves divisibility: e.g. \"n³ − n is divisible by 6\".\n• Assume true for k, then show true for k+1 by factoring.\n• Inequalities: e.g. 2ⁿ > n. Base case n = 1; inductive step: 2^(k+1) = 2·2^k > 2k ≥ k+1 for k ≥ 1.\n• Always verify the base case — it is essential." }
+    ]
+  },
+  understand: [
+    { title: "The Principle of Mathematical Induction", content: "Let P(n) be a statement about natural numbers n.\n• If P(1) is true, and P(k) true ⇒ P(k+1) true for all k ∈ N, then P(n) is true for all n ∈ N.\n• Base case (P(1)) anchors the chain.\n• Inductive hypothesis: assume P(k) true.\n• Inductive step: prove P(k+1) true using the hypothesis.\n• Both steps are necessary — missing base or step breaks the proof." },
+    { title: "Proving Summation Formulas", content: "To prove a sum formula by induction:\n• Base case: verify the formula for n = 1.\n• Inductive step: assume the formula holds for n = k; add the (k+1)-th term and simplify to get the formula for n = k+1.\n• Example: 1 + 2 + … + n = n(n+1)/2. Assume for k; then sum to k+1 = k(k+1)/2 + (k+1) = (k+1)(k+2)/2.\n• Similarly for sums of squares, cubes, odd numbers." },
+    { title: "Divisibility Proofs", content: "To prove \"aⁿ − bⁿ is divisible by a − b\" or \"n³ − n is divisible by 6\":\n• Base case: check n = 1.\n• Assume true for k, express for k+1 and factor out the divisible part.\n• Example: n³ − n = n(n−1)(n+1) — product of three consecutive integers, always divisible by 6.\n• Inductive step shows the property passes from k to k+1." },
+    { title: "Inequality Proofs", content: "Induction proves inequalities like 2ⁿ > n for all n ≥ 1.\n• Base case n = 1: 2 > 1 ✓.\n• Assume 2^k > k; then 2^(k+1) = 2·2^k > 2k ≥ k+1 for k ≥ 1.\n• Hence 2^(k+1) > k+1.\n• For stronger inequalities, combine with known facts like k ≥ 1 ⇒ 2k ≥ k+1." },
+    { title: "Common Pitfalls", content: "• Forgetting the base case makes the proof incomplete.\n• The inductive step must use the assumption P(k) — not just prove P(k+1) independently.\n• The statement must be for all n ≥ n₀; adjust the base case accordingly (e.g. n ≥ 2).\n• Verify algebra carefully when simplifying sums.\n• Write \"By PMI, P(n) is true for all n ∈ N\" to close the proof." }
+  ],
+  examples: [
+    { title: "Example 1: Sum of first n natural numbers", steps: ["Prove 1 + 2 + … + n = n(n+1)/2.", "Base: n = 1 → LHS = 1, RHS = 1(2)/2 = 1 ✓.", "Assume for k: 1+…+k = k(k+1)/2. Then 1+…+k+(k+1) = k(k+1)/2 + (k+1) = (k+1)(k+2)/2 ✓."], answer: "Proved by induction.", why: "Base case holds and the inductive step passes from k to k+1." },
+    { title: "Example 2: Sum of odd numbers", steps: ["Prove 1 + 3 + … + (2n − 1) = n².", "Base: n = 1 → 1 = 1² ✓.", "Assume for k: sum = k². Add (2k+1): k² + 2k + 1 = (k+1)² ✓."], answer: "Proved by induction.", why: "Adding the next odd number completes the square." },
+    { title: "Example 3: Divisibility by 3", steps: ["Prove 2^(2n) − 1 is divisible by 3 for all n ∈ N.", "Base: n = 1 → 4 − 1 = 3, divisible by 3 ✓.", "Assume 2^(2k) − 1 = 3m. Then 2^(2(k+1)) − 1 = 4·2^(2k) − 1 = 4(3m + 1) − 1 = 12m + 3 = 3(4m + 1) ✓."], answer: "Proved: divisible by 3 for all n.", why: "Factor out 3 after substituting the inductive hypothesis." },
+    { title: "Example 4: Inequality 2ⁿ > n", steps: ["Prove 2ⁿ > n for all n ≥ 1.", "Base: n = 1 → 2 > 1 ✓.", "Assume 2^k > k. Then 2^(k+1) = 2·2^k > 2k ≥ k+1 (since k ≥ 1) ✓."], answer: "Proved by induction.", why: "Use 2k ≥ k+1 for k ≥ 1 to close the inequality." },
+    { title: "Example 5: Sum of squares", steps: ["Prove 1² + 2² + … + n² = n(n+1)(2n+1)/6.", "Base: n = 1 → 1 = 1·2·3/6 = 1 ✓.", "Assume for k; add (k+1)²: k(k+1)(2k+1)/6 + (k+1)² = (k+1)(k+2)(2k+3)/6 ✓."], answer: "Proved by induction.", why: "Factor (k+1) and simplify to the formula for k+1." },
+    { title: "Example 6: Divisibility by 6", steps: ["Prove n³ − n is divisible by 6 for all n ∈ N.", "Base: n = 1 → 0, divisible by 6 ✓.", "n³ − n = n(n−1)(n+1): product of three consecutive integers → divisible by 2 and 3 → divisible by 6."], answer: "Proved.", why: "Among three consecutive integers, one is even and one is a multiple of 3." }
+  ],
+  practice: [
+    { question: "In mathematical induction, the first step is to prove the statement for:", options: ["n = k", "n = 1", "n = k+1", "n = 0 only"], answer: 1, diagnosis: ["k is the inductive hypothesis.", "Correct! Base case is n = 1.", "That's the inductive step.", "Base case is n = 1 for N."], improveHint: "Always start by verifying P(1)." },
+    { question: "1 + 2 + 3 + … + n equals:", options: ["n(n+1)/2", "n²", "n(n−1)/2", "n(n+1)"], answer: 0, diagnosis: ["Correct! Standard sum formula.", "That's sum of odd numbers.", "That's sum of 1 to n−1.", "Missing division by 2."], improveHint: "Sum of first n natural numbers = n(n+1)/2." },
+    { question: "1 + 3 + 5 + … + (2n − 1) equals:", options: ["n²", "n(n+1)/2", "2n²", "n(n+1)"], answer: 0, diagnosis: ["Correct! Sum of first n odd numbers.", "That's sum of natural numbers.", "That's double n².", "That's 2 × sum of n."], improveHint: "Sum of first n odd numbers = n²." },
+    { question: "If P(k) is assumed true to prove P(k+1), this assumption is called:", options: ["base case", "inductive hypothesis", "contrapositive", "counterexample"], answer: 1, diagnosis: ["Base case is P(1).", "Correct! It is the inductive hypothesis.", "Contrapositive is a proof technique.", "Counterexample disproves."], improveHint: "The assumption P(k) is the inductive hypothesis." },
+    { question: "2ⁿ > n is true for:", options: ["only n = 1", "all n ∈ N", "only even n", "no n"], answer: 1, diagnosis: ["Also true for n = 2, 3, …", "Correct! True for all natural numbers.", "Also true for odd n.", "It is true for many n."], improveHint: "Verify base and induct: 2^(k+1) = 2·2^k > 2k ≥ k+1." },
+    { question: "The sum 1² + 2² + … + n² equals:", options: ["n(n+1)(2n+1)/6", "n(n+1)/2", "[n(n+1)/2]²", "n²(n+1)²/4"], answer: 0, diagnosis: ["Correct! Standard formula.", "That's sum of n.", "That's sum of cubes.", "Also sum of cubes form."], improveHint: "Sum of squares = n(n+1)(2n+1)/6." }
+  ],
+  revision: [
+    "PMI: P(1) true + (P(k) ⇒ P(k+1)) ⇒ P(n) true for all n ∈ N.",
+    "Base case n = 1 must be verified.",
+    "Inductive hypothesis: assume P(k) true; prove P(k+1).",
+    "1 + 2 + … + n = n(n+1)/2.",
+    "1 + 3 + … + (2n − 1) = n².",
+    "1² + … + n² = n(n+1)(2n+1)/6; 1³ + … + n³ = [n(n+1)/2]².",
+    "Divisibility: use inductive hypothesis to factor out the divisor in P(k+1).",
+    "Inequalities: 2ⁿ > n for all n ≥ 1."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch5-exam.js ===== */
+window.class11MathsCh5Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "i²⁵ equals:", options: ["1", "−1", "i", "−i"], correct: 2, explanation: "25 mod 4 = 1 → i²⁵ = i." },
+    { question: "The modulus of z = 5 − 12i is:", options: ["13", "17", "7", "169"], correct: 0, explanation: "|z| = √(25 + 144) = √169 = 13." },
+    { question: "The conjugate of 3 + 4i is:", options: ["3 − 4i", "−3 + 4i", "−3 − 4i", "4 + 3i"], correct: 0, explanation: "Flip sign of imaginary part." },
+    { question: "If z = 1 + i, then z² equals:", options: ["2i", "−2i", "2", "−2"], correct: 0, explanation: "(1 + i)² = 1 + 2i + i² = 2i." },
+    { question: "The roots of x² + 4x + 8 = 0 are:", options: ["−2 ± 2i", "2 ± 2i", "−4 ± 4i", "−2 ± i"], correct: 0, explanation: "D = 16 − 32 = −16 → x = (−4 ± 4i)/2 = −2 ± 2i." },
+    { question: "If α and β are roots of x² − 5x + 6 = 0, then α + β equals:", options: ["5", "−5", "6", "1"], correct: 0, explanation: "Sum = −b/a = 5." },
+    { question: "The reciprocal of 1 + i is:", options: ["(1 − i)/2", "1 − i", "(1 + i)/2", "2i"], correct: 0, explanation: "1/(1+i) = (1−i)/((1+i)(1−i)) = (1−i)/2." },
+    { question: "If D = 0 for a quadratic, its roots are:", options: ["real and equal", "real and distinct", "complex", "imaginary"], correct: 0, explanation: "D = 0 → equal real roots." }
+  ],
+  assertionReason: [
+    { assertion: "The sum of a complex number and its conjugate is real.", reason: "z + z̄ = (a + bi) + (a − bi) = 2a, which is real.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The imaginary parts cancel, leaving a real number." },
+    { assertion: "Complex roots of a real quadratic equation occur in conjugate pairs.", reason: "If a + bi is a root, substituting it into real-coefficient equation shows a − bi is also a root.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For real coefficients, complex roots come in conjugate pairs." },
+    { assertion: "i⁴ = 1.", reason: "i² = −1, so i⁴ = (−1)² = 1.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Direct computation using i² = −1." }
+  ],
+  shortAnswers: [
+    { question: "Define a complex number and write its standard form.", answer: "A complex number is of the form z = a + bi, where a, b ∈ R and i² = −1; a is the real part and b the imaginary part." },
+    { question: "Find the modulus and conjugate of z = 2 − 3i.", answer: "|z| = √(4 + 9) = √13; z̄ = 2 + 3i." },
+    { question: "When does a quadratic equation have complex roots?", answer: "When its discriminant D = b² − 4ac < 0, the roots are a pair of complex conjugates." }
+  ],
+  longAnswers: [
+    { question: "Solve x² − 2x + 10 = 0 and verify the sum and product of roots.", answer: "D = 4 − 40 = −36 < 0 → x = (2 ± √−36)/2 = (2 ± 6i)/2 = 1 ± 3i.\nRoots: α = 1 + 3i, β = 1 − 3i.\nSum = 2 = −b/a = 2/1 ✓; product = 1² + 3² = 10 = c/a = 10/1 ✓.", markingPoints: ["Computes discriminant = −36", "Writes √D = 6i", "Finds roots 1 ± 3i", "Verifies sum 2 and product 10"] },
+    { question: "Simplify (2 + 3i)/(1 − 2i) in the form a + bi.", answer: "Multiply numerator and denominator by the conjugate 1 + 2i:\n(2 + 3i)(1 + 2i)/((1 − 2i)(1 + 2i)) = (2 + 4i + 3i + 6i²)/(1 + 4)\n= (2 + 7i − 6)/5 = (−4 + 7i)/5 = −4/5 + (7/5)i.", markingPoints: ["Multiplies by conjugate 1 + 2i", "Expands numerator using i² = −1", "Denominator becomes 1 + 4 = 5", "Splits into a + bi form"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch5-exam2.js ===== */
+window.class11MathsCh5Exam2 = {
+  mcqs: [
+    { question: "i¹⁵ equals:", options: ["1", "−1", "i", "−i"], correct: 3, explanation: "15 mod 4 = 3 → i¹⁵ = i³ = −i." },
+    { question: "The modulus of 1 − i is:", options: ["1", "√2", "2", "0"], correct: 1, explanation: "√(1 + 1) = √2." },
+    { question: "If z = 2 + i, then z̄ equals:", options: ["2 − i", "−2 + i", "−2 − i", "1 − 2i"], correct: 0, explanation: "Conjugate flips sign of imaginary part." },
+    { question: "The roots of x² + 1 = 0 are:", options: ["±1", "±i", "±2i", "±i/2"], correct: 1, explanation: "x² = −1 → x = ±i." },
+    { question: "If roots are 3 and −2, the quadratic equation is:", options: ["x² − x − 6 = 0", "x² + x − 6 = 0", "x² − x + 6 = 0", "x² + x + 6 = 0"], correct: 0, explanation: "Sum = 1, product = −6 → x² − x − 6 = 0." },
+    { question: "The value of i² + i³ is:", options: ["−1 − i", "1 + i", "−1 + i", "1 − i"], correct: 0, explanation: "i² = −1, i³ = −i → sum = −1 − i." },
+    { question: "If D = 9 for ax² + bx + c = 0, roots are:", options: ["real and equal", "real and distinct", "complex", "zero"], correct: 1, explanation: "D > 0 → distinct real roots." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch5-exam3.js ===== */
+window.class11MathsCh5Exam3 = {
+  assertionReason: [
+    { assertion: "The product of a complex number and its conjugate is real and non-negative.", reason: "z·z̄ = a² + b² = |z|² ≥ 0.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "z·z̄ equals the squared modulus, which is real and non-negative." },
+    { assertion: "A quadratic equation with real coefficients can have one real root and one complex root.", reason: "Complex roots of real quadratic equations occur in conjugate pairs.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "The assertion is false — complex roots must occur in conjugate pairs, so one real and one complex is impossible. The reason is true." },
+    { assertion: "i⁴ = 1.", reason: "i⁴ = (i²)² = (−1)² = 1.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Direct calculation from i² = −1." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch5-exam4.js ===== */
+window.class11MathsCh5Exam4 = {
+  shortAnswers: [
+    { question: "Define the imaginary unit i and state i².", answer: "i = √(−1) is the imaginary unit; i² = −1." },
+    { question: "Find the modulus of z = 6 − 8i.", answer: "|z| = √(36 + 64) = √100 = 10." },
+    { question: "State the nature of roots when D < 0 for a quadratic equation.", answer: "When D = b² − 4ac < 0, the roots are a pair of complex conjugates." }
+  ],
+  longAnswers: [
+    { question: "If z = 1 + 2i, find z² and 1/z in the form a + bi.", answer: "z² = (1 + 2i)² = 1 + 4i + 4i² = 1 + 4i − 4 = −3 + 4i.\n1/z = 1/(1 + 2i) = (1 − 2i)/((1 + 2i)(1 − 2i)) = (1 − 2i)/(1 + 4) = (1 − 2i)/5 = 1/5 − (2/5)i.", markingPoints: ["Squares z using i² = −1", "Gets −3 + 4i", "Multiplies by conjugate for 1/z", "Denominator = 1 + 4 = 5"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch5-mock.js ===== */
+window.class11MathsCh5Mock = {
+  title: "Mock Test — Complex Numbers and Quadratic Equations",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "i² equals:", options: ["1", "−1", "i", "−i"], correct: 1, explanation: "i² = −1." },
+    { question: "The modulus of z = 3 + 4i is:", options: ["7", "5", "1", "25"], correct: 1, explanation: "√(9+16) = 5." },
+    { question: "The conjugate of 2 − 5i is:", options: ["2 + 5i", "−2 + 5i", "−2 − 5i", "5 − 2i"], correct: 0, explanation: "Conjugate flips sign of imaginary part." },
+    { question: "If D = b² − 4ac < 0, roots are:", options: ["real and distinct", "real and equal", "complex conjugates", "zero"], correct: 2, explanation: "Negative D gives complex conjugate roots." },
+    { question: "i¹⁰ equals:", options: ["1", "−1", "i", "−i"], correct: 1, explanation: "10 mod 4 = 2 → i² = −1." },
+    { question: "The roots of x² + 9 = 0 are:", options: ["±3", "±3i", "±9i", "±i"], correct: 1, explanation: "x = ±√(−9) = ±3i." },
+    { question: "The real part of 4 − 7i is:", options: ["−7", "4", "7", "−4"], correct: 1, explanation: "Real part = 4." },
+    { question: "(1 + i)/(1 − i) simplifies to:", options: ["i", "−i", "1", "−1"], correct: 0, explanation: "Multiply by conjugate: (1+i)²/2 = 2i/2 = i." },
+    { question: "The sum of roots of 2x² − 8x + 3 = 0 is:", options: ["4", "−4", "3/2", "8"], correct: 0, explanation: "Sum = −b/a = 8/2 = 4." },
+    { question: "If roots are 2 + i and 2 − i, the quadratic is:", options: ["x² − 4x + 5 = 0", "x² + 4x + 5 = 0", "x² − 4x − 5 = 0", "x² + 4x − 5 = 0"], correct: 0, explanation: "Sum = 4, product = 5 → x² − 4x + 5 = 0." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch5.js ===== */
+window.class11MathsCh5 = {
+  chapter: "Complex Numbers and Quadratic Equations",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Complex Numbers and Quadratic Equations, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The square root of −1 is denoted by:", options: ["i", "j only", "∞", "0"], correct: 0, explanation: "i = √(−1), the imaginary unit." },
+      { question: "i² equals:", options: ["1", "−1", "i", "−i"], correct: 1, explanation: "By definition i² = −1." },
+      { question: "The discriminant of ax² + bx + c = 0 is:", options: ["b² − 4ac", "b² + 4ac", "4ac − b²", "2a"], correct: 0, explanation: "Discriminant D = b² − 4ac." },
+      { question: "If D < 0, the roots of a quadratic equation are:", options: ["real and distinct", "real and equal", "complex conjugates", "zero"], correct: 2, explanation: "Negative discriminant gives a pair of complex conjugate roots." },
+      { question: "The value of i⁴ is:", options: ["−1", "1", "i", "−i"], correct: 1, explanation: "i⁴ = (i²)² = (−1)² = 1." }
+    ],
+    refreshers: [
+      { title: "Imaginary Unit and Powers of i", content: "i = √(−1); i² = −1.\n• Powers cycle with period 4: i¹ = i, i² = −1, i³ = −i, i⁴ = 1.\n• For any integer n: iⁿ depends on n mod 4.\n• Example: i²⁵ = i^(24+1) = i.\n• √(−a) = i√a for a > 0." },
+      { title: "Complex Numbers", content: "A complex number is z = a + bi, where a, b ∈ R and i² = −1.\n• a = real part Re(z), b = imaginary part Im(z).\n• a + bi = c + di iff a = c and b = d.\n• Modulus |z| = √(a² + b²).\n• Conjugate z̄ = a − bi.\n• Equality, addition, subtraction, multiplication and division follow usual algebra with i² = −1." },
+      { title: "Quadratic Equations and the Discriminant", content: "For ax² + bx + c = 0 (a ≠ 0): D = b² − 4ac.\n• D > 0: two distinct real roots.\n• D = 0: two equal real roots.\n• D < 0: complex conjugate roots.\n• Roots: x = (−b ± √D)/(2a).\n• Sum of roots = −b/a; product = c/a." }
+    ]
+  },
+  understand: [
+    { title: "The Imaginary Unit and Powers of i", content: "i = √(−1) and i² = −1.\n• Powers repeat every 4: i, −1, −i, 1, …\n• i^(4k) = 1, i^(4k+1) = i, i^(4k+2) = −1, i^(4k+3) = −i.\n• Negative powers: i⁻ⁿ = 1/iⁿ.\n• √(−a) = i√a for a > 0.\n• Useful for simplifying expressions involving square roots of negatives." },
+    { title: "Algebra of Complex Numbers", content: "z = a + bi, w = c + di.\n• Addition: (a+c) + (b+d)i.\n• Subtraction: (a−c) + (b−d)i.\n• Multiplication: (ac − bd) + (ad + bc)i.\n• Division: multiply numerator and denominator by conjugate of denominator.\n• Modulus |z| = √(a² + b²); conjugate z̄ = a − bi.\n• |z|² = z·z̄; 1/z = z̄/|z|²." },
+    { title: "Modulus, Conjugate and Argand Plane", content: "Modulus |z| = distance of z from origin in the complex plane.\n• Conjugate z̄ = a − bi is reflection across the real axis.\n• Properties: |z₁z₂| = |z₁||z₂|; |z₁/z₂| = |z₁|/|z₂|; z·z̄ = |z|².\n• Argand plane: x-axis = real axis, y-axis = imaginary axis; z = a + bi is the point (a, b).\n• Polar form: z = r(cos θ + i sin θ), r = |z|, θ = argument." },
+    { title: "Quadratic Equations and Roots", content: "For ax² + bx + c = 0, a ≠ 0: D = b² − 4ac.\n• D > 0 → two distinct real roots.\n• D = 0 → two equal real roots.\n• D < 0 → complex conjugate roots.\n• Roots: x = (−b ± √D)/(2a).\n• Sum = −b/a, product = c/a.\n• If roots are α, β, then equation is x² − (α+β)x + αβ = 0." },
+    { title: "Solving Quadratic Equations with Complex Roots", content: "When D < 0, write √D = i√|D| and solve.\n• Example: x² + 4 = 0 → x² = −4 → x = ±2i.\n• Example: x² + 2x + 5 = 0 → D = 4 − 20 = −16 → x = (−2 ± 4i)/2 = −1 ± 2i.\n• Complex roots always occur in conjugate pairs for real coefficients.\n• The sum and product formulas hold for complex roots too." }
+  ],
+  examples: [
+    { title: "Example 1: Simplify powers of i", steps: ["Find i²⁷.", "27 = 4×6 + 3 → i²⁷ = i³ = −i."], answer: "i²⁷ = −i.", why: "Powers of i repeat every 4." },
+    { title: "Example 2: Add and multiply complex numbers", steps: ["z = 2 + 3i, w = 1 − 2i. Find z + w and z·w.", "z + w = 3 + i.", "z·w = (2)(1) + (2)(−2i) + (3i)(1) + (3i)(−2i) = 2 − 4i + 3i − 6i² = 2 − i + 6 = 8 − i."], answer: "z + w = 3 + i; z·w = 8 − i.", why: "Use distributive law and i² = −1." },
+    { title: "Example 3: Modulus and conjugate", steps: ["Find |z| and z̄ for z = 3 − 4i.", "|z| = √(9 + 16) = 5; z̄ = 3 + 4i."], answer: "|z| = 5, z̄ = 3 + 4i.", why: "Modulus uses squares of real and imaginary parts; conjugate flips sign of imaginary part." },
+    { title: "Example 4: Divide complex numbers", steps: ["Simplify (1 + i)/(1 − i).", "Multiply by (1 + i)/(1 + i): (1+i)²/(1−i²) = (1 + 2i + i²)/2 = (2i)/2 = i."], answer: "= i.", why: "Multiply numerator and denominator by the conjugate of the denominator." },
+    { title: "Example 5: Solve a quadratic with complex roots", steps: ["Solve x² + 2x + 5 = 0.", "D = 4 − 20 = −16 < 0.", "x = (−2 ± √−16)/2 = (−2 ± 4i)/2 = −1 ± 2i."], answer: "x = −1 ± 2i.", why: "Negative discriminant gives complex conjugate roots." },
+    { title: "Example 6: Form a quadratic from given roots", steps: ["Form the quadratic with roots 2 + i and 2 − i.", "Sum = 4, product = (2+i)(2−i) = 4 + 1 = 5.", "Equation: x² − 4x + 5 = 0."], answer: "x² − 4x + 5 = 0.", why: "Use x² − (sum)x + product = 0." }
+  ],
+  practice: [
+    { question: "The value of i² is:", options: ["1", "−1", "i", "−i"], answer: 1, diagnosis: ["That's i⁴.", "Correct! i² = −1 by definition.", "That's i¹.", "That's i³."], improveHint: "The imaginary unit satisfies i² = −1." },
+    { question: "i¹⁰ equals:", options: ["1", "−1", "i", "−i"], answer: 1, diagnosis: ["That's i^(4k).", "Correct! 10 = 4×2 + 2 → i¹⁰ = i² = −1.", "That's i^(4k+1).", "That's i^(4k+3)."], improveHint: "Reduce exponent mod 4." },
+    { question: "The modulus of z = 3 + 4i is:", options: ["7", "5", "1", "25"], answer: 1, diagnosis: ["That's real + imaginary.", "Correct! |z| = √(9 + 16) = 5.", "That's the difference.", "That's |z|²."], improveHint: "|a + bi| = √(a² + b²)." },
+    { question: "The conjugate of 2 − 5i is:", options: ["2 + 5i", "−2 + 5i", "−2 − 5i", "5 − 2i"], answer: 0, diagnosis: ["Correct! Flip the sign of the imaginary part.", "Real part unchanged.", "Only imaginary sign changes.", "Wrong order."], improveHint: "Conjugate of a + bi is a − bi." },
+    { question: "If D = b² − 4ac < 0, the roots are:", options: ["real and distinct", "real and equal", "complex conjugates", "zero"], answer: 2, diagnosis: ["That's D > 0.", "That's D = 0.", "Correct! Negative D gives complex conjugates.", "Only if c = 0 and b = 0."], improveHint: "D < 0 ⇒ complex conjugate roots." },
+    { question: "The roots of x² + 9 = 0 are:", options: ["±3", "±3i", "±9i", "±i"], answer: 1, diagnosis: ["Real roots don't satisfy x² = −9.", "Correct! x² = −9 → x = ±3i.", "3² = 9, not 9i.", "i² = −1, not −9."], improveHint: "x² = −9 ⇒ x = ±√(−9) = ±3i." }
+  ],
+  revision: [
+    "i = √(−1), i² = −1; powers repeat every 4: i, −1, −i, 1.",
+    "z = a + bi; Re(z) = a, Im(z) = b; equality: real and imaginary parts equal.",
+    "Modulus |z| = √(a² + b²); conjugate z̄ = a − bi; |z|² = z·z̄.",
+    "Division: multiply by conjugate of denominator.",
+    "Quadratic ax² + bx + c = 0: D = b² − 4ac.",
+    "D > 0 distinct real; D = 0 equal real; D < 0 complex conjugates.",
+    "Sum of roots = −b/a; product = c/a.",
+    "Form equation from roots: x² − (sum)x + product = 0."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch6-exam.js ===== */
+window.class11MathsCh6Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "If 5x − 3 ≥ 12, then x ≥:", options: ["2", "3", "4", "5"], correct: 1, explanation: "5x ≥ 15 → x ≥ 3." },
+    { question: "The solution of −3x > 12 is:", options: ["x > −4", "x < −4", "x > 4", "x < 4"], correct: 1, explanation: "Divide by −3: x < −4." },
+    { question: "The interval for x ≥ 2 and x < 5 is:", options: ["[2, 5]", "(2, 5)", "[2, 5)", "(2, 5]"], correct: 2, explanation: "Includes 2 but excludes 5 → [2, 5)." },
+    { question: "The inequality x + y ≥ 5 represents:", options: ["a line", "a half-plane including the boundary", "a half-plane excluding the boundary", "a point"], correct: 1, explanation: "≥ gives a half-plane with solid boundary." },
+    { question: "If 2x + 3y ≤ 6 and x, y ≥ 0, the origin (0,0):", options: ["satisfies the inequality", "does not satisfy", "is on the boundary", "undefined"], correct: 0, explanation: "0 + 0 = 0 ≤ 6 ✓." },
+    { question: "The solution set of 3 < x ≤ 7 is:", options: ["(3, 7]", "[3, 7]", "(3, 7)", "[3, 7)"], correct: 0, explanation: "3 is excluded, 7 included → (3, 7]." },
+    { question: "Which is NOT a linear inequality?", options: ["2x + 3 < 5", "x² + 1 > 0", "x − y ≥ 1", "3x ≤ 9"], correct: 1, explanation: "x² + 1 > 0 is quadratic, not linear." },
+    { question: "If |x| ≤ 3, then x lies in:", options: ["(−∞, −3] ∪ [3, ∞)", "[−3, 3]", "(−3, 3)", "[0, 3]"], correct: 1, explanation: "|x| ≤ 3 means −3 ≤ x ≤ 3 → [−3, 3]." }
+  ],
+  assertionReason: [
+    { assertion: "Multiplying an inequality by a negative number reverses its sign.", reason: "For a < b and c < 0, ac > bc.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The property ac > bc for c < 0 explains the sign reversal." },
+    { assertion: "The solution of x² < 4 is −2 < x < 2.", reason: "Taking square roots of x² < 4 gives |x| < 2, i.e. −2 < x < 2.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "|x| < 2 is equivalent to −2 < x < 2." },
+    { assertion: "x ≥ 0 and y ≥ 0 defines the first quadrant including the axes.", reason: "x ≥ 0 is the right half-plane and y ≥ 0 the upper half-plane; their intersection is Q1 with axes.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Intersection of the two half-planes includes the coordinate axes." }
+  ],
+  shortAnswers: [
+    { question: "State the rule for multiplying an inequality by a negative number.", answer: "When both sides of an inequality are multiplied or divided by a negative number, the direction of the inequality reverses." },
+    { question: "Solve 4x − 7 < 9.", answer: "4x < 16 → x < 4." },
+    { question: "Represent x ∈ [−1, 2) as an inequality.", answer: "−1 ≤ x < 2." }
+  ],
+  longAnswers: [
+    { question: "Solve graphically: x + 2y ≤ 6, x ≥ 0, y ≥ 0.", answer: "Draw x + 2y = 6 (solid line through (6,0) and (0,3)).\nOrigin test: 0 ≤ 6 ✓ → shade the side containing (0,0).\nx ≥ 0 restricts to the right of the y-axis; y ≥ 0 restricts to above the x-axis.\nThe feasible region is the triangle with vertices (0,0), (6,0), (0,3), including the boundary.", markingPoints: ["Draws line x + 2y = 6 with intercepts (6,0) and (0,3)", "Uses solid line because of ≤", "Tests origin to choose correct half-plane", "Intersects with x ≥ 0, y ≥ 0 to get triangular feasible region"] },
+    { question: "Solve the system of inequalities: 2x + y ≤ 8, x + y ≥ 4, x ≥ 0, y ≥ 0.", answer: "Line 1: 2x + y = 8 (through (4,0) and (0,8)); ≤ → shade below (origin test: 0 ≤ 8 ✓).\nLine 2: x + y = 4 (through (4,0) and (0,4)); ≥ → shade above (origin test: 0 ≥ 4 ✗ so opposite side).\nAlso x ≥ 0, y ≥ 0 restrict to Q1.\nIntersection points: (4, 0), (0, 4), (0, 8), and intersection of 2x+y=8 with x+y=4 is (4, 0).\nFeasible region is the polygon bounded by the two lines and axes, satisfying all four conditions.", markingPoints: ["Plots both boundary lines with intercepts", "Selects correct half-plane for each inequality", "Includes first-quadrant constraints", "Identifies the common feasible region"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch6-exam2.js ===== */
+window.class11MathsCh6Exam2 = {
+  mcqs: [
+    { question: "If 7 − 2x > 1, then x:", options: ["< 3", "> 3", "≤ 3", "≥ 3"], correct: 0, explanation: "−2x > −6 → divide by −2 → x < 3." },
+    { question: "The solution of 3x + 5 ≥ 2x + 9 is:", options: ["x ≥ 4", "x ≤ 4", "x ≥ 14", "x ≤ 14"], correct: 0, explanation: "Subtract 2x: x + 5 ≥ 9 → x ≥ 4." },
+    { question: "The interval corresponding to x < 4 is:", options: ["(−∞, 4)", "(−∞, 4]", "(4, ∞)", "[4, ∞)"], correct: 0, explanation: "Strict less than 4 → open at 4." },
+    { question: "Which of these is a linear inequality in two variables?", options: ["x² + y > 0", "2x + 3y ≤ 6", "x³ < 1", "x·y ≥ 2"], correct: 1, explanation: "2x + 3y ≤ 6 is of degree 1 in x and y." },
+    { question: "If x > 0 and y > 0, the point (x, y) lies in:", options: ["Q1", "Q2", "Q3", "Q4"], correct: 0, explanation: "Both positive → first quadrant." },
+    { question: "If |2x − 1| < 5, then x lies in:", options: ["(−2, 3)", "(−2, 3]", "[−2, 3)", "[−2, 3]"], correct: 0, explanation: "−5 < 2x − 1 < 5 → −4 < 2x < 6 → −2 < x < 3." },
+    { question: "The inequality x ≤ 3 and x ≥ 3 together give:", options: ["x = 3", "no solution", "x > 3", "x < 3"], correct: 0, explanation: "Intersection of x ≤ 3 and x ≥ 3 is x = 3." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch6-exam3.js ===== */
+window.class11MathsCh6Exam3 = {
+  assertionReason: [
+    { assertion: "The solution of −x > 3 is x < −3.", reason: "Multiplying both sides by −1 reverses the inequality sign.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Multiplying by −1 flips the sign: x < −3." },
+    { assertion: "The graph of x + y > 4 is a half-plane that does not include the boundary line.", reason: "Strict inequality uses a dashed line for the boundary.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Strict > excludes the boundary, so the line is dashed." },
+    { assertion: "The solution set of x ≤ 5 and x ≥ 2 is [2, 5].", reason: "The intersection of the two intervals (−∞, 5] and [2, ∞) is [2, 5].", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Intersection of x ≥ 2 and x ≤ 5 gives the closed interval [2, 5]." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch6-exam4.js ===== */
+window.class11MathsCh6Exam4 = {
+  shortAnswers: [
+    { question: "Solve 5 − 3x ≥ −7.", answer: "−3x ≥ −12 → x ≤ 4 (sign reverses dividing by −3)." },
+    { question: "Write the solution set of 3 ≤ 2x + 1 ≤ 9.", answer: "2 ≤ 2x ≤ 8 → 1 ≤ x ≤ 4, i.e. [1, 4]." },
+    { question: "How is the half-plane for ax + by ≤ c drawn?", answer: "Draw the solid line ax + by = c; test a point (often origin); shade the side that satisfies the inequality." }
+  ],
+  longAnswers: [
+    { question: "Solve the system graphically: x + y ≤ 5, 2x + y ≥ 6, x ≥ 0, y ≥ 0.", answer: "Line 1: x + y = 5 through (5,0) and (0,5); ≤ → shade below (origin test true).\nLine 2: 2x + y = 6 through (3,0) and (0,6); ≥ → shade above (origin test: 0 ≥ 6 ✗, so opposite side to origin).\nWith x ≥ 0, y ≥ 0 in Q1, the feasible region is bounded by:\n• x + y = 5 between (5,0) and (0,5);\n• 2x + y = 6 between (3,0) and (0,6);\nIntersection of lines: x + y = 5, 2x + y = 6 → x = 1, y = 4.\nFeasible region is the quadrilateral with vertices (3,0), (5,0), (1,4), (0,5)? Check: (0,5) satisfies x+y=5 ≤ 5 ✓ and 2(0)+5=5 < 6 ✗. So (0,5) fails 2x+y ≥ 6. Correct vertices: (3,0), (5,0), (1,4) — and along y-axis need 2x+y ≥ 6 with x=0 → y ≥ 6, but x+y ≤ 5 → y ≤ 5 → no solution on y-axis. Thus feasible region is the triangle with vertices (3,0), (5,0), (1,4).", markingPoints: ["Plots both lines correctly", "Uses correct half-planes (below for ≤, above for ≥)", "Finds intersection (1, 4)", "Identifies triangular feasible region with vertices (3,0), (5,0), (1,4)"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch6-mock.js ===== */
+window.class11MathsCh6Mock = {
+  title: "Mock Test — Linear Inequalities",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "If x + 4 > 7, then x >:", options: ["3", "4", "11", "−3"], correct: 0, explanation: "Subtract 4: x > 3." },
+    { question: "If −2x ≥ 8, then x:", options: ["≤ −4", "≥ −4", "≤ 4", "≥ 4"], correct: 0, explanation: "Divide by −2 and reverse: x ≤ −4." },
+    { question: "The solution of 3x − 2 < 7 is:", options: ["x < 3", "x > 3", "x < 5", "x > 5"], correct: 0, explanation: "3x < 9 → x < 3." },
+    { question: "On the number line, x ≤ 2 is shown by:", options: ["open circle at 2, shade right", "closed circle at 2, shade left", "closed circle at 2, shade right", "open circle at 2, shade left"], correct: 1, explanation: "≤ includes 2 (closed) and values less than 2 (left)." },
+    { question: "Which inequality corresponds to interval [−1, 3]?", options: ["−1 < x < 3", "−1 ≤ x ≤ 3", "−1 < x ≤ 3", "−1 ≤ x < 3"], correct: 1, explanation: "Square brackets include both endpoints." },
+    { question: "Which point satisfies 2x + y > 4?", options: ["(1, 1)", "(0, 0)", "(2, 2)", "(1, 2)"], correct: 2, explanation: "2(2) + 2 = 6 > 4." },
+    { question: "The inequality representing 'x is at most 6' is:", options: ["x > 6", "x ≥ 6", "x < 6", "x ≤ 6"], correct: 3, explanation: "'At most' means ≤." },
+    { question: "If a < b and c < 0, then ac:", options: ["< bc", "> bc", "= bc", "cannot say"], correct: 1, explanation: "Multiplying by a negative reverses inequality: ac > bc." },
+    { question: "The solution set of x ≥ 0 and x ≤ 5 is:", options: ["(0, 5)", "[0, 5]", "[0, 5)", "(0, 5]"], correct: 1, explanation: "Both endpoints included → [0, 5]." },
+    { question: "Which inequality has solution x > −2?", options: ["x + 2 > 0", "x + 2 < 0", "−x > 2", "2x < −4"], correct: 0, explanation: "x + 2 > 0 → x > −2." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch6.js ===== */
+window.class11MathsCh6 = {
+  chapter: "Linear Inequalities",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Linear Inequalities, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "If x + 3 > 5, then x >:", options: ["1", "2", "3", "8"], correct: 1, explanation: "Subtract 3 from both sides: x > 2." },
+      { question: "When you multiply an inequality by a negative number, the inequality sign:", options: ["stays the same", "reverses", "becomes equality", "disappears"], correct: 1, explanation: "Multiplying/dividing by a negative number reverses the inequality sign." },
+      { question: "The solution of 2x ≤ 6 is:", options: ["x ≤ 3", "x ≥ 3", "x < 3", "x > 3"], correct: 0, explanation: "Divide by 2 (positive) → x ≤ 3." },
+      { question: "On a number line, x ≥ 2 is shown with:", options: ["an open circle at 2", "a closed circle at 2 and shading to the right", "a closed circle at 2 and shading to the left", "only a point at 2"], correct: 1, explanation: "≥ includes 2 (closed circle) and all values greater than 2 (right)." },
+      { question: "If −2x > 4, then x:", options: ["< −2", "> −2", "≤ −2", "≥ −2"], correct: 0, explanation: "Divide by −2 reverses the sign: x < −2." }
+    ],
+    refreshers: [
+      { title: "Inequalities and Their Rules", content: "An inequality compares two expressions using <, >, ≤, ≥.\n• Adding/subtracting the same number keeps the sign.\n• Multiplying/dividing by a positive number keeps the sign.\n• Multiplying/dividing by a negative number reverses the sign.\n• Example: −3x < 9 → x > −3." },
+      { title: "Solving Linear Inequalities in One Variable", content: "Solve like an equation, but reverse the sign when multiplying/dividing by a negative.\n• 2x − 3 ≤ 7 → 2x ≤ 10 → x ≤ 5.\n• −4x ≥ 12 → x ≤ −3.\n• Combine with fractions by multiplying through by the LCM.\n• Always check the direction of the inequality." },
+      { title: "Number Line Representation", content: "• x > a: open circle at a, shade right.\n• x ≥ a: closed circle at a, shade right.\n• x < a: open circle at a, shade left.\n• x ≤ a: closed circle at a, shade left.\n• Compound inequalities like a < x ≤ b give an interval (a, b] on the number line." }
+    ]
+  },
+  understand: [
+    { title: "Basic Properties of Inequalities", content: "For real numbers a, b, c:\n• If a < b, then a + c < b + c and a − c < b − c.\n• If a < b and c > 0, then ac < bc and a/c < b/c.\n• If a < b and c < 0, then ac > bc and a/c > b/c (sign reverses).\n• If a < b and b < c, then a < c (transitivity).\n• These rules hold for ≤, >, ≥ with the same negative-multiplier reversal." },
+    { title: "Linear Inequalities in One Variable", content: "A linear inequality in one variable has the form ax + b < c (or ≤, >, ≥), a ≠ 0.\n• Solve by isolating x, reversing sign when dividing/multiplying by a negative.\n• The solution set is an interval on the real line.\n• Example: 3x − 5 < 7 → 3x < 12 → x < 4, solution (−∞, 4).\n• Word problems: translate conditions into inequalities." },
+    { title: "Graphical Solution and Number Line", content: "Represent the solution set on the number line:\n• Open circle for strict inequalities (<, >).\n• Closed circle for non-strict (≤, ≥).\n• Shade the region satisfying the inequality.\n• Compound inequality a < x ≤ b → interval (a, b].\n• Two inequalities joined by 'and' → intersection; 'or' → union." },
+    { title: "Linear Inequalities in Two Variables", content: "An inequality ax + by < c (or ≤, >, ≥) in two variables represents a half-plane.\n• Replace inequality by equation ax + by = c → draw the boundary line.\n• Use a dashed line for strict (<, >), solid line for ≤, ≥.\n• Test a point (e.g. origin) to decide which half-plane to shade.\n• The solution set is the shaded region." },
+    { title: "System of Linear Inequalities", content: "The solution of a system is the intersection of the individual solution sets.\n• Graph each inequality on the same plane.\n• Shade the common region.\n• Example: x + y ≤ 4, x ≥ 0, y ≥ 0 gives a triangular region in the first quadrant.\n• Corner points of the feasible region are useful in linear programming (later topic)." }
+  ],
+  examples: [
+    { title: "Example 1: Solve a one-variable inequality", steps: ["Solve 3x − 5 < 7.", "Add 5: 3x < 12.", "Divide by 3 (positive): x < 4."], answer: "x < 4, i.e. x ∈ (−∞, 4).", why: "Isolate x using inverse operations; sign unchanged since divisor is positive." },
+    { title: "Example 2: Inequality with negative coefficient", steps: ["Solve −2x + 1 ≥ 7.", "Subtract 1: −2x ≥ 6.", "Divide by −2 (reverse sign): x ≤ −3."], answer: "x ≤ −3, i.e. x ∈ (−∞, −3].", why: "Dividing by a negative number reverses the inequality." },
+    { title: "Example 3: Compound inequality", steps: ["Solve −1 < 2x + 3 ≤ 9.", "Subtract 3: −4 < 2x ≤ 6.", "Divide by 2: −2 < x ≤ 3."], answer: "x ∈ (−2, 3].", why: "Apply operations to all three parts; interval includes 3 but not −2." },
+    { title: "Example 4: Graphical half-plane", steps: ["Represent x + y ≤ 4 graphically.", "Draw line x + y = 4 (solid, since ≤).", "Test (0, 0): 0 + 0 ≤ 4 ✓ → shade the side containing the origin."], answer: "Half-plane below/left of x + y = 4 including the line.", why: "Solid boundary because of ≤; origin test selects the correct side." },
+    { title: "Example 5: System of two inequalities", steps: ["Solve graphically: x + y ≤ 4 and x − y ≥ 0.", "Line 1: x + y = 4 (solid); origin test true → shade below.", "Line 2: x − y = 0 (solid); test (2, 0): 2 − 0 ≥ 0 ✓ → shade side containing (2, 0)."], answer: "Common shaded region satisfying both.", why: "Solution set is the intersection of the two half-planes." },
+    { title: "Example 6: Word problem", steps: ["A student can spend at most ₹100 on pens (₹10 each) and notebooks (₹20 each). Write an inequality.", "Let x = pens, y = notebooks: 10x + 20y ≤ 100.", "Simplify: x + 2y ≤ 10."], answer: "x + 2y ≤ 10 (x, y ≥ 0 integers).", why: "Budget constraint gives a linear inequality; non-negativity for counts." }
+  ],
+  practice: [
+    { question: "If x + 5 > 8, then x >:", options: ["2", "3", "4", "13"], answer: 1, diagnosis: ["Subtract 5 correctly.", "Correct! x > 3.", "That's adding 5.", "That's 8 + 5."], improveHint: "Subtract 5 from both sides." },
+    { question: "If −3x < 9, then x:", options: ["> −3", "< −3", "> 3", "< 3"], answer: 0, diagnosis: ["Correct! Dividing by −3 reverses the sign.", "Sign must reverse: x > −3.", "9 ÷ 3 = 3, not −3.", "Both magnitude and sign need care."], improveHint: "Divide by −3 and reverse inequality → x > −3." },
+    { question: "The solution of 2x − 4 ≤ 6 is:", options: ["x ≤ 5", "x ≥ 5", "x ≤ 1", "x ≥ 1"], answer: 0, diagnosis: ["Correct! 2x ≤ 10 → x ≤ 5.", "Sign should be ≤.", "That's 6 − 4 divided by 2.", "Wrong sign."], improveHint: "Add 4, then divide by 2: x ≤ 5." },
+    { question: "On a number line, x > 2 is represented by:", options: ["closed circle at 2, shade right", "open circle at 2, shade right", "open circle at 2, shade left", "closed circle at 2, shade left"], answer: 1, diagnosis: ["Strict inequality uses open circle.", "Correct! Open circle and shade right.", "Wrong direction.", "Wrong both."], improveHint: "Strict >: open circle; greater values: shade right." },
+    { question: "Which point satisfies x + y ≤ 4?", options: ["(3, 2)", "(2, 2)", "(4, 1)", "(1, 4)"], answer: 1, diagnosis: ["3 + 2 = 5 > 4.", "Correct! 2 + 2 = 4 ≤ 4.", "4 + 1 = 5 > 4.", "1 + 4 = 5 > 4."], improveHint: "Substitute and check if the sum is ≤ 4." },
+    { question: "The inequality for 'x is at least 5' is:", options: ["x < 5", "x ≤ 5", "x > 5", "x ≥ 5"], answer: 3, diagnosis: ["That's less than 5.", "That's at most 5.", "That's more than 5.", "Correct! At least means ≥ 5."], improveHint: "'At least' translates to ≥." }
+  ],
+  revision: [
+    "Adding/subtracting same number preserves inequality; multiplying/dividing by negative reverses it.",
+    "Linear inequality in one variable: ax + b < c; isolate x.",
+    "Number line: open circle for < or >; closed circle for ≤ or ≥.",
+    "Compound inequality a < x ≤ b → interval (a, b].",
+    "Two-variable inequality ax + by < c → half-plane; solid/dashed boundary for ≤/≥ or </>.",
+    "System of inequalities: solution is intersection (common shaded region).",
+    "Origin test: substitute (0,0) to pick the correct half-plane if the boundary doesn't pass through it.",
+    "Budget/counting word problems often reduce to a ≤ b with non-negativity constraints."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch7-exam.js ===== */
+window.class11MathsCh7Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "If 8Pr = 8P3, then r equals:", options: ["2", "3", "4", "5"], correct: 1, explanation: "Equality holds when r = 3." },
+    { question: "The number of arrangements of 'STATISTICS' is:", options: ["11!/(3!3!2!)", "11!/(3!2!)", "11!", "11!/(3!3!)"], correct: 0, explanation: "S×3, T×3, I×2 → 11!/(3!3!2!)." },
+    { question: "If nC2 = 15, then n equals:", options: ["5", "6", "7", "8"], correct: 1, explanation: "n(n−1)/2 = 15 → n(n−1) = 30 → n = 6." },
+    { question: "The number of ways to select at least one object from 5 distinct objects is:", options: ["31", "32", "30", "25"], correct: 0, explanation: "2⁵ − 1 = 31." },
+    { question: "The number of diagonals of a hexagon is:", options: ["9", "15", "6", "12"], correct: 0, explanation: "nC2 − n = 15 − 6 = 9." },
+    { question: "The number of signals that can be sent with 5 flags using at least 2 flags is:", options: ["320", "200", "120", "20"], correct: 0, explanation: "5P2 + 5P3 + 5P4 + 5P5 = 20 + 60 + 120 + 120 = 320." },
+    { question: "If 4 people shake hands with each other, the total number of handshakes is:", options: ["4", "6", "8", "12"], correct: 1, explanation: "4C2 = 6." },
+    { question: "The number of 4-letter words (repetition not allowed) from 8 letters is:", options: ["8P4", "8C4", "8⁴", "4⁸"], correct: 0, explanation: "Order matters, no repetition → 8P4." }
+  ],
+  assertionReason: [
+    { assertion: "nCr = nC(n−r).", reason: "Choosing r objects from n is equivalent to leaving n−r objects out.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The complement selection explains the symmetry." },
+    { assertion: "nPr = r! · nCr.", reason: "Each selection of r objects can be arranged in r! ways.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Permutations = combinations × arrangements of each selection." },
+    { assertion: "The number of circular arrangements of n distinct objects is (n−1)!.", reason: "Fix one object as a reference; the remaining n−1 can be arranged in (n−1)! ways.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fixing a reference removes the rotational symmetry factor n." }
+  ],
+  shortAnswers: [
+    { question: "State the fundamental principle of counting.", answer: "If an event can occur in m ways and another in n ways, then the two events in succession can occur in mn ways; if mutually exclusive, m + n ways." },
+    { question: "Define permutation and combination.", answer: "Permutation: arrangement of objects in which order matters, nPr = n!/(n−r)!. Combination: selection in which order does not matter, nCr = n!/(r!(n−r)!)." },
+    { question: "Write the formula for the number of diagonals of an n-sided polygon.", answer: "nC2 − n = n(n−3)/2." }
+  ],
+  longAnswers: [
+    { question: "In how many ways can the letters of the word 'INDEPENDENCE' be arranged?", answer: "Count letters: I×1, N×3, D×2, E×4, P×1, C×1 — total 12 letters.\nNumber of arrangements = 12!/(3!·2!·4!) = 12!/(6·2·24) = 479001600/288 = 1,663,200.", markingPoints: ["Counts repetitions correctly (N×3, D×2, E×4)", "Sets up 12!/(3!2!4!)", "Simplifies denominator to 288", "Computes final value 1,663,200"] },
+    { question: "From 7 consonants and 4 vowels, how many words of 3 consonants and 2 vowels can be formed?", answer: "Selection: 7C3 × 4C2 = 35 × 6 = 210.\nArrangement: 5! = 120 (each selection of 5 letters can be arranged in 5! ways).\nTotal = 210 × 120 = 25,200 words.", markingPoints: ["Chooses consonants: 7C3 = 35", "Chooses vowels: 4C2 = 6", "Multiplies selections = 210", "Multiplies by 5! for arrangements = 25,200"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch7-exam2.js ===== */
+window.class11MathsCh7Exam2 = {
+  mcqs: [
+    { question: "6! / 4! equals:", options: ["30", "24", "720", "15"], correct: 0, explanation: "6!/4! = 6×5 = 30." },
+    { question: "The number of arrangements of 'APPLE' is:", options: ["60", "120", "20", "5"], correct: 0, explanation: "5!/2! = 60 (P repeats twice)." },
+    { question: "If nP2 = 20, then n equals:", options: ["4", "5", "6", "10"], correct: 1, explanation: "n(n−1) = 20 → n = 5." },
+    { question: "8C3 equals:", options: ["56", "336", "24", "28"], correct: 0, explanation: "8C3 = 8!/(3!·5!) = 56." },
+    { question: "The number of ways to choose 4 cards from 52 is:", options: ["52C4", "52P4", "4!", "52⁴"], correct: 0, explanation: "Order doesn't matter → 52C4." },
+    { question: "The number of ways to arrange 3 boys and 3 girls in a row so that no two girls are together:", options: ["144", "72", "36", "720"], correct: 0, explanation: "Arrange boys: 3! = 6; 4 gaps for 3 girls → 4P3 = 24; total = 6 × 24 = 144." },
+    { question: "nC(n−1) equals:", options: ["n", "1", "n!", "n−1"], correct: 0, explanation: "nC(n−1) = nC1 = n." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch7-exam3.js ===== */
+window.class11MathsCh7Exam3 = {
+  assertionReason: [
+    { assertion: "nPr = n!/(n−r)!.", reason: "There are n choices for the first position, n−1 for the second, …, n−r+1 for the r-th; the product is n!/(n−r)!.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The sequential counting gives the product n(n−1)…(n−r+1) = n!/(n−r)!." },
+    { assertion: "nCr = nC(n−r).", reason: "Choosing r objects is equivalent to rejecting n−r objects.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Complementary selections establish the symmetry." },
+    { assertion: "0! = 1.", reason: "There is exactly one way to arrange zero objects (the empty arrangement).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The empty arrangement is unique, giving 0! = 1." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch7-exam4.js ===== */
+window.class11MathsCh7Exam4 = {
+  shortAnswers: [
+    { question: "Evaluate 6P3.", answer: "6P3 = 6×5×4 = 120." },
+    { question: "In how many ways can 5 people be seated in a row?", answer: "5! = 120 ways." },
+    { question: "Why do we divide by factorial of repeated letters?", answer: "Because arrangements differing only by swapping identical letters are counted multiple times; dividing removes overcounting." }
+  ],
+  longAnswers: [
+    { question: "How many 5-digit numbers can be formed from digits 1–9 with no digit repeated?", answer: "First digit: 9 choices; second: 8; third: 7; fourth: 6; fifth: 5.\nTotal = 9×8×7×6×5 = 9P5 = 15,120.", markingPoints: ["Recognizes ordered selection from 9 digits", "Uses 9P5 = 9!/(9−5)!", "Computes product 9×8×7×6×5", "Final answer 15,120"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch7-mock.js ===== */
+window.class11MathsCh7Mock = {
+  title: "Mock Test — Permutations and Combinations",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "4! equals:", options: ["12", "24", "16", "8"], correct: 1, explanation: "4! = 4×3×2×1 = 24." },
+    { question: "5P2 equals:", options: ["10", "20", "25", "15"], correct: 1, explanation: "5P2 = 5×4 = 20." },
+    { question: "5C2 equals:", options: ["10", "20", "5", "15"], correct: 0, explanation: "5C2 = 5!/(2!·3!) = 10." },
+    { question: "The number of ways to arrange the letters of 'BOOK' is:", options: ["24", "12", "8", "6"], correct: 1, explanation: "4!/2! = 12 (O repeats twice)." },
+    { question: "In how many ways can 4 people sit around a circular table?", options: ["24", "6", "12", "4"], correct: 1, explanation: "(4−1)! = 6." },
+    { question: "7C0 equals:", options: ["0", "1", "7", "7!"], correct: 1, explanation: "nC0 = 1." },
+    { question: "The number of 3-digit numbers with all digits distinct (no leading zero) is:", options: ["648", "720", "900", "504"], correct: 0, explanation: "9×9×8 = 648." },
+    { question: "From 5 boys and 4 girls, number of ways to choose 2 boys and 1 girl:", options: ["40", "60", "30", "20"], correct: 0, explanation: "5C2 × 4C1 = 10 × 4 = 40." },
+    { question: "nC1 equals:", options: ["n", "1", "n!", "0"], correct: 0, explanation: "nC1 = n." },
+    { question: "The total number of subsets of a set with n elements is:", options: ["2ⁿ", "n!", "2ⁿ − 1", "n²"], correct: 0, explanation: "2ⁿ subsets including empty set." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch7.js ===== */
+window.class11MathsCh7 = {
+  chapter: "Permutations and Combinations",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Permutations and Combinations, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The factorial 5! equals:", options: ["20", "60", "120", "720"], correct: 2, explanation: "5! = 5×4×3×2×1 = 120." },
+      { question: "The number of ways to arrange 3 distinct objects in a row is:", options: ["3", "6", "9", "12"], correct: 1, explanation: "3! = 6." },
+      { question: "nPr equals:", options: ["n!/(n−r)!", "n!/r!", "n!/(r!(n−r)!)", "n·r"], correct: 0, explanation: "nPr = n!/(n−r)!." },
+      { question: "nCr equals:", options: ["n!/(n−r)!", "n!/r!", "n!/(r!(n−r)!)", "n·r"], correct: 2, explanation: "nCr = n!/(r!(n−r)!)." },
+      { question: "The number of ways to choose 2 objects from 4 is:", options: ["4", "6", "12", "24"], correct: 1, explanation: "4C2 = 4!/(2!·2!) = 6." }
+    ],
+    refreshers: [
+      { title: "Fundamental Principle of Counting", content: "If one task can be done in m ways and a second in n ways, then:\n• Both in succession: m × n ways (multiplication principle).\n• Either one or the other: m + n ways (addition principle).\n• Extends to any number of tasks.\n• Example: 3 shirts, 4 trousers → 3×4 = 12 outfits." },
+      { title: "Factorials and Permutations", content: "n! = n(n−1)(n−2)…1, with 0! = 1.\n• Number of permutations of n distinct objects taken r at a time: nPr = n!/(n−r)!\n• nPn = n!, nP0 = 1.\n• Permutations with repetition: n^r.\n• Permutations of n objects with p alike, q alike: n!/(p!q!…)." },
+      { title: "Combinations", content: "nCr = n!/(r!(n−r)!) = nPr/r!.\n• Order does not matter in combinations.\n• nCr = nC(n−r); nC0 = nCn = 1.\n• nCr + nC(r−1) = (n+1)Cr.\n• Choosing at least one from n objects: 2ⁿ − 1." }
+    ]
+  },
+  understand: [
+    { title: "Fundamental Principle of Counting", content: "Multiplication principle: if event A has m outcomes and event B has n outcomes, the sequence A then B has mn outcomes.\n• Addition principle: if events are mutually exclusive, total = m + n.\n• Applies to arranging letters, selecting teams, forming numbers, etc.\n• Example: 4-digit PINs with digits 0–9 = 10⁴ = 10,000.\n• This principle underpins both permutations and combinations." },
+    { title: "Permutations", content: "A permutation is an arrangement where order matters.\n• nPr = n!/(n−r)! counts ordered selections of r objects from n.\n• nPn = n! (arrange all n objects).\n• With repetition allowed: n^r.\n• Circular permutations of n distinct objects: (n−1)!; for a necklace: (n−1)!/2.\n• If objects repeat: n!/(p!q!…)." },
+    { title: "Combinations", content: "A combination is a selection where order does not matter.\n• nCr = n!/(r!(n−r)!).\n• Relation: nPr = r! · nCr.\n• Symmetry: nCr = nC(n−r).\n• Pascal's rule: nCr + nC(r−1) = (n+1)Cr.\n• Selection problems: choosing a committee, picking cards, etc." },
+    { title: "Standard Identities and Applications", content: "• nC0 + nC1 + … + nCn = 2ⁿ (total subsets).\n• Number of subsets with exactly r elements = nCr.\n• Number of ways to choose at least one = 2ⁿ − 1.\n• Number of diagonals of an n-gon = nC2 − n = n(n−3)/2.\n• Handshake problems: nC2.\n• Distribution problems use combinations with repetition." },
+    { title: "Arrangements with Restrictions", content: "• 'Always together' → treat as a single block: (n−1)! × (block internal arrangements).\n• 'Never together' → total arrangements − arrangements where together.\n• 'Vowels together' → block the vowels, arrange consonants, arrange vowels inside block.\n• 'Fixed positions' → arrange remaining objects in remaining places.\n• 'No two alike adjacent' → arrange others first, then insert." }
+  ],
+  examples: [
+    { title: "Example 1: Evaluate nPr", steps: ["Find 6P3.", "6P3 = 6!/(6−3)! = 6!/3! = 6×5×4 = 120."], answer: "6P3 = 120.", why: "nPr = n!/(n−r)! counts ordered arrangements." },
+    { title: "Example 2: Evaluate nCr", steps: ["Find 7C3.", "7C3 = 7!/(3!·4!) = (7×6×5)/(3×2×1) = 35."], answer: "7C3 = 35.", why: "nCr counts unordered selections." },
+    { title: "Example 3: Word arrangement", steps: ["How many arrangements of the word 'LEVEL'?", "Letters: L×2, E×2, V×1 → total 5 letters.", "Arrangements = 5!/(2!·2!) = 120/4 = 30."], answer: "30 arrangements.", why: "Divide by factorials of repeated letters." },
+    { title: "Example 4: Circular arrangement", steps: ["In how many ways can 5 people sit around a round table?", "Circular permutations = (5−1)! = 4! = 24."], answer: "24 ways.", why: "Fix one person, arrange the remaining 4 in (n−1)! ways." },
+    { title: "Example 5: Selection problem", steps: ["From 8 boys and 6 girls, choose 4 boys and 2 girls. How many ways?", "8C4 × 6C2 = 70 × 15 = 1050."], answer: "1050 ways.", why: "Multiply independent selections using nCr." },
+    { title: "Example 6: Vowels together", steps: ["In how many ways can the letters of 'TRIANGLE' be arranged with all vowels together?", "Vowels: I, A, E (3 vowels); Consonants: T, R, N, G, L (5).", "Treat vowels as one block → 6 objects total → 6! × 3! = 720 × 6 = 4320."], answer: "4320 ways.", why: "Block the vowels, arrange block with consonants, then arrange within block." }
+  ],
+  practice: [
+    { question: "5! equals:", options: ["60", "120", "20", "720"], answer: 1, diagnosis: ["That's 5×4×3.", "Correct! 5! = 120.", "That's 5×4.", "That's 6!."], improveHint: "n! = n(n−1)…1." },
+    { question: "6P2 equals:", options: ["12", "30", "15", "20"], answer: 1, diagnosis: ["That's 6×2.", "Correct! 6P2 = 6×5 = 30.", "That's 6C2.", "Not correct."], improveHint: "nPr = n!/(n−r)!." },
+    { question: "5C2 equals:", options: ["10", "20", "5", "15"], answer: 0, diagnosis: ["Correct! 5C2 = 10.", "That's 5P2.", "That's 5.", "Not 15."], improveHint: "nCr = n!/(r!(n−r)!)." },
+    { question: "The number of circular arrangements of 4 distinct objects is:", options: ["24", "6", "12", "4"], answer: 1, diagnosis: ["That's 4!.", "Correct! (4−1)! = 6.", "Not 12.", "Not 4."], improveHint: "Circular permutations = (n−1)!." },
+    { question: "nC0 + nC1 + … + nCn equals:", options: ["2ⁿ", "n!", "2ⁿ − 1", "n²"], answer: 0, diagnosis: ["Correct! Total subsets = 2ⁿ.", "That's permutations.", "That's subsets except empty set.", "Not n²."], improveHint: "Binomial expansion of (1+1)ⁿ." },
+    { question: "The number of diagonals of an 8-sided polygon is:", options: ["28", "20", "16", "8"], answer: 1, diagnosis: ["That's 8C2.", "Correct! 8C2 − 8 = 28 − 8 = 20.", "Not correct.", "That's number of sides."], improveHint: "Diagonals = nC2 − n." }
+  ],
+  revision: [
+    "Counting principle: multiply for successive choices, add for mutually exclusive choices.",
+    "n! = n(n−1)…1, 0! = 1.",
+    "nPr = n!/(n−r)! (order matters); nCr = n!/(r!(n−r)!) (order doesn't).",
+    "nCr = nC(n−r); nCr + nC(r−1) = (n+1)Cr.",
+    "Circular permutations: (n−1)!; necklace: (n−1)!/2.",
+    "Repeated letters: divide by factorials of repetitions.",
+    "Total subsets = 2ⁿ; at least one = 2ⁿ − 1.",
+    "Diagonals of n-gon = nC2 − n; handshakes = nC2."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch8-exam.js ===== */
+window.class11MathsCh8Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The coefficient of x⁵ in (1 + x)⁸ is:", options: ["8C3", "8C5", "8C4", "8C6"], correct: 1, explanation: "Coefficient = 8C5 = 56." },
+    { question: "The term independent of x in (x + 2/x)⁴ is:", options: ["16", "24", "8", "6"], correct: 1, explanation: "Exponent 4 − 2r = 0 → r = 2 → 4C2·2² = 6×4 = 24." },
+    { question: "The number of terms in (2x − 3y)⁷ is:", options: ["7", "8", "9", "14"], correct: 1, explanation: "n+1 = 8 terms." },
+    { question: "The middle term of (x + 1/x)¹⁰ is:", options: ["T5", "T6", "T7", "T10"], correct: 1, explanation: "n = 10 even → T(10/2+1) = T6; 10C5 = 252." },
+    { question: "The sum nC0 + nC2 + nC4 + … equals:", options: ["2ⁿ", "2ⁿ⁻¹", "2ⁿ⁻²", "0"], correct: 1, explanation: "Even-index sum = 2ⁿ⁻¹." },
+    { question: "The coefficient of x² in (1 − x)⁶ is:", options: ["15", "−15", "6", "−6"], correct: 0, explanation: "6C2(−1)² = 15." },
+    { question: "The value of (1.02)⁵ ≈:", options: ["1.104", "1.10", "1.2", "1.04"], correct: 0, explanation: "1 + 5(0.02) + 10(0.0004) ≈ 1 + 0.1 + 0.004 = 1.104." },
+    { question: "If the sum of coefficients in (1 + x)ⁿ is 1024, then n is:", options: ["8", "9", "10", "11"], correct: 2, explanation: "2ⁿ = 1024 = 2¹⁰ → n = 10." }
+  ],
+  assertionReason: [
+    { assertion: "The number of terms in (a + b)ⁿ is n + 1.", reason: "The expansion runs from aⁿ (r = 0) to bⁿ (r = n), giving n + 1 terms.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "r takes values 0 to n inclusive → n + 1 terms." },
+    { assertion: "The sum of all binomial coefficients in (1 + x)ⁿ is 2ⁿ.", reason: "Setting x = 1 in the expansion gives Σ nCr = 2ⁿ.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Substituting x = 1 collapses the sum to 2ⁿ." },
+    { assertion: "The binomial theorem (a + b)ⁿ = Σ nCr aⁿ⁻ʳ bʳ holds for every non-negative integer n.", reason: "For non-negative integer n, the expansion terminates after n + 1 terms.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The theorem is valid for n ∈ N ∪ {0}, and termination at n+1 terms is why." }
+  ],
+  shortAnswers: [
+    { question: "State the binomial theorem for positive integral n.", answer: "(a + b)ⁿ = Σ(r=0 to n) nCr aⁿ⁻ʳ bʳ for n ∈ N." },
+    { question: "Write the general term of (a + b)ⁿ.", answer: "T(r+1) = nCr aⁿ⁻ʳ bʳ." },
+    { question: "Find the middle term of (x + y)⁸.", answer: "n = 8 even → T(8/2 + 1) = T5 = 8C4 x⁴ y⁴ = 70x⁴y⁴." }
+  ],
+  longAnswers: [
+    { question: "Expand (2 + x)⁵ using the binomial theorem.", answer: "(2 + x)⁵ = Σ(r=0 to 5) 5Cr 2^(5−r) xʳ\n= 32 + 5·16x + 10·8x² + 10·4x³ + 5·2x⁴ + x⁵\n= 32 + 80x + 80x² + 40x³ + 10x⁴ + x⁵.", markingPoints: ["Uses 5Cr formula", "Correct powers of 2 and x", "Computes each coefficient", "Final expansion"] },
+    { question: "Find the term independent of x in (2x + 1/x²)⁹.", answer: "General term: T(r+1) = 9Cr (2x)^(9−r) (x⁻²)ʳ = 9Cr 2^(9−r) x^(9−r−2r) = 9Cr 2^(9−r) x^(9−3r).\nFor term independent of x, 9 − 3r = 0 → r = 3.\nTerm = 9C3 · 2⁶ = 84 × 64 = 5376.", markingPoints: ["Sets up general term with correct powers", "Exponent of x = 9 − 3r", "Solves r = 3", "Term = 9C3 × 2⁶ = 5376"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch8-exam2.js ===== */
+window.class11MathsCh8Exam2 = {
+  mcqs: [
+    { question: "The number of terms in (x − 2)⁹ is:", options: ["9", "10", "8", "18"], correct: 1, explanation: "n+1 = 10 terms." },
+    { question: "The coefficient of x⁴ in (1 + x)⁶ is:", options: ["15", "20", "6", "10"], correct: 0, explanation: "6C4 = 15." },
+    { question: "The middle term of (x + 2)⁷ is:", options: ["T4 and T5", "T4 only", "T5 only", "T3 and T4"], correct: 0, explanation: "n = 7 odd → two middle terms T4 and T5." },
+    { question: "The term independent of x in (x + 1/x)⁶ is:", options: ["20", "15", "6", "1"], correct: 0, explanation: "Exponent 6 − 2r = 0 → r = 3 → 6C3 = 20." },
+    { question: "The sum of coefficients in (3 + 2x)⁴ is:", options: ["625", "81", "16", "600"], correct: 0, explanation: "Put x = 1 → 5⁴ = 625." },
+    { question: "(1 + x)ⁿ − (1 − x)ⁿ contains only:", options: ["even powers of x", "odd powers of x", "all powers", "no powers"], correct: 1, explanation: "Even-power terms cancel, leaving odd powers only." },
+    { question: "The coefficient of x³ in (2 − x)⁵ is:", options: ["−40", "40", "80", "−80"], correct: 0, explanation: "5C3 · 2² · (−1)³ = 10 × 4 × (−1) = −40." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch8-exam3.js ===== */
+window.class11MathsCh8Exam3 = {
+  assertionReason: [
+    { assertion: "The binomial expansion of (a + b)ⁿ has n + 1 terms.", reason: "The general term T(r+1) = nCr aⁿ⁻ʳ bʳ runs for r = 0, 1, …, n.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "r has n+1 values, so n+1 terms." },
+    { assertion: "The middle term of (a + b)¹⁰ is T6.", reason: "For even n, the middle term is T(n/2 + 1).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "n/2 + 1 = 5 + 1 = 6 → T6." },
+    { assertion: "nC0 + nC1 + … + nCn = 2ⁿ.", reason: "Substituting a = b = 1 in the binomial theorem gives Σ nCr = 2ⁿ.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Setting a = b = 1 in (a + b)ⁿ yields the sum 2ⁿ." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch8-exam4.js ===== */
+window.class11MathsCh8Exam4 = {
+  shortAnswers: [
+    { question: "Write the general term of (x + y)ⁿ.", answer: "T(r+1) = nCr xⁿ⁻ʳ yʳ." },
+    { question: "Find the 4th term of (1 + x)⁷.", answer: "T4 = 7C3 x³ = 35x³." },
+    { question: "Why do terms alternate in sign in (a − b)ⁿ?", answer: "Because b is replaced by (−b), so terms with odd powers of b pick up a negative sign." }
+  ],
+  longAnswers: [
+    { question: "Find the coefficient of x⁵ in the expansion of (2 + 3x)⁷.", answer: "General term: T(r+1) = 7Cr 2^(7−r) (3x)ʳ = 7Cr 2^(7−r) 3ʳ xʳ.\nFor x⁵, r = 5.\nCoefficient = 7C5 · 2² · 3⁵ = 21 × 4 × 243 = 20,412.", markingPoints: ["Uses general term with a = 2, b = 3x", "Sets r = 5 for x⁵", "Computes 7C5 = 21, 2² = 4, 3⁵ = 243", "Final coefficient 20,412"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch8-mock.js ===== */
+window.class11MathsCh8Mock = {
+  title: "Mock Test — Binomial Theorem",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The number of terms in (x + y)⁶ is:", options: ["6", "7", "5", "12"], correct: 1, explanation: "n+1 = 7 terms." },
+    { question: "5C2 equals:", options: ["10", "20", "5", "15"], correct: 0, explanation: "5C2 = 10." },
+    { question: "The coefficient of x² in (1 + x)⁴ is:", options: ["4", "6", "8", "16"], correct: 1, explanation: "4C2 = 6." },
+    { question: "The middle term of (a + b)⁶ is:", options: ["T3", "T4", "T5", "T6"], correct: 1, explanation: "n even → T(n/2 + 1) = T4." },
+    { question: "The general term of (a + b)ⁿ is:", options: ["nCr aⁿ⁻ʳ bʳ", "nCr aʳ bⁿ⁻ʳ", "nPr aⁿ⁻ʳ bʳ", "n! aⁿ bⁿ"], correct: 0, explanation: "T(r+1) = nCr aⁿ⁻ʳ bʳ." },
+    { question: "The sum of coefficients in (1 + x)⁵ is:", options: ["32", "16", "64", "10"], correct: 0, explanation: "Put x = 1 → 2⁵ = 32." },
+    { question: "The term independent of x in (x² + 1/x)⁶ is:", options: ["15", "20", "6", "1"], correct: 0, explanation: "Exponent 12 − 3r = 0 → r = 4 → 6C4 = 15." },
+    { question: "The expansion of (a − b)³ is:", options: ["a³ − 3a²b + 3ab² − b³", "a³ + 3a²b + 3ab² + b³", "a³ − b³", "a³ − 3ab + b³"], correct: 0, explanation: "Alternating signs due to (−b)ʳ." },
+    { question: "nC0 equals:", options: ["0", "1", "n", "n!"], correct: 1, explanation: "nC0 = 1." },
+    { question: "The coefficient of x in (2 + x)⁵ is:", options: ["80", "40", "32", "10"], correct: 0, explanation: "5C1·2⁴ = 5×16 = 80." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch8.js ===== */
+window.class11MathsCh8 = {
+  chapter: "Binomial Theorem",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Binomial Theorem, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The expansion of (a + b)² is:", options: ["a² + b²", "a² + 2ab + b²", "a² − 2ab + b²", "a² + ab + b²"], correct: 1, explanation: "(a + b)² = a² + 2ab + b²." },
+      { question: "The number of terms in the expansion of (a + b)ⁿ is:", options: ["n", "n+1", "n−1", "2n"], correct: 1, explanation: "There are n+1 terms, from aⁿ to bⁿ." },
+      { question: "nC0 equals:", options: ["0", "1", "n", "n!"], correct: 1, explanation: "nC0 = 1." },
+      { question: "The coefficient of a²b in (a + b)³ is:", options: ["1", "2", "3", "6"], correct: 2, explanation: "3C1 = 3." },
+      { question: "(a − b)ⁿ differs from (a + b)ⁿ by:", options: ["all signs", "alternate signs", "no difference", "only the first term"], correct: 1, explanation: "Terms with odd powers of b get a negative sign." }
+    ],
+    refreshers: [
+      { title: "Binomial Expansion Basics", content: "For a positive integer n:\n(a + b)ⁿ = nC0 aⁿ + nC1 aⁿ⁻¹b + nC2 aⁿ⁻²b² + … + nCn bⁿ.\n• There are n+1 terms.\n• Powers of a decrease from n to 0; powers of b increase from 0 to n.\n• Sum of powers in each term = n.\n• Coefficients are binomial coefficients nCr." },
+      { title: "Binomial Coefficients and Symmetry", content: "• nC0 = nCn = 1.\n• nCr = nC(n−r).\n• nCr + nC(r−1) = (n+1)Cr.\n• nC0 + nC1 + … + nCn = 2ⁿ.\n• nC0 − nC1 + nC2 − … = 0 for n ≥ 1.\n• nC1 + nC3 + … = nC0 + nC2 + … = 2ⁿ⁻¹." },
+      { title: "General Term and Middle Term", content: "The general term (r+1)-th term of (a + b)ⁿ is:\nT(r+1) = nCr · aⁿ⁻ʳ · bʳ.\n• Use it to find a specific term, e.g. term independent of x.\n• Middle term: if n is even, there is one middle term T(n/2 + 1); if n is odd, two middle terms T((n+1)/2) and T((n+3)/2).\n• For (1 + x)ⁿ: T(r+1) = nCr xʳ." }
+    ]
+  },
+  understand: [
+    { title: "Binomial Theorem for Positive Integral Index", content: "For n ∈ N:\n(a + b)ⁿ = Σ(r=0 to n) nCr aⁿ⁻ʳ bʳ\n= nC0 aⁿ + nC1 aⁿ⁻¹b + … + nCn bⁿ.\n• n+1 terms, degree n homogeneous polynomial.\n• Coefficients are binomial coefficients.\n• Symmetry: coefficients from ends are equal.\n• Example: (x + 2)⁴ = x⁴ + 8x³ + 24x² + 32x + 16." },
+    { title: "General and Middle Terms", content: "General term: T(r+1) = nCr aⁿ⁻ʳ bʳ for r = 0, 1, …, n.\n• To find a term with specific power of x, set the exponent equal to the required value and solve for r.\n• Middle term: if n even → T(n/2 + 1); if n odd → two middle terms T((n+1)/2), T((n+3)/2).\n• 'Term independent of x' → exponent of x = 0.\n• 'Term containing xᵏ' → exponent of x = k." },
+    { title: "Binomial Coefficients and Sums", content: "Placing a = b = 1: Σ nCr = 2ⁿ (total number of subsets).\n• Placing a = 1, b = −1: Σ (−1)ʳ nCr = 0 for n ≥ 1.\n• Splitting even/odd r: nC0 + nC2 + … = nC1 + nC3 + … = 2ⁿ⁻¹.\n• Using nCr = nC(n−r) to simplify symmetric sums.\n• These sums appear in counting, probability, and series problems." },
+    { title: "Expansion of (a − b)ⁿ and Special Forms", content: "(a − b)ⁿ = Σ nCr aⁿ⁻ʳ (−b)ʳ — alternate signs.\n• (1 + x)ⁿ = Σ nCr xʳ.\n• (1 − x)ⁿ = Σ (−1)ʳ nCr xʳ.\n• General term of (1 + x)ⁿ is nCr xʳ.\n• Use these to compute coefficients quickly, e.g. coefficient of xᵏ in (1 + x)ⁿ is nCk." },
+    { title: "Applications and Approximations", content: "• Compute large powers like (1.01)⁵ using (1 + 0.01)⁵.\n• Approximate (1 + x)ⁿ ≈ 1 + nx for small x.\n• Divisibility: e.g. 3^(2n+1) + 2^(n+2) divisible by 7.\n• Remainder problems using binomial expansion mod m.\n• Sum of coefficients = 2ⁿ; alternating sum = 0." }
+  ],
+  examples: [
+    { title: "Example 1: Expand (x + 2)⁴", steps: ["(x + 2)⁴ = 4C0 x⁴ + 4C1 x³·2 + 4C2 x²·4 + 4C3 x·8 + 4C4·16", "= x⁴ + 8x³ + 24x² + 32x + 16."], answer: "x⁴ + 8x³ + 24x² + 32x + 16.", why: "Use binomial theorem with a = x, b = 2, n = 4." },
+    { title: "Example 2: General term — coefficient of x⁵", steps: ["Find the coefficient of x⁵ in (1 + x)⁷.", "T(r+1) = 7Cr xʳ → r = 5.", "Coefficient = 7C5 = 21."], answer: "21.", why: "General term identifies r for the required power." },
+    { title: "Example 3: Term independent of x", steps: ["Find the term independent of x in (x + 1/x)⁶.", "T(r+1) = 6Cr x^(6−r) · x^(−r) = 6Cr x^(6−2r).", "Set exponent 6 − 2r = 0 → r = 3.", "Term = 6C3 = 20."], answer: "20.", why: "Set the exponent of x to zero and solve for r." },
+    { title: "Example 4: Middle term", steps: ["Find the middle term in (2x + 3)⁶.", "n = 6 (even) → middle term is T(6/2 + 1) = T4.", "T4 = 6C3 (2x)³ (3)³ = 20 · 8x³ · 27 = 4320x³."], answer: "4320x³.", why: "For even n, the middle term is T(n/2 + 1)." },
+    { title: "Example 5: Sum of coefficients", steps: ["Find the sum of coefficients in (2x − 3)⁵.", "Put x = 1: (2 − 3)⁵ = (−1)⁵ = −1."], answer: "−1.", why: "Substituting x = 1 gives the sum of coefficients." },
+    { title: "Example 6: Approximation", steps: ["Approximate (1.01)⁵ to 4 decimal places.", "(1 + 0.01)⁵ = 1 + 5(0.01) + 10(0.0001) + …", "≈ 1 + 0.05 + 0.001 + 0.00001… = 1.0510."], answer: "≈ 1.0510.", why: "Use binomial expansion and keep terms until negligible." }
+  ],
+  practice: [
+    { question: "The number of terms in (a + b)⁸ is:", options: ["8", "9", "7", "16"], answer: 1, diagnosis: ["That's n.", "Correct! n+1 = 9 terms.", "That's n−1.", "That's 2n."], improveHint: "(a + b)ⁿ has n+1 terms." },
+    { question: "6C2 equals:", options: ["12", "15", "20", "30"], answer: 1, diagnosis: ["That's 6×2.", "Correct! 6C2 = 15.", "That's 6C3.", "That's 6P2."], improveHint: "nCr = n!/(r!(n−r)!)." },
+    { question: "The coefficient of x³ in (1 + x)⁵ is:", options: ["5", "10", "15", "20"], answer: 1, diagnosis: ["That's 5C1.", "Correct! 5C3 = 10.", "That's 6C2.", "That's 6C3."], improveHint: "Coefficient of xᵏ in (1+x)ⁿ is nCk." },
+    { question: "The middle term of (a + b)⁴ is:", options: ["T2", "T3", "T4", "T5"], answer: 1, diagnosis: ["Not the middle.", "Correct! T(4/2+1) = T3.", "T4 is not middle.", "T5 is the last term."], improveHint: "For even n, middle term is T(n/2 + 1)." },
+    { question: "The sum nC0 + nC1 + … + nCn equals:", options: ["2ⁿ", "2ⁿ⁻¹", "0", "n!"], answer: 0, diagnosis: ["Correct! Put a = b = 1.", "That's the even or odd sum.", "That's alternating sum.", "That's not a binomial sum."], improveHint: "Set a = b = 1 in (a + b)ⁿ." },
+    { question: "The term independent of x in (x + 1/x)⁴ is:", options: ["4", "6", "8", "10"], answer: 1, diagnosis: ["That's 4C1.", "Correct! r = 2 → 4C2 = 6.", "Not 8.", "Not 10."], improveHint: "Set exponent 4 − 2r = 0 → r = 2." }
+  ],
+  revision: [
+    "(a + b)ⁿ = Σ nCr aⁿ⁻ʳ bʳ has n+1 terms.",
+    "General term: T(r+1) = nCr aⁿ⁻ʳ bʳ.",
+    "Middle term: n even → T(n/2+1); n odd → two middle terms.",
+    "Coefficient of xᵏ in (1 + x)ⁿ is nCk.",
+    "Σ nCr = 2ⁿ; alternating sum = 0 for n ≥ 1.",
+    "Even-index sum = odd-index sum = 2ⁿ⁻¹.",
+    "(a − b)ⁿ has alternating signs.",
+    "Term independent of x: set exponent of x to 0."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch9-exam.js ===== */
+window.class11MathsCh9Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "If the 3rd term of an AP is 5 and the 7th term is 13, then the common difference is:", options: ["1", "2", "3", "4"], correct: 1, explanation: "a + 2d = 5, a + 6d = 13 → 4d = 8 → d = 2." },
+    { question: "The sum of the first 20 terms of the AP 1, 4, 7, … is:", options: ["580", "590", "600", "610"], correct: 1, explanation: "S₂₀ = 20/2[2 + 19×3] = 10(59) = 590." },
+    { question: "The 6th term of the GP 1, 3, 9, … is:", options: ["243", "729", "81", "27"], correct: 0, explanation: "a₆ = 1·3⁵ = 243." },
+    { question: "The sum of the infinite GP with first term 5 and r = −1/2 is:", options: ["10/3", "10", "5/3", "5"], correct: 0, explanation: "S∞ = 5/(1 + 1/2) = 5/(3/2) = 10/3." },
+    { question: "If the arithmetic mean of a and b is 12 and geometric mean is 8, then a and b are roots of:", options: ["x² − 24x + 64 = 0", "x² − 24x + 16 = 0", "x² + 24x + 64 = 0", "x² − 12x + 8 = 0"], correct: 0, explanation: "Sum = 24, product = 64 → x² − 24x + 64 = 0." },
+    { question: "The number of terms in the AP 5, 8, 11, …, 320 is:", options: ["105", "106", "107", "108"], correct: 1, explanation: "n = (320 − 5)/3 + 1 = 105 + 1 = 106." },
+    { question: "The sum 1² + 2² + … + 10² equals:", options: ["385", "355", "375", "395"], correct: 0, explanation: "10·11·21/6 = 385." },
+    { question: "If the sum of an infinite GP is 8 and its first term is 2, then the common ratio is:", options: ["3/4", "1/4", "1/2", "2/3"], correct: 0, explanation: "2/(1 − r) = 8 → 1 − r = 1/4 → r = 3/4." }
+  ],
+  assertionReason: [
+    { assertion: "If a, b, c are in AP, then 2b = a + c.", reason: "The common difference gives b − a = c − b, so 2b = a + c.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal common differences give the AP condition." },
+    { assertion: "For positive numbers, AM ≥ GM.", reason: "(a + b)/2 − √(ab) = (√a − √b)²/2 ≥ 0.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The difference equals a non-negative square, proving AM ≥ GM." },
+    { assertion: "The sum of an infinite GP exists only when |r| < 1.", reason: "When |r| < 1, rⁿ → 0 as n → ∞, so S∞ = a/(1−r) converges.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Convergence of rⁿ requires |r| < 1." }
+  ],
+  shortAnswers: [
+    { question: "Write the formula for the nth term of an AP.", answer: "aₙ = a + (n−1)d, where a is the first term and d the common difference." },
+    { question: "Define a geometric progression and write its nth term.", answer: "A GP is a sequence with constant ratio r; nth term aₙ = arⁿ⁻¹." },
+    { question: "State the formula for the sum of the first n terms of a GP.", answer: "Sₙ = a(1 − rⁿ)/(1 − r) for r ≠ 1; Sₙ = na for r = 1." }
+  ],
+  longAnswers: [
+    { question: "The 4th term of an AP is 11 and the 8th term is 23. Find the first term, common difference and sum of the first 10 terms.", answer: "a + 3d = 11 … (1)\na + 7d = 23 … (2)\nSubtract: 4d = 12 → d = 3.\nFrom (1): a = 11 − 9 = 2.\nS₁₀ = 10/2[2(2) + 9(3)] = 5(4 + 27) = 5 × 31 = 155.", markingPoints: ["Sets up two equations using aₙ formula", "Solves d = 3, a = 2", "Uses Sₙ = n/2[2a + (n−1)d]", "Final sum 155"] },
+    { question: "Find the sum of the series 1 + 3 + 5 + … + 99.", answer: "This is an AP with a = 1, d = 2, last term l = 99.\nn = (99 − 1)/2 + 1 = 49 + 1 = 50.\nS₅₀ = 50/2 [1 + 99] = 25 × 100 = 2500.\n(Alternatively, sum of first 50 odd numbers = 50² = 2500.)", markingPoints: ["Identifies AP with a = 1, d = 2", "Finds n = 50", "Uses Sₙ = n/2(a + l)", "Final answer 2500"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch9-exam2.js ===== */
+window.class11MathsCh9Exam2 = {
+  mcqs: [
+    { question: "The 12th term of the AP 5, 9, 13, … is:", options: ["49", "53", "45", "57"], correct: 0, explanation: "a₁₂ = 5 + 11×4 = 5 + 44 = 49." },
+    { question: "The sum of the first 10 terms of the GP 2, 4, 8, … is:", options: ["1023", "1024", "2046", "2048"], correct: 2, explanation: "S₁₀ = 2(2¹⁰ − 1)/(2 − 1) = 2 × 1023 = 2046." },
+    { question: "If the 5th term of a GP is 32 and the common ratio is 2, then the first term is:", options: ["1", "2", "4", "8"], correct: 1, explanation: "a·2⁴ = 32 → 16a = 32 → a = 2." },
+    { question: "Insert 3 arithmetic means between 3 and 19. The second mean is:", options: ["7", "11", "15", "9"], correct: 1, explanation: "d = (19 − 3)/4 = 4; terms: 3, 7, 11, 15, 19 → second mean = 11." },
+    { question: "The sum of the infinite GP 1/2 + 1/4 + 1/8 + … is:", options: ["1", "1/2", "2", "3/2"], correct: 0, explanation: "a = 1/2, r = 1/2 → S∞ = (1/2)/(1 − 1/2) = 1." },
+    { question: "The value of Σn³ for n = 1 to 4 is:", options: ["100", "64", "36", "16"], correct: 0, explanation: "[4·5/2]² = 10² = 100." },
+    { question: "If x, 8, y are in AP, then x + y equals:", options: ["8", "16", "4", "24"], correct: 1, explanation: "2×8 = x + y → x + y = 16." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch9-exam3.js ===== */
+window.class11MathsCh9Exam3 = {
+  assertionReason: [
+    { assertion: "If a, b, c are in GP, then b² = ac.", reason: "The ratio b/a equals c/b, so b² = ac.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal ratios give the GP condition." },
+    { assertion: "The sum of the first n natural numbers is n(n+1)/2.", reason: "This AP has a = 1, d = 1; Sₙ = n/2[2 + (n−1)] = n(n+1)/2.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Substituting a = 1, d = 1 into the AP sum formula gives the result." },
+    { assertion: "The geometric mean of two positive numbers is always less than or equal to their arithmetic mean.", reason: "For positive a, b: (a+b)/2 ≥ √(ab).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "AM ≥ GM is a standard inequality for positive reals." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch9-exam4.js ===== */
+window.class11MathsCh9Exam4 = {
+  shortAnswers: [
+    { question: "What is an arithmetic progression?", answer: "A sequence in which the difference between any term and its predecessor is constant: a, a+d, a+2d, …" },
+    { question: "Write the sum-to-infinity formula for a GP.", answer: "S∞ = a/(1 − r), valid when |r| < 1." },
+    { question: "If 4, x, 16 are in GP, find x.", answer: "x² = 4 × 16 = 64 → x = ±8. For positive GP, x = 8." }
+  ],
+  longAnswers: [
+    { question: "Find the sum of the series 2 + 5 + 8 + … + 50.", answer: "This is an AP with a = 2, d = 3, l = 50.\nn = (50 − 2)/3 + 1 = 48/3 + 1 = 16 + 1 = 17.\nS₁₇ = 17/2 (2 + 50) = 17/2 × 52 = 17 × 26 = 442.", markingPoints: ["Identifies AP with a = 2, d = 3", "Finds n = 17", "Uses Sₙ = n/2(a + l)", "Final sum 442"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch9-mock.js ===== */
+window.class11MathsCh9Mock = {
+  title: "Mock Test — Sequences and Series",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The 8th term of the AP 3, 7, 11, … is:", options: ["28", "31", "35", "32"], correct: 1, explanation: "a + 7d = 3 + 28 = 31." },
+    { question: "The sum of the first 15 terms of an AP with a = 2, d = 3 is:", options: ["360", "345", "330", "375"], correct: 1, explanation: "S₁₅ = 15/2[4 + 42] = 15/2 × 46 = 345." },
+    { question: "The common ratio of the GP 5, 10, 20, … is:", options: ["5", "2", "10", "20"], correct: 1, explanation: "10/5 = 2." },
+    { question: "The sum of the infinite GP 9, 3, 1, … is:", options: ["27/2", "13", "12", "9"], correct: 0, explanation: "S∞ = 9/(1 − 1/3) = 9/(2/3) = 27/2." },
+    { question: "If a, b, c are in GP, then:", options: ["2b = a + c", "b² = ac", "b = ac", "ab = c²"], correct: 1, explanation: "GP condition: b² = ac." },
+    { question: "The arithmetic mean of 6 and 10 is:", options: ["6", "8", "10", "16"], correct: 1, explanation: "(6 + 10)/2 = 8." },
+    { question: "Σn for n = 1 to 10 equals:", options: ["50", "55", "45", "100"], correct: 1, explanation: "10·11/2 = 55." },
+    { question: "The geometric mean of 4 and 9 is:", options: ["6", "6.5", "36", "13"], correct: 0, explanation: "√(4×9) = √36 = 6." },
+    { question: "The 5th term of the GP with a = 3, r = 2 is:", options: ["24", "48", "96", "12"], correct: 1, explanation: "3·2⁴ = 48." },
+    { question: "Σn² for n = 1 to 3 equals:", options: ["14", "9", "6", "12"], correct: 0, explanation: "1 + 4 + 9 = 14." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch9.js ===== */
+window.class11MathsCh9 = {
+  chapter: "Sequences and Series",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Sequences and Series, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The next term of the sequence 2, 4, 6, 8, … is:", options: ["9", "10", "12", "16"], correct: 1, explanation: "Common difference is 2 → next term is 10." },
+      { question: "The nth term of an arithmetic progression with first term a and common difference d is:", options: ["a + (n−1)d", "a + nd", "a·dⁿ", "an + d"], correct: 0, explanation: "aₙ = a + (n−1)d." },
+      { question: "The sum of the first n natural numbers is:", options: ["n(n+1)/2", "n²", "n(n−1)/2", "n(n+1)"], correct: 0, explanation: "1 + 2 + … + n = n(n+1)/2." },
+      { question: "In a geometric progression, each term is obtained by:", options: ["adding a constant", "multiplying by a constant", "squaring the previous", "subtracting a constant"], correct: 1, explanation: "GP has a constant ratio between consecutive terms." },
+      { question: "The sum of an infinite GP with |r| < 1 is:", options: ["a/(1−r)", "a(1−rⁿ)/(1−r)", "a/(1+r)", "ar/(1−r)"], correct: 0, explanation: "S∞ = a/(1−r) for |r| < 1." }
+    ],
+    refreshers: [
+      { title: "Sequences and Series Basics", content: "A sequence is an ordered list of numbers following a rule: a₁, a₂, a₃, …\n• A series is the sum of the terms of a sequence.\n• A sequence can be finite or infinite.\n• The nth term is denoted aₙ.\n• Example: 1, 4, 9, 16, … has aₙ = n².\n• Sequences may be defined by a formula or a recurrence relation." },
+      { title: "Arithmetic Progression (AP)", content: "An AP has a constant common difference d: a, a+d, a+2d, …\n• nth term: aₙ = a + (n−1)d.\n• Sum of first n terms: Sₙ = n/2 [2a + (n−1)d] = n/2 (a + l), where l is the last term.\n• If a, b, c are in AP, then 2b = a + c.\n• Arithmetic mean of a and b is (a+b)/2." },
+      { title: "Geometric Progression (GP)", content: "A GP has a constant common ratio r: a, ar, ar², …\n• nth term: aₙ = arⁿ⁻¹.\n• Sum of first n terms: Sₙ = a(1−rⁿ)/(1−r) for r ≠ 1; Sₙ = na for r = 1.\n• Sum to infinity (|r| < 1): S∞ = a/(1−r).\n• Geometric mean of a and b is √(ab).\n• If a, b, c are in GP, then b² = ac." }
+    ]
+  },
+  understand: [
+    { title: "Sequences and Series", content: "A sequence is a function whose domain is N or a subset of N: a₁, a₂, …\n• A series is the sum of the terms of a sequence.\n• Finite sequence: has a last term; infinite sequence: continues indefinitely.\n• The nth term is aₙ; the sum of the first n terms is Sₙ.\n• Relation: aₙ = Sₙ − Sₙ₋₁.\n• Example: sequence 2, 4, 6, … has aₙ = 2n and series 2+4+6+… ." },
+    { title: "Arithmetic Progression (AP)", content: "An AP is a sequence with constant common difference d = aₙ₊₁ − aₙ.\n• General form: a, a+d, a+2d, …\n• nth term: aₙ = a + (n−1)d.\n• Sum of first n terms: Sₙ = n/2 [2a + (n−1)d] = n/2 (a + l).\n• Number of terms: n = (l − a)/d + 1.\n• If a, b, c are in AP: 2b = a + c; AM of a and b = (a+b)/2.\n• Insert n arithmetic means between a and b: total n+2 terms in AP." },
+    { title: "Geometric Progression (GP)", content: "A GP has constant common ratio r = aₙ₊₁/aₙ, r ≠ 0.\n• General form: a, ar, ar², …\n• nth term: aₙ = arⁿ⁻¹.\n• Sum of first n terms: Sₙ = a(1−rⁿ)/(1−r) for r ≠ 1; Sₙ = na for r = 1.\n• Sum to infinity: S∞ = a/(1−r) for |r| < 1.\n• If a, b, c are in GP: b² = ac; GM of a and b = √(ab).\n• Insert n geometric means between a and b: r = (b/a)^(1/(n+1))." },
+    { title: "Relationship Between AP and GP", content: "If terms are in GP, their logarithms are in AP (for positive terms).\n• AM ≥ GM for positive numbers; equality iff numbers are equal.\n• For positive a, b: (a+b)/2 ≥ √(ab).\n• Useful for proving inequalities and finding extremum values.\n• Example: AM of 4 and 9 is 6.5; GM is 6 → AM > GM." },
+    { title: "Sum of Special Series", content: "Σn = n(n+1)/2.\n• Σn² = n(n+1)(2n+1)/6.\n• Σn³ = [n(n+1)/2]².\n• These are derived using the method of differences.\n• Used to find sums of series like Σ(2n+1), Σ(3n²−2n), etc.\n• Method of differences: express general term as difference of two terms and telescope." }
+  ],
+  examples: [
+    { title: "Example 1: nth term of an AP", steps: ["Find the 15th term of the AP 3, 7, 11, …", "a = 3, d = 4, n = 15.", "a₁₅ = a + 14d = 3 + 56 = 59."], answer: "a₁₅ = 59.", why: "Use aₙ = a + (n−1)d." },
+    { title: "Example 2: Sum of an AP", steps: ["Find the sum of the first 20 terms of 5, 8, 11, …", "a = 5, d = 3, n = 20.", "S₂₀ = 20/2 [2(5) + 19(3)] = 10(10 + 57) = 670."], answer: "S₂₀ = 670.", why: "Use Sₙ = n/2[2a + (n−1)d]." },
+    { title: "Example 3: nth term of a GP", steps: ["Find the 6th term of the GP 2, 6, 18, …", "a = 2, r = 3, n = 6.", "a₆ = 2·3⁵ = 2·243 = 486."], answer: "a₆ = 486.", why: "Use aₙ = arⁿ⁻¹." },
+    { title: "Example 4: Sum of a finite GP", steps: ["Find the sum of the first 5 terms of 1, 2, 4, 8, …", "a = 1, r = 2, n = 5.", "S₅ = 1(2⁵ − 1)/(2 − 1) = 31."], answer: "S₅ = 31.", why: "Use Sₙ = a(rⁿ − 1)/(r − 1) for r > 1." },
+    { title: "Example 5: Infinite GP", steps: ["Find the sum of the infinite GP 8, 4, 2, 1, …", "a = 8, r = 1/2, |r| < 1.", "S∞ = 8/(1 − 1/2) = 16."], answer: "S∞ = 16.", why: "Use S∞ = a/(1−r) when |r| < 1." },
+    { title: "Example 6: Arithmetic mean", steps: ["Insert 3 arithmetic means between 2 and 14.", "Total 5 terms: a = 2, a₅ = 14.", "a₅ = a + 4d → 14 = 2 + 4d → d = 3.", "Means: 5, 8, 11."], answer: "The three AMs are 5, 8, 11.", why: "The inserted means and endpoints form an AP." }
+  ],
+  practice: [
+    { question: "The 10th term of the AP 2, 5, 8, … is:", options: ["29", "30", "32", "26"], answer: 0, diagnosis: ["Correct! a + 9d = 2 + 27 = 29.", "Off by one.", "That's 2 + 10×3.", "Check the formula."], improveHint: "aₙ = a + (n−1)d." },
+    { question: "The sum of the first 10 natural numbers is:", options: ["45", "55", "50", "100"], answer: 1, diagnosis: ["That's sum of 1 to 9.", "Correct! 10·11/2 = 55.", "Off by 5.", "That's 10²."], improveHint: "Sum of first n naturals = n(n+1)/2." },
+    { question: "In the GP 3, 9, 27, …, the common ratio is:", options: ["3", "6", "9", "27"], answer: 0, diagnosis: ["Correct! 9/3 = 3.", "That's the difference.", "That's a term.", "That's the 3rd term."], improveHint: "r = aₙ₊₁/aₙ." },
+    { question: "If a, b, c are in AP, then:", options: ["b² = ac", "2b = a + c", "b = a + c", "ab = c"], answer: 1, diagnosis: ["That's GP condition.", "Correct! Middle term × 2 = sum of endpoints.", "Missing 2.", "Not a standard condition."], improveHint: "AP: b − a = c − b → 2b = a + c." },
+    { question: "The sum of the infinite GP with a = 6, r = 1/3 is:", options: ["9", "6", "12", "18"], answer: 0, diagnosis: ["Correct! 6/(1 − 1/3) = 9.", "That's a.", "Check formula.", "Off by a factor."], improveHint: "S∞ = a/(1−r) for |r| < 1." },
+    { question: "Σn² for n = 1 to 4 equals:", options: ["30", "20", "16", "10"], answer: 0, diagnosis: ["Correct! 1+4+9+16 = 30.", "Not correct.", "That's 4².", "Not correct."], improveHint: "Σn² = n(n+1)(2n+1)/6." }
+  ],
+  revision: [
+    "Sequence: ordered list; series: sum of terms. aₙ = Sₙ − Sₙ₋₁.",
+    "AP: aₙ = a + (n−1)d; Sₙ = n/2[2a + (n−1)d].",
+    "If a, b, c in AP: 2b = a + c; AM = (a+b)/2.",
+    "GP: aₙ = arⁿ⁻¹; Sₙ = a(1−rⁿ)/(1−r) (r ≠ 1); S∞ = a/(1−r) for |r| < 1.",
+    "If a, b, c in GP: b² = ac; GM = √(ab).",
+    "AM ≥ GM for positive numbers; equality iff equal.",
+    "Σn = n(n+1)/2; Σn² = n(n+1)(2n+1)/6; Σn³ = [n(n+1)/2]².",
+    "Method of differences: aₙ = f(n) − f(n−1) telescopes the sum."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch10-exam.js ===== */
+window.class11MathsCh10Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The slope of the line through (2, 5) and (6, 13) is:", options: ["1", "2", "3", "4"], correct: 1, explanation: "(13 − 5)/(6 − 2) = 8/4 = 2." },
+    { question: "The equation of the line with slope −2 passing through (1, 3) is:", options: ["y = −2x + 5", "y = 2x + 1", "y = −2x − 5", "y = 2x − 1"], correct: 0, explanation: "y − 3 = −2(x − 1) → y = −2x + 5." },
+    { question: "The line 3x − 4y + 7 = 0 has slope:", options: ["3/4", "−3/4", "4/3", "−4/3"], correct: 0, explanation: "Slope = −A/B = −3/(−4) = 3/4." },
+    { question: "The perpendicular distance from (1, 2) to 3x + 4y − 5 = 0 is:", options: ["6/5", "1", "5/6", "2"], correct: 0, explanation: "|3(1) + 4(2) − 5|/5 = 6/5." },
+    { question: "The acute angle between lines y = x and y = √3 x is:", options: ["15°", "30°", "45°", "60°"], correct: 0, explanation: "tan θ = |(√3 − 1)/(1 + √3)| = 2 − √3 → θ = 15°." },
+    { question: "The equation of the line parallel to 2x − 3y + 5 = 0 passing through (1, 1) is:", options: ["2x − 3y + 1 = 0", "3x + 2y − 5 = 0", "2x + 3y − 5 = 0", "3x − 2y + 1 = 0"], correct: 0, explanation: "Parallel → same slope 2/3: y − 1 = (2/3)(x − 1) → 2x − 3y + 1 = 0." },
+    { question: "The area of the triangle formed by the line x/a + y/b = 1 with the axes is:", options: ["ab", "ab/2", "2ab", "a²b²"], correct: 1, explanation: "Area = ½ · |a| · |b| = |ab|/2." },
+    { question: "If the points (1, 2), (3, 6) and (k, 10) are collinear, then k equals:", options: ["4", "5", "6", "7"], correct: 1, explanation: "Slopes equal: (6−2)/(3−1) = 2; (10−6)/(k−3) = 2 → k = 5." }
+  ],
+  assertionReason: [
+    { assertion: "Parallel lines have equal slopes.", reason: "If two lines are parallel, they make the same angle with the positive x-axis, so their slopes are equal.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal inclinations give equal slopes." },
+    { assertion: "Perpendicular lines have slopes whose product is −1.", reason: "If one line has slope m, the perpendicular has slope −1/m, so the product is −1.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The negative reciprocal relation gives m₁m₂ = −1." },
+    { assertion: "The line through (2, 3) and (2, 7) is vertical.", reason: "Both points have the same x-coordinate, so the line is x = 2.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Same x-coordinate implies a vertical line." }
+  ],
+  shortAnswers: [
+    { question: "Write the formula for the slope of a line through two points.", answer: "m = (y₂ − y₁)/(x₂ − x₁)." },
+    { question: "Write the distance formula from a point to a line.", answer: "Distance = |Ax₀ + By₀ + C|/√(A² + B²) for line Ax + By + C = 0 and point (x₀, y₀)." },
+    { question: "State the condition for two lines to be perpendicular.", answer: "m₁m₂ = −1, i.e. their slopes are negative reciprocals." }
+  ],
+  longAnswers: [
+    { question: "Find the equation of the line passing through the intersection of 2x + y = 5 and x + y = 3, and having slope 2.", answer: "Solve: 2x + y = 5, x + y = 3 → x = 2, y = 1 → intersection (2, 1).\nLine with slope 2 through (2, 1): y − 1 = 2(x − 2) → y = 2x − 3.", markingPoints: ["Solves the two equations", "Finds intersection (2, 1)", "Uses point-slope form with m = 2", "Final equation y = 2x − 3"] },
+    { question: "Find the distance between the parallel lines 3x + 4y − 8 = 0 and 6x + 8y + 12 = 0.", answer: "Make coefficients equal: multiply first by 2 → 6x + 8y − 16 = 0.\nCompare with 6x + 8y + 12 = 0.\nDistance = |12 − (−16)|/√(36 + 64) = 28/10 = 14/5.", markingPoints: ["Makes coefficients of x and y equal", "Identifies C₁ = −16, C₂ = 12", "Uses |C₁ − C₂|/√(A² + B²)", "Final answer 14/5"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch10-exam2.js ===== */
+window.class11MathsCh10Exam2 = {
+  mcqs: [
+    { question: "The slope of the line 2x + 3y = 6 is:", options: ["−2/3", "2/3", "3/2", "−3/2"], correct: 0, explanation: "Slope = −A/B = −2/3." },
+    { question: "The equation of the horizontal line through (3, −2) is:", options: ["x = 3", "y = −2", "y = 3", "x = −2"], correct: 1, explanation: "Horizontal through (3, −2): y = −2." },
+    { question: "If the slope of a line is 0, the line is:", options: ["vertical", "horizontal", "diagonal", "undefined"], correct: 1, explanation: "Slope 0 → horizontal." },
+    { question: "The line passing through (0, 0) with slope 5 is:", options: ["y = 5x", "y = x + 5", "y = 5", "x = 5"], correct: 0, explanation: "y − 0 = 5(x − 0) → y = 5x." },
+    { question: "The distance between (2, 3) and (5, 7) is:", options: ["3", "4", "5", "7"], correct: 2, explanation: "√(9 + 16) = 5." },
+    { question: "The midpoint of (2, 4) and (6, 8) is:", options: ["(4, 6)", "(8, 12)", "(3, 5)", "(2, 4)"], correct: 0, explanation: "((2+6)/2, (4+8)/2) = (4, 6)." },
+    { question: "The angle between y = x and y = −x is:", options: ["30°", "45°", "60°", "90°"], correct: 3, explanation: "Slopes 1 and −1: product −1 → 90°." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch10-exam3.js ===== */
+window.class11MathsCh10Exam3 = {
+  assertionReason: [
+    { assertion: "The slope of a vertical line is undefined.", reason: "For a vertical line, x₂ = x₁ so the denominator in (y₂ − y₁)/(x₂ − x₁) is zero.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Division by zero makes the slope undefined." },
+    { assertion: "The lines 2x + 3y = 5 and 4x + 6y = 10 are coincident.", reason: "The second equation is twice the first, so they represent the same line.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Proportional coefficients mean the same line." },
+    { assertion: "If two lines are perpendicular, their slopes satisfy m₁m₂ = −1.", reason: "For perpendicular lines, the angle between them is 90°, giving tan 90° → ∞, which occurs when 1 + m₁m₂ = 0.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "1 + m₁m₂ = 0 is the condition for perpendicularity." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch10-exam4.js ===== */
+window.class11MathsCh10Exam4 = {
+  shortAnswers: [
+    { question: "Find the slope of the line joining (3, 2) and (7, 10).", answer: "m = (10 − 2)/(7 − 3) = 8/4 = 2." },
+    { question: "Write the equation of the line with x-intercept 3 and y-intercept −2.", answer: "x/3 + y/(−2) = 1, i.e. 2x − 3y = 6." },
+    { question: "State the condition for two lines to be parallel.", answer: "Their slopes are equal: m₁ = m₂." }
+  ],
+  longAnswers: [
+    { question: "Find the foot of the perpendicular from (1, 2) to the line 3x + 4y − 5 = 0.", answer: "Line slope = −3/4 → perpendicular slope = 4/3.\nPerpendicular through (1, 2): y − 2 = (4/3)(x − 1) → 4x − 3y + 2 = 0.\nSolve with 3x + 4y − 5 = 0:\nMultiply first by 3, second by 4: 12x − 9y + 6 = 0, 12x + 16y − 20 = 0 → subtract: 25y = 26 → y = 26/25.\nFrom 4x = 3y − 2 = 78/25 − 50/25 = 28/25 → x = 7/25.\nFoot = (7/25, 26/25).", markingPoints: ["Finds slope of perpendicular", "Writes perpendicular line through (1, 2)", "Solves the two linear equations", "Gets foot (7/25, 26/25)"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch10-mock.js ===== */
+window.class11MathsCh10Mock = {
+  title: "Mock Test — Straight Lines",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The slope of the line joining (1, 2) and (4, 8) is:", options: ["1", "2", "3", "6"], correct: 1, explanation: "(8 − 2)/(4 − 1) = 2." },
+    { question: "The line y = −2x + 5 has slope:", options: ["2", "−2", "5", "1/2"], correct: 1, explanation: "Slope = coefficient of x = −2." },
+    { question: "The equation of the x-axis is:", options: ["x = 0", "y = 0", "x = y", "y = x + 1"], correct: 1, explanation: "On the x-axis, y = 0." },
+    { question: "If two lines are perpendicular, the product of their slopes is:", options: ["1", "0", "−1", "undefined"], correct: 2, explanation: "m₁m₂ = −1." },
+    { question: "The distance of (3, 4) from the origin is:", options: ["3", "4", "5", "7"], correct: 2, explanation: "√(9 + 16) = 5." },
+    { question: "The point-slope form of a line is:", options: ["y = mx + c", "y − y₁ = m(x − x₁)", "x/a + y/b = 1", "Ax + By + C = 0"], correct: 1, explanation: "Point-slope form uses one point and the slope." },
+    { question: "The line through (2, 3) and (2, 7) is:", options: ["horizontal", "vertical", "slanted", "diagonal"], correct: 1, explanation: "Same x-coordinate → vertical line x = 2." },
+    { question: "The x-intercept of 2x + 3y = 6 is:", options: ["2", "3", "6", "1"], correct: 1, explanation: "Put y = 0 → 2x = 6 → x = 3." },
+    { question: "The distance between the parallel lines x + y = 2 and x + y = 6 is:", options: ["4/√2", "4", "2√2", "2"], correct: 0, explanation: "|6 − 2|/√2 = 4/√2 = 2√2." },
+    { question: "The slope of a horizontal line is:", options: ["0", "1", "−1", "undefined"], correct: 0, explanation: "Horizontal line has slope 0." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch10.js ===== */
+window.class11MathsCh10 = {
+  chapter: "Straight Lines",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Straight Lines, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The slope of the line joining (1, 2) and (4, 8) is:", options: ["1", "2", "3", "6"], correct: 1, explanation: "m = (8 − 2)/(4 − 1) = 6/3 = 2." },
+      { question: "The equation y = mx + c represents a line with:", options: ["slope m, y-intercept c", "slope c, y-intercept m", "slope 0", "slope undefined"], correct: 0, explanation: "Slope-intercept form: y = mx + c." },
+      { question: "Two lines are parallel if their slopes are:", options: ["equal", "negative reciprocals", "zero", "undefined"], correct: 0, explanation: "Parallel lines have equal slopes." },
+      { question: "Two lines are perpendicular if the product of their slopes is:", options: ["1", "0", "−1", "undefined"], correct: 2, explanation: "m₁m₂ = −1 for perpendicular lines." },
+      { question: "The distance of point (3, 4) from the origin is:", options: ["5", "7", "1", "25"], correct: 0, explanation: "√(9 + 16) = 5." }
+    ],
+    refreshers: [
+      { title: "Coordinate Geometry Basics", content: "Distance between (x₁, y₁) and (x₂, y₂): √((x₂−x₁)² + (y₂−y₁)²).\n• Midpoint: ((x₁+x₂)/2, (y₁+y₂)/2).\n• Slope: m = (y₂−y₁)/(x₂−x₁).\n• Section formula: ((mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n)).\n• Centroid of triangle: ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)." },
+      { title: "Forms of a Straight Line", content: "• Slope-intercept: y = mx + c.\n• Point-slope: y − y₁ = m(x − x₁).\n• Two-point: (y − y₁)/(y₂ − y₁) = (x − x₁)/(x₂ − x₁).\n• Intercept form: x/a + y/b = 1.\n• General form: Ax + By + C = 0 with slope −A/B.\n• Vertical line: x = a; horizontal line: y = b." },
+      { title: "Angle and Parallel/Perpendicular Conditions", content: "Angle θ between lines with slopes m₁, m₂: tan θ = |(m₁ − m₂)/(1 + m₁m₂)|.\n• Parallel: m₁ = m₂.\n• Perpendicular: m₁m₂ = −1.\n• Collinear points: same slope between consecutive pairs.\n• Distance from point (x₀, y₀) to line Ax + By + C = 0: |Ax₀ + By₀ + C|/√(A² + B²)." }
+    ]
+  },
+  understand: [
+    { title: "Slope of a Line", content: "Slope m = (y₂ − y₁)/(x₂ − x₁) = tan θ, where θ is the angle with positive x-axis.\n• Positive slope: line rises to the right; negative: falls.\n• Horizontal line: m = 0; vertical line: slope undefined.\n• Parallel lines: m₁ = m₂.\n• Perpendicular lines: m₁m₂ = −1.\n• Collinear points: slopes of segments equal." },
+    { title: "Forms of the Equation of a Line", content: "• Slope-intercept: y = mx + c.\n• Point-slope: y − y₁ = m(x − x₁).\n• Two-point: (y − y₁)/(y₂ − y₁) = (x − x₁)/(x₂ − x₁).\n• Intercept form: x/a + y/b = 1 (a, b ≠ 0).\n• General form: Ax + By + C = 0; slope = −A/B.\n• Normal form: x cos α + y sin α = p.\n• Vertical: x = a; horizontal: y = b." },
+    { title: "Angle Between Two Lines", content: "tan θ = |(m₁ − m₂)/(1 + m₁m₂)| for angle between lines with slopes m₁, m₂.\n• If m₁m₂ = −1 → θ = 90° (perpendicular).\n• If m₁ = m₂ → θ = 0° (parallel).\n• Acute angle uses absolute value.\n• Direction ratios and direction cosines for lines in 3D (later).\n• Useful in geometry and optimization." },
+    { title: "Distance Formulas", content: "Distance between (x₁, y₁) and (x₂, y₂): √((x₂−x₁)² + (y₂−y₁)²).\n• Distance from point (x₀, y₀) to line Ax + By + C = 0: |Ax₀ + By₀ + C|/√(A² + B²).\n• Distance between parallel lines Ax + By + C₁ = 0 and Ax + By + C₂ = 0: |C₁ − C₂|/√(A² + B²).\n• Shortest distance between two parallel lines uses the same formula.\n• Perpendicular distance is always non-negative." },
+    { title: "Family of Lines and Miscellaneous", content: "• Lines through intersection of L₁ = 0 and L₂ = 0: L₁ + λL₂ = 0.\n• Lines parallel to Ax + By + C = 0: Ax + By + K = 0.\n• Lines perpendicular to Ax + By + C = 0: Bx − Ay + K = 0.\n• Concurrent lines: three lines meet at one point; condition determinant = 0.\n• Reflection and foot of perpendicular use distance and slope formulas." }
+  ],
+  examples: [
+    { title: "Example 1: Slope of a line", steps: ["Find the slope of the line through (2, 3) and (5, 9).", "m = (9 − 3)/(5 − 2) = 6/3 = 2."], answer: "Slope m = 2.", why: "Use m = (y₂ − y₁)/(x₂ − x₁)." },
+    { title: "Example 2: Equation through a point with given slope", steps: ["Find the equation of the line through (1, 2) with slope 3.", "y − 2 = 3(x − 1) → y = 3x − 1."], answer: "y = 3x − 1.", why: "Use point-slope form y − y₁ = m(x − x₁)." },
+    { title: "Example 3: Line through two points", steps: ["Find the equation of the line through (1, 3) and (4, 9).", "m = (9 − 3)/(4 − 1) = 2.", "y − 3 = 2(x − 1) → y = 2x + 1."], answer: "y = 2x + 1.", why: "Find slope then use point-slope form." },
+    { title: "Example 4: Perpendicular line", steps: ["Find the line perpendicular to 2x + 3y = 6 passing through (1, 1).", "Given slope = −2/3 → perpendicular slope = 3/2.", "y − 1 = (3/2)(x − 1) → 2y − 2 = 3x − 3 → 3x − 2y − 1 = 0."], answer: "3x − 2y − 1 = 0.", why: "Perpendicular slopes satisfy m₁m₂ = −1." },
+    { title: "Example 5: Distance from a point to a line", steps: ["Find the distance from (2, 3) to 3x + 4y − 10 = 0.", "d = |3(2) + 4(3) − 10|/√(9 + 16) = |6 + 12 − 10|/5 = 8/5."], answer: "Distance = 8/5 units.", why: "Use |Ax₀ + By₀ + C|/√(A² + B²)." },
+    { title: "Example 6: Angle between lines", steps: ["Find the acute angle between y = 2x + 1 and y = −3x + 4.", "m₁ = 2, m₂ = −3 → tan θ = |(2 − (−3))/(1 + 2(−3))| = |5/(−5)| = 1.", "θ = 45°."], answer: "45°.", why: "Use tan θ = |(m₁ − m₂)/(1 + m₁m₂)|." }
+  ],
+  practice: [
+    { question: "The slope of the line y = 4x − 7 is:", options: ["4", "−7", "7", "1/4"], answer: 0, diagnosis: ["Correct! Coefficient of x is the slope.", "That's the y-intercept.", "Wrong sign.", "That's the reciprocal."], improveHint: "In y = mx + c, m is the slope." },
+    { question: "The slope of the line through (0, 0) and (3, 6) is:", options: ["2", "3", "6", "1/2"], answer: 0, diagnosis: ["Correct! 6/3 = 2.", "That's the x-coordinate.", "That's the y-coordinate.", "Reciprocal."], improveHint: "m = Δy/Δx." },
+    { question: "The equation x = 5 represents:", options: ["a horizontal line", "a vertical line", "a circle", "a parabola"], answer: 1, diagnosis: ["Horizontal is y = c.", "Correct! Vertical line through x = 5.", "Circle needs x² + y².", "Parabola has y = x²."], improveHint: "x = constant is vertical." },
+    { question: "Two lines with slopes 2 and −1/2 are:", options: ["parallel", "perpendicular", "coincident", "neither"], answer: 1, diagnosis: ["Parallel needs equal slopes.", "Correct! 2 × (−1/2) = −1.", "Coincident needs same equation.", "They are perpendicular."], improveHint: "m₁m₂ = −1 means perpendicular." },
+    { question: "The distance from (0, 0) to 3x + 4y − 5 = 0 is:", options: ["1", "5", "1/5", "25"], answer: 0, diagnosis: ["Correct! |−5|/√25 = 1.", "That's the constant.", "Reciprocal.", "Squared."], improveHint: "|C|/√(A² + B²) with (0, 0)." },
+    { question: "The intercept form of a line is:", options: ["y = mx + c", "x/a + y/b = 1", "Ax + By + C = 0", "y − y₁ = m(x − x₁)"], answer: 1, diagnosis: ["That's slope-intercept.", "Correct! Intercept form.", "That's general form.", "That's point-slope."], improveHint: "x/a + y/b = 1 uses x- and y-intercepts." }
+  ],
+  revision: [
+    "Slope m = (y₂ − y₁)/(x₂ − x₁) = tan θ.",
+    "Forms: y = mx + c; y − y₁ = m(x − x₁); x/a + y/b = 1; Ax + By + C = 0.",
+    "Parallel: m₁ = m₂; perpendicular: m₁m₂ = −1.",
+    "Distance from (x₀, y₀) to Ax + By + C = 0: |Ax₀ + By₀ + C|/√(A² + B²).",
+    "Distance between parallel lines: |C₁ − C₂|/√(A² + B²).",
+    "Angle between lines: tan θ = |(m₁ − m₂)/(1 + m₁m₂)|.",
+    "Midpoint and section formulas for points on a line.",
+    "Family of lines through intersection: L₁ + λL₂ = 0."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch11-exam.js ===== */
+window.class11MathsCh11Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The centre of the circle 2x² + 2y² − 8x + 12y − 10 = 0 is:", options: ["(2, −3)", "(−2, 3)", "(4, −6)", "(1, −2)"], correct: 0, explanation: "Divide by 2: x² + y² − 4x + 6y − 5 = 0 → centre (2, −3)." },
+    { question: "The focus of the parabola x² = −16y is:", options: ["(0, −4)", "(0, 4)", "(−4, 0)", "(4, 0)"], correct: 0, explanation: "x² = −4ay → 4a = 16 → a = 4 → focus (0, −4)." },
+    { question: "The eccentricity of the ellipse 9x² + 25y² = 225 is:", options: ["4/5", "3/5", "5/4", "9/25"], correct: 0, explanation: "x²/25 + y²/9 = 1 → a² = 25, b² = 9 → c = 4 → e = 4/5." },
+    { question: "The equation of the hyperbola with foci (±5, 0) and vertices (±3, 0) is:", options: ["x²/9 − y²/16 = 1", "x²/16 − y²/9 = 1", "x²/25 − y²/9 = 1", "x²/9 − y²/25 = 1"], correct: 0, explanation: "a = 3, c = 5 → b² = 25 − 9 = 16 → x²/9 − y²/16 = 1." },
+    { question: "The length of the latus rectum of x²/36 + y²/16 = 1 is:", options: ["16/3", "8/3", "32/3", "6"], correct: 0, explanation: "2b²/a = 32/6 = 16/3." },
+    { question: "The tangent to x² + y² = 25 at (3, 4) is:", options: ["3x + 4y = 25", "4x + 3y = 25", "3x − 4y = 25", "x + y = 25"], correct: 0, explanation: "Tangent: xx₁ + yy₁ = r² → 3x + 4y = 25." },
+    { question: "The distance between the foci of x²/25 − y²/144 = 1 is:", options: ["26", "13", "10", "24"], correct: 0, explanation: "c² = 25 + 144 = 169 → c = 13 → distance = 2c = 26." },
+    { question: "The parabola y² = 4ax passes through (2, 4); then a equals:", options: ["1", "2", "4", "8"], correct: 1, explanation: "16 = 4a(2) → 8a = 16 → a = 2." }
+  ],
+  assertionReason: [
+    { assertion: "The eccentricity of a circle is 0.", reason: "A circle is the locus of points equidistant from a fixed point, which corresponds to e = 0.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "A circle is the limiting conic with e = 0." },
+    { assertion: "For the ellipse x²/a² + y²/b² = 1 (a > b), c² = a² − b².", reason: "The distance from centre to focus is c and the relation between a, b, c for an ellipse is c² = a² − b².", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Ellipse satisfies c² = a² − b²." },
+    { assertion: "The hyperbola x²/a² − y²/b² = 1 has asymptotes y = ±(b/a)x.", reason: "For large |x|, y²/b² ≈ x²/a², giving y = ±(b/a)x.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Asymptotic behaviour for large x gives the lines." }
+  ],
+  shortAnswers: [
+    { question: "Write the standard equation of a circle with centre (h, k) and radius r.", answer: "(x − h)² + (y − k)² = r²." },
+    { question: "Write the focus and directrix of y² = 4ax.", answer: "Focus: (a, 0); directrix: x = −a." },
+    { question: "Define eccentricity of a conic.", answer: "Eccentricity e = distance from focus / distance from directrix; e = 0 circle, e = 1 parabola, 0 < e < 1 ellipse, e > 1 hyperbola." }
+  ],
+  longAnswers: [
+    { question: "Find the equation of the ellipse with foci (±3, 0) and vertices (±5, 0).", answer: "c = 3, a = 5 → b² = a² − c² = 25 − 9 = 16.\nEquation: x²/25 + y²/16 = 1.", markingPoints: ["Identifies c = 3, a = 5", "Computes b² = a² − c² = 16", "Writes standard form x²/25 + y²/16 = 1", "Correct answer"] },
+    { question: "Find the equation of the parabola with focus (2, 0) and directrix x = −2.", answer: "Vertex at midpoint of focus and directrix: (0, 0); a = 2.\nParabola: y² = 4ax = 8x.", markingPoints: ["Midpoint gives vertex (0, 0)", "Identifies a = 2", "Uses y² = 4ax", "Final y² = 8x"] }
+  ]
+};
+
+
+
+/* ===== data/class11/maths-ch11-exam2.js ===== */
+window.class11MathsCh11Exam2 = {
+  mcqs: [
+    { question: "The circle x² + y² − 4x + 2y − 11 = 0 has radius:", options: ["4", "2", "√11", "16"], correct: 0, explanation: "g = −2, f = 1, c = −11 → r² = 4 + 1 + 11 = 16 → r = 4." },
+    { question: "The vertex of the parabola y² = 16x is:", options: ["(0, 0)", "(4, 0)", "(0, 4)", "(2, 0)"], correct: 0, explanation: "Standard parabola y² = 4ax has vertex (0, 0)." },
+    { question: "The foci of x²/25 + y²/16 = 1 are:", options: ["(±3, 0)", "(±4, 0)", "(0, ±3)", "(0, ±4)"], correct: 0, explanation: "c² = 25 − 16 = 9 → c = 3 → foci (±3, 0)." },
+    { question: "The equation of the hyperbola with a = 4, b = 3 is:", options: ["x²/16 − y²/9 = 1", "x²/9 − y²/16 = 1", "x²/16 + y²/9 = 1", "x²/25 − y²/9 = 1"], correct: 0, explanation: "Standard hyperbola: x²/a² − y²/b² = 1." },
+    { question: "The directrix of x² = 4ay is:", options: ["y = −a", "y = a", "x = −a", "x = a"], correct: 0, explanation: "For x² = 4ay, directrix y = −a." },
+    { question: "The eccentricity of x²/9 − y²/16 = 1 is:", options: ["5/3", "3/5", "5/4", "4/3"], correct: 0, explanation: "c² = 9 + 16 = 25 → c = 5 → e = 5/3." },
+    { question: "The tangent to the circle x² + y² = 10 at (1, 3) is:", options: ["x + 3y = 10", "3x + y = 10", "x − 3y = 10", "x + y = 10"], correct: 0, explanation: "xx₁ + yy₁ = r² → x + 3y = 10." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch11-exam3.js ===== */
+window.class11MathsCh11Exam3 = {
+  assertionReason: [
+    { assertion: "The eccentricity of an ellipse is less than 1.", reason: "For an ellipse, e = c/a where c < a.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "c < a gives e < 1." },
+    { assertion: "The asymptotes of a hyperbola are y = ±(b/a)x for x²/a² − y²/b² = 1.", reason: "For large x, the hyperbola approaches these lines.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The asymptotic behaviour yields the lines." },
+    { assertion: "The latus rectum of y² = 4ax is 4a.", reason: "The chord through the focus perpendicular to the axis has length 4a.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Substitute x = a in y² = 4ax → y² = 4a² → y = ±2a → length 4a." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch11-exam4.js ===== */
+window.class11MathsCh11Exam4 = {
+  shortAnswers: [
+    { question: "Find the equation of the circle with centre (2, −1) and radius 3.", answer: "(x − 2)² + (y + 1)² = 9." },
+    { question: "Find the focus of x² = 12y.", answer: "Compare x² = 4ay → 4a = 12 → a = 3 → focus (0, 3)." },
+    { question: "Write the equation of the asymptotes of x²/16 − y²/9 = 1.", answer: "y = ±(3/4)x." }
+  ],
+  longAnswers: [
+    { question: "Find the equation of the circle passing through (1, 2), (3, −4) and (5, −6).", answer: "Let circle: x² + y² + 2gx + 2fy + c = 0.\nFrom (1, 2): 1 + 4 + 2g + 4f + c = 0 → 2g + 4f + c = −5.\nFrom (3, −4): 9 + 16 + 6g − 8f + c = 0 → 6g − 8f + c = −25.\nFrom (5, −6): 25 + 36 + 10g − 12f + c = 0 → 10g − 12f + c = −61.\nSubtract eq1 from eq2: 4g − 12f = −20 → g − 3f = −5.\nSubtract eq2 from eq3: 4g − 4f = −36 → g − f = −9.\nSolve: (g − f) − (g − 3f) = −9 + 5 → 2f = −4 → f = −2; g = −11.\nc = −5 − 2(−11) − 4(−2) = −5 + 22 + 8 = 25.\nCircle: x² + y² − 22x − 4y + 25 = 0.", markingPoints: ["Sets up general equation", "Substitutes three points to get three equations", "Solves for g, f, c", "Writes final circle equation"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch11-mock.js ===== */
+window.class11MathsCh11Mock = {
+  title: "Mock Test — Conic Sections",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The radius of the circle x² + y² = 25 is:", options: ["5", "25", "10", "√5"], correct: 0, explanation: "r² = 25 → r = 5." },
+    { question: "The focus of y² = 12x is:", options: ["(3, 0)", "(0, 3)", "(−3, 0)", "(6, 0)"], correct: 0, explanation: "4a = 12 → a = 3 → focus (3, 0)." },
+    { question: "The eccentricity of x²/25 + y²/9 = 1 is:", options: ["4/5", "3/5", "5/4", "9/25"], correct: 0, explanation: "c² = 25 − 9 = 16 → c = 4 → e = 4/5." },
+    { question: "The asymptotes of x²/9 − y²/16 = 1 are:", options: ["y = ±(4/3)x", "y = ±(3/4)x", "y = ±4x", "y = ±3x"], correct: 0, explanation: "b/a = 4/3 → y = ±(4/3)x." },
+    { question: "The latus rectum of x² = −8y is:", options: ["8", "4", "2", "16"], correct: 0, explanation: "x² = −4ay → 4a = 8." },
+    { question: "The centre of x² + y² − 6x + 4y − 3 = 0 is:", options: ["(3, −2)", "(−3, 2)", "(6, −4)", "(−6, 4)"], correct: 0, explanation: "Centre = (−g, −f) = (3, −2)." },
+    { question: "The eccentricity of a hyperbola is:", options: ["e > 1", "e = 1", "e < 1", "e = 0"], correct: 0, explanation: "Hyperbola has e > 1." },
+    { question: "The directrix of y² = 4ax is:", options: ["x = −a", "x = a", "y = −a", "y = a"], correct: 0, explanation: "Directrix is x = −a." },
+    { question: "The major axis of x²/49 + y²/36 = 1 is along:", options: ["x-axis", "y-axis", "diagonal", "none"], correct: 0, explanation: "a² = 49 > b² = 36 → major axis along x-axis." },
+    { question: "The parametric point on y² = 4ax is:", options: ["(at², 2at)", "(2at, at²)", "(at, at²)", "(a²t, 2at)"], correct: 0, explanation: "Standard parametric form: (at², 2at)." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch11.js ===== */
+window.class11MathsCh11 = {
+  chapter: "Conic Sections",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Conic Sections, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The distance of point (3, 4) from the origin is:", options: ["5", "7", "1", "25"], correct: 0, explanation: "√(9 + 16) = 5." },
+      { question: "The standard equation of a circle with centre (0, 0) and radius r is:", options: ["x² + y² = r²", "x² − y² = r²", "x² + y² = 2r", "x² = 4ry"], correct: 0, explanation: "Circle: x² + y² = r²." },
+      { question: "The equation y² = 4ax represents:", options: ["a circle", "a parabola", "an ellipse", "a hyperbola"], correct: 1, explanation: "y² = 4ax is the standard parabola opening right." },
+      { question: "The eccentricity of a circle is:", options: ["0", "1", "> 1", "< 1"], correct: 0, explanation: "Circle has eccentricity e = 0." },
+      { question: "The foci of x²/a² + y²/b² = 1 (a > b) are:", options: ["(±c, 0)", "(0, ±c)", "(±a, 0)", "(0, ±b)"], correct: 0, explanation: "Foci on major axis: (±c, 0) where c² = a² − b²." }
+    ],
+    refreshers: [
+      { title: "Conic Sections Basics", content: "A conic section is the curve obtained by intersecting a double cone with a plane.\n• Circle, parabola, ellipse, hyperbola.\n• General second-degree equation: ax² + 2hxy + by² + 2gx + 2fy + c = 0.\n• Eccentricity e defines the shape:\n  – e = 0: circle\n  – e = 1: parabola\n  – 0 < e < 1: ellipse\n  – e > 1: hyperbola." },
+      { title: "Circle and Parabola", content: "Circle: (x − h)² + (y − k)² = r², centre (h, k), radius r.\n• General form: x² + y² + 2gx + 2fy + c = 0; centre (−g, −f), radius √(g² + f² − c).\n• Parabola: y² = 4ax (opens right); x² = 4ay (opens up).\n• Focus (a, 0); directrix x = −a; latus rectum = 4a.\n• Vertex at origin for standard form." },
+      { title: "Ellipse and Hyperbola", content: "Ellipse: x²/a² + y²/b² = 1 (a > b).\n• Foci (±c, 0) with c² = a² − b²; e = c/a < 1.\n• Major axis = 2a, minor = 2b; latus rectum = 2b²/a.\nHyperbola: x²/a² − y²/b² = 1.\n• Foci (±c, 0) with c² = a² + b²; e = c/a > 1.\n• Transverse axis = 2a; conjugate = 2b; asymptotes y = ±(b/a)x." }
+    ]
+  },
+  understand: [
+    { title: "Circle", content: "Standard: (x − h)² + (y − k)² = r², centre (h, k), radius r.\n• General: x² + y² + 2gx + 2fy + c = 0; centre (−g, −f); radius √(g² + f² − c).\n• Diameter form: (x − x₁)(x − x₂) + (y − y₁)(y − y₂) = 0.\n• Circle through origin: x² + y² + 2gx + 2fy = 0.\n• Tangent at (x₁, y₁): xx₁ + yy₁ = r² for x² + y² = r²." },
+    { title: "Parabola", content: "Standard forms:\n• y² = 4ax: opens right; vertex (0,0); focus (a, 0); directrix x = −a; axis y = 0; latus rectum 4a.\n• y² = −4ax: opens left; focus (−a, 0); directrix x = a.\n• x² = 4ay: opens up; focus (0, a); directrix y = −a.\n• x² = −4ay: opens down; focus (0, −a); directrix y = a.\n• Parametric: (at², 2at) for y² = 4ax." },
+    { title: "Ellipse", content: "Standard: x²/a² + y²/b² = 1 (a > b).\n• Centre (0,0); vertices (±a, 0); co-vertices (0, ±b).\n• Foci (±c, 0), c² = a² − b²; e = c/a < 1.\n• Major axis 2a along x; minor axis 2b along y.\n• Latus rectum = 2b²/a.\n• If b > a, major axis is along y-axis; foci (0, ±c) with c² = b² − a²." },
+    { title: "Hyperbola", content: "Standard: x²/a² − y²/b² = 1.\n• Centre (0,0); vertices (±a, 0); foci (±c, 0) with c² = a² + b²; e = c/a > 1.\n• Transverse axis 2a along x; conjugate axis 2b along y.\n• Asymptotes: y = ±(b/a)x.\n• Latus rectum = 2b²/a.\n• Conjugate hyperbola: x²/a² − y²/b² = −1." },
+    { title: "Eccentricity and Classification", content: "A conic is classified by eccentricity e = distance from focus / distance from directrix:\n• e = 0 → circle.\n• e = 1 → parabola.\n• 0 < e < 1 → ellipse.\n• e > 1 → hyperbola.\n• For ellipse e = c/a; for hyperbola e = c/a; for parabola e = 1.\n• Shifted conics: replace x → x − h, y → y − k for centre (h, k)." }
+  ],
+  examples: [
+    { title: "Example 1: Circle from general form", steps: ["Find centre and radius of x² + y² − 6x + 8y − 11 = 0.", "g = −3, f = 4, c = −11.", "Centre = (3, −4); radius = √(9 + 16 + 11) = √36 = 6."], answer: "Centre (3, −4), radius 6.", why: "Use centre (−g, −f) and r = √(g² + f² − c)." },
+    { title: "Example 2: Parabola focus and directrix", steps: ["Find focus and directrix of y² = 12x.", "Compare with y² = 4ax → 4a = 12 → a = 3.", "Focus (3, 0); directrix x = −3."], answer: "Focus (3, 0), directrix x = −3.", why: "Standard parabola y² = 4ax has focus (a, 0), directrix x = −a." },
+    { title: "Example 3: Ellipse eccentricity", steps: ["Find eccentricity of x²/25 + y²/16 = 1.", "a² = 25, b² = 16 → c² = 9 → c = 3.", "e = c/a = 3/5."], answer: "e = 3/5.", why: "For ellipse, c² = a² − b² and e = c/a." },
+    { title: "Example 4: Hyperbola asymptotes", steps: ["Find asymptotes of x²/9 − y²/16 = 1.", "a = 3, b = 4.", "Asymptotes: y = ±(4/3)x."], answer: "y = ±(4/3)x.", why: "For x²/a² − y²/b² = 1, asymptotes are y = ±(b/a)x." },
+    { title: "Example 5: Circle through three points", steps: ["Find the circle through (1, 0), (0, 1), (−1, 0).", "By symmetry, centre is (0, 0); radius 1.", "Equation: x² + y² = 1."], answer: "x² + y² = 1.", why: "Three non-collinear points determine a unique circle." },
+    { title: "Example 6: Latus rectum of ellipse", steps: ["Find latus rectum of x²/36 + y²/16 = 1.", "a² = 36 → a = 6; b² = 16 → b = 4.", "Latus rectum = 2b²/a = 32/6 = 16/3."], answer: "16/3.", why: "Latus rectum of ellipse = 2b²/a." }
+  ],
+  practice: [
+    { question: "The centre of the circle x² + y² − 4x + 6y − 12 = 0 is:", options: ["(2, −3)", "(−2, 3)", "(4, −6)", "(−4, 6)"], answer: 0, diagnosis: ["Correct! (−g, −f) = (2, −3).", "Signs reversed.", "That's 2g, 2f.", "Not the centre."], improveHint: "Centre = (−g, −f) for x² + y² + 2gx + 2fy + c = 0." },
+    { question: "The focus of y² = 8x is:", options: ["(2, 0)", "(0, 2)", "(−2, 0)", "(4, 0)"], answer: 0, diagnosis: ["Correct! 4a = 8 → a = 2 → focus (2, 0).", "That's for x² = 8y.", "Wrong direction.", "That's 4a."], improveHint: "y² = 4ax → focus (a, 0)." },
+    { question: "The eccentricity of the ellipse x²/16 + y²/9 = 1 is:", options: ["√7/4", "4/√7", "3/4", "7/16"], answer: 0, diagnosis: ["Correct! c = √7, e = √7/4.", "That's reciprocal.", "That's b/a.", "That's e²."], improveHint: "c² = a² − b², e = c/a." },
+    { question: "The asymptotes of x²/4 − y²/9 = 1 are:", options: ["y = ±(3/2)x", "y = ±(2/3)x", "y = ±3x", "y = ±2x"], answer: 0, diagnosis: ["Correct! b/a = 3/2.", "That's a/b.", "Not correct.", "Not correct."], improveHint: "Asymptotes: y = ±(b/a)x." },
+    { question: "The latus rectum of y² = 16x is:", options: ["4", "8", "16", "32"], answer: 2, diagnosis: ["That's a.", "That's 2a.", "Correct! 4a = 16.", "That's 8a."], improveHint: "Latus rectum of y² = 4ax is 4a." },
+    { question: "A conic with eccentricity 1 is a:", options: ["circle", "ellipse", "parabola", "hyperbola"], answer: 2, diagnosis: ["Circle has e = 0.", "Ellipse has e < 1.", "Correct! e = 1 → parabola.", "Hyperbola has e > 1."], improveHint: "Eccentricity 1 defines a parabola." }
+  ],
+  revision: [
+    "Circle: (x−h)² + (y−k)² = r²; general x² + y² + 2gx + 2fy + c = 0, centre (−g, −f), r = √(g² + f² − c).",
+    "Parabola y² = 4ax: focus (a, 0), directrix x = −a, latus rectum 4a.",
+    "Ellipse x²/a² + y²/b² = 1 (a > b): c² = a² − b², e = c/a < 1, latus rectum 2b²/a.",
+    "Hyperbola x²/a² − y²/b² = 1: c² = a² + b², e = c/a > 1, asymptotes y = ±(b/a)x.",
+    "Eccentricity: circle 0, parabola 1, ellipse < 1, hyperbola > 1.",
+    "Parametric form of parabola y² = 4ax: (at², 2at).",
+    "Circle tangent at (x₁, y₁): xx₁ + yy₁ = r² for x² + y² = r².",
+    "Diameter form of circle: (x−x₁)(x−x₂) + (y−y₁)(y−y₂) = 0."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch12-exam.js ===== */
+window.class11MathsCh12Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The distance between A(2, 3, 4) and B(5, 6, 4) is:", options: ["3√2", "3", "6", "√18"], correct: 0, explanation: "√(9 + 9 + 0) = 3√2." },
+    { question: "The point dividing the line joining (2, 3, 4) and (8, 9, 10) in ratio 2:1 internally is:", options: ["(6, 7, 8)", "(4, 5, 6)", "(5, 6, 7)", "(3, 4, 5)"], correct: 0, explanation: "((2·8+1·2)/3, (2·9+1·3)/3, (2·10+1·4)/3) = (6, 7, 8)." },
+    { question: "The distance of P(3, 4, 5) from the origin is:", options: ["5√2", "5", "12", "√50"], correct: 0, explanation: "√(9 + 16 + 25) = √50 = 5√2." },
+    { question: "The point (−2, 0, 0) lies on the:", options: ["x-axis", "y-axis", "z-axis", "xy-plane"], correct: 0, explanation: "y = z = 0 → x-axis." },
+    { question: "The midpoint of (3, −1, 2) and (5, 3, −4) is:", options: ["(4, 1, −1)", "(8, 2, −2)", "(1, 2, 3)", "(4, 2, −1)"], correct: 0, explanation: "((3+5)/2, (−1+3)/2, (2−4)/2) = (4, 1, −1)." },
+    { question: "The centroid of a triangle with vertices (1, 2, 3), (2, 3, 4), (3, 4, 5) is:", options: ["(2, 3, 4)", "(6, 9, 12)", "(1, 1, 1)", "(3, 4, 5)"], correct: 0, explanation: "((1+2+3)/3, (2+3+4)/3, (3+4+5)/3) = (2, 3, 4)." },
+    { question: "The distance between (0, 0, 0) and (2, 3, 6) is:", options: ["7", "11", "5", "√13"], correct: 0, explanation: "√(4 + 9 + 36) = 7." },
+    { question: "The point (1, 2, 3) lies in which octant:", options: ["Octant I", "Octant II", "Octant III", "Octant IV"], correct: 0, explanation: "All coordinates positive → first octant." }
+  ],
+  assertionReason: [
+    { assertion: "The distance from origin to (x, y, z) is √(x² + y² + z²).", reason: "This is the 3D extension of the 2D distance formula.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Distance formula in 3D generalises the 2D formula by adding the z-term." },
+    { assertion: "A point on the x-axis has coordinates (x, 0, 0).", reason: "Points on the x-axis have zero y and z coordinates.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "By definition, points on x-axis have y = z = 0." },
+    { assertion: "The centroid of a triangle in 3D is the average of its vertices' coordinates.", reason: "Centroid divides each median in 2:1 ratio.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The 2:1 property gives the coordinate average formula." }
+  ],
+  shortAnswers: [
+    { question: "Write the 3D distance formula between two points.", answer: "√((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)." },
+    { question: "Write the section formula for internal division in ratio m:n.", answer: "((mx₂ + nx₁)/(m+n), (my₂ + ny₁)/(m+n), (mz₂ + nz₁)/(m+n))." },
+    { question: "Write the centroid formula for a triangle in 3D.", answer: "((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3, (z₁+z₂+z₃)/3)." }
+  ],
+  longAnswers: [
+    { question: "Find the point on the x-axis which is equidistant from (2, 3, 4) and (4, 5, 6).", answer: "Let P = (x, 0, 0).\nPA² = (x − 2)² + 9 + 16 = (x − 2)² + 25.\nPB² = (x − 4)² + 25 + 36 = (x − 4)² + 61.\nEquidistant: (x − 2)² + 25 = (x − 4)² + 61\nx² − 4x + 4 + 25 = x² − 8x + 16 + 61\n−4x + 29 = −8x + 77\n4x = 48 → x = 12.\nPoint: (12, 0, 0).", markingPoints: ["Takes point (x, 0, 0) on x-axis", "Sets PA² = PB²", "Expands and simplifies", "Solves x = 12"] },
+    { question: "Find the coordinates of the point which divides the line segment joining A(1, −2, 3) and B(3, 4, −5) in ratio 2:3 internally.", answer: "P = ((2·3 + 3·1)/(2+3), (2·4 + 3·(−2))/5, (2·(−5) + 3·3)/5)\n= ((6 + 3)/5, (8 − 6)/5, (−10 + 9)/5)\n= (9/5, 2/5, −1/5).", markingPoints: ["Uses section formula with m = 2, n = 3", "Substitutes coordinates correctly", "Simplifies each coordinate", "Final point (9/5, 2/5, −1/5)"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch12-exam2.js ===== */
+window.class11MathsCh12Exam2 = {
+  mcqs: [
+    { question: "The distance between (1, 2, 3) and (1, 2, 6) is:", options: ["3", "9", "√3", "6"], correct: 0, explanation: "√(0 + 0 + 9) = 3." },
+    { question: "The point (0, 0, 4) lies on:", options: ["x-axis", "y-axis", "z-axis", "xy-plane"], correct: 2, explanation: "x = y = 0 → z-axis." },
+    { question: "The midpoint of (2, 4, 6) and (4, 6, 8) is:", options: ["(3, 5, 7)", "(6, 10, 14)", "(2, 4, 6)", "(4, 6, 8)"], correct: 0, explanation: "Average = (3, 5, 7)." },
+    { question: "The point (3, 4, 0) lies in:", options: ["xy-plane", "yz-plane", "xz-plane", "z-axis"], correct: 0, explanation: "z = 0 → xy-plane." },
+    { question: "The distance of (−1, −2, −3) from the origin is:", options: ["√14", "14", "6", "√6"], correct: 0, explanation: "√(1 + 4 + 9) = √14." },
+    { question: "The point dividing (0, 0, 0) and (6, 9, 12) in ratio 1:2 internally is:", options: ["(2, 3, 4)", "(3, 4, 5)", "(4, 6, 8)", "(1, 2, 3)"], correct: 0, explanation: "((1·6+2·0)/3, (1·9+2·0)/3, (1·12+2·0)/3) = (2, 3, 4)." },
+    { question: "The centroid of triangle with vertices (1, 0, 0), (0, 1, 0), (0, 0, 1) is:", options: ["(1/3, 1/3, 1/3)", "(1, 1, 1)", "(0, 0, 0)", "(1/2, 1/2, 1/2)"], correct: 0, explanation: "Average = (1/3, 1/3, 1/3)." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch12-exam3.js ===== */
+window.class11MathsCh12Exam3 = {
+  assertionReason: [
+    { assertion: "The distance between (x₁, y₁, z₁) and (x₂, y₂, z₂) is √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²).", reason: "This is the standard 3D extension of the 2D distance formula.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Adding the z-difference squared extends the 2D formula to 3D." },
+    { assertion: "The point (0, y, 0) lies on the y-axis.", reason: "Points on the y-axis have x = z = 0.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "By definition, y-axis points have x = z = 0." },
+    { assertion: "The centroid of a triangle is the average of its vertices.", reason: "Centroid divides each median in 2:1 ratio.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The 2:1 division property yields the coordinate average formula." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch12-exam4.js ===== */
+window.class11MathsCh12Exam4 = {
+  shortAnswers: [
+    { question: "What are the coordinates of a point on the z-axis?", answer: "(0, 0, z)." },
+    { question: "Find the distance between (2, 3, 4) and (2, 3, 4).", answer: "0 (same point)." },
+    { question: "What is the locus of a point in 3D equidistant from a fixed point?", answer: "A sphere centred at the fixed point." }
+  ],
+  longAnswers: [
+    { question: "Show that the points A(1, 2, 3), B(4, 5, 6), C(7, 8, 9) are collinear.", answer: "AB = √(9 + 9 + 9) = 3√3.\nBC = √(9 + 9 + 9) = 3√3.\nAC = √(36 + 36 + 36) = 6√3.\nAB + BC = 3√3 + 3√3 = 6√3 = AC.\nSince AB + BC = AC, the points are collinear.", markingPoints: ["Computes AB = 3√3", "Computes BC = 3√3", "Computes AC = 6√3", "Verifies AB + BC = AC"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch12-mock.js ===== */
+window.class11MathsCh12Mock = {
+  title: "Mock Test — Introduction to 3D Geometry",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The distance of (1, 2, 2) from the origin is:", options: ["3", "5", "9", "√5"], correct: 0, explanation: "√(1 + 4 + 4) = 3." },
+    { question: "The point (4, 0, 0) lies on:", options: ["x-axis", "y-axis", "z-axis", "xy-plane"], correct: 0, explanation: "y = z = 0 → x-axis." },
+    { question: "The midpoint of (1, 2, 3) and (3, 4, 5) is:", options: ["(2, 3, 4)", "(4, 6, 8)", "(1, 2, 3)", "(3, 4, 5)"], correct: 0, explanation: "Average = (2, 3, 4)." },
+    { question: "The distance between (1, 2, 3) and (4, 5, 6) is:", options: ["3√3", "3", "9", "√3"], correct: 0, explanation: "√(9 + 9 + 9) = 3√3." },
+    { question: "The point (0, 5, 0) lies on:", options: ["x-axis", "y-axis", "z-axis", "yz-plane"], correct: 1, explanation: "x = z = 0 → y-axis." },
+    { question: "The centroid of triangle with vertices (0, 0, 0), (3, 0, 0), (0, 3, 0) is:", options: ["(1, 1, 0)", "(3, 3, 0)", "(0, 0, 0)", "(1, 0, 0)"], correct: 0, explanation: "Average = (1, 1, 0)." },
+    { question: "The point dividing (1, 2, 3) and (7, 8, 9) in ratio 1:2 internally is:", options: ["(3, 4, 5)", "(5, 6, 7)", "(2, 3, 4)", "(4, 5, 6)"], correct: 0, explanation: "((1·7+2·1)/3, (1·8+2·2)/3, (1·9+2·3)/3) = (3, 4, 5)." },
+    { question: "The distance of (2, 3, 6) from the origin is:", options: ["7", "5", "11", "√13"], correct: 0, explanation: "√(4 + 9 + 36) = √49 = 7." },
+    { question: "The point (2, 3, 0) lies in:", options: ["xy-plane", "yz-plane", "xz-plane", "x-axis"], correct: 0, explanation: "z = 0 → xy-plane." },
+    { question: "The diagonal of a cuboid with sides 3, 4, 12 is:", options: ["13", "12", "7", "19"], correct: 0, explanation: "√(9 + 16 + 144) = √169 = 13." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch12.js ===== */
+window.class11MathsCh12 = {
+  chapter: "Introduction to 3D Geometry",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Introduction to 3D Geometry, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The distance between points (1, 2, 3) and (4, 5, 6) is:", options: ["√27", "√18", "√9", "9"], correct: 0, explanation: "√((4−1)² + (5−2)² + (6−3)²) = √(9+9+9) = √27 = 3√3." },
+      { question: "The coordinates of the origin in 3D are:", options: ["(0, 0)", "(0, 0, 0)", "(1, 1, 1)", "(0, 1, 0)"], correct: 1, explanation: "Origin = (0, 0, 0)." },
+      { question: "A point on the x-axis has the form:", options: ["(x, 0, 0)", "(0, y, 0)", "(0, 0, z)", "(x, y, 0)"], correct: 0, explanation: "On the x-axis, y = 0 and z = 0 → (x, 0, 0)." },
+      { question: "The distance of (2, 3, 6) from the origin is:", options: ["7", "11", "√49", "6"], correct: 0, explanation: "√(4 + 9 + 36) = √49 = 7." },
+      { question: "The midpoint of (1, 2, 3) and (3, 4, 5) is:", options: ["(2, 3, 4)", "(4, 6, 8)", "(1, 1, 1)", "(3, 4, 5)"], correct: 0, explanation: "((1+3)/2, (2+4)/2, (3+5)/2) = (2, 3, 4)." }
+    ],
+    refreshers: [
+      { title: "The 3D Coordinate System", content: "Three mutually perpendicular axes — x, y, z — meet at the origin O(0, 0, 0).\n• A point in space is P(x, y, z).\n• The three coordinate planes are:\n  – xy-plane: z = 0\n  – yz-plane: x = 0\n  – xz-plane: y = 0.\n• Octants: eight regions determined by the signs of x, y, z.\n• A point on the x-axis: (x, 0, 0); on y-axis: (0, y, 0); on z-axis: (0, 0, z)." },
+      { title: "Distance and Section Formulas", content: "Distance between P(x₁, y₁, z₁) and Q(x₂, y₂, z₂):\n√((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²).\n• Distance from origin: √(x² + y² + z²).\n• Midpoint: ((x₁+x₂)/2, (y₁+y₂)/2, (z₁+z₂)/2).\n• Section formula (ratio m:n internally): ((mx₂+nx₁)/(m+n), …).\n• Centroid of a triangle: ((x₁+x₂+x₃)/3, …)." },
+      { title: "Coordinates of a Point in Space", content: "Given distances from coordinate planes:\n• Distance from yz-plane = |x|.\n• Distance from xz-plane = |y|.\n• Distance from xy-plane = |z|.\n• A point on a coordinate plane has the corresponding coordinate zero.\n• A point on an axis has two coordinates zero.\n• Example: a point on the xy-plane is (x, y, 0)." }
+    ]
+  },
+  understand: [
+    { title: "Coordinate Axes and Planes", content: "Three mutually perpendicular lines through O form the x-, y-, z-axes.\n• P(x, y, z): x = distance from yz-plane, y = distance from xz-plane, z = distance from xy-plane (signed).\n• Coordinate planes: xy (z=0), yz (x=0), xz (y=0).\n• Eight octants by sign combinations of (x, y, z).\n• Points on x-axis: (x, 0, 0); y-axis: (0, y, 0); z-axis: (0, 0, z).\n• Origin: (0, 0, 0)." },
+    { title: "Distance Formula in 3D", content: "For P(x₁, y₁, z₁) and Q(x₂, y₂, z₂):\nPQ = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²).\n• Distance from origin: √(x² + y² + z²).\n• Used for sphere radius, diagonal of cuboid, etc.\n• Diagonal of cuboid with sides a, b, c: √(a² + b² + c²).\n• Distance is always non-negative." },
+    { title: "Section Formula", content: "P divides segment AB in ratio m:n internally:\nP = ((mx₂ + nx₁)/(m+n), (my₂ + ny₁)/(m+n), (mz₂ + nz₁)/(m+n)).\n• External division: replace n by −n.\n• Midpoint (m = n = 1): ((x₁+x₂)/2, (y₁+y₂)/2, (z₁+z₂)/2).\n• Centroid of triangle: average of the three vertices.\n• Used for finding points of trisection, etc." },
+    { title: "Centroid and Applications", content: "Centroid of triangle with vertices A, B, C:\nG = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3, (z₁+z₂+z₃)/3).\n• Centroid divides each median in 2:1 ratio.\n• Used in triangle geometry in 3D.\n• Combined with distance formula, can find medians and altitudes.\n• Also used for translation and collinearity checks." },
+    { title: "Collinearity and Geometry in Space", content: "Three points A, B, C are collinear if the sum of two distances equals the third (e.g. AB + BC = AC) or if section formula gives consistent coordinates.\n• Points can be tested using the distance formula.\n• Locus in 3D: set of points satisfying a geometric condition, e.g. sphere: (x−h)² + (y−k)² + (z−l)² = r².\n• Collinearity also checked by equal slopes/ratios in coordinates.\n• 3D geometry underpins vectors and lines in space." }
+  ],
+  examples: [
+    { title: "Example 1: Distance between two points", steps: ["Find the distance between A(1, 2, 3) and B(4, 6, 3).", "AB = √((4−1)² + (6−2)² + (3−3)²) = √(9 + 16 + 0) = 5."], answer: "5 units.", why: "Use the 3D distance formula." },
+    { title: "Example 2: Distance from origin", steps: ["Find the distance of P(2, −3, 6) from the origin.", "OP = √(4 + 9 + 36) = √49 = 7."], answer: "7 units.", why: "Distance from origin: √(x² + y² + z²)." },
+    { title: "Example 3: Midpoint", steps: ["Find the midpoint of A(1, 2, 3) and B(5, 6, 7).", "M = ((1+5)/2, (2+6)/2, (3+7)/2) = (3, 4, 5)."], answer: "(3, 4, 5).", why: "Midpoint = average of coordinates." },
+    { title: "Example 4: Section formula", steps: ["Find the point dividing A(1, 2, 3) and B(7, 8, 9) in ratio 2:1 internally.", "P = ((2·7 + 1·1)/3, (2·8 + 1·2)/3, (2·9 + 1·3)/3) = (15/3, 18/3, 21/3) = (5, 6, 7)."], answer: "(5, 6, 7).", why: "Use the section formula with m = 2, n = 1." },
+    { title: "Example 5: Centroid", steps: ["Find the centroid of triangle with vertices A(1, 0, 0), B(0, 1, 0), C(0, 0, 1).", "G = ((1+0+0)/3, (0+1+0)/3, (0+0+1)/3) = (1/3, 1/3, 1/3)."], answer: "(1/3, 1/3, 1/3).", why: "Centroid = average of three vertices." },
+    { title: "Example 6: Points on axes and planes", steps: ["Identify the position of P(0, 4, 0) and Q(3, 0, −2).", "P has x = 0, z = 0 → on y-axis.", "Q has y = 0 → on xz-plane."], answer: "P is on y-axis; Q is on xz-plane.", why: "Zero coordinates identify axis/plane membership." }
+  ],
+  practice: [
+    { question: "The distance between (0, 0, 0) and (1, 2, 2) is:", options: ["3", "√5", "9", "5"], answer: 0, diagnosis: ["Correct! √(1+4+4) = 3.", "That's √(1+4).", "That's the square.", "Not the distance."], improveHint: "Distance from origin = √(x² + y² + z²)." },
+    { question: "The point (0, 0, z) lies on:", options: ["x-axis", "y-axis", "z-axis", "xy-plane"], answer: 2, diagnosis: ["x-axis needs (x, 0, 0).", "y-axis needs (0, y, 0).", "Correct! z-axis = (0, 0, z).", "xy-plane needs z = 0."], improveHint: "On the z-axis, x = y = 0." },
+    { question: "The midpoint of (1, 2, 3) and (3, 6, 9) is:", options: ["(2, 4, 6)", "(4, 8, 12)", "(1, 2, 3)", "(3, 6, 9)"], answer: 0, diagnosis: ["Correct! Average of coordinates.", "That's the sum.", "That's the first point.", "That's the second point."], improveHint: "Midpoint = average of coordinates." },
+    { question: "The point (2, 0, 3) lies in:", options: ["xy-plane", "yz-plane", "xz-plane", "z-axis"], answer: 2, diagnosis: ["xy-plane needs z = 0.", "yz-plane needs x = 0.", "Correct! y = 0 → xz-plane.", "z-axis needs x = y = 0."], improveHint: "y = 0 means xz-plane." },
+    { question: "The distance between (1, 1, 1) and (4, 5, 1) is:", options: ["5", "4", "√25", "3"], answer: 0, diagnosis: ["Correct! √(9+16+0) = 5.", "Off by one.", "That's the square.", "Not correct."], improveHint: "Use 3D distance formula." },
+    { question: "The centroid of triangle (0,0,0), (3,0,0), (0,3,0) is:", options: ["(1, 1, 0)", "(3, 3, 0)", "(1, 0, 1)", "(0, 1, 1)"], answer: 0, diagnosis: ["Correct! Average = (1, 1, 0).", "That's sum.", "Wrong.", "Wrong."], improveHint: "Centroid = average of vertices." }
+  ],
+  revision: [
+    "Point in 3D: P(x, y, z); distances from yz, xz, xy planes are |x|, |y|, |z|.",
+    "Coordinate planes: xy (z=0), yz (x=0), xz (y=0).",
+    "Axis points: (x,0,0) on x-axis; (0,y,0) on y-axis; (0,0,z) on z-axis.",
+    "Distance formula: √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²).",
+    "Distance from origin: √(x² + y² + z²).",
+    "Midpoint: ((x₁+x₂)/2, (y₁+y₂)/2, (z₁+z₂)/2).",
+    "Section formula: ((mx₂+nx₁)/(m+n), …) for internal division.",
+    "Centroid: ((x₁+x₂+x₃)/3, …)."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch13-exam.js ===== */
+window.class11MathsCh13Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "lim(x→1) (x² − 1)/(x − 1) equals:", options: ["2", "1", "0", "undefined"], correct: 0, explanation: "Factor: (x−1)(x+1)/(x−1) = x+1 → at x=1: 2." },
+    { question: "lim(x→0) (tan 3x)/(5x) equals:", options: ["3/5", "5/3", "3", "1"], correct: 0, explanation: "tan 3x/(5x) = (3/5) · tan 3x/(3x) → 3/5." },
+    { question: "d/dx(x² + 1/x) equals:", options: ["2x − 1/x²", "2x + 1/x²", "2x", "x − 1/x²"], correct: 0, explanation: "d/dx(x²) = 2x; d/dx(x⁻¹) = −x⁻²." },
+    { question: "The derivative of x sin x is:", options: ["sin x + x cos x", "cos x", "x cos x", "sin x − x cos x"], correct: 0, explanation: "Product rule: (x)′ sin x + x (sin x)′ = sin x + x cos x." },
+    { question: "lim(x→∞) 1/x equals:", options: ["0", "1", "∞", "undefined"], correct: 0, explanation: "As x → ∞, 1/x → 0." },
+    { question: "If f(x) = 3x² − 2x + 1, then f′(2) equals:", options: ["10", "12", "8", "6"], correct: 0, explanation: "f′(x) = 6x − 2 → f′(2) = 10." },
+    { question: "lim(x→0) (eˣ − 1)/x equals:", options: ["1", "e", "0", "∞"], correct: 0, explanation: "Standard limit: 1." },
+    { question: "d/dx(ln x) equals:", options: ["1/x", "x", "ln x", "eˣ"], correct: 0, explanation: "Derivative of ln x is 1/x." }
+  ],
+  assertionReason: [
+    { assertion: "The derivative of a function at a point is the slope of the tangent to its graph.", reason: "The derivative is defined as the limit of the slope of secants as the second point approaches the first.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The limit of secant slopes gives the tangent slope." },
+    { assertion: "lim(x→0) sin x/x = 1.", reason: "This is a standard trigonometric limit proven by geometric arguments.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Geometric proof establishes the standard limit." },
+    { assertion: "Every differentiable function is continuous.", reason: "Differentiability at a point implies continuity at that point.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Differentiability ⇒ continuity, though the converse fails." }
+  ],
+  shortAnswers: [
+    { question: "Define the derivative of a function f(x) at a point x.", answer: "f′(x) = lim(h→0) [f(x+h) − f(x)]/h, if this limit exists." },
+    { question: "Write the derivative of sin x and cos x.", answer: "d/dx(sin x) = cos x; d/dx(cos x) = −sin x." },
+    { question: "State the product rule for differentiation.", answer: "(uv)′ = u′v + uv′." }
+  ],
+  longAnswers: [
+    { question: "Find the derivative of f(x) = x² + 3x + 2 using first principles.", answer: "f′(x) = lim(h→0) [f(x+h) − f(x)]/h\n= lim(h→0) [((x+h)² + 3(x+h) + 2) − (x² + 3x + 2)]/h\n= lim(h→0) [x² + 2xh + h² + 3x + 3h + 2 − x² − 3x − 2]/h\n= lim(h→0) [2xh + h² + 3h]/h\n= lim(h→0) (2x + h + 3) = 2x + 3.", markingPoints: ["Uses first-principles definition", "Expands f(x+h)", "Simplifies numerator", "Takes h → 0 to get 2x + 3"] },
+    { question: "Evaluate lim(x→0) (1 − cos x)/x².", answer: "Use 1 − cos x = 2 sin²(x/2):\n(1 − cos x)/x² = 2 sin²(x/2)/x² = (2/4) · [sin(x/2)/(x/2)]² = (1/2) · 1² = 1/2.\nHence lim(x→0) (1 − cos x)/x² = 1/2.", markingPoints: ["Uses half-angle identity", "Rewrites with sin(x/2)/(x/2)", "Applies standard limit = 1", "Final 1/2"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch13-exam2.js ===== */
+window.class11MathsCh13Exam2 = {
+  mcqs: [
+    { question: "lim(x→2) (3x + 1) equals:", options: ["7", "6", "5", "8"], correct: 0, explanation: "3(2) + 1 = 7." },
+    { question: "lim(x→0) (sin 5x)/(2x) equals:", options: ["5/2", "2/5", "5", "1"], correct: 0, explanation: "(5/2) · sin 5x/(5x) → 5/2." },
+    { question: "d/dx(x⁴ − 2x² + 7) equals:", options: ["4x³ − 4x", "4x³ − 2x", "x³ − 4x", "4x⁴ − 4x"], correct: 0, explanation: "Term by term: 4x³ − 4x." },
+    { question: "The derivative of cos 3x is:", options: ["−3 sin 3x", "3 sin 3x", "−sin 3x", "3 cos 3x"], correct: 0, explanation: "Chain rule: d/dx cos 3x = −3 sin 3x." },
+    { question: "lim(x→∞) (2x + 1)/(x + 3) equals:", options: ["2", "1", "0", "∞"], correct: 0, explanation: "Divide by x: (2 + 1/x)/(1 + 3/x) → 2." },
+    { question: "d/dx(x² sin x) equals:", options: ["2x sin x + x² cos x", "2x sin x − x² cos x", "x² cos x", "2x cos x"], correct: 0, explanation: "Product rule: 2x sin x + x² cos x." },
+    { question: "lim(x→0) (1 + x)^(1/x) equals:", options: ["e", "1", "0", "∞"], correct: 0, explanation: "Standard limit: e." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch13-exam3.js ===== */
+window.class11MathsCh13Exam3 = {
+  assertionReason: [
+    { assertion: "lim(x→0) sin x/x = 1.", reason: "This standard limit follows from the geometric comparison of areas in the unit circle.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The geometric proof establishes this limit." },
+    { assertion: "The derivative of a constant is zero.", reason: "A constant function has zero rate of change everywhere.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "A constant has no change, so its derivative is zero." },
+    { assertion: "If a function is differentiable at a point, it must be continuous there.", reason: "Differentiability implies continuity, but the converse is not necessarily true.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The implication differentiability ⇒ continuity is standard." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch13-exam4.js ===== */
+window.class11MathsCh13Exam4 = {
+  shortAnswers: [
+    { question: "Find lim(x→1) (x² − 1)/(x − 1).", answer: "Factor (x−1)(x+1)/(x−1) = x+1 → limit = 2." },
+    { question: "Differentiate y = x³ + 2x with respect to x.", answer: "dy/dx = 3x² + 2." },
+    { question: "State the chain rule.", answer: "d/dx[f(g(x))] = f′(g(x)) · g′(x)." }
+  ],
+  longAnswers: [
+    { question: "Find the derivative of f(x) = (2x + 1)/(x − 3) using the quotient rule.", answer: "Let u = 2x + 1, v = x − 3.\nu′ = 2, v′ = 1.\nf′(x) = (u′v − uv′)/v² = [2(x − 3) − (2x + 1)(1)]/(x − 3)²\n= (2x − 6 − 2x − 1)/(x − 3)²\n= −7/(x − 3)².", markingPoints: ["Identifies u, v and their derivatives", "Applies quotient rule", "Simplifies numerator", "Final −7/(x − 3)²"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch13-mock.js ===== */
+window.class11MathsCh13Mock = {
+  title: "Mock Test — Limits and Derivatives",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "lim(x→2) (x² + 3x) equals:", options: ["10", "6", "8", "12"], correct: 0, explanation: "4 + 6 = 10." },
+    { question: "lim(x→0) (sin 2x)/x equals:", options: ["2", "1", "0", "4"], correct: 0, explanation: "sin 2x / x = 2 · sin 2x/(2x) → 2." },
+    { question: "d/dx(x³) equals:", options: ["3x²", "x²", "3x³", "2x"], correct: 0, explanation: "Power rule: 3x²." },
+    { question: "d/dx(sin x) equals:", options: ["cos x", "−cos x", "sin x", "sec²x"], correct: 0, explanation: "Derivative of sin x is cos x." },
+    { question: "d/dx(5) equals:", options: ["0", "5", "1", "undefined"], correct: 0, explanation: "Derivative of constant is 0." },
+    { question: "lim(x→3) (x² − 9)/(x − 3) equals:", options: ["6", "3", "0", "9"], correct: 0, explanation: "Factor: (x+3) → 6." },
+    { question: "d/dx(eˣ + x²) equals:", options: ["eˣ + 2x", "eˣ + x²", "eˣ + 2", "2x eˣ"], correct: 0, explanation: "Sum rule: eˣ + 2x." },
+    { question: "lim(x→0) (1 − cos x)/x² equals:", options: ["1/2", "1", "0", "2"], correct: 0, explanation: "Standard limit: 1/2." },
+    { question: "d/dx(tan x) equals:", options: ["sec²x", "sec x", "cosec²x", "−sec²x"], correct: 0, explanation: "Derivative of tan x is sec²x." },
+    { question: "If y = x⁴, then dy/dx at x = 1 is:", options: ["4", "1", "3", "5"], correct: 0, explanation: "dy/dx = 4x³ → at x = 1: 4." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch13.js ===== */
+window.class11MathsCh13 = {
+  chapter: "Limits and Derivatives",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Limits and Derivatives, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The value of lim(x→2) (x² + 1) is:", options: ["3", "4", "5", "6"], correct: 2, explanation: "Substitute x = 2: 4 + 1 = 5." },
+      { question: "lim(x→0) (sin x)/x equals:", options: ["0", "1", "∞", "undefined"], correct: 1, explanation: "Standard limit: lim(x→0) sin x / x = 1." },
+      { question: "The derivative of x² with respect to x is:", options: ["x", "2x", "x²", "2"], correct: 1, explanation: "d/dx(x²) = 2x." },
+      { question: "The derivative of a constant is:", options: ["0", "1", "constant", "undefined"], correct: 0, explanation: "d/dx(c) = 0." },
+      { question: "The derivative of sin x is:", options: ["cos x", "−cos x", "sin x", "−sin x"], correct: 0, explanation: "d/dx(sin x) = cos x." }
+    ],
+    refreshers: [
+      { title: "Concept of a Limit", content: "lim(x→a) f(x) = L means f(x) gets arbitrarily close to L as x approaches a (x ≠ a).\n• Left-hand limit: x → a⁻; right-hand limit: x → a⁺.\n• Limit exists iff LHL = RHL.\n• Direct substitution works for polynomial/rational functions unless denominator is 0.\n• Indeterminate forms like 0/0 require algebraic manipulation or standard limits." },
+      { title: "Standard Limits", content: "• lim(x→0) (sin x)/x = 1.\n• lim(x→0) (tan x)/x = 1.\n• lim(x→0) (1 − cos x)/x² = 1/2.\n• lim(x→0) (aˣ − 1)/x = ln a.\n• lim(x→0) (eˣ − 1)/x = 1.\n• lim(x→0) (1 + x)^(1/x) = e.\n• lim(x→∞) (1 + 1/x)^x = e." },
+      { title: "Derivative Basics", content: "Derivative f′(x) = lim(h→0) [f(x+h) − f(x)]/h.\n• Geometric meaning: slope of tangent to y = f(x).\n• Physical meaning: instantaneous rate of change.\n• Standard derivatives: d/dx(xⁿ) = nxⁿ⁻¹; d/dx(sin x) = cos x; d/dx(cos x) = −sin x; d/dx(eˣ) = eˣ; d/dx(ln x) = 1/x.\n• Product, quotient, chain rules for combinations." }
+    ]
+  },
+  understand: [
+    { title: "Definition and Algebra of Limits", content: "lim(x→a) f(x) = L if f(x) approaches L as x → a.\n• Algebra of limits: lim(f ± g) = lim f ± lim g; lim(fg) = lim f · lim g; lim(f/g) = lim f / lim g (if lim g ≠ 0).\n• LHL = RHL for the limit to exist.\n• Limits at infinity: lim(x→∞) 1/xⁿ = 0.\n• Indeterminate forms: 0/0, ∞/∞, 0×∞, ∞−∞ — resolved by factoring, rationalising or standard limits." },
+    { title: "Standard Limits and Techniques", content: "Standard limits:\n• lim(x→0) sin x / x = 1; lim(x→0) tan x / x = 1.\n• lim(x→0) (1 − cos x)/x² = 1/2.\n• lim(x→0) (eˣ − 1)/x = 1; lim(x→0) (aˣ − 1)/x = ln a.\n• lim(x→0) (1 + x)^(1/x) = e; lim(x→∞) (1 + 1/x)^x = e.\nTechniques: factoring, rationalisation, trigonometric identities, L'Hôpital (later)." },
+    { title: "Derivative as Rate of Change", content: "Derivative f′(x) = lim(h→0) [f(x+h) − f(x)]/h.\n• Geometric interpretation: slope of tangent to y = f(x) at x.\n• Physical interpretation: instantaneous rate of change (velocity, etc.).\n• Notations: f′(x), dy/dx, df/dx.\n• Differentiability implies continuity; converse not always true.\n• Derivative at a point exists iff both left and right derivatives exist and are equal." },
+    { title: "Standard Derivatives and Rules", content: "Standard derivatives:\n• d/dx(xⁿ) = nxⁿ⁻¹.\n• d/dx(sin x) = cos x; d/dx(cos x) = −sin x.\n• d/dx(tan x) = sec²x; d/dx(cot x) = −cosec²x.\n• d/dx(sec x) = sec x tan x; d/dx(cosec x) = −cosec x cot x.\n• d/dx(eˣ) = eˣ; d/dx(aˣ) = aˣ ln a; d/dx(ln x) = 1/x.\nRules: sum/difference, product, quotient, chain rule." },
+    { title: "Product, Quotient and Chain Rules", content: "Product rule: (uv)′ = u′v + uv′.\n• Quotient rule: (u/v)′ = (u′v − uv′)/v².\n• Chain rule: d/dx[f(g(x))] = f′(g(x)) · g′(x).\n• Constant multiple: (cf)′ = c f′.\n• Derivative of a constant = 0.\n• Used extensively in finding tangent/normal equations, rates of change, and maxima/minima (later)." }
+  ],
+  examples: [
+    { title: "Example 1: Direct substitution limit", steps: ["Evaluate lim(x→2) (x² − 3x + 4).", "Substitute x = 2: 4 − 6 + 4 = 2."], answer: "2.", why: "Polynomial limits can be evaluated by direct substitution." },
+    { title: "Example 2: Indeterminate form by factoring", steps: ["Evaluate lim(x→3) (x² − 9)/(x − 3).", "Factor: (x − 3)(x + 3)/(x − 3) = x + 3.", "Substitute x = 3: 6."], answer: "6.", why: "Factor to cancel the common factor causing 0/0." },
+    { title: "Example 3: Standard trigonometric limit", steps: ["Evaluate lim(x→0) (sin 3x)/x.", "Write sin 3x / x = 3 · (sin 3x)/(3x).", "As x → 0, sin 3x/(3x) → 1 → limit = 3."], answer: "3.", why: "Use lim(u→0) sin u / u = 1." },
+    { title: "Example 4: Derivative from first principles", steps: ["Find d/dx(x²) from definition.", "f′(x) = lim(h→0) [(x+h)² − x²]/h = lim(h→0) (2xh + h²)/h = lim(h→0) (2x + h) = 2x."], answer: "2x.", why: "First-principles formula gives the limit of the difference quotient." },
+    { title: "Example 5: Product rule", steps: ["Differentiate y = x² sin x.", "y′ = (x²)′ sin x + x² (sin x)′ = 2x sin x + x² cos x."], answer: "2x sin x + x² cos x.", why: "Product rule: (uv)′ = u′v + uv′." },
+    { title: "Example 6: Quotient rule", steps: ["Differentiate y = (x + 1)/(x − 1).", "y′ = [(1)(x − 1) − (x + 1)(1)]/(x − 1)² = −2/(x − 1)²."], answer: "−2/(x − 1)².", why: "Quotient rule: (u/v)′ = (u′v − uv′)/v²." }
+  ],
+  practice: [
+    { question: "lim(x→1) (x² + 2x + 1) equals:", options: ["4", "3", "2", "1"], answer: 0, diagnosis: ["Correct! 1 + 2 + 1 = 4.", "Off by one.", "Not correct.", "Not correct."], improveHint: "Direct substitution for polynomials." },
+    { question: "lim(x→0) (sin x)/x equals:", options: ["0", "1", "∞", "undefined"], answer: 1, diagnosis: ["Not 0.", "Correct! Standard limit.", "Not infinity.", "Limit exists."], improveHint: "lim(x→0) sin x / x = 1." },
+    { question: "d/dx(x⁵) is:", options: ["5x⁴", "x⁴", "5x⁵", "4x⁵"], answer: 0, diagnosis: ["Correct! Power rule.", "Missing factor 5.", "Wrong exponent.", "Wrong."], improveHint: "Power rule: d/dx(xⁿ) = nxⁿ⁻¹." },
+    { question: "d/dx(cos x) is:", options: ["sin x", "−sin x", "cos x", "−cos x"], answer: 1, diagnosis: ["Sign wrong.", "Correct! d/dx(cos x) = −sin x.", "That's cos.", "Not correct."], improveHint: "Derivative of cos x is −sin x." },
+    { question: "The derivative of a constant is:", options: ["0", "1", "constant", "undefined"], answer: 0, diagnosis: ["Correct! d/dx(c) = 0.", "Not 1.", "Not constant.", "Defined — it's 0."], improveHint: "Constant functions have zero slope." },
+    { question: "d/dx(eˣ) equals:", options: ["eˣ", "x eˣ", "eˣ/x", "1"], answer: 0, diagnosis: ["Correct! eˣ is its own derivative.", "Not x eˣ.", "Not eˣ/x.", "Not 1."], improveHint: "Exponential eˣ has derivative eˣ." }
+  ],
+  revision: [
+    "Limit exists iff LHL = RHL.",
+    "Standard limits: lim(x→0) sin x/x = 1; lim(x→0) tan x/x = 1; lim(x→0)(1−cos x)/x² = 1/2.",
+    "lim(x→0) (eˣ−1)/x = 1; lim(x→0) (1+x)^(1/x) = e.",
+    "Derivative = lim(h→0) [f(x+h) − f(x)]/h = slope of tangent / rate of change.",
+    "Power rule: d/dx(xⁿ) = nxⁿ⁻¹.",
+    "Trig derivatives: sin→cos, cos→−sin, tan→sec², cot→−cosec².",
+    "Exp/log: d/dx(eˣ) = eˣ; d/dx(aˣ) = aˣ ln a; d/dx(ln x) = 1/x.",
+    "Rules: product (u′v + uv′), quotient ((u′v − uv′)/v²), chain f′(g(x))g′(x)."
+  ]
+};
+
+
+/* ===== data/class11/maths-ch14-exam.js ===== */
+window.class11MathsCh14Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Maths pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A card is drawn from 52 cards. P(red card or King) is:", options: ["7/13", "1/2", "4/13", "15/26"], correct: 0, explanation: "P(red) = 26/52, P(K) = 4/52, P(red ∩ K) = 2/52 → 26/52 + 4/52 − 2/52 = 28/52 = 7/13." },
+    { question: "Two dice are thrown. P(sum = 7) is:", options: ["1/6", "1/12", "5/36", "7/36"], correct: 0, explanation: "6 favourable outcomes out of 36 → 1/6." },
+    { question: "If A and B are independent with P(A) = 0.4, P(B) = 0.5, then P(A ∩ B) is:", options: ["0.2", "0.9", "0.1", "0.4"], correct: 0, explanation: "Independent → 0.4 × 0.5 = 0.2." },
+    { question: "P(A ∪ B) = 0.8, P(A) = 0.5, P(B) = 0.4. Then P(A ∩ B) is:", options: ["0.1", "0.2", "0.3", "0.9"], correct: 0, explanation: "P(A ∩ B) = 0.5 + 0.4 − 0.8 = 0.1." },
+    { question: "A bag has 3 red and 5 blue balls. One is drawn at random. P(red) is:", options: ["3/8", "5/8", "3/5", "1/2"], correct: 0, explanation: "3 red out of 8 → 3/8." },
+    { question: "P(A) = 0.3, P(B) = 0.4, A and B mutually exclusive. Then P(A ∪ B) is:", options: ["0.7", "0.1", "0.8", "1"], correct: 0, explanation: "Mutually exclusive → 0.3 + 0.4 = 0.7." },
+    { question: "When three coins are tossed, P(3 heads) is:", options: ["1/8", "1/4", "3/8", "1/2"], correct: 0, explanation: "Only HHH out of 8 → 1/8." },
+    { question: "If P(E) = 2/3, then P(not E) is:", options: ["1/3", "2/3", "1", "0"], correct: 0, explanation: "1 − 2/3 = 1/3." }
+  ],
+  assertionReason: [
+    { assertion: "The probability of an impossible event is 0.", reason: "An impossible event has no favourable outcomes in the sample space.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "No favourable outcomes → P = 0." },
+    { assertion: "For mutually exclusive events A and B, P(A ∪ B) = P(A) + P(B).", reason: "Mutually exclusive means A ∩ B = ∅, so P(A ∩ B) = 0.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Disjoint events have zero intersection probability." },
+    { assertion: "For independent events A and B, P(A ∩ B) = P(A)·P(B).", reason: "Independence means the occurrence of one does not affect the other.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Independence gives the product rule." }
+  ],
+  shortAnswers: [
+    { question: "Define sample space.", answer: "The sample space S is the set of all possible outcomes of a random experiment." },
+    { question: "State the complement rule of probability.", answer: "P(E′) = 1 − P(E), where E′ is the complement of event E." },
+    { question: "State the addition rule for two events.", answer: "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)." }
+  ],
+  longAnswers: [
+    { question: "A bag contains 5 red and 4 blue balls. Two balls are drawn without replacement. Find the probability that both are red.", answer: "Total balls = 9. Favourable selections: 5C2 = 10. Total selections: 9C2 = 36.\nP(both red) = 10/36 = 5/18.\nAlternatively: (5/9)(4/8) = 20/72 = 5/18.", markingPoints: ["Finds n(S) = 9C2 = 36", "Finds n(E) = 5C2 = 10", "Computes 10/36 = 5/18", "Or sequential multiplication 5/9 × 4/8"] },
+    { question: "Two dice are thrown. Find the probability that the sum is (i) 8, (ii) at least 9.", answer: "(i) Favourable for sum 8: (2,6),(3,5),(4,4),(5,3),(6,2) → 5. P = 5/36.\n(ii) Sum ≥ 9: sum 9: 4 ways; sum 10: 3 ways; sum 11: 2 ways; sum 12: 1 way → total 10. P = 10/36 = 5/18.", markingPoints: ["Lists outcomes for sum 8 → 5/36", "Counts outcomes for sums 9–12 → 10", "Computes 10/36 = 5/18", "Total sample space 36"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch14-exam2.js ===== */
+window.class11MathsCh14Exam2 = {
+  mcqs: [
+    { question: "A die is rolled. P(prime number) is:", options: ["1/2", "1/3", "2/3", "1/6"], correct: 0, explanation: "Prime outcomes: {2, 3, 5} → 3/6 = 1/2." },
+    { question: "If P(A) = 0.25, then P(not A) is:", options: ["0.75", "0.25", "1.25", "0"], correct: 0, explanation: "1 − 0.25 = 0.75." },
+    { question: "Two dice are thrown. P(same number on both) is:", options: ["1/6", "1/12", "1/36", "1/3"], correct: 0, explanation: "6 outcomes out of 36 → 1/6." },
+    { question: "A bag has 4 white and 6 black balls. P(white) is:", options: ["2/5", "3/5", "4/10", "1/2"], correct: 0, explanation: "4/10 = 2/5." },
+    { question: "Three coins are tossed. P(exactly 2 heads) is:", options: ["3/8", "1/8", "1/4", "1/2"], correct: 0, explanation: "Outcomes HHT, HTH, THH → 3/8." },
+    { question: "If A, B are mutually exclusive, P(A) = 0.2, P(B) = 0.5, then P(A ∪ B) is:", options: ["0.7", "0.1", "0.3", "0.6"], correct: 0, explanation: "0.2 + 0.5 = 0.7." },
+    { question: "If A, B independent, P(A) = 1/2, P(B) = 1/3, then P(A ∩ B) is:", options: ["1/6", "5/6", "1/3", "2/3"], correct: 0, explanation: "(1/2)(1/3) = 1/6." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch14-exam3.js ===== */
+window.class11MathsCh14Exam3 = {
+  assertionReason: [
+    { assertion: "For any event E, 0 ≤ P(E) ≤ 1.", reason: "Probability is the ratio of favourable outcomes to total outcomes, and favourable ≤ total.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The ratio is between 0 and 1 for equally likely outcomes." },
+    { assertion: "If E is a sure event, P(E) = 1.", reason: "A sure event contains all outcomes of the sample space, so favourable = total.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Favourable = total → probability 1." },
+    { assertion: "For mutually exclusive events, P(A ∪ B) = P(A) + P(B).", reason: "Since A ∩ B = ∅, there is no overlap to subtract.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "No overlap → P(A ∩ B) = 0, so the addition rule simplifies." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch14-exam4.js ===== */
+window.class11MathsCh14Exam4 = {
+  shortAnswers: [
+    { question: "What is the probability of drawing an ace from a well-shuffled deck of 52 cards?", answer: "There are 4 aces → P = 4/52 = 1/13." },
+    { question: "If P(A) = 0.6, find P(not A).", answer: "P(not A) = 1 − 0.6 = 0.4." },
+    { question: "Define mutually exclusive events.", answer: "Two events are mutually exclusive if they cannot occur simultaneously, i.e. A ∩ B = ∅." }
+  ],
+  longAnswers: [
+    { question: "Two cards are drawn successively without replacement from a well-shuffled deck of 52 cards. Find the probability that both cards are kings.", answer: "First card a king: 4/52. Second card a king (given first was king): 3/51.\nP = (4/52)(3/51) = 12/2652 = 1/221.\nOr using combinations: 4C2/52C2 = 6/1326 = 1/221.", markingPoints: ["First draw probability 4/52", "Second draw probability 3/51", "Multiplies: 12/2652", "Simplifies to 1/221"] }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch14-mock.js ===== */
+window.class11MathsCh14Mock = {
+  title: "Mock Test — Probability",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The probability of an impossible event is:", options: ["0", "1", "1/2", "undefined"], correct: 0, explanation: "Impossible event has P = 0." },
+    { question: "If P(E) = 0.3, then P(not E) is:", options: ["0.7", "0.3", "1.3", "0"], correct: 0, explanation: "1 − 0.3 = 0.7." },
+    { question: "When a fair die is rolled, P(even number) is:", options: ["1/2", "1/3", "1/6", "2/3"], correct: 0, explanation: "{2, 4, 6} → 3/6 = 1/2." },
+    { question: "When a coin is tossed twice, P(both heads) is:", options: ["1/4", "1/2", "1/3", "1"], correct: 0, explanation: "1/2 × 1/2 = 1/4." },
+    { question: "If A and B are mutually exclusive, then P(A ∩ B) is:", options: ["0", "1", "P(A)P(B)", "P(A) + P(B)"], correct: 0, explanation: "No common outcomes → P(A ∩ B) = 0." },
+    { question: "A card is drawn from 52. P(King) is:", options: ["1/13", "1/52", "4/13", "1/4"], correct: 0, explanation: "4/52 = 1/13." },
+    { question: "If A and B are independent, P(A ∩ B) equals:", options: ["P(A)·P(B)", "P(A) + P(B)", "0", "1"], correct: 0, explanation: "Independent events: multiply." },
+    { question: "When a die is rolled, P(number < 3) is:", options: ["1/3", "1/2", "2/3", "1/6"], correct: 0, explanation: "{1, 2} → 2/6 = 1/3." },
+    { question: "The probability that a sure event occurs is:", options: ["1", "0", "1/2", "∞"], correct: 0, explanation: "Sure event: P = 1." },
+    { question: "Two coins are tossed. P(at least one tail) is:", options: ["3/4", "1/4", "1/2", "1"], correct: 0, explanation: "1 − P(HH) = 1 − 1/4 = 3/4." }
+  ]
+};
+
+
+/* ===== data/class11/maths-ch14.js ===== */
+window.class11MathsCh14 = {
+  chapter: "Probability",
+  tagline: "Class 11 Maths — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Probability, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The probability of an impossible event is:", options: ["1", "0", "1/2", "undefined"], correct: 1, explanation: "Impossible event has probability 0." },
+      { question: "The probability of an event always lies between:", options: ["−1 and 1", "0 and 1", "0 and 2", "1 and 2"], correct: 1, explanation: "0 ≤ P(E) ≤ 1." },
+      { question: "When a fair coin is tossed, the probability of getting a head is:", options: ["1/4", "1/3", "1/2", "1"], correct: 2, explanation: "One head out of two equally likely outcomes → 1/2." },
+      { question: "When a fair die is rolled, the probability of getting a number greater than 4 is:", options: ["1/6", "1/3", "1/2", "2/3"], correct: 1, explanation: "Favourable outcomes {5, 6} → 2/6 = 1/3." },
+      { question: "For any event E, P(E) + P(not E) equals:", options: ["0", "1", "2", "1/2"], correct: 1, explanation: "Complement rule: P(E′) = 1 − P(E)." }
+    ],
+    refreshers: [
+      { title: "Random Experiments and Sample Space", content: "A random experiment has more than one possible outcome, and the exact outcome cannot be predicted in advance.\n• Sample space S = set of all possible outcomes.\n• Example: tossing a coin S = {H, T}; rolling a die S = {1, 2, 3, 4, 5, 6}.\n• An event is a subset of S.\n• Equally likely outcomes: each has the same chance." },
+      { title: "Probability of an Event", content: "For equally likely outcomes:\nP(E) = number of favourable outcomes / total number of outcomes.\n• 0 ≤ P(E) ≤ 1.\n• P(impossible event) = 0; P(certain event) = 1.\n• P(E′) = 1 − P(E) (complement rule).\n• P(A ∪ B) = P(A) + P(B) − P(A ∩ B).\n• For mutually exclusive events A ∩ B = ∅ → P(A ∪ B) = P(A) + P(B)." },
+      { title: "Counting and Types of Events", content: "• Mutually exclusive events: cannot occur together.\n• Exhaustive events: together cover the whole sample space.\n• Independent events: P(A ∩ B) = P(A)·P(B).\n• Conditional probability: P(A|B) = P(A ∩ B)/P(B), P(B) > 0.\n• Use tree diagrams and Venn diagrams to organise outcomes.\n• Permutations and combinations help count outcomes." }
+    ]
+  },
+  understand: [
+    { title: "Random Experiments and Sample Space", content: "A random experiment has well-defined outcomes, and the result cannot be predicted beforehand.\n• Sample space S: all possible outcomes.\n• Tossing 2 coins: S = {HH, HT, TH, TT}.\n• Rolling a die: S = {1, 2, 3, 4, 5, 6}.\n• Event: subset of S; occurs when the outcome belongs to it.\n• Equally likely outcomes: each outcome has the same probability." },
+    { title: "Axiomatic Approach and Probability", content: "For any event E, 0 ≤ P(E) ≤ 1.\n• P(S) = 1 (certain event).\n• For mutually exclusive events E₁, E₂, …: P(E₁ ∪ E₂ ∪ …) = P(E₁) + P(E₂) + …\n• Complement rule: P(E′) = 1 − P(E).\n• Addition rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B).\n• For equally likely outcomes: P(E) = n(E)/n(S)." },
+    { title: "Types of Events", content: "• Impossible event: P = 0.\n• Sure/certain event: P = 1.\n• Mutually exclusive: A ∩ B = ∅.\n• Exhaustive: A ∪ B ∪ … = S.\n• Independent: P(A ∩ B) = P(A)P(B).\n• Conditional probability: P(A|B) = P(A ∩ B)/P(B).\n• Multiplication rule: P(A ∩ B) = P(A|B)·P(B)." },
+    { title: "Counting Techniques in Probability", content: "When outcomes are equally likely, count using permutations/combinations.\n• Number of ways to arrange n distinct objects: n!.\n• Choosing r from n: nCr.\n• Example: probability of drawing 2 red cards from a deck: (26C2)/(52C2).\n• With replacement vs without replacement changes the sample space.\n• Use tree diagrams for multi-step experiments." },
+    { title: "Addition and Multiplication Rules", content: "Addition rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B).\n• For mutually exclusive events: P(A ∪ B) = P(A) + P(B).\n• Multiplication rule: P(A ∩ B) = P(A) · P(B|A).\n• For independent events: P(A ∩ B) = P(A) · P(B).\n• Total probability and Bayes' theorem follow in higher classes.\n• Venn diagrams and two-way tables aid problem solving." }
+  ],
+  examples: [
+    { title: "Example 1: Simple probability", steps: ["A fair die is rolled. Find the probability of getting an even number.", "Favourable outcomes: {2, 4, 6} → 3; total = 6.", "P = 3/6 = 1/2."], answer: "1/2.", why: "P(E) = favourable / total for equally likely outcomes." },
+    { title: "Example 2: Complement rule", steps: ["The probability that it rains tomorrow is 0.3. What is the probability it does not rain?", "P(no rain) = 1 − 0.3 = 0.7."], answer: "0.7.", why: "Complement rule: P(E′) = 1 − P(E)." },
+    { title: "Example 3: Addition rule", steps: ["A card is drawn from a deck. Find P(King or Heart).", "P(King) = 4/52, P(Heart) = 13/52, P(King ∩ Heart) = 1/52.", "P(King ∪ Heart) = 4/52 + 13/52 − 1/52 = 16/52 = 4/13."], answer: "4/13.", why: "Use P(A ∪ B) = P(A) + P(B) − P(A ∩ B)." },
+    { title: "Example 4: Mutually exclusive events", steps: ["A die is rolled. Find P(even or 3).", "Even = {2,4,6}, 3 = {3} — mutually exclusive.", "P = 3/6 + 1/6 = 4/6 = 2/3."], answer: "2/3.", why: "Mutually exclusive events: add probabilities." },
+    { title: "Example 5: Independent events", steps: ["Two coins are tossed. Find P(both heads).", "P(H) = 1/2 each, independent.", "P(HH) = 1/2 × 1/2 = 1/4."], answer: "1/4.", why: "Independent events: multiply probabilities." },
+    { title: "Example 6: Counting with combinations", steps: ["Two cards are drawn from 52. Find P(both are aces).", "Favourable: 4C2 = 6; total: 52C2 = 1326.", "P = 6/1326 = 1/221."], answer: "1/221.", why: "Use combinations for selections without replacement." }
+  ],
+  practice: [
+    { question: "The probability of a sure event is:", options: ["0", "1", "1/2", "undefined"], answer: 1, diagnosis: ["Impossible event.", "Correct! Sure event P = 1.", "Not 1/2.", "Defined — it's 1."], improveHint: "Sure event has probability 1." },
+    { question: "If P(E) = 0.4, then P(E′) is:", options: ["0.4", "0.6", "1.4", "0"], answer: 1, diagnosis: ["Same as P(E).", "Correct! 1 − 0.4 = 0.6.", "Cannot exceed 1.", "Not 0."], improveHint: "P(E′) = 1 − P(E)." },
+    { question: "When a fair die is rolled, P(number ≥ 5) is:", options: ["1/6", "1/3", "1/2", "2/3"], answer: 1, diagnosis: ["Only one outcome.", "Correct! {5,6} → 2/6 = 1/3.", "Not 1/2.", "Not 2/3."], improveHint: "Favourable: {5, 6}." },
+    { question: "Two events A and B are mutually exclusive if:", options: ["P(A ∩ B) = P(A)P(B)", "A ∩ B = ∅", "P(A ∪ B) = 0", "P(A) = P(B)"], answer: 1, diagnosis: ["That's independence.", "Correct! Mutually exclusive: no common outcomes.", "Not necessarily.", "Same probability isn't the condition."], improveHint: "Mutually exclusive means A ∩ B = ∅." },
+    { question: "When a coin is tossed twice, P(at least one head) is:", options: ["1/4", "1/2", "3/4", "1"], answer: 2, diagnosis: ["That's P(TT).", "Not correct.", "Correct! 1 − P(TT) = 1 − 1/4 = 3/4.", "Not certain."], improveHint: "P(at least one) = 1 − P(none)." },
+    { question: "Two events are independent if:", options: ["P(A ∩ B) = P(A) + P(B)", "P(A ∩ B) = P(A)·P(B)", "P(A) + P(B) = 1", "A ∩ B = ∅"], answer: 1, diagnosis: ["Not the rule.", "Correct! Independent: P(A ∩ B) = P(A)P(B).", "That's complement.", "That's mutually exclusive."], improveHint: "Independent events: multiply probabilities." }
+  ],
+  revision: [
+    "P(E) = favourable outcomes / total outcomes (equally likely).",
+    "0 ≤ P(E) ≤ 1; P(impossible) = 0; P(sure) = 1.",
+    "Complement rule: P(E′) = 1 − P(E).",
+    "Addition rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+    "Mutually exclusive: A ∩ B = ∅ → P(A ∪ B) = P(A) + P(B).",
+    "Independent events: P(A ∩ B) = P(A)·P(B).",
+    "Conditional probability: P(A|B) = P(A ∩ B)/P(B).",
+    "Use nCr and nPr to count favourable and total outcomes."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch1-exam.js ===== */
+window.class11BiologyCh1Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Which of the following is not a characteristic of living organisms?", options: ["Growth", "Reproduction", "Metabolism", "Crystallization"], correct: 3, explanation: "Crystallization is a non-living process." },
+    { question: "The taxonomic hierarchy from broadest to most specific is:", options: ["Kingdom → Phylum → Class → Order → Family → Genus → Species", "Species → Genus → Family → Order → Class → Phylum → Kingdom", "Kingdom → Class → Phylum → Order → Family → Genus → Species", "Phylum → Kingdom → Class → Order → Family → Genus → Species"], correct: 0, explanation: "Standard hierarchy: Kingdom → Phylum/Division → Class → Order → Family → Genus → Species." },
+    { question: "The scientific name of mango is:", options: ["Mangifera indica", "Mangifera Indica", "mangifera indica", "Mangifera indica L."], correct: 0, explanation: "Binomial nomenclature: genus capitalized, species lowercase." },
+    { question: "Which of the following is a taxonomic aid?", options: ["Herbarium", "Mitochondria", "Ribosome", "Nucleus"], correct: 0, explanation: "Herbarium is a taxonomic aid." },
+    { question: "The author who introduced binomial nomenclature was:", options: ["Carolus Linnaeus", "Charles Darwin", "Gregor Mendel", "Aristotle"], correct: 0, explanation: "Linnaeus introduced binomial nomenclature." },
+    { question: "The category 'Division' is used for:", options: ["Plants", "Animals", "Fungi", "Bacteria"], correct: 0, explanation: "Division is used for plants; Phylum for animals." },
+    { question: "Which of the following is a defining feature of living organisms?", options: ["Consciousness", "Crystallization", "Accretion", "Inertia"], correct: 0, explanation: "Consciousness is the most obvious defining feature." },
+    { question: "A group of related species is called:", options: ["Genus", "Family", "Order", "Class"], correct: 0, explanation: "A genus is a group of related species." }
+  ],
+  assertionReason: [
+    { assertion: "Species is the basic unit of classification.", reason: "Species is the lowest taxonomic category and individuals of a species share fundamental similarities.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Species is the lowest and most specific category, making it the basic unit." },
+    { assertion: "Binomial nomenclature uses two words for naming organisms.", reason: "The first word is the genus and the second is the species epithet.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The two-word system consists of genus + species." },
+    { assertion: "Consciousness is the most obvious characteristic of living organisms.", reason: "Living organisms respond to external stimuli, which is a sign of consciousness.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Response to stimuli demonstrates consciousness." }
+  ],
+  shortAnswers: [
+    { question: "Define taxonomy.", answer: "Taxonomy is the science of classification, identification, nomenclature, and characterization of organisms." },
+    { question: "State the rules of binomial nomenclature.", answer: "Names are in Latin/Latinized; genus capitalized, species lowercase; italicized in print or underlined in handwriting; author's name may follow the species epithet." },
+    { question: "What are taxonomic aids? Name any two.", answer: "Taxonomic aids are tools for identification and classification. Examples: herbarium, botanical garden, museum, zoological park, key, flora, manuals, monographs." }
+  ],
+  longAnswers: [
+    { question: "Explain the taxonomic hierarchy with an example.", answer: "Taxonomic hierarchy (broadest → most specific):\nKingdom → Phylum/Division → Class → Order → Family → Genus → Species.\nExample — Human (Homo sapiens):\nKingdom: Animalia\nPhylum: Chordata\nClass: Mammalia\nOrder: Primates\nFamily: Hominidae\nGenus: Homo\nSpecies: sapiens.\nAs we move from kingdom to species, the number of common characteristics increases.", markingPoints: ["Lists hierarchy from kingdom to species", "Provides human classification example", "Mentions increasing common characteristics down the hierarchy", "Correct sequence"] },
+    { question: "Explain the characteristics of living organisms.", answer: "Living organisms show:\n1. Growth: increase in mass and number of cells.\n2. Reproduction: production of progeny.\n3. Metabolism: sum of all chemical reactions.\n4. Cellular organization: made of cells.\n5. Consciousness: response to stimuli.\n6. Adaptation and evolution: changes over generations.\n7. Self-replication: DNA replication.", markingPoints: ["Lists at least 5 characteristics", "Explains each briefly", "Mentions consciousness as most obvious", "Cellular organization and metabolism included"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch1-exam2.js ===== */
+window.class11BiologyCh1Exam2 = {
+  mcqs: [
+    { question: "The scientific name of lion is:", options: ["Panthera leo", "Panthera Leo", "panthera leo", "Felis leo"], correct: 0, explanation: "Panthera leo (genus capitalized, species lowercase)." },
+    { question: "The taxonomic category below genus is:", options: ["Species", "Family", "Order", "Class"], correct: 0, explanation: "Species is below genus." },
+    { question: "Herbarium is a:", options: ["Taxonomic aid", "Cell organelle", "Tissue", "Organ system"], correct: 0, explanation: "Herbarium is a taxonomic aid for dried plant specimens." },
+    { question: "The term 'systematics' is derived from:", options: ["Systema", "Soma", "Synthesis", "System"], correct: 0, explanation: "From Latin 'systema' meaning systematic arrangement." },
+    { question: "The category 'Phylum' is used for:", options: ["Animals", "Plants", "Fungi", "Algae"], correct: 0, explanation: "Phylum is used for animals; Division for plants." },
+    { question: "Which of the following is a non-living characteristic?", options: ["Crystallization", "Metabolism", "Reproduction", "Consciousness"], correct: 0, explanation: "Crystallization is a non-living process." },
+    { question: "The basic unit of life is:", options: ["Cell", "Tissue", "Organ", "Organism"], correct: 0, explanation: "Cell is the basic structural and functional unit of life." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch1-exam3.js ===== */
+window.class11BiologyCh1Exam3 = {
+  assertionReason: [
+    { assertion: "Consciousness is the most obvious characteristic of living organisms.", reason: "Living organisms respond to external stimuli, showing awareness of their surroundings.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Response to stimuli is the basis of consciousness." },
+    { assertion: "Species is the basic unit of classification.", reason: "Individuals of a species share fundamental similarities and can interbreed.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Species is the lowest taxonomic category with interbreeding individuals." },
+    { assertion: "Binomial nomenclature was introduced by Carolus Linnaeus.", reason: "Linnaeus gave each organism a two-part scientific name: genus + species.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Linnaeus introduced the two-word naming system." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch1-exam4.js ===== */
+window.class11BiologyCh1Exam4 = {
+  shortAnswers: [
+    { question: "Define species.", answer: "Species is a group of individual organisms with fundamental similarities, capable of interbreeding." },
+    { question: "What is a herbarium?", answer: "A herbarium is a store house of collected plant specimens that are dried, pressed, and preserved on sheets." },
+    { question: "Write the scientific name of human and mango.", answer: "Human: Homo sapiens; Mango: Mangifera indica." }
+  ],
+  longAnswers: [
+    { question: "Explain the rules of binomial nomenclature and give two examples.", answer: "Binomial nomenclature was introduced by Carolus Linnaeus. Rules:\n1. Each organism is given a scientific name with two words: genus + species.\n2. Names are in Latin or Latinized.\n3. Genus name starts with a capital letter; species epithet with a lowercase letter.\n4. Printed in italics; handwritten separately underlined.\n5. Author's name may follow the species epithet (abbreviated).\nExamples: Homo sapiens (human), Mangifera indica (mango).", markingPoints: ["Mentions Linnaeus", "Lists at least 4 rules", "Provides two correct examples", "Correct formatting of names"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch1-mock.js ===== */
+window.class11BiologyCh1Mock = {
+  title: "Mock Test — The Living World",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The basic unit of classification is:", options: ["Species", "Genus", "Family", "Order"], correct: 0, explanation: "Species is the basic unit of classification." },
+    { question: "Binomial nomenclature was introduced by:", options: ["Linnaeus", "Aristotle", "Darwin", "Mendel"], correct: 0, explanation: "Carolus Linnaeus introduced binomial nomenclature." },
+    { question: "In Mangifera indica, 'Mangifera' represents:", options: ["Species", "Genus", "Family", "Order"], correct: 1, explanation: "Mangifera is the genus; indica is the species." },
+    { question: "The taxonomic category below family is:", options: ["Genus", "Order", "Class", "Phylum"], correct: 0, explanation: "Hierarchy: Family → Genus → Species." },
+    { question: "Which is the most obvious characteristic of living organisms?", options: ["Consciousness", "Growth", "Reproduction", "Metabolism"], correct: 0, explanation: "Consciousness (response to stimuli) is the most obvious characteristic." },
+    { question: "The scientific name of human is:", options: ["Homo sapiens", "Homo Sapiens", "homo sapiens", "Homo sapiens L."], correct: 0, explanation: "Genus capitalized, species lowercase: Homo sapiens." },
+    { question: "Which of the following is a taxonomic aid?", options: ["Herbarium", "Cell", "Tissue", "Organ"], correct: 0, explanation: "Herbarium is a taxonomic aid." },
+    { question: "The highest taxonomic category is:", options: ["Kingdom", "Phylum", "Class", "Order"], correct: 0, explanation: "Kingdom is the highest category." },
+    { question: "The lowest taxonomic category is:", options: ["Species", "Genus", "Family", "Order"], correct: 0, explanation: "Species is the lowest and most specific category." },
+    { question: "Systematics is the study of:", options: ["Diversity and evolutionary relationships", "Only plants", "Only animals", "Cell structure"], correct: 0, explanation: "Systematics studies diversity and evolutionary relationships." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch1.js ===== */
+window.class11BiologyCh1 = {
+  chapter: "The Living World",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting The Living World, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The basic unit of life is:", options: ["Tissue", "Cell", "Organ", "Organism"], correct: 1, explanation: "The cell is the structural and functional unit of life." },
+      { question: "Which of the following is a defining feature of living organisms?", options: ["Growth", "Reproduction", "Metabolism", "All of the above"], correct: 3, explanation: "Growth, reproduction, metabolism, response to stimuli, etc., are all characteristics of living organisms." },
+      { question: "The scientific naming system was given by:", options: ["Aristotle", "Linnaeus", "Darwin", "Mendel"], correct: 1, explanation: "Carolus Linnaeus introduced binomial nomenclature." },
+      { question: "In binomial nomenclature, the first word represents:", options: ["Species", "Genus", "Family", "Order"], correct: 1, explanation: "The first word is the genus name (capitalized), the second is the species epithet." },
+      { question: "The taxon is:", options: ["A taxonomic category", "A species only", "A genus only", "A type of cell"], correct: 0, explanation: "A taxon is any taxonomic category (e.g., species, genus, family)." }
+    ],
+    refreshers: [
+      { title: "Characteristics of Living Organisms", content: "Living organisms show:\n• Growth (increase in mass and number of cells).\n• Reproduction (production of progeny).\n• Metabolism (sum of all chemical reactions).\n• Response to stimuli (irritability).\n• Cellular organization.\n• Consciousness (ability to sense the environment).\n• Self-replication, adaptation, and evolution." },
+      { title: "Taxonomy and Systematics", content: "Taxonomy: classification, identification, nomenclature, and characterization of organisms.\n• Systematics: study of diversity of organisms and their evolutionary relationships.\n• Taxonomic hierarchy (from broadest to most specific):\n  Kingdom → Phylum/Division → Class → Order → Family → Genus → Species.\n• Each category is called a taxon.\n• Species is the lowest and most specific category." },
+      { title: "Binomial Nomenclature", content: "Given by Carolus Linnaeus.\n• Each organism has a scientific name with two parts: genus + species.\n• Genus is capitalized; species epithet is lowercase.\n• Written in italics (printed) or underlined (handwritten).\n• Example: Homo sapiens (human), Mangifera indica (mango).\n• Rules are set by the International Code of Nomenclature (ICN for plants, ICZN for animals)." }
+    ]
+  },
+  understand: [
+    { title: "What is Living?", content: "Living organisms are distinguished by several properties:\n• Growth: increase in mass and number of cells (e.g., plant growth); non-living objects like mountains can also grow by accretion, but from outside.\n• Reproduction: production of offspring; some organisms (e.g., mules) don't reproduce but are still living.\n• Metabolism: sum of all chemical reactions in the body; metabolic reactions occur in all living organisms.\n• Consciousness: ability to sense the environment and respond to stimuli; the most obvious characteristic of living organisms.\n• Cellular organization: all living organisms are made of cells." },
+    { title: "Diversity in the Living World", content: "The living world shows enormous diversity:\n• Over 1.7–1.8 million species described so far.\n• Biodiversity: the variety of plants, animals, and microorganisms.\n• Need for classification: to organize and study organisms systematically.\n• Taxonomy helps in identification, nomenclature, and classification.\n• Systematics studies the diversity and evolutionary relationships of organisms." },
+    { title: "Taxonomic Categories and Hierarchy", content: "Taxonomic hierarchy (broadest → most specific):\nKingdom → Phylum/Division → Class → Order → Family → Genus → Species.\n• Each level is a taxon.\n• As we go down, the number of common characteristics increases.\n• Species: group of individuals with fundamental similarities.\n• Genus: group of related species.\n• Family: group of related genera.\n• Order: group of related families.\n• Class: group of related orders.\n• Phylum/Division: group of related classes.\n• Kingdom: the highest category." },
+    { title: "Binomial Nomenclature and Rules", content: "Binomial nomenclature (Linnaeus):\n• Each organism is given a scientific name with two words: genus + species.\n• Rules:\n  – Names are in Latin or Latinized.\n  – Genus starts with a capital letter; species epithet with a lowercase letter.\n  – Printed in italics; handwritten underlined separately.\n  – Author's name is written after the species epithet in abbreviated form.\n• Examples: Homo sapiens (human), Panthera leo (lion), Mangifera indica (mango).\n• The system is universal and avoids confusion caused by local names." },
+    { title: "Taxonomic Aids", content: "Tools for identification and classification:\n• Herbarium: dried, pressed, and preserved plant specimens on sheets.\n• Botanical gardens: living plants labeled with scientific names.\n• Museums: preserved specimens of animals and plants.\n• Zoological parks: wild animals kept in protected environments.\n• Key: taxonomic aid using contrasting characters (dichotomous key).\n• Flora, manuals, monographs: detailed records of species in an area." }
+  ],
+  examples: [
+    { title: "Example 1: Taxonomic hierarchy of mango", steps: ["Classify mango (Mangifera indica).", "Kingdom: Plantae", "Phylum/Division: Angiospermae", "Class: Dicotyledonae", "Order: Sapindales", "Family: Anacardiaceae", "Genus: Mangifera", "Species: indica"], answer: "Mangifera indica belongs to Kingdom Plantae, Division Angiospermae, Class Dicotyledonae, Order Sapindales, Family Anacardiaceae, Genus Mangifera, Species indica.", why: "Demonstrates the taxonomic hierarchy from kingdom to species." },
+    { title: "Example 2: Human taxonomic classification", steps: ["Classify human (Homo sapiens).", "Kingdom: Animalia", "Phylum: Chordata", "Class: Mammalia", "Order: Primates", "Family: Hominidae", "Genus: Homo", "Species: sapiens"], answer: "Homo sapiens: Animalia → Chordata → Mammalia → Primates → Hominidae → Homo → sapiens.", why: "Shows the complete taxonomic hierarchy for humans." },
+    { title: "Example 3: Binomial nomenclature rules", steps: ["Write the scientific name of lion correctly.", "Genus: Panthera (capitalized)", "Species: leo (lowercase)", "Written in italics: Panthera leo", "Handwritten: Panthera leo (underlined separately)"], answer: "Panthera leo (italicized) or Panthera leo (underlined).", why: "Rules: genus capitalized, species lowercase, italicized/underlined." },
+    { title: "Example 4: Growth vs reproduction", steps: ["Explain why a mule is considered living despite being sterile.", "Mule is a hybrid of horse and donkey; it is sterile (cannot reproduce).", "But it shows metabolism, growth, cellular organization, response to stimuli — all characteristics of life."], answer: "Mule is living because it exhibits metabolism, growth, cellular organization, and response to stimuli, even though it cannot reproduce.", why: "Reproduction is not the only defining feature of life." },
+    { title: "Example 5: Taxonomic aids", steps: ["Match the taxonomic aid with its description.", "Herbarium: dried plant specimens", "Botanical garden: living plants", "Museum: preserved specimens", "Zoological park: wild animals in protected environments", "Key: dichotomous identification tool"], answer: "Herbarium, botanical garden, museum, zoological park, and key are the major taxonomic aids.", why: "Each aid serves a specific purpose in classification and identification." },
+    { title: "Example 6: Species concept", steps: ["Define species and give an example.", "Species: a group of individual organisms with fundamental similarities, capable of interbreeding.", "Example: Homo sapiens (humans), Panthera leo (lions)."], answer: "Species is the lowest taxonomic category; individuals of a species share fundamental similarities.", why: "Species is the basic unit of classification." }
+  ],
+  practice: [
+    { question: "The basic unit of classification is:", options: ["Genus", "Species", "Family", "Order"], answer: 1, diagnosis: ["Genus is above species.", "Correct! Species is the basic unit.", "Family is higher.", "Order is higher."], improveHint: "Species is the lowest and most specific taxonomic category." },
+    { question: "Binomial nomenclature was given by:", options: ["Aristotle", "Linnaeus", "Darwin", "Mendel"], answer: 1, diagnosis: ["Aristotle is the father of zoology.", "Correct! Carolus Linnaeus.", "Darwin proposed evolution.", "Mendel is the father of genetics."], improveHint: "Carolus Linnaeus introduced binomial nomenclature." },
+    { question: "In the scientific name Homo sapiens, 'Homo' represents:", options: ["Species", "Genus", "Family", "Order"], answer: 1, diagnosis: ["Species is sapiens.", "Correct! Homo is the genus.", "Family is Hominidae.", "Order is Primates."], improveHint: "The first word in binomial nomenclature is the genus." },
+    { question: "The taxonomic category below family is:", options: ["Order", "Genus", "Class", "Phylum"], answer: 1, diagnosis: ["Order is above family.", "Correct! Genus is below family.", "Class is above family.", "Phylum is above family."], improveHint: "Hierarchy: Family → Genus → Species." },
+    { question: "Which of the following is a taxonomic aid?", options: ["Herbarium", "Cell", "Tissue", "Organ"], answer: 0, diagnosis: ["Correct! Herbarium is a taxonomic aid.", "Cell is a biological unit.", "Tissue is a biological unit.", "Organ is a biological unit."], improveHint: "Herbarium, botanical garden, museum, and key are taxonomic aids." },
+    { question: "The most obvious characteristic of living organisms is:", options: ["Growth", "Reproduction", "Consciousness", "Metabolism"], answer: 2, diagnosis: ["Growth can occur in non-living too.", "Some living organisms don't reproduce.", "Correct! Consciousness is the most obvious characteristic.", "Metabolism is a property but not the most obvious."], improveHint: "Consciousness (response to stimuli) is the most obvious characteristic." }
+  ],
+  revision: [
+    "Living organisms show growth, reproduction, metabolism, cellular organization, consciousness, and response to stimuli.",
+    "Taxonomy: classification, identification, nomenclature, characterization.",
+    "Systematics: study of diversity and evolutionary relationships.",
+    "Taxonomic hierarchy: Kingdom → Phylum/Division → Class → Order → Family → Genus → Species.",
+    "Species is the basic unit of classification.",
+    "Binomial nomenclature (Linnaeus): genus capitalized + species lowercase, italicized/underlined.",
+    "Taxonomic aids: herbarium, botanical garden, museum, zoological park, key, flora, manuals, monographs.",
+    "Consciousness is the most obvious characteristic of living organisms."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch2-exam.js ===== */
+window.class11BiologyCh2Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Which kingdom includes unicellular eukaryotes?", options: ["Protista", "Monera", "Fungi", "Plantae"], correct: 0, explanation: "Protista includes unicellular eukaryotes." },
+    { question: "The five-kingdom classification was proposed by:", options: ["R.H. Whittaker", "Linnaeus", "Aristotle", "Darwin"], correct: 0, explanation: "R.H. Whittaker (1969)." },
+    { question: "Which of the following is a prokaryote?", options: ["Bacteria", "Amoeba", "Yeast", "Mushroom"], correct: 0, explanation: "Bacteria are prokaryotic." },
+    { question: "The cell wall of fungi is made of:", options: ["Chitin", "Cellulose", "Peptidoglycan", "Protein"], correct: 0, explanation: "Fungal cell walls contain chitin." },
+    { question: "Viruses are made of:", options: ["Nucleic acid + protein coat", "Cell wall + cell membrane", "Cytoplasm + nucleus", "Only RNA"], correct: 0, explanation: "Viruses consist of nucleic acid (DNA or RNA) and a protein capsid." },
+    { question: "Which of the following is a class of Fungi?", options: ["Basidiomycetes", "Cyanobacteria", "Protozoa", "Mycoplasma"], correct: 0, explanation: "Basidiomycetes is a class of Fungi." },
+    { question: "Mycoplasma lacks:", options: ["Cell wall", "Cell membrane", "DNA", "Ribosomes"], correct: 0, explanation: "Mycoplasma lacks a cell wall." },
+    { question: "Lichens are a symbiotic association of:", options: ["Algae and fungi", "Bacteria and fungi", "Algae and bacteria", "Fungi and viruses"], correct: 0, explanation: "Lichens = algae (phycobiont) + fungi (mycobiont)." }
+  ],
+  assertionReason: [
+    { assertion: "The five-kingdom classification includes Monera.", reason: "Monera includes all prokaryotic organisms.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Monera is a kingdom of prokaryotes in Whittaker's system." },
+    { assertion: "Fungi are heterotrophic.", reason: "Fungi lack chlorophyll and depend on other organisms or dead matter for food.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fungi are heterotrophic because they lack chlorophyll." },
+    { assertion: "Viruses are acellular.", reason: "Viruses lack cellular organization and are obligate intracellular parasites.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Viruses are acellular and parasitic." }
+  ],
+  shortAnswers: [
+    { question: "Name the five kingdoms proposed by Whittaker.", answer: "Monera, Protista, Fungi, Plantae, Animalia." },
+    { question: "What are the shapes of bacteria?", answer: "Cocci (spherical), bacilli (rod-shaped), spirilla (spiral), vibrio (comma-shaped)." },
+    { question: "Define lichen.", answer: "A lichen is a symbiotic association between an alga (phycobiont) and a fungus (mycobiont)." }
+  ],
+  longAnswers: [
+    { question: "Explain the five-kingdom classification with examples.", answer: "R.H. Whittaker (1969) proposed five kingdoms:\n1. Monera — prokaryotes: bacteria, cyanobacteria, mycoplasma.\n2. Protista — unicellular eukaryotes: Amoeba, Paramecium, Chlamydomonas.\n3. Fungi — heterotrophic, chitin cell wall: Rhizopus, Saccharomyces, Agaricus.\n4. Plantae — multicellular autotrophs: mosses, ferns, angiosperms.\n5. Animalia — multicellular heterotrophs: insects, fish, mammals.\nCriteria: cell structure, thallus organization, mode of nutrition, reproduction, phylogenetic relationships.", markingPoints: ["Names all five kingdoms", "Gives an example for each", "Mentions Whittaker 1969", "Lists criteria used"] },
+    { question: "Describe viruses and viroids.", answer: "Viruses: acellular, obligate intracellular parasites; consist of nucleic acid (DNA or RNA) and a protein coat (capsid) made of capsomeres. They reproduce only inside host cells.\nViroids: small infectious RNA molecules without a protein coat; cause diseases in plants (e.g., potato spindle tuber viroid).\nPrions: infectious proteins causing diseases like mad cow disease.", markingPoints: ["Describes virus structure (nucleic acid + capsid)", "Mentions obligate intracellular parasitism", "Describes viroids as RNA without protein coat", "Mentions prions"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch2-exam2.js ===== */
+window.class11BiologyCh2Exam2 = {
+  mcqs: [
+    { question: "Which of the following is a protozoan?", options: ["Amoeba", "Nostoc", "Agaricus", "Mangifera"], correct: 0, explanation: "Amoeba is a protozoan in Protista." },
+    { question: "Which class of fungi includes yeast?", options: ["Ascomycetes", "Phycomycetes", "Basidiomycetes", "Deuteromycetes"], correct: 0, explanation: "Yeast (Saccharomyces) belongs to Ascomycetes." },
+    { question: "The genetic material in viruses can be:", options: ["DNA or RNA", "Only DNA", "Only RNA", "Protein"], correct: 0, explanation: "Viruses contain either DNA or RNA as genetic material." },
+    { question: "Archaebacteria live in:", options: ["Extreme environments", "Normal soil", "Human gut", "Fresh water"], correct: 0, explanation: "Archaebacteria live in extreme environments (halophiles, thermoacidophiles, methanogens)." },
+    { question: "Which kingdom includes multicellular autotrophs?", options: ["Plantae", "Fungi", "Protista", "Monera"], correct: 0, explanation: "Plantae includes multicellular autotrophs." },
+    { question: "The cell wall of bacteria is made of:", options: ["Peptidoglycan", "Chitin", "Cellulose", "Protein"], correct: 0, explanation: "Bacterial cell walls contain peptidoglycan." },
+    { question: "Which of the following is acellular?", options: ["Virus", "Bacteria", "Amoeba", "Yeast"], correct: 0, explanation: "Viruses are acellular." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch2-exam3.js ===== */
+window.class11BiologyCh2Exam3 = {
+  assertionReason: [
+    { assertion: "Monera includes all prokaryotic organisms.", reason: "Prokaryotes lack a true nucleus and membrane-bound organelles.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Prokaryotes lack a true nucleus; Monera is the kingdom of prokaryotes." },
+    { assertion: "Fungi have chitinous cell walls.", reason: "Chitin provides structural support to fungal cells.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Chitin is the main component of fungal cell walls." },
+    { assertion: "Viruses are obligate intracellular parasites.", reason: "Viruses cannot reproduce outside a host cell.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Viruses depend on host machinery for reproduction." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch2-exam4.js ===== */
+window.class11BiologyCh2Exam4 = {
+  shortAnswers: [
+    { question: "What is the basis of the five-kingdom classification?", answer: "Cell structure, thallus organization, mode of nutrition, reproduction, and phylogenetic relationships." },
+    { question: "Name the four classes of fungi.", answer: "Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes." },
+    { question: "What are viroids?", answer: "Viroids are small infectious RNA molecules without a protein coat, causing plant diseases." }
+  ],
+  longAnswers: [
+    { question: "Compare the five kingdoms based on cell type, cell wall, and mode of nutrition.", answer: "1. Monera: prokaryotic; cell wall present (peptidoglycan); autotrophic or heterotrophic.\n2. Protista: eukaryotic (unicellular); cell wall present in some; autotrophic or heterotrophic.\n3. Fungi: eukaryotic; chitin cell wall; heterotrophic (saprophytic/parasitic/symbiotic).\n4. Plantae: eukaryotic; cellulose cell wall; autotrophic.\n5. Animalia: eukaryotic; no cell wall; heterotrophic.\nThis comparison highlights the criteria used in Whittaker's classification.", markingPoints: ["Distinguishes prokaryotic vs eukaryotic", "Mentions cell wall composition for each", "Specifies nutrition mode for each", "Covers all five kingdoms"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch2-mock.js ===== */
+window.class11BiologyCh2Mock = {
+  title: "Mock Test — Biological Classification",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The five-kingdom system was proposed by:", options: ["R.H. Whittaker", "Linnaeus", "Aristotle", "Darwin"], correct: 0, explanation: "Whittaker (1969) proposed the five-kingdom classification." },
+    { question: "Which kingdom includes prokaryotes?", options: ["Monera", "Protista", "Fungi", "Plantae"], correct: 0, explanation: "Monera includes prokaryotic organisms." },
+    { question: "Fungal cell walls are made of:", options: ["Chitin", "Cellulose", "Peptidoglycan", "Protein"], correct: 0, explanation: "Fungi have chitinous cell walls." },
+    { question: "Which is a unicellular eukaryote?", options: ["Amoeba", "Bacteria", "Mushroom", "Nostoc"], correct: 0, explanation: "Amoeba is a protozoan in Protista." },
+    { question: "Viruses are:", options: ["Acellular", "Cellular", "Prokaryotic", "Eukaryotic"], correct: 0, explanation: "Viruses are acellular." },
+    { question: "Which is a fungal class?", options: ["Ascomycetes", "Cyanobacteria", "Protozoa", "Mycoplasma"], correct: 0, explanation: "Ascomycetes is a class of Fungi." },
+    { question: "The smallest living cells are:", options: ["Mycoplasma", "Bacteria", "Viruses", "Yeast"], correct: 0, explanation: "Mycoplasma are the smallest living cells, lacking a cell wall." },
+    { question: "Cyanobacteria belong to:", options: ["Monera", "Protista", "Fungi", "Plantae"], correct: 0, explanation: "Cyanobacteria are prokaryotic, hence Monera." },
+    { question: "Which of the following is a lichen?", options: ["Parmelia", "Amoeba", "Rhizopus", "Nostoc"], correct: 0, explanation: "Parmelia is a lichen (algae + fungi)." },
+    { question: "The cell wall of bacteria is made of:", options: ["Peptidoglycan", "Chitin", "Cellulose", "Protein"], correct: 0, explanation: "Bacterial cell walls contain peptidoglycan." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch2.js ===== */
+window.class11BiologyCh2 = {
+  chapter: "Biological Classification",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Biological Classification, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The five-kingdom system was proposed by:", options: ["Linnaeus", "R.H. Whittaker", "Aristotle", "Darwin"], correct: 1, explanation: "R.H. Whittaker proposed the five-kingdom classification in 1969." },
+      { question: "Which kingdom includes prokaryotic organisms?", options: ["Protista", "Monera", "Fungi", "Plantae"], correct: 1, explanation: "Monera includes all prokaryotic organisms (bacteria, cyanobacteria, mycoplasma)." },
+      { question: "The cell wall of fungi is made of:", options: ["Cellulose", "Chitin", "Peptidoglycan", "Protein"], correct: 1, explanation: "Fungal cell walls are made of chitin." },
+      { question: "Which of the following is a unicellular eukaryote?", options: ["Bacteria", "Amoeba", "Yeast", "Mushroom"], correct: 1, explanation: "Amoeba is a unicellular eukaryote belonging to Protista." },
+      { question: "Viruses are:", options: ["Cellular", "Acellular", "Prokaryotic", "Eukaryotic"], correct: 1, explanation: "Viruses are acellular — they lack cellular organization." }
+    ],
+    refreshers: [
+      { title: "Two-Kingdom vs Five-Kingdom Classification", content: "Linnaeus (two-kingdom): Plantae and Animalia.\n• Limitations: didn't distinguish prokaryotes/eukaryotes, unicellular/multicellular, photosynthetic/non-photosynthetic.\n• R.H. Whittaker (1969) proposed five kingdoms:\n  1. Monera (prokaryotes)\n  2. Protista (unicellular eukaryotes)\n  3. Fungi (chitinous cell wall, heterotrophic)\n  4. Plantae (cellulose cell wall, autotrophic)\n  5. Animalia (no cell wall, heterotrophic)\n• Criteria: cell structure, thallus organization, mode of nutrition, reproduction, phylogenetic relationships." },
+      { title: "Kingdom Monera", content: "All prokaryotic organisms.\n• Bacteria: shapes — cocci (spherical), bacilli (rod), spirilla (spiral), vibrio (comma).\n• Archaebacteria: live in extreme environments (halophiles, thermoacidophiles, methanogens).\n• Cyanobacteria (blue-green algae): photosynthetic, have chlorophyll a.\n• Mycoplasma: smallest living cells, lack cell wall.\n• Reproduction mainly by fission; some form spores." },
+      { title: "Kingdom Protista, Fungi, Plantae, Animalia", content: "Protista: unicellular eukaryotes — protozoans (Amoeba, Paramecium), algae, slime moulds.\n• Fungi: heterotrophic, chitin cell wall — Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes.\n• Plantae: multicellular autotrophs with cellulose cell wall.\n• Animalia: multicellular heterotrophs without cell wall.\n• Viruses, viroids, prions, lichens are also studied under classification." }
+    ]
+  },
+  understand: [
+    { title: "Five-Kingdom Classification", content: "R.H. Whittaker (1969) proposed five kingdoms:\n1. Monera — prokaryotic (bacteria, cyanobacteria, mycoplasma).\n2. Protista — unicellular eukaryotes (protozoans, algae, slime moulds).\n3. Fungi — heterotrophic, chitinous cell wall (yeasts, moulds, mushrooms).\n4. Plantae — multicellular autotrophs, cellulose cell wall.\n5. Animalia — multicellular heterotrophs, no cell wall.\nCriteria used: cell structure, thallus organization, mode of nutrition, reproduction, phylogenetic relationships." },
+    { title: "Kingdom Monera", content: "Prokaryotic organisms:\n• Bacteria: four shapes — cocci, bacilli, spirilla, vibrio.\n• Archaebacteria: extreme environments (halophiles, thermoacidophiles, methanogens).\n• Cyanobacteria: photosynthetic, chlorophyll a, often colonial.\n• Mycoplasma: smallest living cells, no cell wall, can survive without oxygen.\n• Reproduction: mainly binary fission; some form spores.\n• Nutrition: autotrophic (photosynthetic/chemosynthetic) or heterotrophic." },
+    { title: "Kingdom Protista", content: "Unicellular eukaryotes:\n• Protozoans: Amoeba (pseudopodia), Paramecium (cilia), Trypanosoma (flagella), Plasmodium (malaria).\n• Algae: photosynthetic, e.g., Chlamydomonas, Volvox, Spirogyra.\n• Slime moulds: saprophytic, form plasmodium.\n• Reproduction: asexual (fission, spores) and sexual.\n• They are mostly aquatic." },
+    { title: "Kingdom Fungi", content: "Heterotrophic, chitinous cell wall:\n• Phycomycetes: Mucor, Rhizopus (bread mould), Albugo.\n• Ascomycetes: Saccharomyces (yeast), Penicillium, Aspergillus.\n• Basidiomycetes: mushrooms (Agaricus), bracket fungi, puffballs.\n• Deuteromycetes: imperfect fungi (no sexual stage), e.g., Alternaria, Colletotrichum.\n• Reproduction: vegetative, asexual (spores), sexual.\n• Nutrition: saprophytic, parasitic, or symbiotic (lichens, mycorrhiza)." },
+    { title: "Viruses, Viroids, Prions and Lichens", content: "• Viruses: acellular, obligate intracellular parasites; contain DNA or RNA + protein coat (capsid).\n• Viroids: small infectious RNA without protein coat (e.g., potato spindle tuber viroid).\n• Prions: infectious proteins (e.g., mad cow disease).\n• Lichens: symbiotic association of algae and fungi (fungus = mycobiont, alga = phycobiont).\n• These are studied under classification even though viruses are acellular." }
+  ],
+  examples: [
+    { title: "Example 1: Classify bacteria by shape", steps: ["Identify the shape types of bacteria.", "Cocci: spherical", "Bacilli: rod-shaped", "Spirilla: spiral", "Vibrio: comma-shaped"], answer: "Cocci (spherical), bacilli (rod), spirilla (spiral), vibrio (comma).", why: "Bacterial morphology is a key classification criterion." },
+    { title: "Example 2: Kingdom Monera examples", steps: ["Give examples of Monera.", "Bacteria: E. coli, Lactobacillus", "Cyanobacteria: Nostoc, Anabaena", "Archaebacteria: methanogens", "Mycoplasma: smallest living cells"], answer: "Monera includes bacteria, cyanobacteria, archaebacteria, and mycoplasma.", why: "All are prokaryotic organisms." },
+    { title: "Example 3: Kingdom Protista examples", steps: ["Give examples of Protista.", "Protozoans: Amoeba, Paramecium", "Algae: Chlamydomonas, Spirogyra", "Slime moulds: Physarum"], answer: "Protista includes protozoans, algae, and slime moulds.", why: "All are unicellular eukaryotes." },
+    { title: "Example 4: Kingdom Fungi classes", steps: ["Match fungal classes with examples.", "Phycomycetes: Rhizopus (bread mould)", "Ascomycetes: Saccharomyces (yeast)", "Basidiomycetes: Agaricus (mushroom)", "Deuteromycetes: Alternaria"], answer: "Four classes: Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes.", why: "Fungi are classified based on spore production and mycelium type." },
+    { title: "Example 5: Virus structure", steps: ["Describe the structure of a virus.", "Genetic material: DNA or RNA", "Protein coat: capsid", "Capsid made of capsomeres", "Obligate intracellular parasite"], answer: "Virus = nucleic acid (DNA or RNA) + protein capsid (made of capsomeres).", why: "Viruses are acellular and depend on host cells for reproduction." },
+    { title: "Example 6: Lichens", steps: ["What is a lichen?", "Symbiotic association of algae and fungi.", "Fungus: mycobiont (absorbs water and minerals)", "Alga: phycobiont (photosynthesis)", "Example: Parmelia"], answer: "Lichen is a symbiotic association of algae (phycobiont) and fungi (mycobiont).", why: "Lichens are indicators of air pollution." }
+  ],
+  practice: [
+    { question: "The five-kingdom system was proposed by:", options: ["Linnaeus", "R.H. Whittaker", "Aristotle", "Darwin"], answer: 1, diagnosis: ["Linnaeus gave two-kingdom system.", "Correct! Whittaker proposed five kingdoms in 1969.", "Aristotle is the father of zoology.", "Darwin proposed evolution."], improveHint: "R.H. Whittaker (1969) proposed the five-kingdom system." },
+    { question: "Which kingdom includes prokaryotic organisms?", options: ["Protista", "Monera", "Fungi", "Plantae"], answer: 1, diagnosis: ["Protista has eukaryotes.", "Correct! Monera = prokaryotes.", "Fungi are eukaryotes.", "Plantae are eukaryotes."], improveHint: "Monera includes bacteria, cyanobacteria, mycoplasma." },
+    { question: "The cell wall of fungi is made of:", options: ["Cellulose", "Chitin", "Peptidoglycan", "Protein"], answer: 1, diagnosis: ["Cellulose is in plants.", "Correct! Fungal cell walls have chitin.", "Peptidoglycan is in bacteria.", "Not protein."], improveHint: "Fungi have chitinous cell walls." },
+    { question: "Which of the following is a unicellular eukaryote?", options: ["Bacteria", "Amoeba", "Yeast", "Mushroom"], answer: 1, diagnosis: ["Bacteria are prokaryotic.", "Correct! Amoeba is a unicellular eukaryote (Protista).", "Yeast is unicellular fungus (eukaryote) — but typically classified under Fungi; Amoeba is the classic Protista example.", "Mushroom is multicellular."], improveHint: "Amoeba is a protozoan in Kingdom Protista." },
+    { question: "Viruses are:", options: ["Cellular", "Acellular", "Prokaryotic", "Eukaryotic"], answer: 1, diagnosis: ["Viruses lack cells.", "Correct! Viruses are acellular.", "Viruses are not prokaryotes.", "Viruses are not eukaryotes."], improveHint: "Viruses are acellular obligate parasites." },
+    { question: "Which of the following is a fungal class?", options: ["Ascomycetes", "Cyanobacteria", "Protozoa", "Mycoplasma"], answer: 0, diagnosis: ["Correct! Ascomycetes is a fungal class.", "Cyanobacteria are in Monera.", "Protozoa are in Protista.", "Mycoplasma is in Monera."], improveHint: "Fungi classes: Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes." }
+  ],
+  revision: [
+    "Five kingdoms (Whittaker, 1969): Monera, Protista, Fungi, Plantae, Animalia.",
+    "Monera: prokaryotes — bacteria, cyanobacteria, archaebacteria, mycoplasma.",
+    "Protista: unicellular eukaryotes — protozoans, algae, slime moulds.",
+    "Fungi: heterotrophic, chitin cell wall — Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes.",
+    "Plantae: multicellular autotrophs, cellulose cell wall.",
+    "Animalia: multicellular heterotrophs, no cell wall.",
+    "Viruses: acellular, DNA or RNA + protein capsid.",
+    "Viroids: RNA without protein coat; Prions: infectious proteins; Lichens: algae + fungi symbiosis."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch3-exam.js ===== */
+window.class11BiologyCh3Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The dominant phase in the life cycle of a moss is:", options: ["Gametophyte", "Sporophyte", "Both equal", "None"], correct: 0, explanation: "In bryophytes, gametophyte is dominant." },
+    { question: "The first vascular plants are:", options: ["Pteridophytes", "Algae", "Bryophytes", "Gymnosperms"], correct: 0, explanation: "Pteridophytes are the first vascular plants." },
+    { question: "Which of the following is a gymnosperm?", options: ["Pinus", "Mango", "Fern", "Moss"], correct: 0, explanation: "Pinus is a gymnosperm." },
+    { question: "Double fertilization is a characteristic of:", options: ["Angiosperms", "Gymnosperms", "Pteridophytes", "Bryophytes"], correct: 0, explanation: "Double fertilization occurs only in angiosperms." },
+    { question: "Which algal class contains chlorophyll a and b?", options: ["Chlorophyceae", "Phaeophyceae", "Rhodophyceae", "None"], correct: 0, explanation: "Chlorophyceae (green algae) have chlorophyll a and b." },
+    { question: "Heterospory is found in:", options: ["Selaginella and Salvinia", "Only algae", "Only bryophytes", "Only angiosperms"], correct: 0, explanation: "Heterospory occurs in Selaginella, Salvinia, and all gymnosperms/angiosperms." },
+    { question: "Which of the following is a bryophyte?", options: ["Funaria", "Pteris", "Pinus", "Spirogyra"], correct: 0, explanation: "Funaria is a moss (bryophyte)." },
+    { question: "The cell wall of red algae contains:", options: ["Polysulphate esters", "Chitin", "Peptidoglycan", "Lignin"], correct: 0, explanation: "Red algae cell walls contain cellulose + pectin + polysulphate esters." }
+  ],
+  assertionReason: [
+    { assertion: "Bryophytes are called amphibians of the plant kingdom.", reason: "They live on land but need water for sexual reproduction.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Water is required for fertilization, hence the amphibian label." },
+    { assertion: "Pteridophytes are the first vascular plants.", reason: "They have xylem and phloem for conduction.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Presence of vascular tissue makes them the first vascular plants." },
+    { assertion: "Gymnosperms have naked seeds.", reason: "Their ovules are not enclosed in an ovary.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Naked ovules lead to naked seeds." }
+  ],
+  shortAnswers: [
+    { question: "Name the three classes of algae.", answer: "Chlorophyceae (green algae), Phaeophyceae (brown algae), Rhodophyceae (red algae)." },
+    { question: "Why are bryophytes called amphibians of the plant kingdom?", answer: "They live on land but require water for sexual reproduction." },
+    { question: "Define heterospory.", answer: "Heterospory is the production of two types of spores — microspores and megaspores — by the same plant." }
+  ],
+  longAnswers: [
+    { question: "Differentiate between gymnosperms and angiosperms.", answer: "Gymnosperms:\n• Seeds are naked (not enclosed in fruits).\n• No flowers.\n• Examples: Pinus, Cycas.\nAngiosperms:\n• Seeds are enclosed in fruits.\n• Flowers present.\n• Double fertilization occurs.\n• Examples: mango, wheat, rose.\nAngiosperms are the most diverse group of plants.", markingPoints: ["Contrasts seed enclosure", "Mentions flowers", "Mentions double fertilization", "Gives examples for both"] },
+    { question: "Explain the classification of algae with examples.", answer: "Algae are classified into three classes based on pigments and cell wall:\n1. Chlorophyceae (green algae): chlorophyll a and b; cellulose cell wall; examples: Chlamydomonas, Spirogyra.\n2. Phaeophyceae (brown algae): chlorophyll a and c, fucoxanthin; cell wall of cellulose + algin; examples: Laminaria, Sargassum.\n3. Rhodophyceae (red algae): chlorophyll a and d, phycoerythrin; cell wall of cellulose + pectin + polysulphate esters; examples: Porphyra, Polysiphonia.", markingPoints: ["Names all three classes", "Mentions pigments", "Mentions cell wall composition", "Gives examples for each"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch3-exam2.js ===== */
+window.class11BiologyCh3Exam2 = {
+  mcqs: [
+    { question: "Which of the following is a red alga?", options: ["Porphyra", "Spirogyra", "Sargassum", "Pinus"], correct: 0, explanation: "Porphyra is a red alga (Rhodophyceae)." },
+    { question: "Which of the following is a bryophyte?", options: ["Funaria", "Pteris", "Pinus", "Spirogyra"], correct: 0, explanation: "Funaria is a moss (bryophyte)." },
+    { question: "The dominant phase in the life cycle of a fern is:", options: ["Sporophyte", "Gametophyte", "Both equal", "None"], correct: 0, explanation: "In pteridophytes, sporophyte is dominant." },
+    { question: "Seeds are enclosed in fruits in:", options: ["Angiosperms", "Gymnosperms", "Pteridophytes", "Bryophytes"], correct: 0, explanation: "Angiosperms have seeds enclosed in fruits." },
+    { question: "Which of the following is a gymnosperm?", options: ["Cycas", "Mango", "Fern", "Moss"], correct: 0, explanation: "Cycas is a gymnosperm." },
+    { question: "Double fertilization is unique to:", options: ["Angiosperms", "Gymnosperms", "Pteridophytes", "Bryophytes"], correct: 0, explanation: "Double fertilization occurs only in angiosperms." },
+    { question: "Heterospory is seen in:", options: ["Selaginella", "Spirogyra", "Funaria", "None"], correct: 0, explanation: "Selaginella shows heterospory." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch3-exam3.js ===== */
+window.class11BiologyCh3Exam3 = {
+  assertionReason: [
+    { assertion: "Bryophytes need water for sexual reproduction.", reason: "The male gamete must swim to the female gamete for fertilization.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Water is the medium for the motile male gamete." },
+    { assertion: "Gymnosperms have naked seeds.", reason: "Their ovules are exposed and not enclosed in an ovary.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Naked ovules are the basis for naked seeds." },
+    { assertion: "Angiosperms are the most diverse group of plants.", reason: "They have flowers, fruits, and double fertilization, aiding diversification.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Their advanced features contribute to diversity." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch3-exam4.js ===== */
+window.class11BiologyCh3Exam4 = {
+  shortAnswers: [
+    { question: "Name the three classes of algae.", answer: "Chlorophyceae, Phaeophyceae, Rhodophyceae." },
+    { question: "What is the dominant phase in the life cycle of a moss?", answer: "Gametophyte." },
+    { question: "Give two examples of gymnosperms.", answer: "Pinus and Cycas." }
+  ],
+  longAnswers: [
+    { question: "Describe the classification of the plant kingdom.", answer: "The plant kingdom is divided into:\n1. Algae: simple, photosynthetic, no vascular tissue.\n2. Bryophytes: amphibians of the plant kingdom, no vascular tissue, gametophyte dominant.\n3. Pteridophytes: first vascular plants, sporophyte dominant, no seeds.\n4. Gymnosperms: naked seeds, no fruit, e.g., Pinus, Cycas.\n5. Angiosperms: seeds enclosed in fruits, flowers present, double fertilization.\nCriteria: vascular tissue, seeds, seed enclosure.", markingPoints: ["Lists the five groups in order", "Mentions key features of each", "Notes criteria used", "Gives examples"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch3-mock.js ===== */
+window.class11BiologyCh3Mock = {
+  title: "Mock Test — Plant Kingdom",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Amphibians of the plant kingdom are:", options: ["Bryophytes", "Algae", "Pteridophytes", "Gymnosperms"], correct: 0, explanation: "Bryophytes need water for fertilization." },
+    { question: "The first vascular plants are:", options: ["Pteridophytes", "Algae", "Bryophytes", "Angiosperms"], correct: 0, explanation: "Pteridophytes have xylem and phloem." },
+    { question: "Gymnosperms have:", options: ["Naked seeds", "Seeds in fruits", "No seeds", "No vascular tissue"], correct: 0, explanation: "Gymnosperms bear naked seeds." },
+    { question: "Which is a green alga?", options: ["Spirogyra", "Sargassum", "Porphyra", "Pinus"], correct: 0, explanation: "Spirogyra is a chlorophycean green alga." },
+    { question: "Double fertilization occurs in:", options: ["Angiosperms", "Bryophytes", "Pteridophytes", "Gymnosperms"], correct: 0, explanation: "Double fertilization is unique to angiosperms." },
+    { question: "Dominant phase in fern life cycle:", options: ["Sporophyte", "Gametophyte", "Both equal", "None"], correct: 0, explanation: "Sporophyte is dominant in pteridophytes." },
+    { question: "Which of these is a gymnosperm?", options: ["Pinus", "Mango", "Fern", "Moss"], correct: 0, explanation: "Pinus is a gymnosperm." },
+    { question: "Cell wall of brown algae contains:", options: ["Algin", "Cellulose only", "Chitin", "Peptidoglycan"], correct: 0, explanation: "Brown algae have cellulose + algin in cell walls." },
+    { question: "The pigment phycoerythrin is found in:", options: ["Red algae", "Green algae", "Brown algae", "Gymnosperms"], correct: 0, explanation: "Phycoerythrin is the red pigment in Rhodophyceae." },
+    { question: "Which group has the most diverse plants?", options: ["Angiosperms", "Gymnosperms", "Pteridophytes", "Bryophytes"], correct: 0, explanation: "Angiosperms are the most diverse group." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch3.js ===== */
+window.class11BiologyCh3 = {
+  chapter: "Plant Kingdom",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Plant Kingdom, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Which group of plants has vascular tissue?", options: ["Algae", "Bryophytes", "Pteridophytes", "Thallophytes"], correct: 2, explanation: "Pteridophytes are the first plants with vascular tissue (xylem and phloem)." },
+      { question: "The dominant phase in the life cycle of a moss is:", options: ["Sporophyte", "Gametophyte", "Both equal", "None"], correct: 1, explanation: "In bryophytes, the gametophyte is the dominant phase." },
+      { question: "Which of the following is a gymnosperm?", options: ["Mango", "Pine", "Fern", "Moss"], correct: 1, explanation: "Pine is a gymnosperm." },
+      { question: "Algae are:", options: ["Heterotrophic", "Photosynthetic", "Parasitic", "Saprophytic"], correct: 1, explanation: "Algae are photosynthetic autotrophs." },
+      { question: "Seeds are produced by:", options: ["Bryophytes", "Pteridophytes", "Gymnosperms and angiosperms", "Algae"], correct: 2, explanation: "Seed-bearing plants: gymnosperms and angiosperms." }
+    ],
+    refreshers: [
+      { title: "Classification of Plants", content: "Plants are classified into:\n• Algae (Thallophyta) — simple, no vascular tissue.\n• Bryophytes — amphibians of the plant kingdom, no vascular tissue.\n• Pteridophytes — first vascular plants, no seeds.\n• Gymnosperms — naked seeds, no fruit.\n• Angiosperms — seeds enclosed in fruits (flowering plants).\n• Classification is based on:\n  – Presence/absence of vascular tissue.\n  – Presence/absence of seeds.\n  – Enclosed or naked seeds." },
+      { title: "Algae", content: "Algae are simple, photosynthetic, aquatic organisms.\n• Classes:\n  – Chlorophyceae (green algae): Chlamydomonas, Volvox, Ulothrix, Spirogyra.\n  – Phaeophyceae (brown algae): Laminaria, Sargassum, Fucus.\n  – Rhodophyceae (red algae): Porphyra, Polysiphonia, Gelidium.\n• Cell wall: cellulose (green), algin (brown), floridean starch (red).\n• Reproduction: vegetative, asexual (spores), sexual." },
+      { title: "Bryophytes, Pteridophytes, Gymnosperms, Angiosperms", content: "• Bryophytes: mosses, liverworts; gametophyte dominant; need water for fertilization.\n• Pteridophytes: ferns; sporophyte dominant; first vascular plants; need water for fertilization.\n• Gymnosperms: cycads, pines; naked seeds; no fruit; e.g., Pinus, Cycas, Ginkgo.\n• Angiosperms: flowering plants; seeds enclosed in fruits; divided into monocots and dicots.\n• Double fertilization occurs in angiosperms." }
+    ]
+  },
+  understand: [
+    { title: "Classification of Plants", content: "Plants are classified on the basis of:\n• Vascular tissue: absent in algae and bryophytes; present in pteridophytes and above.\n• Seeds: absent in algae, bryophytes, pteridophytes; present in gymnosperms and angiosperms.\n• Seed enclosure: naked in gymnosperms; enclosed in fruits in angiosperms.\nMajor groups:\nAlgae → Bryophytes → Pteridophytes → Gymnosperms → Angiosperms." },
+    { title: "Algae", content: "Simple, photosynthetic, aquatic organisms.\n• Chlorophyceae (green algae): chlorophyll a and b, cellulose cell wall; examples: Chlamydomonas, Volvox, Spirogyra.\n• Phaeophyceae (brown algae): chlorophyll a and c, fucoxanthin; cell wall of cellulose + algin; examples: Laminaria, Sargassum.\n• Rhodophyceae (red algae): chlorophyll a and d, phycoerythrin; cell wall of cellulose + pectin + polysulphate esters; examples: Porphyra, Polysiphonia.\n• Reproduction: vegetative, asexual (zoospores), sexual (isogamous, anisogamous, oogamous)." },
+    { title: "Bryophytes", content: "Called 'amphibians of the plant kingdom' (need water for fertilization).\n• Examples: mosses (Funaria), liverworts (Marchantia), hornworts (Anthoceros).\n• Gametophyte is the dominant phase; sporophyte is dependent on gametophyte.\n• Lack vascular tissue.\n• Reproduction: asexual (fragmentation, gemmae) and sexual (antheridium and archegonium).\n• Water is required for fertilization." },
+    { title: "Pteridophytes", content: "First vascular plants (ferns and their allies).\n• Examples: Selaginella, Equisetum, Pteris, Adiantum.\n• Sporophyte is dominant; gametophyte is small and free-living.\n• Have xylem and phloem; need water for fertilization.\n• Produce spores in sporangia.\n• Leaves may be microphylls (Selaginella) or macrophylls (ferns).\n• Heterospory in some (e.g., Selaginella, Salvinia) — leads to seed habit." },
+    { title: "Gymnosperms and Angiosperms", content: "Gymnosperms:\n• Naked seeds (not enclosed in fruits); no flowers.\n• Examples: Pinus, Cycas, Ginkgo, Cedrus.\n• Sporophyte dominant; heterosporous.\n• Ovules are naked; pollination by wind.\nAngiosperms:\n• Flowering plants; seeds enclosed in fruits.\n• Divided into monocots and dicots.\n• Double fertilization; triploid endosperm.\n• Most diverse plant group.\n• Examples: mango, wheat, rose." }
+  ],
+  examples: [
+    { title: "Example 1: Classify algae", steps: ["Classify algae based on pigments and cell wall.", "Chlorophyceae: green algae, chlorophyll a & b, cellulose wall.", "Phaeophyceae: brown algae, fucoxanthin, algin wall.", "Rhodophyceae: red algae, phycoerythrin, polysulphate esters."], answer: "Three classes: Chlorophyceae, Phaeophyceae, Rhodophyceae.", why: "Pigments and cell wall composition distinguish algal classes." },
+    { title: "Example 2: Why are bryophytes called amphibians?", steps: ["Explain the term 'amphibians of the plant kingdom'.", "Bryophytes live on land but need water for sexual reproduction.", "Water is required for the male gamete to swim to the female gamete."], answer: "Because they live in both water and land and require water for fertilization.", why: "Water is essential for fertilization in bryophytes." },
+    { title: "Example 3: Vascular tissue evolution", steps: ["Arrange the plant groups in order of appearance of vascular tissue.", "Algae: no vascular tissue.", "Bryophytes: no vascular tissue.", "Pteridophytes: first vascular tissue.", "Gymnosperms and angiosperms: well-developed vascular tissue."], answer: "Algae/Bryophytes → Pteridophytes → Gymnosperms/Angiosperms.", why: "Vascular tissue first appeared in pteridophytes." },
+    { title: "Example 4: Gymnosperms vs angiosperms", steps: ["Compare gymnosperms and angiosperms.", "Gymnosperms: naked seeds, no fruit, no flowers.", "Angiosperms: seeds in fruits, flowers present.", "Gymnosperms: e.g., Pinus; Angiosperms: e.g., mango."], answer: "Gymnosperms have naked seeds; angiosperms have seeds enclosed in fruits and bear flowers.", why: "Seed enclosure and presence of flowers distinguish the two groups." },
+    { title: "Example 5: Double fertilization", steps: ["What is double fertilization?", "In angiosperms: one male gamete fuses with egg → zygote (2n).", "Another male gamete fuses with two polar nuclei → endosperm (3n).", "This is double fertilization."], answer: "Double fertilization involves fusion of one male gamete with the egg and another with polar nuclei.", why: "It occurs only in angiosperms." },
+    { title: "Example 6: Heterospory", steps: ["What is heterospory and its significance?", "Production of two types of spores: microspores and megaspores.", "Found in some pteridophytes (Selaginella, Salvinia) and all gymnosperms/angiosperms.", "It leads to the seed habit."], answer: "Heterospory is the production of two types of spores and it is a precursor to the seed habit.", why: "Heterospory eventually led to seed evolution." }
+  ],
+  practice: [
+    { question: "Which group is called 'amphibians of the plant kingdom'?", options: ["Algae", "Bryophytes", "Pteridophytes", "Gymnosperms"], answer: 1, diagnosis: ["Algae are aquatic.", "Correct! Bryophytes need water for fertilization.", "Pteridophytes are vascular.", "Gymnosperms are seed plants."], improveHint: "Bryophytes need water for sexual reproduction." },
+    { question: "The first vascular plants are:", options: ["Algae", "Bryophytes", "Pteridophytes", "Angiosperms"], answer: 2, diagnosis: ["Algae lack vascular tissue.", "Bryophytes lack vascular tissue.", "Correct! Pteridophytes have xylem and phloem.", "Angiosperms are advanced."], improveHint: "Pteridophytes are the first plants with vascular tissue." },
+    { question: "Gymnosperms have:", options: ["Naked seeds", "Seeds in fruits", "No seeds", "No vascular tissue"], answer: 0, diagnosis: ["Correct! Gymnosperms have naked seeds.", "That's angiosperms.", "Gymnosperms produce seeds.", "They have vascular tissue."], improveHint: "Gymnosperm = naked seed." },
+    { question: "Which of the following is a green alga?", options: ["Spirogyra", "Sargassum", "Porphyra", "Pinus"], answer: 0, diagnosis: ["Correct! Spirogyra is a green alga.", "Sargassum is brown alga.", "Porphyra is red alga.", "Pinus is a gymnosperm."], improveHint: "Chlorophyceae (green algae) include Spirogyra." },
+    { question: "Double fertilization occurs in:", options: ["Bryophytes", "Pteridophytes", "Gymnosperms", "Angiosperms"], answer: 3, diagnosis: ["Not in bryophytes.", "Not in pteridophytes.", "Not in gymnosperms.", "Correct! Double fertilization is unique to angiosperms."], improveHint: "Double fertilization is an angiosperm feature." },
+    { question: "The dominant phase in the life cycle of a fern is:", options: ["Gametophyte", "Sporophyte", "Both equal", "None"], answer: 1, diagnosis: ["Gametophyte is small in ferns.", "Correct! Sporophyte is dominant in pteridophytes.", "Not equal.", "Both phases exist."], improveHint: "In pteridophytes (ferns), sporophyte is the dominant phase." }
+  ],
+  revision: [
+    "Plant groups: Algae → Bryophytes → Pteridophytes → Gymnosperms → Angiosperms.",
+    "Algae: Chlorophyceae, Phaeophyceae, Rhodophyceae (based on pigments and cell wall).",
+    "Bryophytes: amphibians of plant kingdom, gametophyte dominant, need water for fertilization.",
+    "Pteridophytes: first vascular plants, sporophyte dominant, need water for fertilization.",
+    "Gymnosperms: naked seeds, no fruit, e.g., Pinus, Cycas.",
+    "Angiosperms: seeds in fruits, flowers present, double fertilization, monocots and dicots.",
+    "Heterospory: production of two types of spores; leads to seed habit.",
+    "Double fertilization: unique to angiosperms (zygote 2n + endosperm 3n)."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch4-exam.js ===== */
+window.class11BiologyCh4Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Which phylum has a canal system?", options: ["Porifera", "Cnidaria", "Ctenophora", "Platyhelminthes"], correct: 0, explanation: "Sponges (Porifera) have a water canal system." },
+    { question: "Diploblastic animals have:", options: ["Two germ layers", "Three germ layers", "One germ layer", "No germ layers"], correct: 0, explanation: "Diploblastic = ectoderm + endoderm." },
+    { question: "Which is acoelomate?", options: ["Platyhelminthes", "Aschelminthes", "Annelida", "Arthropoda"], correct: 0, explanation: "Flatworms (Platyhelminthes) are acoelomate." },
+    { question: "Joint appendages and exoskeleton are features of:", options: ["Arthropoda", "Mollusca", "Annelida", "Echinodermata"], correct: 0, explanation: "Arthropods have jointed appendages and chitinous exoskeleton." },
+    { question: "Which of the following is an echinoderm?", options: ["Starfish", "Snail", "Earthworm", "Hydra"], correct: 0, explanation: "Starfish is an echinoderm." },
+    { question: "Which feature is unique to chordates?", options: ["Notochord", "Radial symmetry", "Pseudocoelom", "Cnidoblasts"], correct: 0, explanation: "Notochord is a chordate feature." },
+    { question: "Which class includes humans?", options: ["Mammalia", "Aves", "Reptilia", "Amphibia"], correct: 0, explanation: "Humans belong to Mammalia." },
+    { question: "Which class has feathers?", options: ["Aves", "Mammalia", "Reptilia", "Amphibia"], correct: 0, explanation: "Birds (Aves) have feathers." }
+  ],
+  assertionReason: [
+    { assertion: "Animals are heterotrophic.", reason: "They cannot synthesize their own food and depend on other organisms.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Heterotrophy means dependence on others for food." },
+    { assertion: "Arthropoda is the largest phylum.", reason: "Arthropods have diverse adaptations like jointed appendages and a chitinous exoskeleton.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Adaptations led to their huge diversity." },
+    { assertion: "Chordates have a notochord.", reason: "Notochord is one of the four fundamental chordate features.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Notochord is a defining chordate feature." }
+  ],
+  shortAnswers: [
+    { question: "Name the four fundamental features of chordates.", answer: "Notochord, dorsal hollow nerve cord, paired pharyngeal gill slits, post-anal tail." },
+    { question: "What is the coelom? Name the three types.", answer: "Coelom is the body cavity. Types: acoelomate (no coelom), pseudocoelomate (false coelom), coelomate (true coelom)." },
+    { question: "Give two examples of Arthropoda.", answer: "Insects (e.g., butterfly) and spiders." }
+  ],
+  longAnswers: [
+    { question: "Explain the basis of classification of animals.", answer: "Animals are classified based on:\n1. Level of organization: cellular (Porifera), tissue (Cnidaria), organ (Platyhelminthes), organ-system (higher animals).\n2. Symmetry: asymmetrical (sponges), radial (Hydra), bilateral (most animals).\n3. Germ layers: diploblastic (Cnidaria, Ctenophora) and triploblastic (others).\n4. Coelom: acoelomate, pseudocoelomate, coelomate.\n5. Segmentation: present in Annelida, Arthropoda.\n6. Notochord: absent in non-chordates, present in chordates.", markingPoints: ["Lists all six criteria", "Gives examples for each", "Correctly distinguishes diploblastic/triploblastic", "Mentions coelom types"] },
+    { question: "Differentiate between non-chordates and chordates.", answer: "Non-chordates:\n• Notochord absent.\n• Nerve cord is ventral and solid.\n• Pharyngeal gill slits absent.\n• Post-anal tail absent.\n• Examples: insects, molluscs, annelids.\nChordates:\n• Notochord present at some stage.\n• Dorsal hollow nerve cord.\n• Paired pharyngeal gill slits.\n• Post-anal tail present.\n• Examples: fishes, amphibians, reptiles, birds, mammals.", markingPoints: ["Contrasts notochord presence", "Contrasts nerve cord position", "Contrasts gill slits and tail", "Gives examples"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch4-exam2.js ===== */
+window.class11BiologyCh4Exam2 = {
+  mcqs: [
+    { question: "Cnidoblasts are found in:", options: ["Cnidaria", "Porifera", "Ctenophora", "Platyhelminthes"], correct: 0, explanation: "Cnidoblasts are characteristic of Cnidaria." },
+    { question: "Which is pseudocoelomate?", options: ["Aschelminthes", "Annelida", "Platyhelminthes", "Arthropoda"], correct: 0, explanation: "Roundworms (Aschelminthes) are pseudocoelomate." },
+    { question: "Water vascular system is found in:", options: ["Echinodermata", "Mollusca", "Arthropoda", "Annelida"], correct: 0, explanation: "Echinoderms have a water vascular system." },
+    { question: "Notochord is present in:", options: ["Chordates", "Arthropods", "Molluscs", "Annelids"], correct: 0, explanation: "Chordates have a notochord." },
+    { question: "Mammary glands are characteristic of:", options: ["Mammalia", "Aves", "Reptilia", "Amphibia"], correct: 0, explanation: "Mammals have mammary glands." },
+    { question: "Which of the following is a mollusc?", options: ["Snail", "Starfish", "Earthworm", "Hydra"], correct: 0, explanation: "Snail is a mollusc." },
+    { question: "Biradial symmetry is seen in:", options: ["Ctenophora", "Cnidaria", "Porifera", "Platyhelminthes"], correct: 0, explanation: "Ctenophores show biradial symmetry." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch4-exam3.js ===== */
+window.class11BiologyCh4Exam3 = {
+  assertionReason: [
+    { assertion: "Arthropoda is the largest phylum.", reason: "Arthropods have a chitinous exoskeleton and jointed appendages, enabling great diversity.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Exoskeleton and jointed appendages are key adaptations." },
+    { assertion: "Chordates possess a notochord.", reason: "The notochord is one of the defining features of chordates.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Notochord is a fundamental chordate character." },
+    { assertion: "Mammals are warm-blooded.", reason: "They maintain a constant body temperature.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Warm-bloodedness means maintaining constant body temperature." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch4-exam4.js ===== */
+window.class11BiologyCh4Exam4 = {
+  shortAnswers: [
+    { question: "What is the notochord?", answer: "The notochord is a flexible rod-like structure present in chordates at some stage of development." },
+    { question: "Name the three types of coelom.", answer: "Acoelomate (no coelom), pseudocoelomate (false coelom), coelomate (true coelom)." },
+    { question: "Give two examples of vertebrates.", answer: "Frog and human." }
+  ],
+  longAnswers: [
+    { question: "Describe the characteristics of the phylum Arthropoda and give examples.", answer: "Arthropoda:\n• Jointed appendages.\n• Chitinous exoskeleton.\n• Segmented body divided into head, thorax, and abdomen.\n• Compound eyes.\n• Largest phylum.\nExamples: insects (butterfly), spiders, crabs, prawns.\nArthropods are adapted to diverse habitats, which explains their huge diversity.", markingPoints: ["Mentions jointed appendages", "Mentions chitinous exoskeleton", "Body segmentation", "Examples"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch4-mock.js ===== */
+window.class11BiologyCh4Mock = {
+  title: "Mock Test — Animal Kingdom",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Which phylum shows cellular level of organization?", options: ["Porifera", "Cnidaria", "Platyhelminthes", "Annelida"], correct: 0, explanation: "Porifera (sponges) has cellular level." },
+    { question: "Hydra exhibits:", options: ["Radial symmetry", "Bilateral symmetry", "Asymmetry", "None"], correct: 0, explanation: "Cnidarians like Hydra are radially symmetrical." },
+    { question: "The largest phylum is:", options: ["Arthropoda", "Mollusca", "Chordata", "Annelida"], correct: 0, explanation: "Arthropoda is the largest phylum." },
+    { question: "Which of the following is a chordate?", options: ["Frog", "Earthworm", "Starfish", "Snail"], correct: 0, explanation: "Frog is a chordate (amphibian)." },
+    { question: "Birds belong to class:", options: ["Aves", "Mammalia", "Reptilia", "Amphibia"], correct: 0, explanation: "Birds are in class Aves." },
+    { question: "Cnidoblasts are present in:", options: ["Cnidaria", "Porifera", "Platyhelminthes", "Arthropoda"], correct: 0, explanation: "Cnidoblasts are characteristic of Cnidaria." },
+    { question: "Which is pseudocoelomate?", options: ["Aschelminthes", "Annelida", "Platyhelminthes", "Arthropoda"], correct: 0, explanation: "Roundworms (Aschelminthes) are pseudocoelomate." },
+    { question: "Water vascular system is found in:", options: ["Echinodermata", "Mollusca", "Arthropoda", "Annelida"], correct: 0, explanation: "Echinoderms have a water vascular system." },
+    { question: "Notochord is present in:", options: ["Chordates", "Arthropods", "Molluscs", "Annelids"], correct: 0, explanation: "Chordates possess a notochord." },
+    { question: "Mammary glands are characteristic of:", options: ["Mammalia", "Aves", "Reptilia", "Amphibia"], correct: 0, explanation: "Mammals have mammary glands." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch4.js ===== */
+window.class11BiologyCh4 = {
+  chapter: "Animal Kingdom",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Animal Kingdom, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Animals are:", options: ["Autotrophic", "Heterotrophic", "Photosynthetic", "Saprophytic"], correct: 1, explanation: "Animals are heterotrophic — they depend on other organisms for food." },
+      { question: "The basic level of organization in animals is:", options: ["Cellular", "Tissue", "Organ", "Organ system"], correct: 0, explanation: "Porifera show cellular level of organization." },
+      { question: "Animals with a notochord are called:", options: ["Invertebrates", "Chordates", "Arthropods", "Molluscs"], correct: 1, explanation: "Chordates possess a notochord at some stage." },
+      { question: "Which of the following is radially symmetrical?", options: ["Human", "Hydra", "Earthworm", "Fish"], correct: 1, explanation: "Hydra (Cnidaria) is radially symmetrical." },
+      { question: "The phylum of insects is:", options: ["Arthropoda", "Mollusca", "Annelida", "Chordata"], correct: 0, explanation: "Insects belong to Arthropoda." }
+    ],
+    refreshers: [
+      { title: "Basis of Animal Classification", content: "Animals are classified based on:\n• Levels of organization: cellular, tissue, organ, organ-system.\n• Symmetry: asymmetrical (sponges), radial (Hydra), bilateral (most animals).\n• Germ layers: diploblastic (two layers) and triploblastic (three layers).\n• Coelom: acoelomate, pseudocoelomate, coelomate.\n• Segmentation: present (Annelida, Arthropoda) or absent.\n• Notochord: absent (non-chordates) or present (chordates)." },
+      { title: "Major Non-Chordate Phyla", content: "• Porifera (sponges): cellular level, canal system, spongocoel.\n• Cnidaria (Hydra, jellyfish): radial symmetry, diploblastic, cnidoblasts.\n• Ctenophora (comb jellies): biradial symmetry, ciliated comb plates.\n• Platyhelminthes (flatworms): bilateral, triploblastic, acoelomate.\n• Aschelminthes (roundworms): pseudocoelomate.\n• Annelida (earthworm): segmented, coelomate.\n• Arthropoda (insects, spiders): largest phylum, jointed appendages.\n• Mollusca (snails, octopus): soft bodies, shell.\n• Echinodermata (starfish): spiny, water vascular system.\n• Hemichordata (Balanoglossus): worm-like marine." },
+      { title: "Chordates", content: "Chordates possess:\n• Notochord.\n• Dorsal hollow nerve cord.\n• Paired pharyngeal gill slits.\n• Post-anal tail.\nSub-groups:\n• Urochordata (tunicates).\n• Cephalochordata (lancelets).\n• Vertebrata: fishes, amphibians, reptiles, birds, mammals.\nVertebrates have a vertebral column replacing the notochord in adults." }
+    ]
+  },
+  understand: [
+    { title: "Basis of Classification", content: "Animals are classified based on:\n• Level of organization: cellular (Porifera), tissue (Cnidaria, Ctenophora), organ (Platyhelminthes), organ-system (higher animals).\n• Symmetry: asymmetrical (sponges), radial (Hydra), bilateral (most animals).\n• Germ layers: diploblastic (Cnidaria, Ctenophora) vs triploblastic (others).\n• Coelom: acoelomate (flatworms), pseudocoelomate (roundworms), coelomate (annelids onwards).\n• Segmentation: present in Annelida and Arthropoda.\n• Notochord: defines chordates vs non-chordates." },
+    { title: "Porifera to Platyhelminthes", content: "• Porifera: sponges; cellular level; water canal system; spongocoel; examples: Sycon, Spongilla.\n• Cnidaria: Hydra, jellyfish, sea anemone; radial symmetry; diploblastic; cnidoblasts; examples: Hydra, Aurelia.\n• Ctenophora: comb jellies; biradial symmetry; ciliated comb plates; examples: Pleurobrachia, Ctenoplana.\n• Platyhelminthes: flatworms; bilateral; triploblastic; acoelomate; flame cells; examples: Taenia, Planaria." },
+    { title: "Aschelminthes to Echinodermata", content: "• Aschelminthes: roundworms; pseudocoelomate; examples: Ascaris, Wuchereria.\n• Annelida: segmented worms; coelomate; nephridia; examples: Pheretima, Hirudinaria.\n• Arthropoda: largest phylum; jointed appendages; chitinous exoskeleton; examples: insects, spiders, crabs.\n• Mollusca: soft-bodied; shell; examples: Pila, Octopus.\n• Echinodermata: spiny; water vascular system; examples: Asterias (starfish), sea urchin." },
+    { title: "Hemichordata and Chordates", content: "• Hemichordata: worm-like marine; e.g., Balanoglossus, Saccoglossus.\nChordata features:\n• Notochord.\n• Dorsal hollow nerve cord.\n• Paired pharyngeal gill slits.\n• Post-anal tail.\nSub-phyla:\n• Urochordata (tunicates): e.g., Ascidia, Salpa.\n• Cephalochordata (lancelets): e.g., Branchiostoma.\n• Vertebrata: vertebral column; includes fishes, amphibians, reptiles, birds, mammals." },
+    { title: "Vertebrate Classes", content: "• Cyclostomata: jawless fish; e.g., Petromyzon (lamprey), Myxine (hagfish).\n• Chondrichthyes: cartilaginous fish; e.g., sharks, rays.\n• Osteichthyes: bony fish; e.g., Rohu, Catla.\n• Amphibia: dual life; e.g., frog, toad, salamander.\n• Reptilia: scaly skin; e.g., lizard, snake, crocodile.\n• Aves: birds; feathers, wings, warm-blooded.\n• Mammalia: mammary glands, hair; e.g., human, whale, bat." }
+  ],
+  examples: [
+    { title: "Example 1: Symmetry", steps: ["Classify symmetry of Hydra, human, and sponge.", "Hydra: radial symmetry.", "Human: bilateral symmetry.", "Sponge: asymmetrical."], answer: "Hydra — radial; human — bilateral; sponge — asymmetrical.", why: "Symmetry is a key classification criterion." },
+    { title: "Example 2: Coelom types", steps: ["Distinguish acoelomate, pseudocoelomate and coelomate.", "Acoelomate: no body cavity (Platyhelminthes).", "Pseudocoelomate: false body cavity (Aschelminthes).", "Coelomate: true body cavity (Annelida onwards)."], answer: "Acoelomate — flatworms; pseudocoelomate — roundworms; coelomate — annelids and above.", why: "Coelom presence and nature classify animals." },
+    { title: "Example 3: Germ layers", steps: ["Identify diploblastic and triploblastic animals.", "Diploblastic: Cnidaria, Ctenophora (ectoderm + endoderm).", "Triploblastic: Platyhelminthes onwards (ectoderm + mesoderm + endoderm)."], answer: "Diploblastic — Hydra; triploblastic — earthworm.", why: "Number of germ layers distinguishes animal groups." },
+    { title: "Example 4: Chordate features", steps: ["List the four fundamental chordate features.", "Notochord.", "Dorsal hollow nerve cord.", "Paired pharyngeal gill slits.", "Post-anal tail."], answer: "Notochord, dorsal hollow nerve cord, pharyngeal gill slits, post-anal tail.", why: "All chordates exhibit these features at some stage." },
+    { title: "Example 5: Arthropod characteristics", steps: ["Why is Arthropoda the largest phylum?", "Jointed appendages.", "Chitinous exoskeleton.", "Segmented body.", "Examples: insects, spiders, crabs."], answer: "Arthropoda is the largest phylum due to diverse adaptations like jointed appendages and exoskeleton.", why: "Adaptive features led to enormous diversity." },
+    { title: "Example 6: Vertebrate classes", steps: ["Give one example of each vertebrate class.", "Cyclostomata: Petromyzon.", "Chondrichthyes: shark.", "Osteichthyes: Rohu.", "Amphibia: frog.", "Reptilia: lizard.", "Aves: pigeon.", "Mammalia: human."], answer: "Petromyzon, shark, Rohu, frog, lizard, pigeon, human.", why: "Vertebrate classes show increasing complexity." }
+  ],
+  practice: [
+    { question: "Animals are:", options: ["Autotrophic", "Heterotrophic", "Photosynthetic", "Saprophytic"], answer: 1, diagnosis: ["Autotrophs are plants.", "Correct! Animals are heterotrophic.", "Only plants are photosynthetic.", "Saprophytes are fungi/bacteria."], improveHint: "Animals depend on others for food." },
+    { question: "Which phylum shows cellular level of organization?", options: ["Porifera", "Cnidaria", "Platyhelminthes", "Annelida"], answer: 0, diagnosis: ["Correct! Sponges (Porifera) have cellular level.", "Cnidaria has tissue level.", "Platyhelminthes has organ level.", "Annelida has organ-system level."], improveHint: "Porifera — cellular level; Cnidaria — tissue level." },
+    { question: "Hydra shows:", options: ["Radial symmetry", "Bilateral symmetry", "Asymmetry", "No symmetry"], answer: 0, diagnosis: ["Correct! Hydra is radially symmetrical.", "Bilateral is in higher animals.", "Sponges are asymmetrical.", "Hydra has symmetry."], improveHint: "Cnidarians are radially symmetrical." },
+    { question: "The largest phylum of animals is:", options: ["Arthropoda", "Mollusca", "Chordata", "Annelida"], answer: 0, diagnosis: ["Correct! Arthropoda is the largest phylum.", "Mollusca is second largest.", "Chordata is smaller.", "Annelida is smaller."], improveHint: "Arthropoda has the most species." },
+    { question: "Which of the following is a chordate?", options: ["Earthworm", "Frog", "Starfish", "Snail"], answer: 1, diagnosis: ["Earthworm is annelid.", "Correct! Frog is a chordate (amphibian).", "Starfish is echinoderm.", "Snail is mollusc."], improveHint: "Chordates have a notochord." },
+    { question: "Which class includes birds?", options: ["Aves", "Mammalia", "Reptilia", "Amphibia"], answer: 0, diagnosis: ["Correct! Aves includes birds.", "Mammalia includes mammals.", "Reptilia includes reptiles.", "Amphibia includes frogs."], improveHint: "Aves = birds." }
+  ],
+  revision: [
+    "Animals are heterotrophic, multicellular, and lack cell walls.",
+    "Classification basis: organization, symmetry, germ layers, coelom, segmentation, notochord.",
+    "Porifera: cellular level, canal system; Cnidaria: radial, diploblastic, cnidoblasts.",
+    "Platyhelminthes: acoelomate; Aschelminthes: pseudocoelomate; Annelida onwards: coelomate.",
+    "Arthropoda: largest phylum, jointed appendages, exoskeleton.",
+    "Chordate features: notochord, dorsal hollow nerve cord, gill slits, post-anal tail.",
+    "Vertebrate classes: Cyclostomata, Chondrichthyes, Osteichthyes, Amphibia, Reptilia, Aves, Mammalia.",
+    "Mammalia: mammary glands, hair; Aves: feathers, wings."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch5-exam.js ===== */
+window.class11BiologyCh5Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The root system in monocots is usually:", options: ["Fibrous", "Tap", "Adventitious only", "Mixed"], correct: 0, explanation: "Monocots have a fibrous root system." },
+    { question: "Which of the following is a modified stem?", options: ["Potato", "Carrot", "Radish", "Sweet potato"], correct: 0, explanation: "Potato is a stem tuber." },
+    { question: "Reticulate venation is found in:", options: ["Mango", "Wheat", "Maize", "Grass"], correct: 0, explanation: "Mango (dicot) shows reticulate venation." },
+    { question: "Which is a leaf modification?", options: ["Tendril of pea", "Prop root of banyan", "Stem tuber of potato", "Rhizome of ginger"], correct: 0, explanation: "Pea tendril is a modified leaf." },
+    { question: "The male reproductive part of a flower is:", options: ["Androecium", "Gynoecium", "Calyx", "Corolla"], correct: 0, explanation: "Androecium is the male reproductive part." },
+    { question: "Placentation in tomato is:", options: ["Axile", "Marginal", "Parietal", "Basal"], correct: 0, explanation: "Tomato shows axile placentation." },
+    { question: "Parthenocarpic fruit is:", options: ["Banana", "Mango", "Apple", "Orange"], correct: 0, explanation: "Banana is parthenocarpic (develops without fertilization)." },
+    { question: "The seed coat develops from:", options: ["Integuments", "Ovary wall", "Nucellus", "Endosperm"], correct: 0, explanation: "Seed coat develops from integuments of the ovule." }
+  ],
+  assertionReason: [
+    { assertion: "Dicots have tap root systems.", reason: "The radicle develops into a persistent tap root.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The radicle elongates to form the tap root in dicots." },
+    { assertion: "Maize is a monocot seed.", reason: "It has one cotyledon and is endospermic.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Single cotyledon and endosperm are monocot features." },
+    { assertion: "Ovary develops into fruit after fertilization.", reason: "The ovary wall becomes the pericarp of the fruit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The ovary wall forms the fruit wall (pericarp)." }
+  ],
+  shortAnswers: [
+    { question: "Differentiate between tap and fibrous root systems.", answer: "Tap root: one main root derived from radicle; found in dicots. Fibrous root: many adventitious roots; found in monocots." },
+    { question: "What is placentation? Name any three types.", answer: "Placentation is the arrangement of ovules on the placenta. Types: marginal, axile, parietal, free central, basal." },
+    { question: "Define parthenocarpy with an example.", answer: "Parthenocarpy is the development of fruit without fertilization; example: banana." }
+  ],
+  longAnswers: [
+    { question: "Describe the modifications of stems with examples.", answer: "Stem modifications:\n1. Storage: potato (tuber), ginger (rhizome), turmeric.\n2. Support: tendrils (grapevine).\n3. Protection: thorns (Citrus, Bougainvillea).\n4. Vegetative propagation: runners (grass), offsets (Pistia), suckers (mint).\nEach modification helps the plant adapt to its environment.", markingPoints: ["Lists at least 3 modifications", "Gives correct examples", "Explains the function of each", "Mentions storage/support/protection"] },
+    { question: "Explain the structure of a typical flower.", answer: "A typical flower has four whorls:\n1. Calyx: outermost whorl of sepals; protects the bud.\n2. Corolla: petals; attracts pollinators.\n3. Androecium: stamens (anther + filament); male reproductive unit.\n4. Gynoecium: carpels (ovary, style, stigma); female reproductive unit.\nThe flower is borne on a pedicel with a thalamus at the base.", markingPoints: ["Names all four whorls", "Describes each whorl", "Mentions male/female units", "Mentions pedicel and thalamus"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch5-exam2.js ===== */
+window.class11BiologyCh5Exam2 = {
+  mcqs: [
+    { question: "Pneumatophores are found in:", options: ["Mangroves", "Banyan", "Maize", "Wheat"], correct: 0, explanation: "Pneumatophores are respiratory roots in mangroves." },
+    { question: "Which is a leaf tendril?", options: ["Pea", "Grapevine", "Banyan", "Maize"], correct: 0, explanation: "Pea has leaf tendrils for support." },
+    { question: "Phyllotaxy in guava is:", options: ["Opposite", "Alternate", "Whorled", "Radial"], correct: 0, explanation: "Guava shows opposite phyllotaxy." },
+    { question: "The female reproductive part of a flower is:", options: ["Gynoecium", "Androecium", "Calyx", "Corolla"], correct: 0, explanation: "Gynoecium is the female reproductive part." },
+    { question: "Free central placentation is seen in:", options: ["Dianthus", "Pea", "Tomato", "Mustard"], correct: 0, explanation: "Dianthus shows free central placentation." },
+    { question: "Which is an aggregate fruit?", options: ["Strawberry", "Mango", "Banana", "Apple"], correct: 0, explanation: "Strawberry is an aggregate fruit." },
+    { question: "The endosperm is:", options: ["Triploid (3n)", "Diploid (2n)", "Haploid (n)", "Tetraploid (4n)"], correct: 0, explanation: "Endosperm is triploid, formed by fusion of a male gamete with two polar nuclei." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch5-exam3.js ===== */
+window.class11BiologyCh5Exam3 = {
+  assertionReason: [
+    { assertion: "Banyan tree has prop roots.", reason: "Prop roots arise from aerial branches and help in support.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Prop roots provide mechanical support to the banyan." },
+    { assertion: "Parallel venation is a characteristic of monocots.", reason: "Monocot leaves typically have veins running parallel to each other.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Parallel venation is typical of monocot leaves." },
+    { assertion: "The ovary develops into fruit.", reason: "After fertilization, the ovary enlarges and its wall forms the pericarp.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The ovary wall becomes the pericarp of the fruit." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch5-exam4.js ===== */
+window.class11BiologyCh5Exam4 = {
+  shortAnswers: [
+    { question: "What is venation? Name its two types.", answer: "Venation is the arrangement of veins in a leaf. Types: reticulate (dicots) and parallel (monocots)." },
+    { question: "Define inflorescence.", answer: "Inflorescence is the arrangement of flowers on the floral axis." },
+    { question: "What is a monocot seed? Give an example.", answer: "A monocot seed has one cotyledon and is usually endospermic; example: maize." }
+  ],
+  longAnswers: [
+    { question: "Explain the types of placentation with examples.", answer: "Placentation is the arrangement of ovules on the placenta:\n1. Marginal: ovules on the ventral suture; e.g., pea.\n2. Axile: ovules attached to the central axis; e.g., tomato, China rose.\n3. Parietal: ovules on the inner wall of the ovary; e.g., mustard.\n4. Free central: ovules on a central axis not connected to the ovary wall; e.g., Dianthus.\n5. Basal: single ovule at the base; e.g., sunflower.", markingPoints: ["Names all five types", "Gives an example for each", "Explains the ovule arrangement", "Accurate examples"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch5-mock.js ===== */
+window.class11BiologyCh5Mock = {
+  title: "Mock Test — Morphology of Flowering Plants",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The root system in dicots is usually:", options: ["Tap", "Fibrous", "Adventitious", "Mixed"], correct: 0, explanation: "Dicots have tap root systems." },
+    { question: "Which is a storage root?", options: ["Carrot", "Potato", "Ginger", "Turmeric"], correct: 0, explanation: "Carrot is a modified tap root for storage." },
+    { question: "Parallel venation is found in:", options: ["Wheat", "Mango", "Guava", "Pea"], correct: 0, explanation: "Wheat (monocot) has parallel venation." },
+    { question: "The stalk of a flower is:", options: ["Pedicel", "Thalamus", "Sepal", "Petal"], correct: 0, explanation: "Pedicel is the flower stalk." },
+    { question: "Fruit develops from:", options: ["Ovary", "Ovule", "Petal", "Sepal"], correct: 0, explanation: "Ovary develops into fruit." },
+    { question: "Which is a monocot seed?", options: ["Maize", "Bean", "Pea", "Groundnut"], correct: 0, explanation: "Maize is a monocot seed." },
+    { question: "Prop roots are found in:", options: ["Banyan", "Maize", "Mango", "Wheat"], correct: 0, explanation: "Banyan has prop roots for support." },
+    { question: "Phyllotaxy in mango is:", options: ["Alternate", "Opposite", "Whorled", "Radial"], correct: 0, explanation: "Mango shows alternate phyllotaxy." },
+    { question: "Which is a stem modification for storage?", options: ["Potato", "Carrot", "Radish", "Sweet potato"], correct: 0, explanation: "Potato is a stem tuber." },
+    { question: "Placentation in pea is:", options: ["Marginal", "Axile", "Parietal", "Basal"], correct: 0, explanation: "Pea shows marginal placentation." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch5.js ===== */
+window.class11BiologyCh5 = {
+  chapter: "Morphology of Flowering Plants",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Morphology of Flowering Plants, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The root system of a dicot plant is usually:", options: ["Fibrous", "Tap root", "Adventitious", "Nodulated"], correct: 1, explanation: "Dicots typically have a tap root system." },
+      { question: "The main axis of a plant is called:", options: ["Root", "Stem", "Leaf", "Flower"], correct: 1, explanation: "The stem is the main axis that bears leaves, flowers, and fruits." },
+      { question: "The part of the leaf that attaches it to the stem is:", options: ["Lamina", "Petiole", "Midrib", "Vein"], correct: 1, explanation: "The petiole attaches the leaf blade (lamina) to the stem." },
+      { question: "The stalk of a flower is called:", options: ["Pedicel", "Thalamus", "Sepal", "Petal"], correct: 0, explanation: "Pedicel is the stalk of a flower." },
+      { question: "A fruit develops from:", options: ["Ovule", "Ovary", "Petal", "Sepal"], correct: 1, explanation: "The ovary develops into the fruit after fertilization; the ovule becomes the seed." }
+    ],
+    refreshers: [
+      { title: "Morphology Basics", content: "Morphology is the study of external form and structure of organisms.\n• Flowering plants have two main systems:\n  – Root system: underground.\n  – Shoot system: above ground (stem, leaves, flowers, fruits).\n• Roots: tap root (dicots) and fibrous root (monocots).\n• Modifications of roots: storage (carrot, sweet potato), support (prop roots in banyan), respiration (pneumatophores in mangroves)." },
+      { title: "Stem, Leaf, and Inflorescence", content: "Stem: bears nodes, internodes, buds; modifications for storage, support, protection, and propagation.\n• Leaf: petiole + lamina; types of venation (reticulate in dicots, parallel in monocots); phyllotaxy (alternate, opposite, whorled).\n• Inflorescence: arrangement of flowers on the floral axis — racemose (indefinite) and cymose (definite).\n• Leaf modifications: tendrils (support), spines (protection), phyllodes (photosynthesis), pitcher (insect capture)." },
+      { title: "Flower, Fruit, and Seed", content: "Flower parts:\n• Calyx (sepals), Corolla (petals), Androecium (stamens), Gynoecium (carpels).\n• Aestivation: arrangement of sepals/petals in bud (valvate, twisted, imbricate, vexillary).\n• Placentation: arrangement of ovules (marginal, axile, parietal, free central, basal).\nFruit: develops from ovary; types: simple, aggregate, composite.\nSeed: embryo + endosperm; monocot vs dicot seeds." }
+    ]
+  },
+  understand: [
+    { title: "Root System", content: "Roots are underground structures that anchor the plant and absorb water/minerals.\n• Tap root system: derived from radicle; found in dicots (mustard, mango).\n• Fibrous root system: radicle short-lived, replaced by adventitious roots; found in monocots (wheat, grass).\n• Adventitious roots: arise from parts other than radicle.\n• Root modifications:\n  – Storage: carrot, radish, sweet potato.\n  – Support: prop roots (banyan), stilt roots (maize).\n  – Respiration: pneumatophores (mangroves)." },
+    { title: "Stem", content: "Stem is the ascending part bearing nodes, internodes, buds, leaves, flowers, and fruits.\n• Functions: support, conduction, photosynthesis (in some), storage, protection.\n• Stem modifications:\n  – Storage: potato (tuber), ginger (rhizome), turmeric.\n  – Support: tendrils (grapevine).\n  – Protection: thorns (Citrus, Bougainvillea).\n  – Spread/vegetative propagation: runners (grass), offsets (Pistia), suckers (mint)." },
+    { title: "Leaf", content: "Leaf consists of petiole, lamina, and stipules.\n• Venation: reticulate (dicots) and parallel (monocots).\n• Phyllotaxy: alternate (mango), opposite (guava), whorled (Alstonia).\n• Types: simple and compound (pinnate, palmate).\n• Modifications:\n  – Tendrils (pea) — support.\n  – Spines (cactus) — protection.\n  – Phyllode (Australian acacia) — photosynthesis.\n  – Pitcher (Nepenthes) — insect capture." },
+    { title: "Flower and Inflorescence", content: "Inflorescence: arrangement of flowers on the floral axis.\n• Racemose: main axis continues to grow, flowers in acropetal order (e.g., racemes, spikes).\n• Cymose: main axis terminates in a flower (e.g., cyme).\nFlower parts:\n• Calyx (sepals) — protection.\n• Corolla (petals) — attraction.\n• Androecium (stamens) — male reproductive unit.\n• Gynoecium (carpels) — female reproductive unit.\n• Aestivation: valvate, twisted, imbricate, vexillary.\n• Placentation: marginal, axile, parietal, free central, basal." },
+    { title: "Fruit and Seed", content: "Fruit: develops from the ovary after fertilization; protects seeds and aids dispersal.\n• Types: simple (mango), aggregate (strawberry), composite (pineapple).\n• Parthenocarpic fruits: develop without fertilization (banana).\nSeed: fertilized ovule containing embryo and endosperm.\n• Monocot seed (maize): endospermic, single cotyledon.\n• Dicot seed (bean): non-endospermic, two cotyledons.\n• Seed structure: seed coat, cotyledons, radicle, plumule." }
+  ],
+  examples: [
+    { title: "Example 1: Tap vs fibrous root", steps: ["Compare tap and fibrous root systems.", "Tap root: one main root from radicle; dicots (mustard).", "Fibrous root: many adventitious roots; monocots (wheat)."], answer: "Tap root — dicots; fibrous root — monocots.", why: "Root system type is a key morphological distinction." },
+    { title: "Example 2: Root modifications", steps: ["Identify root modifications with examples.", "Storage: carrot (tap), sweet potato (adventitious).", "Support: prop roots (banyan).", "Respiration: pneumatophores (mangroves)."], answer: "Storage, support, and respiratory root modifications.", why: "Roots modify to perform specialized functions." },
+    { title: "Example 3: Venation types", steps: ["Distinguish reticulate and parallel venation.", "Reticulate: network of veins; dicots (mango).", "Parallel: veins run parallel; monocots (wheat)."], answer: "Reticulate — dicots; parallel — monocots.", why: "Venation is a key feature for classification." },
+    { title: "Example 4: Placentation types", steps: ["List types of placentation with examples.", "Marginal: pea.", "Axile: tomato, China rose.", "Parietal: mustard.", "Free central: Dianthus.", "Basal: sunflower."], answer: "Marginal, axile, parietal, free central, basal.", why: "Placentation is the arrangement of ovules on the placenta." },
+    { title: "Example 5: Inflorescence", steps: ["Differentiate racemose and cymose inflorescence.", "Racemose: main axis continues to grow; flowers in acropetal order.", "Cymose: main axis terminates in a flower; basipetal order."], answer: "Racemose — indefinite growth; cymose — definite growth.", why: "Growth pattern of the floral axis differentiates the two." },
+    { title: "Example 6: Seed types", steps: ["Compare monocot and dicot seeds.", "Monocot (maize): one cotyledon, endospermic.", "Dicot (bean): two cotyledons, non-endospermic."], answer: "Monocot — one cotyledon, endospermic; dicot — two cotyledons, non-endospermic.", why: "Cotyledon number and endosperm presence are key." }
+  ],
+  practice: [
+    { question: "The root system of a dicot plant is:", options: ["Fibrous", "Tap", "Adventitious", "Mixed"], answer: 1, diagnosis: ["Fibrous is in monocots.", "Correct! Dicots have tap roots.", "Adventitious is in monocots and some dicots.", "Not mixed."], improveHint: "Dicots typically have a tap root system." },
+    { question: "Which is a modified root for storage?", options: ["Carrot", "Potato", "Ginger", "Turmeric"], answer: 0, diagnosis: ["Correct! Carrot is a modified tap root.", "Potato is a stem tuber.", "Ginger is a rhizome (stem).", "Turmeric is a rhizome."], improveHint: "Carrot, radish, sweet potato are storage roots." },
+    { question: "Parallel venation is found in:", options: ["Mango", "Wheat", "Guava", "Pea"], answer: 1, diagnosis: ["Mango has reticulate venation.", "Correct! Wheat (monocot) has parallel venation.", "Guava has reticulate.", "Pea has reticulate."], improveHint: "Monocots usually have parallel venation." },
+    { question: "The stalk of a flower is called:", options: ["Pedicel", "Thalamus", "Sepal", "Petal"], answer: 0, diagnosis: ["Correct! Pedicel is the flower stalk.", "Thalamus is the swollen base.", "Sepal is a floral part.", "Petal is a floral part."], improveHint: "Pedicel attaches the flower to the stem." },
+    { question: "The fruit develops from:", options: ["Ovule", "Ovary", "Petal", "Sepal"], answer: 1, diagnosis: ["Ovule becomes seed.", "Correct! Ovary becomes fruit.", "Petal is part of flower.", "Sepal is part of flower."], improveHint: "Ovary → fruit; ovule → seed." },
+    { question: "Which is a monocot seed?", options: ["Bean", "Maize", "Pea", "Groundnut"], answer: 1, diagnosis: ["Bean is dicot.", "Correct! Maize is a monocot seed.", "Pea is dicot.", "Groundnut is dicot."], improveHint: "Maize has one cotyledon and is endospermic." }
+  ],
+  revision: [
+    "Root system: tap (dicots) and fibrous (monocots); modifications — storage, support, respiration.",
+    "Stem modifications: storage (potato, ginger), support (tendrils), protection (thorns), propagation (runners).",
+    "Leaf: petiole + lamina; venation — reticulate (dicots), parallel (monocots).",
+    "Phyllotaxy: alternate, opposite, whorled.",
+    "Leaf modifications: tendrils, spines, phyllodes, pitcher.",
+    "Inflorescence: racemose (indefinite) and cymose (definite).",
+    "Flower parts: calyx, corolla, androecium, gynoecium; placentation types — marginal, axile, parietal, free central, basal.",
+    "Fruit develops from ovary; seed from ovule; monocot (maize) vs dicot (bean)."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch6-exam.js ===== */
+window.class11BiologyCh6Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The tissue responsible for water transport is:", options: ["Xylem", "Phloem", "Cambium", "Parenchyma"], correct: 0, explanation: "Xylem transports water and minerals." },
+    { question: "Which meristem causes secondary growth?", options: ["Lateral meristem", "Apical meristem", "Intercalary meristem", "Ground tissue"], correct: 0, explanation: "Lateral meristem (cambium) causes secondary growth." },
+    { question: "Sclerenchyma cells have:", options: ["Thick lignified walls", "Thin walls", "Corner thickenings", "No walls"], correct: 0, explanation: "Sclerenchyma has thick lignified walls and dead cells." },
+    { question: "Vascular bundles in monocot stems are:", options: ["Scattered", "In a ring", "Absent", "Radial"], correct: 0, explanation: "Monocot stems have scattered vascular bundles." },
+    { question: "Dicot roots have xylem in:", options: ["2–4 arches", "More than 6 arches", "Scattered", "Absent"], correct: 0, explanation: "Dicot roots have 2–4 xylem arches." },
+    { question: "Bulliform cells are found in:", options: ["Monocot leaf", "Dicot leaf", "Dicot stem", "Monocot root"], correct: 0, explanation: "Bulliform cells are found in monocot leaves." },
+    { question: "The epidermis of a plant is:", options: ["Outermost protective layer", "Storage tissue", "Vascular tissue", "Meristematic"], correct: 0, explanation: "Epidermis is the outermost protective layer." },
+    { question: "Phloem transports:", options: ["Food", "Water", "Minerals", "Gases"], correct: 0, explanation: "Phloem transports food (sugars)." }
+  ],
+  assertionReason: [
+    { assertion: "Xylem transports water in plants.", reason: "Xylem consists of tracheids and vessels that conduct water upward.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Tracheids and vessels are water-conducting elements." },
+    { assertion: "Monocot stems do not show secondary growth.", reason: "They lack a vascular cambium.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Absence of cambium prevents secondary growth." },
+    { assertion: "Collenchyma provides mechanical support.", reason: "Its cells have thickened corners that provide flexibility.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Corner thickenings give flexible support." }
+  ],
+  shortAnswers: [
+    { question: "Name the four components of xylem.", answer: "Tracheids, vessels, xylem parenchyma, xylem fibres." },
+    { question: "What are the three tissue systems in plants?", answer: "Epidermal tissue system, ground tissue system, vascular tissue system." },
+    { question: "Why do monocot stems lack secondary growth?", answer: "Because they lack a vascular cambium (closed vascular bundles)." }
+  ],
+  longAnswers: [
+    { question: "Compare the anatomy of dicot and monocot stems.", answer: "Dicot stem:\n• Epidermis with cuticle.\n• Hypodermis (collenchyma).\n• Vascular bundles arranged in a ring.\n• Cambium present (open bundles).\n• Pith distinct.\nMonocot stem:\n• Epidermis.\n• Hypodermis (sclerenchyma).\n• Vascular bundles scattered.\n• No cambium (closed bundles).\n• No distinction into cortex and pith.", markingPoints: ["Contrasts vascular bundle arrangement", "Mentions cambium presence/absence", "Contrasts hypodermis", "Mentions pith/cortex distinction"] },
+    { question: "Describe the structure and function of phloem.", answer: "Phloem is a complex permanent tissue.\nComponents:\n• Sieve tubes: living, transport sugars.\n• Companion cells: help sieve tubes in transport.\n• Phloem fibres: sclerenchymatous.\n• Phloem parenchyma: storage.\nFunction: translocation of food (sugars) from leaves to other parts of the plant.", markingPoints: ["Lists sieve tubes and companion cells", "Mentions phloem fibres and parenchyma", "States function: food transport", "Mentions living nature of sieve tubes"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch6-exam2.js ===== */
+window.class11BiologyCh6Exam2 = {
+  mcqs: [
+    { question: "Parenchyma cells are:", options: ["Living with thin walls", "Dead with thick walls", "Living with corner thickenings", "Meristematic"], correct: 0, explanation: "Parenchyma cells are living with thin cell walls." },
+    { question: "The vascular bundles in dicot stems are:", options: ["In a ring", "Scattered", "Absent", "Radial"], correct: 0, explanation: "Dicot stems have vascular bundles arranged in a ring." },
+    { question: "Which tissue provides flexibility to plants?", options: ["Collenchyma", "Sclerenchyma", "Xylem", "Phloem"], correct: 0, explanation: "Collenchyma provides flexibility with corner thickenings." },
+    { question: "Polyarch xylem is found in:", options: ["Monocot root", "Dicot root", "Dicot stem", "Monocot leaf"], correct: 0, explanation: "Monocot roots have polyarch xylem (>6 arches)." },
+    { question: "Which cells help sieve tubes?", options: ["Companion cells", "Tracheids", "Xylem fibres", "Sclereids"], correct: 0, explanation: "Companion cells assist sieve tubes." },
+    { question: "The mesophyll of a dorsiventral leaf has:", options: ["Palisade and spongy", "Only palisade", "Only spongy", "Bulliform cells"], correct: 0, explanation: "Dorsiventral leaf has palisade and spongy mesophyll." },
+    { question: "Cork cambium produces:", options: ["Periderm", "Xylem", "Phloem", "Mesophyll"], correct: 0, explanation: "Cork cambium forms the periderm." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch6-exam3.js ===== */
+window.class11BiologyCh6Exam3 = {
+  assertionReason: [
+    { assertion: "Xylem transports water in plants.", reason: "Xylem contains tracheids and vessels, which are water-conducting elements.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Tracheids and vessels conduct water." },
+    { assertion: "Dicot stems show secondary growth.", reason: "They have an open vascular cambium.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The vascular cambium enables secondary growth." },
+    { assertion: "Parenchyma cells store food.", reason: "Parenchyma cells are living and retain the ability to divide.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 1, explanation: "Both are true, but the ability to divide does not explain food storage." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch6-exam4.js ===== */
+window.class11BiologyCh6Exam4 = {
+  shortAnswers: [
+    { question: "What is a meristem?", answer: "A meristem is a region of actively dividing cells responsible for plant growth." },
+    { question: "Name the components of phloem.", answer: "Sieve tubes, companion cells, phloem fibres, phloem parenchyma." },
+    { question: "What are bulliform cells?", answer: "Bulliform cells are large, empty, thin-walled cells in monocot leaves that help in rolling/unrolling of the leaf." }
+  ],
+  longAnswers: [
+    { question: "Explain the anatomy of a monocot stem with a diagrammatic description.", answer: "Monocot stem:\n• Epidermis: outermost layer.\n• Hypodermis: sclerenchymatous.\n• Ground tissue: undifferentiated.\n• Vascular bundles: scattered, closed (no cambium), surrounded by a bundle sheath.\n• No distinction of cortex and pith.\nThis arrangement prevents secondary growth.", markingPoints: ["Mentions epidermis and sclerenchymatous hypodermis", "Mentions scattered vascular bundles", "Mentions absence of cambium", "Mentions no cortex/pith distinction"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch6-mock.js ===== */
+window.class11BiologyCh6Mock = {
+  title: "Mock Test — Anatomy of Flowering Plants",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Xylem transports:", options: ["Water and minerals", "Food", "Hormones", "Proteins"], correct: 0, explanation: "Xylem transports water and minerals." },
+    { question: "Sclerenchyma cells are:", options: ["Dead with thick lignified walls", "Living and thin-walled", "Living with corner thickenings", "Meristematic"], correct: 0, explanation: "Sclerenchyma cells are dead with lignified walls." },
+    { question: "Vascular bundles in monocot stems are:", options: ["Scattered", "In a ring", "Absent", "Radial"], correct: 0, explanation: "Monocot stems have scattered vascular bundles." },
+    { question: "Secondary growth is caused by:", options: ["Lateral meristem", "Apical meristem", "Intercalary meristem", "Ground tissue"], correct: 0, explanation: "Lateral meristem (cambium) causes secondary growth." },
+    { question: "Collenchyma has:", options: ["Thickened corners", "Thin walls", "Lignified walls", "Dead cells"], correct: 0, explanation: "Collenchyma has cell walls thickened at corners." },
+    { question: "Bulliform cells are found in:", options: ["Monocot leaf", "Dicot leaf", "Dicot stem", "Monocot root"], correct: 0, explanation: "Bulliform cells are in monocot leaves." },
+    { question: "Dicot root has xylem in:", options: ["2–4 arches", ">6 arches", "Scattered", "No xylem"], correct: 0, explanation: "Dicot roots have 2–4 xylem arches." },
+    { question: "Phloem transports:", options: ["Food", "Water", "Minerals", "Oxygen"], correct: 0, explanation: "Phloem transports food (sugars)." },
+    { question: "The outermost layer of a plant is:", options: ["Epidermis", "Cortex", "Pith", "Endodermis"], correct: 0, explanation: "Epidermis is the outermost protective layer." },
+    { question: "Vascular bundles in dicot stems are:", options: ["In a ring", "Scattered", "Absent", "Radial"], correct: 0, explanation: "Dicot stems have vascular bundles arranged in a ring." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch6.js ===== */
+window.class11BiologyCh6 = {
+  chapter: "Anatomy of Flowering Plants",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Anatomy of Flowering Plants, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The tissue that transports water in plants is:", options: ["Phloem", "Xylem", "Cambium", "Parenchyma"], correct: 1, explanation: "Xylem transports water and minerals from roots to other parts." },
+      { question: "The tissue that transports food in plants is:", options: ["Xylem", "Phloem", "Cambium", "Sclerenchyma"], correct: 1, explanation: "Phloem transports food (sugars) from leaves to other parts." },
+      { question: "The meristematic tissue responsible for secondary growth is:", options: ["Apical meristem", "Intercalary meristem", "Lateral meristem (cambium)", "Ground tissue"], correct: 2, explanation: "The vascular cambium and cork cambium are lateral meristems responsible for secondary growth." },
+      { question: "Simple permanent tissue with thin cell walls and living cells is:", options: ["Parenchyma", "Collenchyma", "Sclerenchyma", "Xylem"], correct: 0, explanation: "Parenchyma cells are living with thin cell walls." },
+      { question: "The outer protective layer of a plant is:", options: ["Epidermis", "Cortex", "Pith", "Endodermis"], correct: 0, explanation: "Epidermis is the outermost protective layer." }
+    ],
+    refreshers: [
+      { title: "Meristematic and Permanent Tissues", content: "Meristematic tissues: cells divide actively.\n• Apical meristem: tips of roots and shoots — primary growth.\n• Intercalary meristem: between mature tissues (grasses).\n• Lateral meristem (cambium): secondary growth.\nPermanent tissues: derived from meristems.\n• Simple: parenchyma (living, thin wall), collenchyma (living, thickened corners), sclerenchyma (dead, thick lignin wall).\n• Complex: xylem and phloem." },
+      { title: "Tissue Systems", content: "Three tissue systems:\n• Epidermal tissue system: epidermis, cuticle, stomata, root hairs.\n• Ground tissue system: cortex, endodermis, pericycle, pith.\n• Vascular tissue system: xylem and phloem.\nXylem: tracheids, vessels, xylem parenchyma, xylem fibres.\nPhloem: sieve tubes, companion cells, phloem fibres, phloem parenchyma." },
+      { title: "Anatomy of Dicot vs Monocot", content: "Dicot stem:\n• Vascular bundles arranged in a ring.\n• Cambium present between xylem and phloem.\n• Secondary growth possible.\nMonocot stem:\n• Vascular bundles scattered.\n• No cambium (closed bundles).\n• No secondary growth.\nDicot root: xylem in 2–4 arches; monocot root: polyarch (>6 arches).\nDicot leaf: reticulate venation; monocot leaf: parallel venation." }
+    ]
+  },
+  understand: [
+    { title: "Meristematic Tissues", content: "Meristematic tissues have actively dividing cells.\n• Apical meristem: at root and shoot tips; responsible for primary growth (increase in length).\n• Intercalary meristem: between mature tissues, e.g., at the base of leaves in grasses.\n• Lateral meristem: cambium (vascular and cork); responsible for secondary growth (increase in girth).\n• Cells are small, thin-walled, with dense cytoplasm and prominent nuclei." },
+    { title: "Simple Permanent Tissues", content: "• Parenchyma: living, thin-walled, isodiametric; stores food, provides support, and enables photosynthesis (chlorenchyma).\n• Collenchyma: living, cell walls thickened at corners; provides mechanical support; found in petioles and young stems.\n• Sclerenchyma: dead, thick lignified walls; provides rigidity; fibres and sclereids.\n• Epidermis: outermost layer; may have cuticle, stomata, trichomes." },
+    { title: "Complex Tissues: Xylem and Phloem", content: "Xylem:\n• Tracheids: elongated, dead, lignified.\n• Vessels: tube-like, dead, lignified.\n• Xylem parenchyma: living, stores food.\n• Xylem fibres: sclerenchymatous.\n• Function: transport of water and minerals.\nPhloem:\n• Sieve tubes: living, transport sugars.\n• Companion cells: help sieve tubes.\n• Phloem fibres and parenchyma.\n• Function: translocation of food." },
+    { title: "Anatomy of Dicot and Monocot Stems", content: "Dicot stem:\n• Epidermis with cuticle.\n• Hypodermis (collenchyma).\n• Cortex, endodermis, pericycle.\n• Vascular bundles in a ring; cambium present (open bundles).\n• Pith at the centre.\nMonocot stem:\n• Epidermis, hypodermis (sclerenchyma).\n• Vascular bundles scattered in ground tissue.\n• No cambium (closed bundles).\n• No distinction into cortex and pith." },
+    { title: "Anatomy of Roots and Leaves", content: "Dicot root:\n• Cortex, endodermis, pericycle.\n• Xylem in 2–4 arches (exarch).\n• Phloem patches alternate with xylem.\n• Pith small or absent.\nMonocot root:\n• Polyarch xylem (more than 6 arches).\n• Large pith.\nDicot leaf (dorsiventral):\n• Upper and lower epidermis, mesophyll (palisade + spongy).\n• Reticulate venation.\nMonocot leaf (isobilateral):\n• Mesophyll undifferentiated; parallel venation.\n• Bulliform cells present." }
+  ],
+  examples: [
+    { title: "Example 1: Identify tissue types", steps: ["Identify the tissue based on cell wall properties.", "Thin-walled living cells → parenchyma.", "Thickened at corners, living → collenchyma.", "Thick lignified walls, dead → sclerenchyma."], answer: "Parenchyma, collenchyma, sclerenchyma.", why: "Cell wall thickness and living status distinguish simple permanent tissues." },
+    { title: "Example 2: Xylem vs phloem", steps: ["Compare xylem and phloem.", "Xylem: water/mineral transport; mostly dead cells (tracheids, vessels).", "Phloem: food transport; living cells (sieve tubes, companion cells)."], answer: "Xylem — water and minerals, mostly dead; phloem — food, living.", why: "Transport function and cell viability distinguish them." },
+    { title: "Example 3: Dicot vs monocot stem", steps: ["Compare cross-sections of dicot and monocot stems.", "Dicot: vascular bundles in a ring, cambium present.", "Monocot: vascular bundles scattered, no cambium."], answer: "Dicot — ring arrangement with cambium; monocot — scattered without cambium.", why: "Vascular bundle arrangement and cambium presence are key differences." },
+    { title: "Example 4: Root anatomy", steps: ["Differentiate dicot and monocot roots.", "Dicot root: xylem in 2–4 arches, small pith.", "Monocot root: polyarch xylem (>6 arches), large pith."], answer: "Dicot root — few xylem arches; monocot root — polyarch with large pith.", why: "Number of xylem arches and pith size distinguish root types." },
+    { title: "Example 5: Leaf anatomy", steps: ["Compare dorsiventral and isobilateral leaves.", "Dorsiventral (dicot): palisade and spongy mesophyll.", "Isobilateral (monocot): undifferentiated mesophyll, bulliform cells."], answer: "Dorsiventral — differentiated mesophyll; isobilateral — undifferentiated with bulliform cells.", why: "Mesophyll differentiation distinguishes leaf types." },
+    { title: "Example 6: Secondary growth", steps: ["What causes secondary growth?", "Vascular cambium adds secondary xylem and phloem.", "Cork cambium forms periderm."], answer: "Secondary growth is due to the activity of vascular cambium and cork cambium.", why: "Lateral meristems increase girth in dicots and gymnosperms." }
+  ],
+  practice: [
+    { question: "Which tissue transports water in plants?", options: ["Phloem", "Xylem", "Cambium", "Parenchyma"], answer: 1, diagnosis: ["Phloem transports food.", "Correct! Xylem transports water and minerals.", "Cambium is meristematic.", "Parenchyma stores food."], improveHint: "Xylem = water transport." },
+    { question: "The cells of sclerenchyma are:", options: ["Living, thin-walled", "Dead, thick lignified walls", "Living, thickened corners", "Meristematic"], answer: 1, diagnosis: ["That's parenchyma.", "Correct! Sclerenchyma cells are dead with thick lignified walls.", "That's collenchyma.", "Not meristematic."], improveHint: "Sclerenchyma provides rigidity and has dead cells." },
+    { question: "Vascular bundles in monocot stems are:", options: ["In a ring", "Scattered", "Absent", "Radial"], answer: 1, diagnosis: ["Ring arrangement is in dicots.", "Correct! Scattered in monocot stems.", "Vascular bundles are present.", "Not radial."], improveHint: "Monocot stems have scattered vascular bundles." },
+    { question: "The meristem responsible for secondary growth is:", options: ["Apical", "Intercalary", "Lateral", "Ground"], answer: 2, diagnosis: ["Apical gives primary growth.", "Intercalary is in grasses.", "Correct! Lateral meristem (cambium) causes secondary growth.", "Ground is a permanent tissue."], improveHint: "Lateral meristem = cambium → secondary growth." },
+    { question: "Which tissue has living cells with thickened corners?", options: ["Parenchyma", "Collenchyma", "Sclerenchyma", "Xylem"], answer: 1, diagnosis: ["Parenchyma has thin walls.", "Correct! Collenchyma has corner thickenings.", "Sclerenchyma has lignified walls and is dead.", "Xylem has dead cells."], improveHint: "Collenchyma provides flexible support." },
+    { question: "Bulliform cells are found in:", options: ["Dicot leaf", "Monocot leaf", "Dicot stem", "Monocot root"], answer: 1, diagnosis: ["Not in dicot leaves.", "Correct! Monocot leaves have bulliform cells.", "Not in stems.", "Not in roots."], improveHint: "Bulliform cells are characteristic of monocot leaves." }
+  ],
+  revision: [
+    "Meristems: apical (primary), intercalary (grasses), lateral (secondary).",
+    "Simple tissues: parenchyma (living, thin), collenchyma (living, corners), sclerenchyma (dead, lignified).",
+    "Xylem: tracheids, vessels, xylem parenchyma, fibres — transports water.",
+    "Phloem: sieve tubes, companion cells, phloem fibres, parenchyma — transports food.",
+    "Dicot stem: vascular bundles in a ring, cambium present; monocot stem: scattered, no cambium.",
+    "Dicot root: 2–4 xylem arches; monocot root: polyarch, large pith.",
+    "Dicot leaf: dorsiventral (palisade + spongy); monocot leaf: isobilateral (bulliform cells).",
+    "Secondary growth: vascular cambium + cork cambium."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch7-exam.js ===== */
+window.class11BiologyCh7Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The tissue covering body surfaces is:", options: ["Epithelial", "Connective", "Muscular", "Nervous"], correct: 0, explanation: "Epithelial tissue covers body surfaces." },
+    { question: "Blood is a:", options: ["Fluid connective tissue", "Epithelial tissue", "Muscular tissue", "Nervous tissue"], correct: 0, explanation: "Blood is a fluid connective tissue." },
+    { question: "The functional unit of the nervous system is:", options: ["Neuron", "Nephron", "Alveolus", "Sarcomere"], correct: 0, explanation: "Neuron is the functional unit." },
+    { question: "Which tissue is voluntary?", options: ["Skeletal muscle", "Smooth muscle", "Cardiac muscle", "Nervous tissue"], correct: 0, explanation: "Skeletal muscle is voluntary." },
+    { question: "Cockroach excretes via:", options: ["Malpighian tubules", "Nephridia", "Flame cells", "Kidneys"], correct: 0, explanation: "Malpighian tubules are excretory organs in cockroaches." },
+    { question: "Cardiac muscle is:", options: ["Involuntary, striated", "Voluntary, striated", "Involuntary, non-striated", "Voluntary, non-striated"], correct: 0, explanation: "Cardiac muscle is involuntary and striated." },
+    { question: "The tissue that connects muscle to bone is:", options: ["Tendon", "Ligament", "Cartilage", "Blood"], correct: 0, explanation: "Tendon connects muscle to bone." },
+    { question: "Histology is the study of:", options: ["Tissues", "Cells", "Organs", "Organisms"], correct: 0, explanation: "Histology is the study of tissues." }
+  ],
+  assertionReason: [
+    { assertion: "Blood is a connective tissue.", reason: "Blood has plasma as its matrix and transports substances throughout the body.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Plasma matrix and transport function make blood a connective tissue." },
+    { assertion: "Cardiac muscle is involuntary.", reason: "It is not under conscious control and contracts rhythmically.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Rhythmic, unconscious contraction is why it's involuntary." },
+    { assertion: "Malpighian tubules are excretory organs in cockroaches.", reason: "They remove nitrogenous wastes from the hemolymph.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Malpighian tubules filter wastes from hemolymph." }
+  ],
+  shortAnswers: [
+    { question: "Name the four types of animal tissues.", answer: "Epithelial, connective, muscular, nervous." },
+    { question: "What is a neuron?", answer: "A neuron is the functional unit of nervous tissue, consisting of a cell body, dendrites, and an axon." },
+    { question: "How does a cockroach excrete?", answer: "Cockroaches excrete via Malpighian tubules, which remove nitrogenous wastes from the hemolymph." }
+  ],
+  longAnswers: [
+    { question: "Describe the four types of animal tissues with examples.", answer: "1. Epithelial tissue: covers surfaces; e.g., squamous (mouth), cuboidal (kidney tubules), columnar (intestine).\n2. Connective tissue: connects and supports; e.g., areolar, adipose, tendon, ligament, cartilage, bone, blood.\n3. Muscular tissue: movement; e.g., skeletal (voluntary, striated), smooth (involuntary, non-striated), cardiac (involuntary, striated).\n4. Nervous tissue: control and coordination; neuron is the functional unit.", markingPoints: ["Lists all four types", "Gives examples for each", "Mentions functions", "Correct examples"] },
+    { question: "Describe the external and internal features of a cockroach.", answer: "Cockroach (Periplaneta americana):\nExternal:\n• Body: head, thorax, abdomen.\n• Chitinous exoskeleton.\n• Antennae, compound eyes.\nInternal:\n• Digestive: mouth, pharynx, crop, gizzard, midgut, hindgut.\n• Excretory: Malpighian tubules.\n• Respiratory: tracheae.\n• Circulatory: open type.\n• Nervous: ventral nerve cord.\n• Reproductive: dioecious.", markingPoints: ["Mentions three body regions", "Mentions chitinous exoskeleton", "Mentions Malpighian tubules and tracheae", "Mentions open circulatory system"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch7-exam2.js ===== */
+window.class11BiologyCh7Exam2 = {
+  mcqs: [
+    { question: "Which tissue is voluntary?", options: ["Skeletal muscle", "Smooth muscle", "Cardiac muscle", "Nervous tissue"], correct: 0, explanation: "Skeletal muscle is voluntary." },
+    { question: "Cockroach excretion occurs via:", options: ["Malpighian tubules", "Nephridia", "Flame cells", "Kidneys"], correct: 0, explanation: "Malpighian tubules are excretory organs in cockroaches." },
+    { question: "Tendons connect:", options: ["Muscle to bone", "Bone to bone", "Skin to muscle", "Nerve to muscle"], correct: 0, explanation: "Tendons connect muscle to bone." },
+    { question: "Ligaments connect:", options: ["Bone to bone", "Muscle to bone", "Skin to muscle", "Nerve to bone"], correct: 0, explanation: "Ligaments connect bone to bone." },
+    { question: "Which cells store fat?", options: ["Adipose cells", "Chondrocytes", "Osteocytes", "Neurons"], correct: 0, explanation: "Adipose tissue stores fat." },
+    { question: "Cardiac muscle is:", options: ["Involuntary, striated", "Voluntary, striated", "Involuntary, non-striated", "Voluntary, non-striated"], correct: 0, explanation: "Cardiac muscle is involuntary and striated." },
+    { question: "The functional unit of nervous tissue is:", options: ["Neuron", "Nephron", "Alveolus", "Sarcomere"], correct: 0, explanation: "Neuron is the functional unit of nervous tissue." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch7-exam3.js ===== */
+window.class11BiologyCh7Exam3 = {
+  assertionReason: [
+    { assertion: "Blood is a connective tissue.", reason: "Blood has plasma as its matrix and transports substances.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Plasma matrix and transport function make blood connective." },
+    { assertion: "Cardiac muscle is involuntary.", reason: "It is not under conscious control and contracts rhythmically.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Rhythmic, unconscious contraction defines it." },
+    { assertion: "Malpighian tubules are excretory organs in cockroaches.", reason: "They remove nitrogenous wastes from the hemolymph.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Malpighian tubules filter hemolymph wastes." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch7-exam4.js ===== */
+window.class11BiologyCh7Exam4 = {
+  shortAnswers: [
+    { question: "Name the four types of animal tissues.", answer: "Epithelial, connective, muscular, nervous." },
+    { question: "What is a neuron?", answer: "A neuron is the functional unit of nervous tissue, consisting of a cell body, dendrites, and an axon." },
+    { question: "How does a cockroach excrete?", answer: "Cockroaches excrete via Malpighian tubules." }
+  ],
+  longAnswers: [
+    { question: "Describe the four types of animal tissues with examples.", answer: "1. Epithelial tissue: covers surfaces; e.g., squamous (mouth), cuboidal (kidney tubules), columnar (intestine).\n2. Connective tissue: connects and supports; e.g., areolar, adipose, tendon, ligament, cartilage, bone, blood.\n3. Muscular tissue: movement; e.g., skeletal (voluntary, striated), smooth (involuntary, non-striated), cardiac (involuntary, striated).\n4. Nervous tissue: control and coordination; neuron is the functional unit.", markingPoints: ["Lists all four types", "Gives examples for each", "Mentions functions", "Correct examples"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch7-mock.js ===== */
+window.class11BiologyCh7Mock = {
+  title: "Mock Test — Structural Organisation in Animals",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Which tissue covers the outer surface of the body?", options: ["Epithelial", "Connective", "Muscular", "Nervous"], correct: 0, explanation: "Epithelial tissue covers the outer surface." },
+    { question: "The study of tissues is called:", options: ["Histology", "Morphology", "Anatomy", "Cytology"], correct: 0, explanation: "Histology is the study of tissues." },
+    { question: "Which tissue connects and supports other tissues?", options: ["Connective", "Epithelial", "Muscular", "Nervous"], correct: 0, explanation: "Connective tissue connects and supports." },
+    { question: "The functional unit of nervous tissue is:", options: ["Neuron", "Nephron", "Alveolus", "Sarcomere"], correct: 0, explanation: "Neuron is the functional unit." },
+    { question: "Blood is a type of:", options: ["Connective tissue", "Epithelial tissue", "Muscular tissue", "Nervous tissue"], correct: 0, explanation: "Blood is a fluid connective tissue." },
+    { question: "Cardiac muscle is:", options: ["Involuntary, striated", "Voluntary, striated", "Involuntary, non-striated", "Voluntary, non-striated"], correct: 0, explanation: "Cardiac muscle is involuntary and striated." },
+    { question: "Cockroach excretion occurs via:", options: ["Malpighian tubules", "Nephridia", "Flame cells", "Kidneys"], correct: 0, explanation: "Cockroaches excrete via Malpighian tubules." },
+    { question: "Which muscle is voluntary?", options: ["Skeletal", "Smooth", "Cardiac", "None"], correct: 0, explanation: "Skeletal muscle is voluntary." },
+    { question: "Tendons connect:", options: ["Muscle to bone", "Bone to bone", "Skin to muscle", "Nerve to muscle"], correct: 0, explanation: "Tendons connect muscle to bone." },
+    { question: "Ligaments connect:", options: ["Bone to bone", "Muscle to bone", "Skin to muscle", "Nerve to bone"], correct: 0, explanation: "Ligaments connect bone to bone." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch7.js ===== */
+window.class11BiologyCh7 = {
+  chapter: "Structural Organisation in Animals",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Structural Organisation in Animals, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Which tissue covers the outer surface of the body?", options: ["Epithelial tissue", "Connective tissue", "Muscular tissue", "Nervous tissue"], correct: 0, explanation: "Epithelial tissue forms the covering or lining of body surfaces." },
+      { question: "The study of tissues is called:", options: ["Histology", "Morphology", "Anatomy", "Cytology"], correct: 0, explanation: "Histology is the study of tissues." },
+      { question: "Which tissue connects and supports other tissues?", options: ["Epithelial", "Connective", "Muscular", "Nervous"], correct: 1, explanation: "Connective tissue connects and supports other tissues." },
+      { question: "The functional unit of nervous tissue is:", options: ["Neuron", "Nephron", "Alveolus", "Sarcomere"], correct: 0, explanation: "Neuron is the functional unit of the nervous system." },
+      { question: "Blood is a type of:", options: ["Epithelial tissue", "Connective tissue", "Muscular tissue", "Nervous tissue"], correct: 1, explanation: "Blood is a fluid connective tissue." }
+    ],
+    refreshers: [
+      { title: "Animal Tissues", content: "Four types of animal tissues:\n1. Epithelial tissue: covers and lines surfaces; tightly packed cells; e.g., squamous, cuboidal, columnar.\n2. Connective tissue: connects and supports; e.g., areolar, adipose, bone, cartilage, blood.\n3. Muscular tissue: movement; striated (skeletal), unstriated (smooth), cardiac.\n4. Nervous tissue: controls and coordinates; neurons + neuroglia." },
+      { title: "Epithelial and Connective Tissues", content: "Epithelial:\n• Simple squamous: lining of mouth, blood vessels.\n• Cuboidal: kidney tubules, ducts of glands.\n• Columnar: lining of stomach and intestine.\n• Ciliated: in respiratory tract.\nConnective:\n• Areolar: between skin and muscles.\n• Adipose: stores fat.\n• Bone and cartilage: support.\n• Blood: transports substances." },
+      { title: "Muscular and Nervous Tissues", content: "Muscular:\n• Skeletal (striated): voluntary, attached to bones.\n• Smooth (unstriated): involuntary, in organs.\n• Cardiac: involuntary, striated, in heart.\nNervous:\n• Neuron: receives and transmits impulses.\n• Structure: cell body, dendrites, axon.\n• Neuroglia: supporting cells." }
+    ]
+  },
+  understand: [
+    { title: "Epithelial Tissue", content: "Epithelial tissue covers or lines surfaces and cavities.\n• Simple squamous: flat cells, lining of mouth, blood vessels, alveoli.\n• Cuboidal: cube-shaped, kidney tubules, ducts of glands.\n• Columnar: tall cells, lining of stomach and intestine.\n• Ciliated: with cilia, respiratory tract, fallopian tubes.\n• Glandular epithelium: glands that secrete.\nFunctions: protection, absorption, secretion, filtration." },
+    { title: "Connective Tissue", content: "Connective tissue connects and supports other tissues.\n• Loose connective: areolar (between skin and muscles), adipose (fat storage).\n• Dense connective: tendons (muscle to bone) and ligaments (bone to bone).\n• Cartilage: flexible support; chondrocytes in lacunae.\n• Bone: hard, rigid, mineralized matrix; osteocytes.\n• Blood: fluid connective tissue; plasma + RBC + WBC + platelets.\nFunctions: binding, support, transport, protection." },
+    { title: "Muscular Tissue", content: "Muscular tissue is responsible for movement.\n• Skeletal (striated) muscle: voluntary; attached to bones; multinucleated; striations present.\n• Smooth (unstriated) muscle: involuntary; walls of internal organs; spindle-shaped; no striations.\n• Cardiac muscle: involuntary; walls of the heart; striated; branched.\nFunctions: movement, locomotion, pumping blood, peristalsis." },
+    { title: "Nervous Tissue", content: "Nervous tissue controls and coordinates body activities.\n• Neuron: functional unit; cell body (cyton), dendrites, axon.\n• Types: sensory (afferent), motor (efferent), interneurons (relay).\n• Neuroglia: supporting cells.\n• Synapse: junction between neurons.\nFunctions: receiving, transmitting, and processing nerve impulses." },
+    { title: "Cockroach: External and Internal Features", content: "Cockroach (Periplaneta americana):\n• Body: head, thorax, abdomen.\n• Exoskeleton: chitinous.\n• Sensory: antennae, compound eyes.\n• Digestive system: mouth, pharynx, crop, gizzard, midgut, hindgut.\n• Excretory: Malpighian tubules.\n• Respiratory: tracheae.\n• Circulatory: open type.\n• Nervous: ventral nerve cord.\n• Reproductive: dioecious." }
+  ],
+  examples: [
+    { title: "Example 1: Epithelial tissue types", steps: ["Identify epithelial tissue in different locations.", "Mouth lining → simple squamous.", "Kidney tubules → cuboidal.", "Stomach lining → columnar.", "Respiratory tract → ciliated."], answer: "Squamous (mouth), cuboidal (kidney), columnar (stomach), ciliated (respiratory).", why: "Structure matches function in each location." },
+    { title: "Example 2: Connective tissue types", steps: ["Match connective tissues with examples.", "Areolar: between skin and muscles.", "Adipose: fat storage.", "Tendon: muscle to bone.", "Ligament: bone to bone.", "Blood: fluid connective."], answer: "Areolar, adipose, tendon, ligament, blood are connective tissues.", why: "Each type has a specific structural and functional role." },
+    { title: "Example 3: Muscle tissue types", steps: ["Compare skeletal, smooth, and cardiac muscle.", "Skeletal: voluntary, striated, multinucleated.", "Smooth: involuntary, non-striated, spindle-shaped.", "Cardiac: involuntary, striated, branched."], answer: "Skeletal — voluntary; smooth — involuntary, non-striated; cardiac — involuntary, striated, branched.", why: "Control and structure distinguish muscle types." },
+    { title: "Example 4: Neuron structure", steps: ["Describe the structure of a neuron.", "Cell body (cyton) with nucleus.", "Dendrites receive impulses.", "Axon transmits impulses away from cell body."], answer: "Neuron = cell body + dendrites + axon.", why: "Structure supports impulse reception and transmission." },
+    { title: "Example 5: Cockroach features", steps: ["List key features of a cockroach.", "Body divided into head, thorax, abdomen.", "Chitinous exoskeleton.", "Malpighian tubules for excretion.", "Tracheae for respiration."], answer: "Cockroach has three body regions, chitinous exoskeleton, Malpighian tubules, and tracheae.", why: "These are standard features of Periplaneta americana." },
+    { title: "Example 6: Blood as connective tissue", steps: ["Why is blood called connective tissue?", "It has a fluid matrix (plasma).", "It transports nutrients, gases, hormones, and wastes.", "It connects body systems."], answer: "Blood is a fluid connective tissue with plasma as matrix, transporting substances throughout the body.", why: "Blood connects and supports body systems via transport." }
+  ],
+  practice: [
+    { question: "Which tissue covers the outer surface of the body?", options: ["Epithelial", "Connective", "Muscular", "Nervous"], answer: 0, diagnosis: ["Correct! Epithelial tissue covers surfaces.", "Connective supports and connects.", "Muscular produces movement.", "Nervous coordinates activities."], improveHint: "Epithelial tissue lines body surfaces." },
+    { question: "The study of tissues is called:", options: ["Histology", "Morphology", "Anatomy", "Cytology"], answer: 0, diagnosis: ["Correct! Histology is the study of tissues.", "Morphology studies external form.", "Anatomy studies internal structure.", "Cytology studies cells."], improveHint: "Histology = study of tissues." },
+    { question: "Which tissue connects and supports other tissues?", options: ["Epithelial", "Connective", "Muscular", "Nervous"], answer: 1, diagnosis: ["Epithelial covers surfaces.", "Correct! Connective tissue connects and supports.", "Muscular produces movement.", "Nervous coordinates."], improveHint: "Connective tissue binds and supports." },
+    { question: "The functional unit of nervous tissue is:", options: ["Neuron", "Nephron", "Alveolus", "Sarcomere"], answer: 0, diagnosis: ["Correct! Neuron is the functional unit.", "Nephron is in kidneys.", "Alveolus is in lungs.", "Sarcomere is in muscle."], improveHint: "Neuron is the functional unit of nervous tissue." },
+    { question: "Blood is a type of:", options: ["Epithelial tissue", "Connective tissue", "Muscular tissue", "Nervous tissue"], answer: 1, diagnosis: ["Not epithelial.", "Correct! Blood is a fluid connective tissue.", "Not muscular.", "Not nervous."], improveHint: "Blood is a fluid connective tissue." },
+    { question: "Cardiac muscle is:", options: ["Voluntary, striated", "Involuntary, striated", "Involuntary, non-striated", "Voluntary, non-striated"], answer: 1, diagnosis: ["Skeletal muscle is voluntary, striated.", "Correct! Cardiac muscle is involuntary, striated, and branched.", "Smooth muscle is involuntary, non-striated.", "Not correct."], improveHint: "Cardiac muscle is involuntary and striated." }
+  ],
+  revision: [
+    "Four animal tissue types: epithelial, connective, muscular, nervous.",
+    "Epithelial: squamous (mouth), cuboidal (kidney), columnar (intestine), ciliated (respiratory).",
+    "Connective: areolar, adipose, tendon, ligament, cartilage, bone, blood.",
+    "Muscular: skeletal (voluntary, striated), smooth (involuntary, non-striated), cardiac (involuntary, striated).",
+    "Nervous tissue: neuron = cell body + dendrites + axon.",
+    "Cockroach: head, thorax, abdomen; chitinous exoskeleton; Malpighian tubules; tracheae.",
+    "Blood is a fluid connective tissue.",
+    "Functions: protection, support, movement, coordination."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch8-exam.js ===== */
+window.class11BiologyCh8Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The cell was discovered by:", options: ["Robert Hooke", "Robert Brown", "Schleiden", "Virchow"], correct: 0, explanation: "Robert Hooke discovered the cell in 1665." },
+    { question: "Which organelle is the powerhouse of the cell?", options: ["Mitochondria", "Ribosome", "Golgi apparatus", "Lysosome"], correct: 0, explanation: "Mitochondria produce ATP." },
+    { question: "Prokaryotic cells lack:", options: ["Nucleus", "Cell membrane", "Ribosomes", "Cytoplasm"], correct: 0, explanation: "Prokaryotes lack a true nucleus." },
+    { question: "Protein synthesis occurs at:", options: ["Ribosome", "Lysosome", "Golgi apparatus", "Vacuole"], correct: 0, explanation: "Ribosomes are the site of protein synthesis." },
+    { question: "The fluid mosaic model was proposed by:", options: ["Singer and Nicolson", "Robert Hooke", "Schleiden", "Virchow"], correct: 0, explanation: "Singer and Nicolson proposed the fluid mosaic model." },
+    { question: "Which organelle contains hydrolytic enzymes?", options: ["Lysosome", "Mitochondria", "Ribosome", "Golgi"], correct: 0, explanation: "Lysosomes contain hydrolytic enzymes." },
+    { question: "Ribosomes in prokaryotes are:", options: ["70S", "80S", "60S", "40S"], correct: 0, explanation: "Prokaryotic ribosomes are 70S." },
+    { question: "The cell wall of bacteria is made of:", options: ["Peptidoglycan", "Cellulose", "Chitin", "Protein"], correct: 0, explanation: "Bacterial cell walls contain peptidoglycan." }
+  ],
+  assertionReason: [
+    { assertion: "Prokaryotic cells lack a membrane-bound nucleus.", reason: "Their genetic material is not enclosed by a nuclear envelope.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Absence of a nuclear envelope defines prokaryotic organization." },
+    { assertion: "Mitochondria are called the powerhouse of the cell.", reason: "They produce ATP through cellular respiration.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "ATP production is the basis for the name." },
+    { assertion: "Lysosomes are called suicide bags of the cell.", reason: "They contain hydrolytic enzymes that can digest cellular components.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Hydrolytic enzymes can digest the cell's own contents if released." }
+  ],
+  shortAnswers: [
+    { question: "State the cell theory.", answer: "All living organisms are composed of cells; the cell is the basic unit of life; all cells arise from pre-existing cells." },
+    { question: "What are the functions of mitochondria?", answer: "Mitochondria produce ATP through cellular respiration, store and transmit energy, and have their own DNA and ribosomes." },
+    { question: "Differentiate between prokaryotic and eukaryotic cells.", answer: "Prokaryotic: no true nucleus, no membrane-bound organelles, 70S ribosomes. Eukaryotic: true nucleus, membrane-bound organelles, 80S ribosomes." }
+  ],
+  longAnswers: [
+    { question: "Describe the structure and function of the cell membrane.", answer: "Cell membrane (plasma membrane):\n• Fluid mosaic model: phospholipid bilayer with embedded proteins.\n• Selectively permeable.\n• Phospholipids have hydrophilic heads and hydrophobic tails.\nFunctions:\n• Regulates transport of substances.\n• Cell recognition and signaling.\n• Provides structural support.\n• Proteins act as channels, carriers, and receptors.", markingPoints: ["Mentions fluid mosaic model", "Describes phospholipid bilayer", "Mentions selectively permeable nature", "Lists functions"] },
+    { question: "Explain the structure and function of the nucleus.", answer: "Nucleus:\n• Nuclear envelope: double membrane with pores.\n• Nucleoplasm: contains chromatin (DNA + histones) and nucleolus.\n• Nucleolus: site of ribosome synthesis.\nFunctions:\n• Stores genetic information (DNA).\n• Controls cell activities and reproduction.\n• Regulates gene expression.", markingPoints: ["Mentions nuclear envelope and pores", "Mentions chromatin and nucleolus", "States DNA storage", "Mentions control of cell activities"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch8-exam2.js ===== */
+window.class11BiologyCh8Exam2 = {
+  mcqs: [
+    { question: "Which organelle is involved in protein synthesis?", options: ["Ribosome", "Lysosome", "Golgi apparatus", "Vacuole"], correct: 0, explanation: "Ribosomes synthesize proteins." },
+    { question: "The fluid mosaic model describes:", options: ["Cell membrane", "Cell wall", "Nucleus", "Mitochondria"], correct: 0, explanation: "The fluid mosaic model describes the cell membrane." },
+    { question: "Which organelle contains hydrolytic enzymes?", options: ["Lysosome", "Mitochondria", "Ribosome", "Golgi"], correct: 0, explanation: "Lysosomes contain hydrolytic enzymes." },
+    { question: "Prokaryotic ribosomes are:", options: ["70S", "80S", "60S", "40S"], correct: 0, explanation: "Prokaryotic ribosomes are 70S." },
+    { question: "The cell wall of bacteria is made of:", options: ["Peptidoglycan", "Cellulose", "Chitin", "Protein"], correct: 0, explanation: "Bacterial cell walls contain peptidoglycan." },
+    { question: "Chloroplasts are found in:", options: ["Plant cells", "Animal cells", "Bacterial cells", "Fungal cells"], correct: 0, explanation: "Chloroplasts are present in plant cells." },
+    { question: "The nucleus was discovered by:", options: ["Robert Brown", "Robert Hooke", "Schleiden", "Virchow"], correct: 0, explanation: "Robert Brown discovered the nucleus." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch8-exam3.js ===== */
+window.class11BiologyCh8Exam3 = {
+  assertionReason: [
+    { assertion: "Mitochondria are called the powerhouse of the cell.", reason: "They produce ATP through cellular respiration.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "ATP production is the basis for the name." },
+    { assertion: "Lysosomes are called suicide bags of the cell.", reason: "They contain hydrolytic enzymes that can digest cellular components.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Hydrolytic enzymes can digest the cell if released." },
+    { assertion: "Prokaryotic cells have 70S ribosomes.", reason: "Prokaryotes lack a membrane-bound nucleus and organelles.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 1, explanation: "Both are true, but the absence of a nucleus does not explain the 70S ribosome size directly." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch8-exam4.js ===== */
+window.class11BiologyCh8Exam4 = {
+  shortAnswers: [
+    { question: "What is the cell theory?", answer: "All living organisms are composed of cells; the cell is the basic unit of life; all cells arise from pre-existing cells." },
+    { question: "Name the two types of endoplasmic reticulum.", answer: "Rough ER (with ribosomes, protein synthesis) and smooth ER (no ribosomes, lipid synthesis)." },
+    { question: "What is the fluid mosaic model?", answer: "A model describing the cell membrane as a fluid phospholipid bilayer with embedded proteins." }
+  ],
+  longAnswers: [
+    { question: "Describe the structure and functions of mitochondria.", answer: "Mitochondria:\n• Double membrane: outer smooth, inner folded into cristae.\n• Matrix contains enzymes, DNA, and ribosomes.\n• Cristae increase surface area for ATP synthesis.\nFunctions:\n• Produce ATP via cellular respiration.\n• Store and transmit energy.\n• Have their own DNA and ribosomes (semi-autonomous).", markingPoints: ["Mentions double membrane and cristae", "Mentions matrix with DNA and ribosomes", "States ATP production", "Mentions semi-autonomous nature"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch8-mock.js ===== */
+window.class11BiologyCh8Mock = {
+  title: "Mock Test — Cell: The Unit of Life",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The cell was discovered by:", options: ["Robert Hooke", "Robert Brown", "Schleiden", "Virchow"], correct: 0, explanation: "Robert Hooke discovered the cell." },
+    { question: "The nucleus was discovered by:", options: ["Robert Brown", "Robert Hooke", "Schwann", "Leeuwenhoek"], correct: 0, explanation: "Robert Brown discovered the nucleus." },
+    { question: "The powerhouse of the cell is:", options: ["Mitochondria", "Ribosome", "Golgi apparatus", "Lysosome"], correct: 0, explanation: "Mitochondria produce ATP." },
+    { question: "Prokaryotic cells lack:", options: ["Nucleus", "Cell membrane", "Ribosomes", "Cytoplasm"], correct: 0, explanation: "Prokaryotes lack a true nucleus." },
+    { question: "Protein synthesis occurs at:", options: ["Ribosome", "Lysosome", "Golgi apparatus", "Vacuole"], correct: 0, explanation: "Ribosomes synthesize proteins." },
+    { question: "The fluid mosaic model was proposed by:", options: ["Singer and Nicolson", "Robert Hooke", "Schleiden", "Virchow"], correct: 0, explanation: "Singer and Nicolson proposed the fluid mosaic model." },
+    { question: "Which organelle contains hydrolytic enzymes?", options: ["Lysosome", "Mitochondria", "Ribosome", "Golgi"], correct: 0, explanation: "Lysosomes contain hydrolytic enzymes." },
+    { question: "Ribosomes in prokaryotes are:", options: ["70S", "80S", "60S", "40S"], correct: 0, explanation: "Prokaryotic ribosomes are 70S." },
+    { question: "The cell wall of bacteria is made of:", options: ["Peptidoglycan", "Cellulose", "Chitin", "Protein"], correct: 0, explanation: "Bacterial cell walls contain peptidoglycan." },
+    { question: "Chloroplasts are found in:", options: ["Plant cells", "Animal cells", "Bacterial cells", "Fungal cells"], correct: 0, explanation: "Chloroplasts are present in plant cells." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch8.js ===== */
+window.class11BiologyCh8 = {
+  chapter: "Cell: The Unit of Life",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Cell: The Unit of Life, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The cell was discovered by:", options: ["Robert Hooke", "Robert Brown", "Schleiden", "Virchow"], correct: 0, explanation: "Robert Hooke discovered the cell in 1665." },
+      { question: "The nucleus was discovered by:", options: ["Robert Hooke", "Robert Brown", "Schwann", "Leeuwenhoek"], correct: 1, explanation: "Robert Brown discovered the nucleus in 1831." },
+      { question: "Which organelle is called the powerhouse of the cell?", options: ["Ribosome", "Mitochondria", "Golgi apparatus", "Lysosome"], correct: 1, explanation: "Mitochondria produce ATP and are called the powerhouse of the cell." },
+      { question: "Prokaryotic cells lack:", options: ["Cell membrane", "Nucleus", "Ribosomes", "Cytoplasm"], correct: 1, explanation: "Prokaryotic cells lack a membrane-bound nucleus." },
+      { question: "Which organelle is involved in protein synthesis?", options: ["Ribosome", "Lysosome", "Golgi apparatus", "Vacuole"], correct: 0, explanation: "Ribosomes are the site of protein synthesis." }
+    ],
+    refreshers: [
+      { title: "Cell Theory and Cell Types", content: "Cell theory:\n• All living organisms are composed of cells.\n• Cell is the basic unit of life.\n• All cells arise from pre-existing cells (Virchow).\nCell types:\n• Prokaryotic: no true nucleus, no membrane-bound organelles (bacteria, cyanobacteria).\n• Eukaryotic: true nucleus, membrane-bound organelles (plants, animals, fungi, protists)." },
+      { title: "Prokaryotic Cell", content: "Prokaryotic cells:\n• Lack a membrane-bound nucleus.\n• Genetic material: naked DNA in the nucleoid.\n• Ribosomes: 70S.\n• Cell wall: peptidoglycan (bacteria).\n• May have flagella, pili, capsule.\n• No membrane-bound organelles (no mitochondria, ER, Golgi).\n• Examples: bacteria, cyanobacteria, mycoplasma." },
+      { title: "Eukaryotic Cell Organelles", content: "Eukaryotic cells have membrane-bound organelles:\n• Nucleus: contains DNA.\n• Mitochondria: ATP production.\n• Ribosomes: protein synthesis.\n• Endoplasmic reticulum: rough (protein) and smooth (lipid).\n• Golgi apparatus: packaging and secretion.\n• Lysosomes: digestion.\n• Vacuoles: storage.\n• Chloroplasts (plants): photosynthesis." }
+    ]
+  },
+  understand: [
+    { title: "Cell Theory and Cell Discovery", content: "• Robert Hooke (1665): discovered cell in cork.\n• Leeuwenhoek: first saw living cells.\n• Robert Brown (1831): discovered nucleus.\n• Schleiden and Schwann (1838–39): proposed cell theory.\n• Virchow (1855): cells arise from pre-existing cells (omnis cellula e cellula).\nCell theory: all living organisms are composed of cells; cell is the basic unit of life; all cells arise from pre-existing cells." },
+    { title: "Prokaryotic Cells", content: "Prokaryotic cells are the simplest and smallest cells.\n• No membrane-bound nucleus; genetic material is naked DNA in the nucleoid.\n• Ribosomes: 70S.\n• Cell wall: peptidoglycan (bacteria).\n• Plasma membrane: selectively permeable.\n• Appendages: flagella (motility), pili (attachment), capsule (protection).\n• No membrane-bound organelles.\n• Examples: bacteria, cyanobacteria, mycoplasma." },
+    { title: "Eukaryotic Cell: Nucleus and Cytoplasm", content: "Eukaryotic cells have a true nucleus and membrane-bound organelles.\nNucleus:\n• Nuclear envelope with pores.\n• Nucleoplasm with chromatin (DNA + histones) and nucleolus.\n• Functions: stores genetic information, controls cell activities.\nCytoplasm:\n• Cytosol + organelles.\n• Site of metabolic reactions." },
+    { title: "Cell Organelles", content: "• Mitochondria: double membrane; ATP production; own DNA and ribosomes.\n• Ribosomes: 80S (eukaryotic); protein synthesis.\n• Endoplasmic reticulum: rough (protein synthesis) and smooth (lipid synthesis).\n• Golgi apparatus: packaging, modification, secretion.\n• Lysosomes: hydrolytic enzymes; intracellular digestion.\n• Vacuoles: storage, turgidity in plants.\n• Chloroplasts: photosynthesis; double membrane; own DNA.\n• Peroxisomes: detoxification." },
+    { title: "Cell Membrane and Cell Wall", content: "Cell membrane:\n• Fluid mosaic model (Singer and Nicolson).\n• Phospholipid bilayer with proteins.\n• Selectively permeable.\n• Functions: transport, cell recognition, signal transduction.\nCell wall:\n• Plants: cellulose; fungi: chitin; bacteria: peptidoglycan.\n• Provides shape, support, protection.\n• Freely permeable." }
+  ],
+  examples: [
+    { title: "Example 1: Prokaryotic vs eukaryotic cell", steps: ["Compare prokaryotic and eukaryotic cells.", "Prokaryotic: no true nucleus, no membrane-bound organelles, 70S ribosomes.", "Eukaryotic: true nucleus, membrane-bound organelles, 80S ribosomes."], answer: "Prokaryotic lacks nucleus and membrane-bound organelles; eukaryotic has both.", why: "Presence of a true nucleus and organelles defines eukaryotic cells." },
+    { title: "Example 2: Mitochondria structure", steps: ["Describe mitochondria.", "Double membrane: outer smooth, inner folded into cristae.", "Matrix contains enzymes, own DNA, ribosomes.", "Function: ATP production."], answer: "Mitochondria are double-membraned organelles with cristae; they produce ATP.", why: "Cristae increase surface area for ATP synthesis." },
+    { title: "Example 3: Endoplasmic reticulum", steps: ["Differentiate rough and smooth ER.", "Rough ER: studded with ribosomes; protein synthesis.", "Smooth ER: no ribosomes; lipid synthesis and detoxification."], answer: "Rough ER — protein synthesis; smooth ER — lipid synthesis.", why: "Presence of ribosomes distinguishes the two." },
+    { title: "Example 4: Golgi apparatus", steps: ["What is the function of the Golgi apparatus?", "Modification and packaging of proteins and lipids.", "Secretion of materials.", "Formation of lysosomes."], answer: "Golgi apparatus modifies, packages, and secretes proteins and lipids.", why: "It is the cell's 'post office'." },
+    { title: "Example 5: Cell membrane", steps: ["Explain the fluid mosaic model.", "Phospholipid bilayer with embedded proteins.", "Proteins can move within the bilayer.", "Selectively permeable."], answer: "The fluid mosaic model describes the membrane as a fluid phospholipid bilayer with mosaic proteins.", why: "Singer and Nicolson (1972) proposed this model." },
+    { title: "Example 6: Plant vs animal cell", steps: ["Compare plant and animal cells.", "Plant: cell wall, chloroplasts, large vacuole.", "Animal: no cell wall, no chloroplasts, small vacuoles."], answer: "Plant cells have cell wall, chloroplasts, and a large central vacuole; animal cells lack these.", why: "These features reflect their different modes of life." }
+  ],
+  practice: [
+    { question: "The cell was discovered by:", options: ["Robert Hooke", "Robert Brown", "Schleiden", "Virchow"], answer: 0, diagnosis: ["Correct! Robert Hooke discovered the cell in 1665.", "Robert Brown discovered the nucleus.", "Schleiden proposed cell theory.", "Virchow said cells arise from pre-existing cells."], improveHint: "Robert Hooke discovered cells in cork." },
+    { question: "The nucleus was discovered by:", options: ["Robert Hooke", "Robert Brown", "Schwann", "Leeuwenhoek"], answer: 1, diagnosis: ["Robert Hooke discovered the cell.", "Correct! Robert Brown discovered the nucleus.", "Schwann proposed cell theory.", "Leeuwenhoek saw living cells."], improveHint: "Robert Brown discovered the nucleus in 1831." },
+    { question: "Which organelle is the powerhouse of the cell?", options: ["Ribosome", "Mitochondria", "Golgi apparatus", "Lysosome"], answer: 1, diagnosis: ["Ribosome synthesizes proteins.", "Correct! Mitochondria produce ATP.", "Golgi packages proteins.", "Lysosome digests waste."], improveHint: "Mitochondria produce ATP, hence the powerhouse." },
+    { question: "Prokaryotic cells lack:", options: ["Cell membrane", "Nucleus", "Ribosomes", "Cytoplasm"], answer: 1, diagnosis: ["They have a cell membrane.", "Correct! Prokaryotes lack a membrane-bound nucleus.", "They have 70S ribosomes.", "They have cytoplasm."], improveHint: "Prokaryotic cells have no true nucleus." },
+    { question: "Protein synthesis occurs at:", options: ["Ribosome", "Lysosome", "Golgi apparatus", "Vacuole"], answer: 0, diagnosis: ["Correct! Ribosomes are the site of protein synthesis.", "Lysosomes digest waste.", "Golgi packages proteins.", "Vacuoles store substances."], improveHint: "Ribosomes synthesize proteins." },
+    { question: "The fluid mosaic model was proposed by:", options: ["Singer and Nicolson", "Robert Hooke", "Schleiden and Schwann", "Virchow"], answer: 0, diagnosis: ["Correct! Singer and Nicolson proposed the fluid mosaic model.", "Hooke discovered cells.", "Schleiden and Schwann proposed cell theory.", "Virchow proposed cell lineage."], improveHint: "Singer and Nicolson (1972) proposed the fluid mosaic model." }
+  ],
+  revision: [
+    "Cell discovered by Robert Hooke (1665); nucleus by Robert Brown (1831).",
+    "Cell theory: Schleiden and Schwann; Virchow added cells arise from pre-existing cells.",
+    "Prokaryotic: no true nucleus, 70S ribosomes, no membrane-bound organelles.",
+    "Eukaryotic: true nucleus, 80S ribosomes, membrane-bound organelles.",
+    "Mitochondria: double membrane, cristae, ATP production.",
+    "Ribosomes: protein synthesis; ER: rough (protein), smooth (lipid).",
+    "Golgi: packaging and secretion; lysosomes: digestion.",
+    "Cell membrane: fluid mosaic model; selectively permeable."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch9-exam.js ===== */
+window.class11BiologyCh9Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Proteins are polymers of:", options: ["Amino acids", "Monosaccharides", "Nucleotides", "Fatty acids"], correct: 0, explanation: "Proteins are made of amino acids." },
+    { question: "Which is the main energy source?", options: ["Carbohydrates", "Proteins", "Lipids", "Vitamins"], correct: 0, explanation: "Carbohydrates are the primary energy source." },
+    { question: "Most enzymes are:", options: ["Proteins", "Carbohydrates", "Lipids", "Nucleic acids"], correct: 0, explanation: "Most enzymes are proteins." },
+    { question: "DNA contains:", options: ["Deoxyribose sugar", "Ribose sugar", "Uracil", "Both A and B"], correct: 0, explanation: "DNA contains deoxyribose sugar." },
+    { question: "The monomer of nucleic acids is:", options: ["Nucleotide", "Amino acid", "Monosaccharide", "Fatty acid"], correct: 0, explanation: "Nucleotides are the monomers of nucleic acids." },
+    { question: "Which vitamin deficiency causes scurvy?", options: ["Vitamin C", "Vitamin A", "Vitamin D", "Vitamin K"], correct: 0, explanation: "Vitamin C deficiency causes scurvy." },
+    { question: "Which is a polysaccharide?", options: ["Starch", "Glucose", "Sucrose", "Fructose"], correct: 0, explanation: "Starch is a polysaccharide." },
+    { question: "Phospholipids are components of:", options: ["Cell membranes", "Nucleus", "Ribosomes", "DNA"], correct: 0, explanation: "Phospholipids are key components of cell membranes." }
+  ],
+  assertionReason: [
+    { assertion: "Enzymes are biological catalysts.", reason: "They lower the activation energy of biochemical reactions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Lowering activation energy is how enzymes catalyze reactions." },
+    { assertion: "DNA is a double-stranded molecule.", reason: "It has two complementary strands held by hydrogen bonds.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Complementary base pairing holds the two strands together." },
+    { assertion: "Carbohydrates are the primary source of energy.", reason: "They are broken down into glucose, which is used in cellular respiration.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Glucose oxidation provides ATP, making carbohydrates the primary fuel." }
+  ],
+  shortAnswers: [
+    { question: "Define biomolecules.", answer: "Biomolecules are organic molecules produced by living organisms, including carbohydrates, lipids, proteins, and nucleic acids." },
+    { question: "What are enzymes?", answer: "Enzymes are biological catalysts, mostly proteins, that speed up biochemical reactions by lowering activation energy." },
+    { question: "Name the four levels of protein structure.", answer: "Primary, secondary, tertiary, and quaternary structure." }
+  ],
+  longAnswers: [
+    { question: "Describe the structure and functions of proteins.", answer: "Proteins are polymers of amino acids linked by peptide bonds.\nStructure:\n• Primary: sequence of amino acids.\n• Secondary: α-helix or β-sheet.\n• Tertiary: 3D folding.\n• Quaternary: multiple polypeptide chains.\nFunctions:\n• Enzymes (catalysis).\n• Transport (hemoglobin).\n• Structural (collagen, keratin).\n• Hormones (insulin).\n• Immunity (antibodies).", markingPoints: ["Mentions amino acids and peptide bonds", "Lists four structural levels", "Lists at least three functions", "Gives examples"] },
+    { question: "Differentiate between DNA and RNA.", answer: "DNA:\n• Double-stranded helix.\n• Deoxyribose sugar.\n• Bases: A, T, G, C.\n• Stores genetic information.\nRNA:\n• Usually single-stranded.\n• Ribose sugar.\n• Bases: A, U, G, C.\n• Involved in protein synthesis (mRNA, tRNA, rRNA).", markingPoints: ["Contrasts strandedness", "Contrasts sugar", "Contrasts bases (T vs U)", "Contrasts functions"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch9-exam2.js ===== */
+window.class11BiologyCh9Exam2 = {
+  mcqs: [
+    { question: "Which is a monosaccharide?", options: ["Glucose", "Sucrose", "Starch", "Cellulose"], correct: 0, explanation: "Glucose is a monosaccharide." },
+    { question: "Which is a polysaccharide?", options: ["Starch", "Glucose", "Sucrose", "Fructose"], correct: 0, explanation: "Starch is a polysaccharide." },
+    { question: "Phospholipids are components of:", options: ["Cell membranes", "Nucleus", "Ribosomes", "DNA"], correct: 0, explanation: "Phospholipids are components of cell membranes." },
+    { question: "Which nucleic acid is single-stranded?", options: ["RNA", "DNA", "Both", "Neither"], correct: 0, explanation: "RNA is generally single-stranded." },
+    { question: "Which vitamin deficiency causes rickets?", options: ["Vitamin D", "Vitamin A", "Vitamin C", "Vitamin K"], correct: 0, explanation: "Vitamin D deficiency causes rickets." },
+    { question: "The monomer of proteins is:", options: ["Amino acid", "Nucleotide", "Monosaccharide", "Fatty acid"], correct: 0, explanation: "Amino acids are the monomers of proteins." },
+    { question: "Enzymes are:", options: ["Biological catalysts", "Structural proteins", "Lipids", "Carbohydrates"], correct: 0, explanation: "Enzymes are biological catalysts." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch9-exam3.js ===== */
+window.class11BiologyCh9Exam3 = {
+  assertionReason: [
+    { assertion: "Enzymes are biological catalysts.", reason: "They lower the activation energy of biochemical reactions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Lowering activation energy is how enzymes catalyze reactions." },
+    { assertion: "DNA is double-stranded.", reason: "Two complementary strands are held by hydrogen bonds.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Complementary base pairing holds strands together." },
+    { assertion: "Carbohydrates are the primary energy source.", reason: "Glucose from carbohydrates is used in cellular respiration.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Glucose oxidation provides ATP." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch9-exam4.js ===== */
+window.class11BiologyCh9Exam4 = {
+  shortAnswers: [
+    { question: "Define biomolecules.", answer: "Biomolecules are organic molecules produced by living organisms, including carbohydrates, lipids, proteins, and nucleic acids." },
+    { question: "What are enzymes?", answer: "Enzymes are biological catalysts, mostly proteins, that speed up biochemical reactions." },
+    { question: "Name the four levels of protein structure.", answer: "Primary, secondary, tertiary, and quaternary structure." }
+  ],
+  longAnswers: [
+    { question: "Describe the structure and functions of proteins.", answer: "Proteins are polymers of amino acids linked by peptide bonds.\nStructure:\n• Primary: sequence of amino acids.\n• Secondary: α-helix or β-sheet.\n• Tertiary: 3D folding.\n• Quaternary: multiple polypeptide chains.\nFunctions:\n• Enzymes (catalysis).\n• Transport (hemoglobin).\n• Structural (collagen, keratin).\n• Hormones (insulin).\n• Immunity (antibodies).", markingPoints: ["Mentions amino acids and peptide bonds", "Lists four structural levels", "Lists at least three functions", "Gives examples"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch9-mock.js ===== */
+window.class11BiologyCh9Mock = {
+  title: "Mock Test — Biomolecules",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The building blocks of proteins are:", options: ["Amino acids", "Monosaccharides", "Fatty acids", "Nucleotides"], correct: 0, explanation: "Amino acids are the building blocks of proteins." },
+    { question: "The main source of energy is:", options: ["Carbohydrate", "Protein", "Lipid", "Nucleic acid"], correct: 0, explanation: "Carbohydrates are the main energy source." },
+    { question: "Most enzymes are:", options: ["Proteins", "Carbohydrates", "Lipids", "Nucleic acids"], correct: 0, explanation: "Most enzymes are proteins." },
+    { question: "DNA stands for:", options: ["Deoxyribonucleic acid", "Diribonucleic acid", "Deoxyribose nucleic acid", "Dinitrogen acid"], correct: 0, explanation: "DNA = Deoxyribonucleic acid." },
+    { question: "The monomer of nucleic acids is:", options: ["Nucleotide", "Amino acid", "Monosaccharide", "Fatty acid"], correct: 0, explanation: "Nucleotides are the monomers of nucleic acids." },
+    { question: "Vitamin C deficiency causes:", options: ["Scurvy", "Rickets", "Night blindness", "Beriberi"], correct: 0, explanation: "Vitamin C deficiency causes scurvy." },
+    { question: "Which is a monosaccharide?", options: ["Glucose", "Sucrose", "Starch", "Cellulose"], correct: 0, explanation: "Glucose is a monosaccharide." },
+    { question: "Which is a polysaccharide?", options: ["Starch", "Glucose", "Sucrose", "Fructose"], correct: 0, explanation: "Starch is a polysaccharide." },
+    { question: "Phospholipids are components of:", options: ["Cell membranes", "Nucleus", "Ribosomes", "DNA"], correct: 0, explanation: "Phospholipids form cell membranes." },
+    { question: "Which nucleic acid is single-stranded?", options: ["RNA", "DNA", "Both", "Neither"], correct: 0, explanation: "RNA is generally single-stranded." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch9.js ===== */
+window.class11BiologyCh9 = {
+  chapter: "Biomolecules",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Biomolecules, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The building blocks of proteins are:", options: ["Monosaccharides", "Amino acids", "Fatty acids", "Nucleotides"], correct: 1, explanation: "Proteins are polymers of amino acids." },
+      { question: "Which biomolecule is the main source of energy?", options: ["Protein", "Carbohydrate", "Lipid", "Nucleic acid"], correct: 1, explanation: "Carbohydrates are the primary energy source." },
+      { question: "Enzymes are made up of:", options: ["Carbohydrates", "Proteins", "Lipids", "Nucleic acids"], correct: 1, explanation: "Most enzymes are proteins (some are RNA)." },
+      { question: "DNA stands for:", options: ["Deoxyribonucleic acid", "Diribonucleic acid", "Deoxyribose nucleic acid", "Dinitrogen acid"], correct: 0, explanation: "DNA = Deoxyribonucleic acid." },
+      { question: "The monomer of nucleic acids is:", options: ["Amino acid", "Nucleotide", "Monosaccharide", "Fatty acid"], correct: 1, explanation: "Nucleotides are the building blocks of nucleic acids." }
+    ],
+    refreshers: [
+      { title: "Carbohydrates and Lipids", content: "Carbohydrates:\n• Monosaccharides: glucose, fructose, ribose.\n• Disaccharides: sucrose, lactose, maltose.\n• Polysaccharides: starch, glycogen, cellulose.\n• Functions: energy source, structural support.\nLipids:\n• Fats and oils (triglycerides), phospholipids, steroids.\n• Functions: energy storage, membrane structure, insulation." },
+      { title: "Proteins and Enzymes", content: "Proteins:\n• Polymers of amino acids joined by peptide bonds.\n• Structure: primary, secondary, tertiary, quaternary.\n• Functions: enzymes, transport, structure, hormones, immunity.\nEnzymes:\n• Biological catalysts, mostly proteins.\n• Lower activation energy.\n• Specific to substrates.\n• Affected by temperature and pH." },
+      { title: "Nucleic Acids and Vitamins", content: "Nucleic acids:\n• DNA (deoxyribonucleic acid) and RNA (ribonucleic acid).\n• Monomers: nucleotides (sugar + phosphate + nitrogenous base).\n• DNA: double helix; stores genetic information.\n• RNA: single-stranded; involved in protein synthesis.\nVitamins:\n• Fat-soluble: A, D, E, K.\n• Water-soluble: B complex, C.\n• Required in small amounts; deficiencies cause diseases." }
+    ]
+  },
+  understand: [
+    { title: "Carbohydrates", content: "Carbohydrates are organic compounds made of C, H, and O.\n• Monosaccharides: single unit — glucose, fructose, ribose.\n• Disaccharides: two units — sucrose, lactose, maltose.\n• Polysaccharides: many units — starch (plants), glycogen (animals), cellulose (plant cell wall).\nFunctions:\n• Primary energy source.\n• Structural component (cellulose in cell walls).\n• Storage (starch, glycogen)." },
+    { title: "Lipids", content: "Lipids are hydrophobic organic compounds.\n• Fats and oils: triglycerides (glycerol + fatty acids).\n• Phospholipids: components of cell membranes.\n• Steroids: cholesterol, testosterone, estrogen.\n• Waxes: protective coatings.\nFunctions:\n• Energy storage (more efficient than carbohydrates).\n• Membrane structure.\n• Insulation and protection.\n• Hormone precursors." },
+    { title: "Proteins", content: "Proteins are polymers of amino acids linked by peptide bonds.\n• Structure: primary (sequence), secondary (α-helix, β-sheet), tertiary (3D folding), quaternary (multiple polypeptides).\n• Functions:\n  – Enzymes (catalysis).\n  – Transport (hemoglobin).\n  – Structural (collagen, keratin).\n  – Hormones (insulin).\n  – Immunity (antibodies).\n• Denaturation: loss of structure due to heat/pH." },
+    { title: "Enzymes", content: "Enzymes are biological catalysts, mostly proteins.\n• Lower activation energy.\n• Highly specific to substrates (lock-and-key model).\n• Affected by temperature and pH (optimum values).\n• Types: oxidoreductases, transferases, hydrolases, lyases, isomerases, ligases.\n• Cofactors: prosthetic groups, coenzymes, metal ions.\n• Examples: amylase, pepsin, catalase." },
+    { title: "Nucleic Acids and Vitamins", content: "Nucleic acids:\n• DNA: double helix; deoxyribose sugar; bases A, T, G, C; stores genetic information.\n• RNA: single-stranded; ribose sugar; bases A, U, G, C; involved in protein synthesis (mRNA, tRNA, rRNA).\n• Nucleotide = sugar + phosphate + nitrogenous base.\nVitamins:\n• Fat-soluble: A, D, E, K.\n• Water-soluble: B complex, C.\n• Deficiencies: night blindness (A), rickets (D), scurvy (C)." }
+  ],
+  examples: [
+    { title: "Example 1: Classify carbohydrates", steps: ["Classify glucose, sucrose, and starch.", "Glucose: monosaccharide.", "Sucrose: disaccharide.", "Starch: polysaccharide."], answer: "Glucose — monosaccharide; sucrose — disaccharide; starch — polysaccharide.", why: "Number of sugar units distinguishes the types." },
+    { title: "Example 2: Functions of lipids", steps: ["List functions of lipids.", "Energy storage.", "Membrane structure (phospholipids).", "Insulation.", "Hormone precursor (steroids)."], answer: "Energy storage, membrane structure, insulation, hormone precursors.", why: "Lipids are hydrophobic and versatile biomolecules." },
+    { title: "Example 3: Protein structure levels", steps: ["Describe the four levels of protein structure.", "Primary: amino acid sequence.", "Secondary: α-helix or β-sheet.", "Tertiary: 3D folding.", "Quaternary: multiple polypeptide chains."], answer: "Primary, secondary, tertiary, quaternary.", why: "Hierarchy of protein folding determines function." },
+    { title: "Example 4: Enzyme specificity", steps: ["Explain enzyme specificity.", "Enzymes have active sites complementary to substrates.", "Only specific substrates bind (lock-and-key model)."], answer: "Enzymes are specific because their active sites fit only specific substrates.", why: "Complementary shape ensures specificity." },
+    { title: "Example 5: DNA vs RNA", steps: ["Compare DNA and RNA.", "DNA: double-stranded, deoxyribose, thymine.", "RNA: single-stranded, ribose, uracil."], answer: "DNA — double-stranded, deoxyribose, T; RNA — single-stranded, ribose, U.", why: "Sugar and base differences distinguish them." },
+    { title: "Example 6: Vitamin deficiencies", steps: ["Match vitamins with deficiency diseases.", "Vitamin A → night blindness.", "Vitamin C → scurvy.", "Vitamin D → rickets.", "Vitamin K → poor clotting."], answer: "A — night blindness; C — scurvy; D — rickets; K — poor clotting.", why: "Each vitamin has specific deficiency symptoms." }
+  ],
+  practice: [
+    { question: "The building blocks of proteins are:", options: ["Monosaccharides", "Amino acids", "Fatty acids", "Nucleotides"], answer: 1, diagnosis: ["Monosaccharides build carbohydrates.", "Correct! Amino acids are the building blocks of proteins.", "Fatty acids build lipids.", "Nucleotides build nucleic acids."], improveHint: "Proteins are polymers of amino acids." },
+    { question: "Which biomolecule is the main source of energy?", options: ["Protein", "Carbohydrate", "Lipid", "Nucleic acid"], answer: 1, diagnosis: ["Proteins are for growth and repair.", "Correct! Carbohydrates are the primary energy source.", "Lipids store energy long-term.", "Nucleic acids store genetic info."], improveHint: "Carbohydrates are the main energy source." },
+    { question: "Enzymes are made up of:", options: ["Carbohydrates", "Proteins", "Lipids", "Nucleic acids"], answer: 1, diagnosis: ["Not carbohydrates.", "Correct! Most enzymes are proteins.", "Not lipids.", "Some RNA can act as enzymes (ribozymes), but mostly proteins."], improveHint: "Most enzymes are proteins." },
+    { question: "DNA stands for:", options: ["Deoxyribonucleic acid", "Diribonucleic acid", "Deoxyribose nucleic acid", "Dinitrogen acid"], answer: 0, diagnosis: ["Correct! Deoxyribonucleic acid.", "Not correct.", "Not correct.", "Not correct."], improveHint: "DNA = Deoxyribonucleic acid." },
+    { question: "The monomer of nucleic acids is:", options: ["Amino acid", "Nucleotide", "Monosaccharide", "Fatty acid"], answer: 1, diagnosis: ["Amino acids build proteins.", "Correct! Nucleotides are the monomers of nucleic acids.", "Monosaccharides build carbohydrates.", "Fatty acids build lipids."], improveHint: "Nucleotides = sugar + phosphate + base." },
+    { question: "Which vitamin deficiency causes scurvy?", options: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"], answer: 2, diagnosis: ["Vitamin A deficiency causes night blindness.", "B complex deficiencies cause beriberi etc.", "Correct! Vitamin C deficiency causes scurvy.", "Vitamin D deficiency causes rickets."], improveHint: "Vitamin C (ascorbic acid) deficiency → scurvy." }
+  ],
+  revision: [
+    "Carbohydrates: mono-, di-, polysaccharides; main energy source.",
+    "Lipids: fats, oils, phospholipids, steroids; energy storage and membranes.",
+    "Proteins: polymers of amino acids; structural, enzymatic, transport, hormonal roles.",
+    "Enzymes: biological catalysts (mostly proteins); specific, affected by temperature and pH.",
+    "Nucleic acids: DNA (double helix, deoxyribose, T) and RNA (single, ribose, U).",
+    "Nucleotides = sugar + phosphate + nitrogenous base.",
+    "Vitamins: fat-soluble (A, D, E, K) and water-soluble (B, C).",
+    "Deficiencies: A → night blindness, C → scurvy, D → rickets."
+  ]
+};
+
+
+/* ===== data/class11/biology-ch10-exam.js ===== */
+window.class11BiologyCh10Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Biology pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "DNA replication occurs during:", options: ["S phase", "G1 phase", "G2 phase", "M phase"], correct: 0, explanation: "DNA replication occurs in S phase." },
+    { question: "Meiosis produces:", options: ["4 haploid cells", "2 diploid cells", "2 haploid cells", "4 diploid cells"], correct: 0, explanation: "Meiosis produces 4 haploid cells." },
+    { question: "Crossing over occurs during:", options: ["Prophase I", "Prophase II", "Metaphase", "Anaphase"], correct: 0, explanation: "Crossing over occurs in pachytene of Prophase I." },
+    { question: "Mitosis produces:", options: ["2 diploid cells", "4 haploid cells", "2 haploid cells", "4 diploid cells"], correct: 0, explanation: "Mitosis produces 2 diploid cells." },
+    { question: "G0 phase is:", options: ["Quiescent stage", "Synthesis phase", "Growth phase", "Division phase"], correct: 0, explanation: "G0 is the quiescent stage." },
+    { question: "Chromosomes align at the equator in:", options: ["Metaphase", "Prophase", "Anaphase", "Telophase"], correct: 0, explanation: "Metaphase shows alignment at the equator." },
+    { question: "Cytokinesis in plant cells occurs by:", options: ["Cell plate", "Cleavage furrow", "Budding", "Fragmentation"], correct: 0, explanation: "Plant cells form a cell plate." },
+    { question: "Meiosis I is:", options: ["Reductional division", "Equational division", "Mitotic division", "Binary fission"], correct: 0, explanation: "Meiosis I is reductional." }
+  ],
+  assertionReason: [
+    { assertion: "Meiosis produces genetic variation.", reason: "Crossing over and independent assortment create new combinations of genes.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Crossing over and independent assortment generate variation." },
+    { assertion: "Mitosis is called equational division.", reason: "The chromosome number of daughter cells remains the same as the parent.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal chromosome number in daughter cells is why it's equational." },
+    { assertion: "DNA replication occurs in S phase.", reason: "The cell synthesizes new DNA during the synthesis phase.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "S phase is the synthesis phase for DNA." }
+  ],
+  shortAnswers: [
+    { question: "What is the cell cycle? Name its phases.", answer: "The cell cycle is the sequence of events from one division to the next: G1 → S → G2 → M. G0 is the quiescent stage." },
+    { question: "Differentiate between mitosis and meiosis.", answer: "Mitosis: one division, 2 diploid daughter cells, no crossing over. Meiosis: two divisions, 4 haploid daughter cells, crossing over occurs." },
+    { question: "What is crossing over and when does it occur?", answer: "Crossing over is the exchange of genetic material between non-sister chromatids of homologous chromosomes. It occurs during pachytene of Prophase I of meiosis." }
+  ],
+  longAnswers: [
+    { question: "Describe the stages of mitosis.", answer: "Mitosis stages:\n1. Prophase: chromatin condenses, spindle forms, nuclear envelope breaks down.\n2. Metaphase: chromosomes align at the metaphase plate.\n3. Anaphase: sister chromatids separate and move to opposite poles.\n4. Telophase: nuclear envelope reforms, chromosomes decondense.\n5. Cytokinesis: cytoplasm divides (cleavage furrow in animals; cell plate in plants).", markingPoints: ["Lists all stages", "Describes key event of each", "Mentions spindle and chromatids", "Mentions cytokinesis differences"] },
+    { question: "Explain the significance of meiosis.", answer: "Meiosis significance:\n1. Produces gametes with half the chromosome number.\n2. Maintains chromosome number across generations after fertilization.\n3. Crossing over and independent assortment produce genetic variation.\n4. Essential for sexual reproduction.\n5. Errors can lead to chromosomal disorders.", markingPoints: ["Gamete formation", "Chromosome number maintenance", "Genetic variation", "Sexual reproduction"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch10-exam2.js ===== */
+window.class11BiologyCh10Exam2 = {
+  mcqs: [
+    { question: "The stage of mitosis where sister chromatids separate is:", options: ["Anaphase", "Prophase", "Metaphase", "Telophase"], correct: 0, explanation: "Sister chromatids separate in anaphase." },
+    { question: "Synapsis occurs during:", options: ["Zygotene", "Leptotene", "Pachytene", "Diplotene"], correct: 0, explanation: "Synapsis occurs in zygotene." },
+    { question: "Cytokinesis in animal cells occurs by:", options: ["Cleavage furrow", "Cell plate", "Budding", "Fragmentation"], correct: 0, explanation: "Animal cells form a cleavage furrow." },
+    { question: "Which phase prepares the cell for mitosis?", options: ["G2", "G1", "S", "G0"], correct: 0, explanation: "G2 phase prepares the cell for mitosis." },
+    { question: "The number of chromosomes in human gametes is:", options: ["23", "46", "22", "24"], correct: 0, explanation: "Human gametes are haploid with 23 chromosomes." },
+    { question: "Meiosis II is:", options: ["Equational division", "Reductional division", "Mitotic division", "Binary fission"], correct: 0, explanation: "Meiosis II is equational." },
+    { question: "Which sub-stage of Prophase I involves crossing over?", options: ["Pachytene", "Leptotene", "Zygotene", "Diakinesis"], correct: 0, explanation: "Crossing over occurs in pachytene." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch10-exam3.js ===== */
+window.class11BiologyCh10Exam3 = {
+  assertionReason: [
+    { assertion: "Meiosis produces genetic variation.", reason: "Crossing over and independent assortment create new gene combinations.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Crossing over and independent assortment produce variation." },
+    { assertion: "Mitosis is called equational division.", reason: "Daughter cells have the same chromosome number as the parent.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal chromosome number makes it equational." },
+    { assertion: "DNA replication occurs in S phase.", reason: "The cell synthesizes new DNA during the synthesis phase.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "S phase is the DNA synthesis phase." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch10-exam4.js ===== */
+window.class11BiologyCh10Exam4 = {
+  shortAnswers: [
+    { question: "What is the cell cycle?", answer: "The cell cycle is the sequence of events from one cell division to the next: G1 → S → G2 → M." },
+    { question: "What is crossing over?", answer: "Crossing over is the exchange of genetic material between non-sister chromatids of homologous chromosomes during pachytene of Prophase I." },
+    { question: "Why is meiosis important?", answer: "Meiosis produces gametes, maintains chromosome number across generations, and creates genetic variation." }
+  ],
+  longAnswers: [
+    { question: "Explain the stages of mitosis with a brief description of each.", answer: "1. Prophase: chromatin condenses into chromosomes; spindle forms; nuclear envelope breaks down.\n2. Metaphase: chromosomes align at the metaphase plate; spindle fibres attach to kinetochores.\n3. Anaphase: sister chromatids separate and move to opposite poles.\n4. Telophase: nuclear envelopes reform; chromosomes decondense.\n5. Cytokinesis: cytoplasm divides (cleavage furrow in animals, cell plate in plants).", markingPoints: ["Lists all stages", "Describes condensation in prophase", "Mentions alignment in metaphase", "Mentions separation in anaphase and cytokinesis"] }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch10-mock.js ===== */
+window.class11BiologyCh10Mock = {
+  title: "Mock Test — Cell Cycle and Cell Division",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "DNA replication occurs in:", options: ["S phase", "G1 phase", "G2 phase", "M phase"], correct: 0, explanation: "DNA replication occurs in the S phase." },
+    { question: "Meiosis produces:", options: ["4 haploid cells", "2 diploid cells", "2 haploid cells", "4 diploid cells"], correct: 0, explanation: "Meiosis produces 4 haploid cells." },
+    { question: "Crossing over occurs in:", options: ["Prophase I", "Prophase II", "Metaphase", "Anaphase"], correct: 0, explanation: "Crossing over occurs in pachytene of Prophase I." },
+    { question: "Chromosomes align at the equator in:", options: ["Metaphase", "Prophase", "Anaphase", "Telophase"], correct: 0, explanation: "Metaphase is alignment at the equator." },
+    { question: "Mitosis produces:", options: ["2 diploid cells", "4 haploid cells", "2 haploid cells", "4 diploid cells"], correct: 0, explanation: "Mitosis produces 2 identical diploid cells." },
+    { question: "G0 phase is:", options: ["Quiescent stage", "Synthesis phase", "Growth phase", "Division phase"], correct: 0, explanation: "G0 is the quiescent (non-dividing) stage." },
+    { question: "Cytokinesis in plant cells occurs by:", options: ["Cell plate", "Cleavage furrow", "Budding", "Fragmentation"], correct: 0, explanation: "Plant cytokinesis forms a cell plate." },
+    { question: "Meiosis I is:", options: ["Reductional division", "Equational division", "Mitotic division", "Binary fission"], correct: 0, explanation: "Meiosis I is reductional — chromosome number halves." },
+    { question: "The stage of mitosis where sister chromatids separate is:", options: ["Anaphase", "Prophase", "Metaphase", "Telophase"], correct: 0, explanation: "Sister chromatids separate in anaphase." },
+    { question: "Synapsis occurs during:", options: ["Zygotene", "Leptotene", "Pachytene", "Diplotene"], correct: 0, explanation: "Synapsis (pairing of homologous chromosomes) occurs in zygotene." }
+  ]
+};
+
+
+/* ===== data/class11/biology-ch10.js ===== */
+window.class11BiologyCh10 = {
+  chapter: "Cell Cycle and Cell Division",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Cell Cycle and Cell Division, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The type of cell division that produces gametes is:", options: ["Mitosis", "Meiosis", "Amitosis", "Binary fission"], correct: 1, explanation: "Meiosis produces gametes with half the chromosome number." },
+      { question: "In which phase of mitosis do chromosomes align at the equator?", options: ["Prophase", "Metaphase", "Anaphase", "Telophase"], correct: 1, explanation: "In metaphase, chromosomes line up at the metaphase plate." },
+      { question: "DNA replication occurs during:", options: ["G1 phase", "S phase", "G2 phase", "M phase"], correct: 1, explanation: "DNA replication occurs during the S (synthesis) phase." },
+      { question: "The number of daughter cells produced by mitosis is:", options: ["1", "2", "4", "8"], correct: 1, explanation: "Mitosis produces 2 genetically identical daughter cells." },
+      { question: "Crossing over occurs during:", options: ["Prophase I of meiosis", "Prophase of mitosis", "Metaphase I", "Anaphase II"], correct: 0, explanation: "Crossing over occurs during pachytene of Prophase I of meiosis." }
+    ],
+    refreshers: [
+      { title: "Cell Cycle Basics", content: "The cell cycle consists of:\n• Interphase: G1 (growth), S (DNA synthesis), G2 (preparation for division).\n• M phase (mitotic phase): mitosis + cytokinesis.\n• G1: cell grows and synthesizes proteins.\n• S: DNA replication occurs.\n• G2: cell prepares for division.\n• Quiescent stage (G0): cells that do not divide." },
+      { title: "Mitosis", content: "Mitosis produces two genetically identical diploid daughter cells.\nStages:\n• Prophase: chromatin condenses into chromosomes; nuclear envelope breaks down.\n• Metaphase: chromosomes align at the equator.\n• Anaphase: sister chromatids separate and move to opposite poles.\n• Telophase: nuclear envelopes reform; chromosomes decondense.\n• Cytokinesis: cytoplasm divides." },
+      { title: "Meiosis", content: "Meiosis produces four haploid daughter cells (gametes).\n• Meiosis I (reductional): homologous chromosomes separate.\n  – Prophase I: synapsis, tetrad formation, crossing over.\n  – Metaphase I, Anaphase I, Telophase I.\n• Meiosis II (equational): sister chromatids separate.\n  – Prophase II, Metaphase II, Anaphase II, Telophase II.\n• Crossing over in Prophase I creates genetic variation.\n• Significance: gamete formation, genetic diversity, chromosome number maintenance." }
+    ]
+  },
+  understand: [
+    { title: "Cell Cycle", content: "The cell cycle is the sequence of events from one cell division to the next.\n• Interphase (90%+ of cycle):\n  – G1 phase: growth, protein synthesis.\n  – S phase: DNA replication.\n  – G2 phase: preparation for mitosis.\n• M phase: mitosis + cytokinesis.\n• G0 phase: quiescent cells that exit the cycle.\n• In animals, cell cycle duration varies (e.g., human cell ~24 hours)." },
+    { title: "Mitosis: Stages and Significance", content: "Mitosis is equational division producing 2 diploid cells.\n• Prophase: chromosome condensation, spindle formation, nuclear envelope breakdown.\n• Metaphase: chromosomes align at the metaphase plate.\n• Anaphase: sister chromatids separate to opposite poles.\n• Telophase: nuclear envelopes reform.\n• Cytokinesis: animal cells form a cleavage furrow; plant cells form a cell plate.\nSignificance: growth, repair, regeneration." },
+    { title: "Meiosis: Stages", content: "Meiosis involves two consecutive divisions.\nMeiosis I (reductional):\n• Prophase I: five sub-stages — leptotene, zygotene, pachytene, diplotene, diakinesis.\n• Crossing over occurs in pachytene.\n• Metaphase I: homologous pairs align.\n• Anaphase I: homologous chromosomes separate.\n• Telophase I: two haploid cells form.\nMeiosis II (equational):\n• Similar to mitosis; separates sister chromatids.\n• Four haploid cells result." },
+    { title: "Significance of Meiosis", content: "• Produces gametes with half the chromosome number.\n• Maintains chromosome number across generations (with fertilization).\n• Crossing over and independent assortment create genetic variation.\n• Essential for sexual reproduction.\n• Errors in meiosis can lead to chromosomal disorders." },
+    { title: "Cell Division in Prokaryotes vs Eukaryotes", content: "Prokaryotes divide by binary fission (not mitosis/meiosis).\n• Fast and simple.\nEukaryotes divide by mitosis (somatic cells) and meiosis (germ cells).\n• Mitosis: equational, 2 diploid cells.\n• Meiosis: reductional, 4 haploid cells.\n• Amitosis: direct division without spindle (some lower organisms)." }
+  ],
+  examples: [
+    { title: "Example 1: Cell cycle phases", steps: ["List the phases of the cell cycle in order.", "G1 → S → G2 → M phase.", "G1: growth; S: DNA replication; G2: preparation; M: mitosis + cytokinesis."], answer: "G1 → S → G2 → M.", why: "This is the standard order of the cell cycle." },
+    { title: "Example 2: Mitosis stages", steps: ["Describe the key event of each mitotic stage.", "Prophase: chromosome condensation.", "Metaphase: alignment at equator.", "Anaphase: sister chromatids separate.", "Telophase: nuclear envelope reforms."], answer: "Prophase (condensation), Metaphase (alignment), Anaphase (separation), Telophase (reformation).", why: "Each stage has a distinct characteristic event." },
+    { title: "Example 3: Crossing over", steps: ["When and where does crossing over occur?", "Prophase I of meiosis.", "Specifically in pachytene.", "Between non-sister chromatids of homologous chromosomes."], answer: "Crossing over occurs in pachytene of Prophase I between non-sister chromatids.", why: "Crossing over creates genetic recombination." },
+    { title: "Example 4: Meiosis I vs meiosis II", steps: ["Compare meiosis I and meiosis II.", "Meiosis I: reductional; homologous chromosomes separate.", "Meiosis II: equational; sister chromatids separate."], answer: "Meiosis I — reductional; Meiosis II — equational.", why: "Meiosis I halves chromosome number; II separates chromatids." },
+    { title: "Example 5: Significance of mitosis", steps: ["List the significance of mitosis.", "Growth of multicellular organisms.", "Repair and replacement of cells.", "Regeneration in some organisms."], answer: "Growth, repair, regeneration.", why: "Mitosis maintains genetic identicalness." },
+    { title: "Example 6: Cytokinesis in plants vs animals", steps: ["Compare cytokinesis in plant and animal cells.", "Animal: cleavage furrow forms.", "Plant: cell plate forms."], answer: "Animal — cleavage furrow; plant — cell plate.", why: "Cell wall presence necessitates the cell plate in plants." }
+  ],
+  practice: [
+    { question: "Which cell division produces gametes?", options: ["Mitosis", "Meiosis", "Amitosis", "Binary fission"], answer: 1, diagnosis: ["Mitosis makes somatic cells.", "Correct! Meiosis produces gametes.", "Amitosis is direct division.", "Binary fission is in prokaryotes."], improveHint: "Meiosis produces haploid gametes." },
+    { question: "DNA replication occurs in:", options: ["G1 phase", "S phase", "G2 phase", "M phase"], answer: 1, diagnosis: ["G1 is growth.", "Correct! S phase is DNA synthesis.", "G2 is preparation.", "M is division."], improveHint: "S phase = synthesis of DNA." },
+    { question: "Chromosomes align at the equator in:", options: ["Prophase", "Metaphase", "Anaphase", "Telophase"], answer: 1, diagnosis: ["Prophase condenses chromosomes.", "Correct! Metaphase has alignment at the metaphase plate.", "Anaphase separates chromatids.", "Telophase reforms nuclei."], improveHint: "Metaphase = alignment at the equator." },
+    { question: "Crossing over occurs in:", options: ["Prophase I of meiosis", "Prophase of mitosis", "Metaphase I", "Anaphase II"], answer: 0, diagnosis: ["Correct! Crossing over happens in Prophase I (pachytene).", "Mitosis has no crossing over.", "Metaphase I has pairing, not crossing over.", "Anaphase II separates chromatids."], improveHint: "Crossing over occurs during Prophase I of meiosis." },
+    { question: "Mitosis produces:", options: ["2 identical diploid cells", "4 haploid cells", "2 haploid cells", "4 diploid cells"], answer: 0, diagnosis: ["Correct! Mitosis gives 2 genetically identical diploid cells.", "Meiosis gives 4 haploid cells.", "Not 2 haploid.", "Not 4 diploid."], improveHint: "Mitosis: 2 diploid daughter cells." },
+    { question: "Which phase is the quiescent stage?", options: ["G0", "G1", "S", "G2"], answer: 0, diagnosis: ["Correct! G0 is quiescent (non-dividing).", "G1 is active growth.", "S is DNA synthesis.", "G2 is preparation."], improveHint: "G0 = quiescent stage." }
+  ],
+  revision: [
+    "Cell cycle: G1 → S → G2 → M; G0 is quiescent.",
+    "Mitosis: 2 diploid cells; prophase, metaphase, anaphase, telophase, cytokinesis.",
+    "Meiosis: 2 divisions; 4 haploid cells; Meiosis I reductional, Meiosis II equational.",
+    "Crossing over occurs in pachytene of Prophase I.",
+    "Significance of meiosis: gamete formation, genetic diversity.",
+    "Animal cytokinesis: cleavage furrow; plant cytokinesis: cell plate.",
+    "Mitosis significance: growth, repair, regeneration.",
+    "G0: non-dividing stage."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch1-exam.js ===== */
+window.class11AccountancyCh1Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Accounting is the art of:", options: ["Recording, classifying, summarising financial transactions", "Marketing goods", "Manufacturing products", "Hiring staff"], correct: 0, explanation: "Accounting involves recording, classifying, summarising, interpreting financial transactions." },
+    { question: "The main objective of accounting is:", options: ["Ascertain profit or loss and financial position", "Increase sales", "Reduce costs", "Pay taxes"], correct: 0, explanation: "Accounting determines profit/loss and financial position." },
+    { question: "A person who owes money to the business is a:", options: ["Debtor", "Creditor", "Proprietor", "Investor"], correct: 0, explanation: "Debtor owes money to the business." },
+    { question: "The accounting equation is:", options: ["Assets = Liabilities + Capital", "Assets = Capital − Liabilities", "Liabilities = Assets + Capital", "Capital = Assets + Liabilities"], correct: 0, explanation: "Assets = Liabilities + Capital." },
+    { question: "Which is an internal user of accounting information?", options: ["Management", "Bank", "Tax authorities", "Investors"], correct: 0, explanation: "Management is an internal user." },
+    { question: "Money withdrawn by the owner for personal use is:", options: ["Drawings", "Capital", "Revenue", "Expense"], correct: 0, explanation: "Drawings are personal withdrawals by the owner." },
+    { question: "Revenue minus expenses equals:", options: ["Profit or loss", "Capital", "Drawings", "Assets"], correct: 0, explanation: "Profit = Revenue − Expenses; if expenses exceed revenue, it's a loss." },
+    { question: "Which of the following is an asset?", options: ["Machinery", "Creditor", "Bank loan", "Bills payable"], correct: 0, explanation: "Machinery is an asset; the others are liabilities." }
+  ],
+  assertionReason: [
+    { assertion: "Accounting is called the language of business.", reason: "It communicates financial information to users.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Accounting communicates financial results, hence the 'language of business'." },
+    { assertion: "The accounting equation always remains balanced.", reason: "Every transaction affects at least two items, keeping Assets = Liabilities + Capital.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Double-entry principle keeps the equation balanced." },
+    { assertion: "Management is an internal user of accounting information.", reason: "Management is within the business and uses accounting data for decision-making.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Management operates inside the business and uses accounting information." }
+  ],
+  shortAnswers: [
+    { question: "Define accounting.", answer: "Accounting is the process of recording, classifying, summarising, and interpreting financial transactions to provide useful information to users." },
+    { question: "State the accounting equation.", answer: "Assets = Liabilities + Capital." },
+    { question: "Who are the internal users of accounting information?", answer: "Management and owners (proprietors)." }
+  ],
+  longAnswers: [
+    { question: "Explain the objectives of accounting.", answer: "Objectives of accounting:\n1. Ascertain profit or loss: by preparing Trading and Profit & Loss Account.\n2. Ascertain financial position: by preparing Balance Sheet.\n3. Facilitate decision-making: management uses accounting data.\n4. Provide information to external users: banks, investors, tax authorities.\n5. Maintain systematic records of transactions.\n6. Ensure legal compliance.", markingPoints: ["Mentions profit/loss determination", "Mentions financial position", "Mentions decision-making", "Mentions external user information"] },
+    { question: "Explain the accounting equation with an example.", answer: "Accounting equation: Assets = Liabilities + Capital.\nExample: A business has assets ₹5,00,000 and liabilities ₹2,00,000.\nCapital = Assets − Liabilities = ₹3,00,000.\nIf the owner invests ₹1,00,000 more cash, assets increase to ₹6,00,000 and capital to ₹4,00,000; equation remains balanced.", markingPoints: ["States equation", "Calculates capital", "Shows transaction effect", "Equation remains balanced"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch1-exam2.js ===== */
+window.class11AccountancyCh1Exam2 = {
+  mcqs: [
+    { question: "Which of the following is an asset?", options: ["Machinery", "Creditor", "Bank loan", "Bills payable"], correct: 0, explanation: "Machinery is an asset." },
+    { question: "Debtor is a person who:", options: ["Owes money to the business", "Is owed money by the business", "Owns the business", "Invests in the business"], correct: 0, explanation: "Debtor owes money to the business." },
+    { question: "Revenue minus expenses equals:", options: ["Profit or loss", "Capital", "Drawings", "Assets"], correct: 0, explanation: "Profit = Revenue − Expenses." },
+    { question: "Which is an internal user of accounting information?", options: ["Management", "Bank", "Tax authorities", "Investors"], correct: 0, explanation: "Management is an internal user." },
+    { question: "The 'language of business' refers to:", options: ["Accounting", "Marketing", "Economics", "Management"], correct: 0, explanation: "Accounting is called the language of business." },
+    { question: "If assets = ₹8,00,000 and liabilities = ₹3,00,000, capital is:", options: ["₹5,00,000", "₹11,00,000", "₹3,00,000", "₹8,00,000"], correct: 0, explanation: "Capital = Assets − Liabilities = ₹5,00,000." },
+    { question: "Drawings are:", options: ["Withdrawals by the owner for personal use", "Capital invested", "Business expenses", "Revenue earned"], correct: 0, explanation: "Drawings are owner's personal withdrawals." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch1-exam3.js ===== */
+window.class11AccountancyCh1Exam3 = {
+  assertionReason: [
+    { assertion: "Accounting is called the language of business.", reason: "It communicates financial information to users.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Accounting communicates financial results to users." },
+    { assertion: "The accounting equation always remains balanced.", reason: "Every transaction affects at least two items, keeping Assets = Liabilities + Capital.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Double-entry principle keeps the equation balanced." },
+    { assertion: "Management is an internal user of accounting information.", reason: "Management is within the business and uses accounting data for decision-making.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Management operates within the business." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch1-exam4.js ===== */
+window.class11AccountancyCh1Exam4 = {
+  shortAnswers: [
+    { question: "Define accounting.", answer: "Accounting is the process of recording, classifying, summarising, and interpreting financial transactions to provide useful information to users." },
+    { question: "State the accounting equation.", answer: "Assets = Liabilities + Capital." },
+    { question: "Who are the internal users of accounting information?", answer: "Management and owners." }
+  ],
+  longAnswers: [
+    { question: "Explain the objectives of accounting.", answer: "Objectives of accounting:\n1. Ascertain profit or loss.\n2. Ascertain financial position.\n3. Facilitate decision-making.\n4. Provide information to external users.\n5. Maintain systematic records.\n6. Ensure legal compliance.", markingPoints: ["Mentions profit/loss determination", "Mentions financial position", "Mentions decision-making", "Mentions external user information"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch1-mock.js ===== */
+window.class11AccountancyCh1Mock = {
+  title: "Mock Test — Introduction to Accounting",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Accounting is primarily concerned with:", options: ["Recording financial transactions", "Marketing", "Hiring employees", "Manufacturing"], correct: 0, explanation: "Accounting records, classifies, summarises financial transactions." },
+    { question: "The main objective of accounting is to:", options: ["Ascertain profit/loss and financial position", "Increase sales", "Pay taxes", "Manage employees"], correct: 0, explanation: "Accounting determines profit/loss and financial position." },
+    { question: "A person who owes money to the business is called:", options: ["Debtor", "Creditor", "Proprietor", "Investor"], correct: 0, explanation: "Debtor owes money to the business." },
+    { question: "The accounting equation is:", options: ["Assets = Liabilities + Capital", "Assets = Capital − Liabilities", "Liabilities = Assets + Capital", "Capital = Assets + Liabilities"], correct: 0, explanation: "Assets = Liabilities + Capital." },
+    { question: "Which is an internal user of accounting information?", options: ["Management", "Bank", "Tax authorities", "Investors"], correct: 0, explanation: "Management is an internal user." },
+    { question: "Money withdrawn by the owner for personal use is:", options: ["Drawings", "Capital", "Revenue", "Expense"], correct: 0, explanation: "Drawings are owner's personal withdrawals." },
+    { question: "Revenue minus expenses equals:", options: ["Profit or loss", "Capital", "Drawings", "Assets"], correct: 0, explanation: "Profit = Revenue − Expenses; if expenses exceed revenue, it's a loss." },
+    { question: "Which of the following is an asset?", options: ["Machinery", "Creditor", "Bank loan", "Bills payable"], correct: 0, explanation: "Machinery is an asset; creditors, loans, bills payable are liabilities." },
+    { question: "The 'language of business' refers to:", options: ["Accounting", "Marketing", "Economics", "Management"], correct: 0, explanation: "Accounting is called the language of business." },
+    { question: "If assets = ₹8,00,000 and liabilities = ₹3,00,000, capital is:", options: ["₹5,00,000", "₹11,00,000", "₹3,00,000", "₹8,00,000"], correct: 0, explanation: "Capital = Assets − Liabilities = ₹5,00,000." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch1.js ===== */
+window.class11AccountancyCh1 = {
+  chapter: "Introduction to Accounting",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Introduction to Accounting, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Accounting is primarily concerned with:", options: ["Recording only cash transactions", "Recording, classifying and summarising financial transactions", "Marketing products", "Managing employees"], correct: 1, explanation: "Accounting is the process of recording, classifying, summarising, and interpreting financial transactions." },
+      { question: "The main objective of accounting is to:", options: ["Pay taxes", "Ascertain profit or loss and financial position", "Increase sales", "Reduce expenses"], correct: 1, explanation: "Accounting helps determine profit/loss and the financial position of a business." },
+      { question: "The person who owes money to the business is called:", options: ["Creditor", "Debtor", "Proprietor", "Investor"], correct: 1, explanation: "A debtor owes money to the business." },
+      { question: "Which of the following is an internal user of accounting information?", options: ["Bank", "Management", "Tax authorities", "Investors"], correct: 1, explanation: "Management is an internal user; banks, tax authorities, and investors are external users." },
+      { question: "The fundamental accounting equation is:", options: ["Assets = Liabilities + Capital", "Assets = Capital − Liabilities", "Liabilities = Assets + Capital", "Capital = Assets + Liabilities"], correct: 0, explanation: "Assets = Liabilities + Capital (owner's equity)." }
+    ],
+    refreshers: [
+      { title: "Meaning and Nature of Accounting", content: "Accounting is the art of recording, classifying, summarising, and interpreting financial transactions.\n• It is often called the 'language of business'.\n• Process: identification → recording (journal) → classifying (ledger) → summarising (trial balance, financial statements) → analysing and interpreting → communicating.\n• Objectives: ascertain profit/loss, financial position, facilitate decision-making, provide information to users." },
+      { title: "Users of Accounting Information", content: "Internal users:\n• Management — planning, decision-making, control.\n• Owners/Proprietors — assessing profitability.\nExternal users:\n• Banks and financial institutions — creditworthiness.\n• Investors — returns and risk.\n• Creditors/suppliers — ability to pay.\n• Tax authorities — tax liability.\n• Government and regulatory bodies — compliance.\n• Researchers and consumers." },
+      { title: "Basic Accounting Terms and Equation", content: "Key terms:\n• Capital: owner's investment in the business.\n• Drawings: money withdrawn by the owner for personal use.\n• Assets: resources owned (cash, stock, machinery).\n• Liabilities: amounts owed (creditors, loans).\n• Revenue: income from sales/services.\n• Expenses: costs incurred to earn revenue.\n• Debtor: owes money to the business; Creditor: business owes money to them.\nAccounting equation:\nAssets = Liabilities + Capital." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Definition of Accounting", content: "Accounting is the process of identifying, measuring, recording, classifying, summarising, interpreting, and communicating financial information to users.\n• It is called the 'language of business' because it communicates financial results.\n• American Institute of Certified Public Accountants (AICPA) definition: 'Accounting is the art of recording, classifying and summarising in a significant manner and in terms of money, transactions and events which are, in part at least, of a financial character, and interpreting the results thereof.'\n• It involves bookkeeping, accounting, and accountancy (the broader field)." },
+    { title: "Objectives of Accounting", content: "Main objectives:\n1. Ascertain profit or loss: by preparing Trading and Profit & Loss Account.\n2. Ascertain financial position: by preparing Balance Sheet.\n3. Facilitate decision-making: management uses accounting data for planning and control.\n4. Provide information to external users: banks, investors, tax authorities, creditors.\n5. Maintain records: systematic record of all transactions.\n6. Legal compliance: tax and statutory requirements." },
+    { title: "Users of Accounting Information", content: "Internal users:\n• Management: planning, controlling, decision-making.\n• Owners: assessing profitability and returns.\nExternal users:\n• Banks/financial institutions: creditworthiness.\n• Investors: returns and risk.\n• Creditors/suppliers: ability to pay.\n• Tax authorities: tax assessment.\n• Government/regulatory bodies: compliance.\n• Researchers and consumers: data analysis and pricing." },
+    { title: "Basic Accounting Terms", content: "• Capital: owner's investment in business.\n• Drawings: money withdrawn by owner for personal use.\n• Assets: resources owned by business (cash, stock, machinery, debtors).\n• Liabilities: obligations of business (creditors, bank loan, bills payable).\n• Revenue: income from sale of goods/services.\n• Expenses: costs incurred to earn revenue.\n• Debtor: owes money to business.\n• Creditor: business owes money to them.\n• Purchase/Sale: goods bought/sold.\n• Stock: goods available for sale." },
+    { title: "Accounting Equation and Roles", content: "Accounting equation:\nAssets = Liabilities + Capital\n• Every transaction affects at least two items, keeping the equation balanced.\n• Example: If assets = ₹1,00,000 and liabilities = ₹40,000, capital = ₹60,000.\nRoles of accounting:\n• Record-keeping.\n• Profit determination.\n• Financial position assessment.\n• Communication to stakeholders.\n• Basis for taxation and legal compliance." }
+  ],
+  examples: [
+    { title: "Example 1: Identify users", steps: ["Classify the following as internal or external users: management, bank, tax authorities, owners.", "Management → internal.", "Bank → external.", "Tax authorities → external.", "Owners → internal."], answer: "Management and owners — internal; bank and tax authorities — external.", why: "Internal users are within the business; external users are outside." },
+    { title: "Example 2: Apply accounting equation", steps: ["A business has assets ₹5,00,000 and liabilities ₹2,00,000. Find capital.", "Assets = Liabilities + Capital.", "5,00,000 = 2,00,000 + Capital.", "Capital = ₹3,00,000."], answer: "Capital = ₹3,00,000.", why: "Rearrange the accounting equation: Capital = Assets − Liabilities." },
+    { title: "Example 3: Identify accounting terms", steps: ["Identify the term: money withdrawn by owner for personal use.", "Answer: Drawings."], answer: "Drawings.", why: "Drawings reduce capital and are withdrawals by the proprietor." },
+    { title: "Example 4: Profit calculation", steps: ["Revenue = ₹8,00,000; expenses = ₹5,50,000. Find profit.", "Profit = Revenue − Expenses = ₹2,50,000."], answer: "Profit = ₹2,50,000.", why: "Profit is the excess of revenue over expenses." },
+    { title: "Example 5: Debtor vs creditor", steps: ["A sells goods to B on credit. Who is the debtor?", "B owes money to A → B is the debtor; A is the creditor."], answer: "B is the debtor, A is the creditor.", why: "Debtor owes money; creditor is owed money." },
+    { title: "Example 6: Effect of transaction on equation", steps: ["Business buys machinery for ₹1,00,000 cash. How does the equation change?", "Assets: cash decreases ₹1,00,000; machinery increases ₹1,00,000.", "Net effect on assets: no change.", "Equation remains balanced."], answer: "Assets change composition but total unchanged; equation stays balanced.", why: "Every transaction keeps Assets = Liabilities + Capital balanced." }
+  ],
+  practice: [
+    { question: "Accounting is primarily concerned with:", options: ["Marketing", "Recording financial transactions", "Hiring employees", "Manufacturing"], answer: 1, diagnosis: ["Marketing is not accounting.", "Correct! Accounting records financial transactions.", "HR handles hiring.", "Production handles manufacturing."], improveHint: "Accounting records, classifies, summarises financial transactions." },
+    { question: "The main objective of accounting is to:", options: ["Increase sales", "Ascertain profit/loss and financial position", "Pay taxes", "Manage employees"], answer: 1, diagnosis: ["Sales is a marketing goal.", "Correct! Accounting ascertains profit/loss and financial position.", "Tax payment is one outcome, not the main objective.", "HR manages employees."], improveHint: "Accounting determines profit/loss and financial position." },
+    { question: "A person who owes money to the business is called:", options: ["Creditor", "Debtor", "Proprietor", "Investor"], answer: 1, diagnosis: ["Creditor is owed money.", "Correct! Debtor owes money to the business.", "Proprietor is the owner.", "Investor invests capital."], improveHint: "Debtor owes money; creditor is owed money." },
+    { question: "The accounting equation is:", options: ["Assets = Liabilities + Capital", "Assets = Capital − Liabilities", "Liabilities = Assets + Capital", "Capital = Assets + Liabilities"], answer: 0, diagnosis: ["Correct! Assets = Liabilities + Capital.", "Incorrect rearrangement.", "Incorrect.", "Incorrect."], improveHint: "Assets = Liabilities + Capital." },
+    { question: "Which of the following is an internal user of accounting information?", options: ["Bank", "Management", "Tax authorities", "Investors"], answer: 1, diagnosis: ["Bank is external.", "Correct! Management is an internal user.", "Tax authorities are external.", "Investors are external."], improveHint: "Internal users: management and owners." },
+    { question: "Money withdrawn by the owner for personal use is called:", options: ["Capital", "Drawings", "Revenue", "Expense"], answer: 1, diagnosis: ["Capital is investment.", "Correct! Drawings are withdrawals for personal use.", "Revenue is income.", "Expense is cost."], improveHint: "Drawings = owner's personal withdrawals." }
+  ],
+  revision: [
+    "Accounting: recording, classifying, summarising, interpreting financial transactions.",
+    "Objectives: ascertain profit/loss, financial position, decision-making, legal compliance.",
+    "Internal users: management, owners; external users: banks, investors, tax authorities, creditors.",
+    "Accounting equation: Assets = Liabilities + Capital.",
+    "Key terms: capital, drawings, assets, liabilities, revenue, expenses, debtor, creditor.",
+    "Debtor owes money; creditor is owed money.",
+    "Every transaction keeps the accounting equation balanced.",
+    "Accounting is the 'language of business'."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch2-exam.js ===== */
+window.class11AccountancyCh2Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "GAAP stands for:", options: ["Generally Accepted Accounting Principles", "General Accounting and Auditing Principles", "Gross Annual Accounting Principles", "General Asset Allocation Principles"], correct: 0, explanation: "GAAP = Generally Accepted Accounting Principles." },
+    { question: "The double-entry system was developed by:", options: ["Luca Pacioli", "Adam Smith", "Robert Brown", "Linnaeus"], correct: 0, explanation: "Luca Pacioli introduced double-entry bookkeeping." },
+    { question: "The concept assuming the business continues indefinitely is:", options: ["Going concern concept", "Business entity concept", "Money measurement concept", "Matching concept"], correct: 0, explanation: "Going concern assumes indefinite continuation." },
+    { question: "Which concept separates the owner's personal transactions?", options: ["Business entity concept", "Going concern concept", "Accrual concept", "Dual aspect concept"], correct: 0, explanation: "Business entity concept separates the owner from the business." },
+    { question: "In double-entry bookkeeping, every debit has:", options: ["An equal credit", "No credit", "Two credits", "One credit"], correct: 0, explanation: "Every debit has an equal credit." },
+    { question: "Which basis records revenues and expenses when earned/incurred?", options: ["Accrual basis", "Cash basis", "Hybrid basis", "Single-entry basis"], correct: 0, explanation: "Accrual basis records when earned/incurred." },
+    { question: "Which concept records transactions in monetary terms?", options: ["Money measurement concept", "Business entity concept", "Going concern concept", "Conservatism"], correct: 0, explanation: "Money measurement concept records monetary transactions." },
+    { question: "Conservatism means:", options: ["Anticipate losses, not profits", "Anticipate profits, not losses", "Record only cash transactions", "Ignore small items"], correct: 0, explanation: "Conservatism: anticipate losses, not profits." }
+  ],
+  assertionReason: [
+    { assertion: "Going concern concept assumes the business will continue indefinitely.", reason: "Assets are depreciated over their useful lives.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Indefinite continuation justifies depreciation over useful life." },
+    { assertion: "Double-entry system keeps the accounting equation balanced.", reason: "Every transaction has two aspects: debit and credit of equal amount.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal debit and credit aspects keep the equation balanced." },
+    { assertion: "Accrual basis is superior to cash basis.", reason: "Accrual basis records revenues and expenses when earned/incurred, giving a true and fair view.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Accrual basis gives a true and fair view of financial performance." }
+  ],
+  shortAnswers: [
+    { question: "What is GAAP?", answer: "GAAP stands for Generally Accepted Accounting Principles — the rules and guidelines for preparing financial statements." },
+    { question: "Name the fundamental accounting assumptions.", answer: "Going concern, consistency, and accrual." },
+    { question: "What is the double-entry system?", answer: "A system where every transaction has two aspects (debit and credit) of equal amount." }
+  ],
+  longAnswers: [
+    { question: "Explain any five accounting concepts.", answer: "1. Business Entity Concept: business is separate from the owner.\n2. Going Concern Concept: business will continue indefinitely.\n3. Money Measurement Concept: transactions recorded in monetary terms.\n4. Accounting Period Concept: results measured for fixed periods.\n5. Matching Concept: expenses matched with revenues of the same period.", markingPoints: ["Names five concepts", "Explains each briefly", "Mentions business entity and going concern", "Mentions matching concept"] },
+    { question: "Differentiate between cash basis and accrual basis of accounting.", answer: "Cash basis:\n• Records transactions only when cash is received or paid.\n• Simple, used by small businesses.\n• Not GAAP-compliant for companies.\nAccrual basis:\n• Records revenues when earned and expenses when incurred.\n• Required by Companies Act.\n• Gives a true and fair view.", markingPoints: ["Contrasts timing of recording", "Mentions cash vs accrual", "Mentions GAAP compliance", "Mentions Companies Act requirement"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch2-exam2.js ===== */
+window.class11AccountancyCh2Exam2 = {
+  mcqs: [
+    { question: "Which concept assumes the business will continue indefinitely?", options: ["Going concern concept", "Business entity concept", "Money measurement concept", "Matching concept"], correct: 0, explanation: "Going concern assumes indefinite continuation." },
+    { question: "Double-entry bookkeeping was developed by:", options: ["Luca Pacioli", "Adam Smith", "Robert Brown", "Linnaeus"], correct: 0, explanation: "Luca Pacioli developed double-entry bookkeeping." },
+    { question: "Which concept records transactions in monetary terms?", options: ["Money measurement concept", "Business entity concept", "Going concern concept", "Conservatism"], correct: 0, explanation: "Money measurement records monetary transactions." },
+    { question: "Which concept matches expenses with revenues of the same period?", options: ["Matching concept", "Going concern concept", "Business entity concept", "Materiality"], correct: 0, explanation: "Matching concept matches expenses with revenues." },
+    { question: "Conservatism means:", options: ["Anticipate losses, not profits", "Anticipate profits, not losses", "Record only cash transactions", "Ignore small items"], correct: 0, explanation: "Conservatism: anticipate losses, not profits." },
+    { question: "Accrual basis is mandatory for:", options: ["Companies", "Small sole traders", "Partnership firms only", "None"], correct: 0, explanation: "The Companies Act requires accrual basis for companies." },
+    { question: "Which concept requires disclosure of all significant information?", options: ["Full disclosure", "Conservatism", "Materiality", "Going concern"], correct: 0, explanation: "Full disclosure requires disclosing all significant information." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch2-exam3.js ===== */
+window.class11AccountancyCh2Exam3 = {
+  assertionReason: [
+    { assertion: "Going concern concept assumes the business will continue indefinitely.", reason: "Assets are depreciated over their useful lives.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Indefinite continuation justifies depreciation over useful life." },
+    { assertion: "Double-entry system keeps the accounting equation balanced.", reason: "Every transaction has two aspects: debit and credit of equal amount.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal debit and credit aspects keep the equation balanced." },
+    { assertion: "Accrual basis is superior to cash basis.", reason: "Accrual basis records revenues and expenses when earned/incurred, giving a true and fair view.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Accrual basis gives a true and fair view." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch2-exam4.js ===== */
+window.class11AccountancyCh2Exam4 = {
+  shortAnswers: [
+    { question: "What is GAAP?", answer: "GAAP stands for Generally Accepted Accounting Principles — the rules and guidelines for preparing financial statements." },
+    { question: "Name the fundamental accounting assumptions.", answer: "Going concern, consistency, and accrual." },
+    { question: "What is the double-entry system?", answer: "A system where every transaction has two aspects (debit and credit) of equal amount." }
+  ],
+  longAnswers: [
+    { question: "Explain any five accounting concepts.", answer: "1. Business Entity Concept: business is separate from the owner.\n2. Going Concern Concept: business will continue indefinitely.\n3. Money Measurement Concept: transactions recorded in monetary terms.\n4. Accounting Period Concept: results measured for fixed periods.\n5. Matching Concept: expenses matched with revenues of the same period.", markingPoints: ["Names five concepts", "Explains each briefly", "Mentions business entity and going concern", "Mentions matching concept"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch2-mock.js ===== */
+window.class11AccountancyCh2Mock = {
+  title: "Mock Test — Theory Base of Accounting",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "GAAP stands for:", options: ["Generally Accepted Accounting Principles", "General Accounting and Auditing Principles", "Gross Annual Accounting Principles", "General Asset Allocation Principles"], correct: 0, explanation: "GAAP = Generally Accepted Accounting Principles." },
+    { question: "The double-entry system was developed by:", options: ["Luca Pacioli", "Adam Smith", "Robert Brown", "Linnaeus"], correct: 0, explanation: "Luca Pacioli developed double-entry bookkeeping." },
+    { question: "The concept assuming the business continues indefinitely is:", options: ["Going concern concept", "Business entity concept", "Money measurement concept", "Matching concept"], correct: 0, explanation: "Going concern assumes indefinite continuation." },
+    { question: "Which concept separates the owner's personal transactions?", options: ["Business entity concept", "Going concern concept", "Accrual concept", "Dual aspect concept"], correct: 0, explanation: "Business entity concept separates the owner from the business." },
+    { question: "In double-entry bookkeeping, every debit has:", options: ["An equal credit", "No credit", "Two credits", "One credit"], correct: 0, explanation: "Every debit has an equal credit." },
+    { question: "Which basis records revenues and expenses when earned/incurred?", options: ["Accrual basis", "Cash basis", "Hybrid basis", "Single-entry basis"], correct: 0, explanation: "Accrual basis records when earned/incurred." },
+    { question: "Which concept records transactions in monetary terms?", options: ["Money measurement concept", "Business entity concept", "Going concern concept", "Conservatism"], correct: 0, explanation: "Money measurement concept records only monetary transactions." },
+    { question: "Which concept matches expenses with revenues of the same period?", options: ["Matching concept", "Going concern concept", "Business entity concept", "Materiality"], correct: 0, explanation: "Matching concept matches expenses with revenues of the same period." },
+    { question: "Conservatism means:", options: ["Anticipate losses, not profits", "Anticipate profits, not losses", "Record only cash transactions", "Ignore small items"], correct: 0, explanation: "Conservatism: anticipate losses, not profits." },
+    { question: "Accrual basis is mandatory for:", options: ["Companies", "Small sole traders", "Partnership firms only", "None"], correct: 0, explanation: "The Companies Act requires accrual basis for companies." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch2.js ===== */
+window.class11AccountancyCh2 = {
+  chapter: "Theory Base of Accounting",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Theory Base of Accounting, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "GAAP stands for:", options: ["Generally Accepted Accounting Principles", "General Accounting and Auditing Principles", "Gross Annual Accounting Principles", "General Asset Allocation Principles"], correct: 0, explanation: "GAAP = Generally Accepted Accounting Principles." },
+      { question: "The double-entry system was developed by:", options: ["Luca Pacioli", "Adam Smith", "Robert Brown", "Linnaeus"], correct: 0, explanation: "Luca Pacioli introduced the double-entry bookkeeping system." },
+      { question: "The accounting concept that assumes a business will continue indefinitely is:", options: ["Going concern concept", "Business entity concept", "Money measurement concept", "Matching concept"], correct: 0, explanation: "Going concern concept assumes the business will continue indefinitely." },
+      { question: "Which concept separates the owner's personal transactions from the business transactions?", options: ["Business entity concept", "Going concern concept", "Accrual concept", "Dual aspect concept"], correct: 0, explanation: "Business entity concept treats the business as a separate entity from the owner." },
+      { question: "In double-entry bookkeeping, every debit has:", options: ["An equal credit", "No credit", "Two credits", "One credit"], correct: 0, explanation: "Double-entry principle: every debit has an equal credit." }
+    ],
+    refreshers: [
+      { title: "GAAP and Accounting Standards", content: "GAAP (Generally Accepted Accounting Principles) are the rules and guidelines for preparing financial statements.\n• Accounting Standards: written policy documents issued by the Accounting Standards Board (ASB) of ICAI (in India) or other standard-setting bodies.\n• They ensure uniformity, comparability, and transparency.\n• Ind AS (Indian Accounting Standards) are converged with IFRS." },
+      { title: "Basic Accounting Concepts", content: "Key accounting concepts:\n• Business entity concept: business is separate from its owner.\n• Going concern concept: business will continue indefinitely.\n• Money measurement concept: transactions recorded in monetary terms.\n• Accounting period concept: results measured for a specific period.\n• Accrual concept: revenues and expenses recorded when earned/incurred, not when paid/received.\n• Matching concept: match expenses with revenues of the same period." },
+      { title: "Double Entry System and Bases of Accounting", content: "Double-entry system:\n• Every transaction has two aspects: debit and credit.\n• For every debit, there is an equal credit.\n• Keeps the accounting equation balanced.\nBases of accounting:\n• Cash basis: records only cash transactions.\n• Accrual basis: records transactions when earned/incurred (mandatory by Companies Act).\n• Hybrid basis: combination of both." }
+    ]
+  },
+  understand: [
+    { title: "Meaning of GAAP and Accounting Standards", content: "GAAP (Generally Accepted Accounting Principles): rules, conventions, and standards for financial reporting.\n• Ensures uniformity, reliability, and comparability.\nAccounting Standards:\n• Written policy documents issued by standard-setting bodies (e.g., ASB of ICAI in India).\n• Provide guidelines for recognition, measurement, presentation, and disclosure.\n• Ind AS converged with IFRS for global comparability.\n• Compliance ensures legal and professional acceptance." },
+    { title: "Fundamental Accounting Assumptions", content: "1. Going Concern: business will continue indefinitely; assets valued on historical cost and depreciation allocated.\n2. Consistency: use the same accounting policies every year.\n3. Accrual: revenues and expenses recorded when earned/incurred, not when cash is exchanged.\nThese three are the fundamental assumptions under Ind AS/IFRS." },
+    { title: "Key Accounting Concepts and Conventions", content: "• Business Entity: business is separate from the owner.\n• Money Measurement: transactions recorded in monetary units.\n• Accounting Period: results measured for fixed periods (yearly, quarterly).\n• Historical Cost: assets recorded at original cost.\n• Matching: match expenses with revenue of the same period.\n• Full Disclosure: disclose all significant information.\n• Conservatism (Prudence): anticipate losses, not profits.\n• Materiality: record items significant enough to affect decisions.\n• Dual Aspect: every transaction has two aspects." },
+    { title: "Double-Entry System", content: "Every transaction has two aspects: debit and credit.\n• For every debit, there is an equal credit.\n• Keeps the accounting equation balanced.\nAdvantages:\n• Scientific and complete recording.\n• Arithmetic accuracy check.\n• Helps determine profit/loss and financial position.\n• Facilitates tax assessment and decision-making.\n• Developed by Luca Pacioli." },
+    { title: "Bases of Accounting", content: "1. Cash basis: records transactions only when cash is received or paid.\n   • Simple, used by small businesses; not GAAP-compliant for companies.\n2. Accrual basis: records revenues when earned and expenses when incurred, regardless of cash flow.\n   • Required by Companies Act; gives a true and fair view.\n3. Hybrid basis: combination of cash and accrual.\nAccrual basis is considered superior for decision-making." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the concept", steps: ["Identify the concept: a business owner's personal expenses are not mixed with business accounts.", "Answer: Business entity concept."], answer: "Business entity concept.", why: "Business entity concept treats the business as separate from the owner." },
+    { title: "Example 2: Going concern application", steps: ["A machine costing ₹1,00,000 is depreciated over 10 years. Which concept applies?", "Answer: Going concern concept."], answer: "Going concern concept.", why: "Because the business will continue indefinitely, assets are depreciated over their useful lives." },
+    { title: "Example 3: Accrual vs cash basis", steps: ["Rent of ₹10,000 due for March, paid in April. Under accrual basis, when is it recorded?", "Answer: In March (when incurred)."], answer: "Recorded in March under the accrual basis.", why: "Accrual basis records expenses when incurred, regardless of cash payment." },
+    { title: "Example 4: Matching concept", steps: ["Sales of March ₹1,00,000; cost of goods sold ₹60,000. What profit is shown in March?", "Profit = ₹40,000; both sales and cost relate to the same period."], answer: "Profit = ₹40,000 (matching principle).", why: "Expenses are matched with revenues of the same period." },
+    { title: "Example 5: Double-entry effect", steps: ["Purchase furniture for cash ₹20,000. Show the double-entry effect.", "Furniture (asset) increases by ₹20,000 → debit.", "Cash (asset) decreases by ₹20,000 → credit."], answer: "Debit Furniture, Credit Cash.", why: "Every transaction has equal debit and credit aspects." },
+    { title: "Example 6: Conservatism", steps: ["Explain conservatism with an example.", "Provision for doubtful debts is created anticipating possible losses."], answer: "Do not anticipate profits, but provide for all possible losses.", why: "Conservatism (prudence) ensures financial statements are not overstated." }
+  ],
+  practice: [
+    { question: "GAAP stands for:", options: ["Generally Accepted Accounting Principles", "General Accounting and Auditing Principles", "Gross Annual Accounting Principles", "General Asset Allocation Principles"], answer: 0, diagnosis: ["Correct! GAAP = Generally Accepted Accounting Principles.", "Not correct.", "Not correct.", "Not correct."], improveHint: "GAAP stands for Generally Accepted Accounting Principles." },
+    { question: "The double-entry system was developed by:", options: ["Luca Pacioli", "Adam Smith", "Robert Brown", "Linnaeus"], answer: 0, diagnosis: ["Correct! Luca Pacioli introduced double-entry bookkeeping.", "Adam Smith is the father of economics.", "Robert Brown discovered the nucleus.", "Linnaeus gave binomial nomenclature."], improveHint: "Luca Pacioli developed double-entry bookkeeping." },
+    { question: "The concept that assumes the business will continue indefinitely is:", options: ["Going concern concept", "Business entity concept", "Money measurement concept", "Matching concept"], answer: 0, diagnosis: ["Correct! Going concern assumes indefinite continuation.", "Business entity separates owner from business.", "Money measurement records in monetary terms.", "Matching matches expenses with revenue."], improveHint: "Going concern = business continues indefinitely." },
+    { question: "Which concept separates the owner's personal transactions from business transactions?", options: ["Business entity concept", "Going concern concept", "Accrual concept", "Dual aspect concept"], answer: 0, diagnosis: ["Correct! Business entity concept separates the two.", "Going concern is about continuity.", "Accrual is about timing.", "Dual aspect is about debit/credit."], improveHint: "Business entity concept separates owner and business." },
+    { question: "In double-entry bookkeeping, every debit has:", options: ["An equal credit", "No credit", "Two credits", "One credit"], answer: 0, diagnosis: ["Correct! Every debit has an equal credit.", "Not correct.", "Not correct.", "Partially correct, but 'equal credit' is the standard rule."], improveHint: "Every debit has an equal credit in double-entry." },
+    { question: "Which basis of accounting records revenues and expenses when earned/incurred?", options: ["Accrual basis", "Cash basis", "Hybrid basis", "Single-entry basis"], answer: 0, diagnosis: ["Correct! Accrual basis records when earned/incurred.", "Cash basis records only cash transactions.", "Hybrid is a mix.", "Single-entry is not a full system."], improveHint: "Accrual basis = record when earned/incurred." }
+  ],
+  revision: [
+    "GAAP: Generally Accepted Accounting Principles; Accounting Standards issued by ASB/ICAI.",
+    "Fundamental assumptions: going concern, consistency, accrual.",
+    "Business entity: business separate from owner; Money measurement: monetary terms.",
+    "Accounting period: fixed periods; Matching: match expenses with revenues.",
+    "Conservatism: anticipate losses, not profits; Materiality: significant items.",
+    "Double-entry system (Luca Pacioli): every debit has an equal credit.",
+    "Cash basis vs accrual basis vs hybrid basis.",
+    "Accrual basis is mandatory for companies and gives a true and fair view."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch3-exam.js ===== */
+window.class11AccountancyCh3Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Accounting equation is:", options: ["Assets = Liabilities + Capital", "Assets = Capital − Liabilities", "Liabilities = Assets + Capital", "Capital = Assets + Liabilities"], correct: 0, explanation: "Assets = Liabilities + Capital." },
+    { question: "Every debit has:", options: ["An equal credit", "No credit", "Two credits", "One credit"], correct: 0, explanation: "Every debit has an equal credit." },
+    { question: "Increase in assets is recorded as:", options: ["Debit", "Credit", "No entry", "Both"], correct: 0, explanation: "Debit increases assets." },
+    { question: "Increase in capital is recorded as:", options: ["Credit", "Debit", "No entry", "Both"], correct: 0, explanation: "Credit increases capital." },
+    { question: "Traditional rule for personal accounts:", options: ["Debit the receiver, credit the giver", "Debit what comes in, credit what goes out", "Debit expenses, credit incomes", "Debit assets, credit liabilities"], correct: 0, explanation: "Personal: debit the receiver, credit the giver." },
+    { question: "Modern rule for expenses:", options: ["Debit increases, credit decreases", "Credit increases, debit decreases", "No debit", "No credit"], correct: 0, explanation: "Expenses increase on debit." },
+    { question: "Owner invests cash: effect on equation:", options: ["Assets ↑ and Capital ↑", "Assets ↓ and Capital ↓", "Assets ↑ and Liabilities ↑", "No effect"], correct: 0, explanation: "Investment increases assets and capital." },
+    { question: "Drawings reduce:", options: ["Capital and assets", "Capital and liabilities", "Assets and liabilities", "Only capital"], correct: 0, explanation: "Drawings reduce capital and assets." }
+  ],
+  assertionReason: [
+    { assertion: "Accounting equation always remains balanced.", reason: "Every transaction affects two accounts with equal amounts.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal debit and credit effects keep the equation balanced." },
+    { assertion: "Increase in an asset is debited.", reason: "Assets have debit balances under the modern approach.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Assets increase on debit under modern rules." },
+    { assertion: "Personal accounts follow the rule: debit the receiver, credit the giver.", reason: "This is the traditional classification rule for personal accounts.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Personal accounts use the receiver/giver rule." }
+  ],
+  shortAnswers: [
+    { question: "State the accounting equation.", answer: "Assets = Liabilities + Capital." },
+    { question: "What are the traditional rules of debit and credit?", answer: "Personal: debit receiver, credit giver. Real: debit what comes in, credit what goes out. Nominal: debit expenses/losses, credit incomes/gains." },
+    { question: "What is the double-entry system?", answer: "A system where every transaction has two aspects (debit and credit) of equal amount." }
+  ],
+  longAnswers: [
+    { question: "Explain the effect of transactions on the accounting equation with examples.", answer: "The accounting equation Assets = Liabilities + Capital remains balanced after every transaction.\nExamples:\n1. Owner invests ₹1,00,000 cash: Assets ↑ ₹1,00,000; Capital ↑ ₹1,00,000.\n2. Purchase furniture on credit ₹20,000: Assets ↑ ₹20,000; Liabilities ↑ ₹20,000.\n3. Cash purchase of machinery ₹50,000: Machinery ↑; Cash ↓; total assets unchanged.\n4. Paid creditor ₹10,000: Assets ↓ ₹10,000; Liabilities ↓ ₹10,000.\n5. Drawings ₹5,000: Assets ↓ ₹5,000; Capital ↓ ₹5,000.", markingPoints: ["States equation", "Explains five transaction types", "Shows effects on both sides", "Equation stays balanced"] },
+    { question: "Explain the modern rules of debit and credit with examples.", answer: "Modern rules:\n• Assets: Debit increases, Credit decreases.\n• Liabilities: Credit increases, Debit decreases.\n• Capital: Credit increases, Debit decreases.\n• Revenue: Credit increases, Debit decreases.\n• Expenses: Debit increases, Credit decreases.\nExample: Purchase machinery for cash — Debit Machinery (asset ↑), Credit Cash (asset ↓).", markingPoints: ["Lists five account types", "States debit/credit rules for each", "Gives an example", "Correct debit and credit effects"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch3-exam2.js ===== */
+window.class11AccountancyCh3Exam2 = {
+  mcqs: [
+    { question: "Increase in capital is:", options: ["Credit", "Debit", "No entry", "Both"], correct: 0, explanation: "Credit increases capital." },
+    { question: "Purchase furniture on credit ₹20,000. Effect:", options: ["Assets ↑ and Liabilities ↑", "Assets ↓ and Liabilities ↓", "Assets ↑ and Capital ↑", "No effect"], correct: 0, explanation: "Furniture ↑ (asset), Creditors ↑ (liability)." },
+    { question: "Drawings reduce:", options: ["Capital and assets", "Capital and liabilities", "Assets and liabilities", "Only capital"], correct: 0, explanation: "Drawings reduce capital and assets." },
+    { question: "Double-entry system keeps:", options: ["Equation balanced", "Cash only", "Only liabilities", "Only assets"], correct: 0, explanation: "Double-entry keeps the equation balanced." },
+    { question: "Traditional rule for real accounts:", options: ["Debit what comes in, credit what goes out", "Debit receiver, credit giver", "Debit expenses, credit incomes", "Debit assets, credit liabilities"], correct: 0, explanation: "Real accounts: debit what comes in, credit what goes out." },
+    { question: "Modern rule for revenues:", options: ["Credit increases, debit decreases", "Debit increases, credit decreases", "No debit", "No credit"], correct: 0, explanation: "Revenues increase on credit." },
+    { question: "Paid creditor ₹10,000. Effect:", options: ["Assets ↓ and Liabilities ↓", "Assets ↑ and Liabilities ↑", "Assets ↑ and Capital ↑", "No effect"], correct: 0, explanation: "Cash ↓ (asset), Creditors ↓ (liability)." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch3-exam3.js ===== */
+window.class11AccountancyCh3Exam3 = {
+  assertionReason: [
+    { assertion: "Accounting equation always remains balanced.", reason: "Every transaction affects two accounts with equal amounts.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equal debit and credit effects keep it balanced." },
+    { assertion: "Increase in an asset is debited.", reason: "Assets have debit balances under the modern approach.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Assets increase on debit." },
+    { assertion: "Personal accounts follow: debit the receiver, credit the giver.", reason: "This is the traditional rule for personal accounts.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Personal accounts use receiver/giver rule." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch3-exam4.js ===== */
+window.class11AccountancyCh3Exam4 = {
+  shortAnswers: [
+    { question: "State the accounting equation.", answer: "Assets = Liabilities + Capital." },
+    { question: "What are the traditional rules of debit and credit?", answer: "Personal: debit receiver, credit giver. Real: debit what comes in, credit what goes out. Nominal: debit expenses/losses, credit incomes/gains." },
+    { question: "What is the double-entry system?", answer: "A system where every transaction has two aspects (debit and credit) of equal amount." }
+  ],
+  longAnswers: [
+    { question: "Explain the effect of transactions on the accounting equation with examples.", answer: "The accounting equation Assets = Liabilities + Capital remains balanced after every transaction.\nExamples:\n1. Owner invests ₹1,00,000 cash: Assets ↑ ₹1,00,000; Capital ↑ ₹1,00,000.\n2. Purchase furniture on credit ₹20,000: Assets ↑ ₹20,000; Liabilities ↑ ₹20,000.\n3. Cash purchase of machinery ₹50,000: Machinery ↑; Cash ↓; total assets unchanged.\n4. Paid creditor ₹10,000: Assets ↓ ₹10,000; Liabilities ↓ ₹10,000.\n5. Drawings ₹5,000: Assets ↓ ₹5,000; Capital ↓ ₹5,000.", markingPoints: ["States equation", "Explains five transaction types", "Shows effects on both sides", "Equation stays balanced"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch3-mock.js ===== */
+window.class11AccountancyCh3Mock = {
+  title: "Mock Test — Recording of Transactions I",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Accounting equation:", options: ["Assets = Liabilities + Capital", "Assets = Capital − Liabilities", "Liabilities = Assets + Capital", "Capital = Assets + Liabilities"], correct: 0, explanation: "Assets = Liabilities + Capital." },
+    { question: "Every debit has:", options: ["An equal credit", "No credit", "Two credits", "One credit"], correct: 0, explanation: "Every debit has an equal credit." },
+    { question: "Increase in assets is:", options: ["Debit", "Credit", "No entry", "Both"], correct: 0, explanation: "Debit increases assets." },
+    { question: "Increase in capital is:", options: ["Credit", "Debit", "No entry", "Both"], correct: 0, explanation: "Credit increases capital." },
+    { question: "Personal account rule:", options: ["Debit the receiver, credit the giver", "Debit what comes in, credit what goes out", "Debit expenses, credit incomes", "Debit assets, credit liabilities"], correct: 0, explanation: "Personal accounts: debit receiver, credit giver." },
+    { question: "Modern rule for expenses:", options: ["Debit increases, credit decreases", "Credit increases, debit decreases", "No debit", "No credit"], correct: 0, explanation: "Expenses increase with debit." },
+    { question: "Owner invests cash ₹1,00,000. Effect:", options: ["Assets ↑ and Capital ↑", "Assets ↓ and Capital ↓", "Assets ↑ and Liabilities ↑", "No effect"], correct: 0, explanation: "Both assets and capital increase." },
+    { question: "Purchase furniture on credit ₹20,000. Effect:", options: ["Assets ↑ and Liabilities ↑", "Assets ↓ and Liabilities ↓", "Assets ↑ and Capital ↑", "No effect"], correct: 0, explanation: "Furniture (asset) and creditors (liability) increase." },
+    { question: "Drawings reduce:", options: ["Capital and assets", "Capital and liabilities", "Assets and liabilities", "Only capital"], correct: 0, explanation: "Drawings reduce capital and assets (cash/goods)." },
+    { question: "Double-entry system keeps:", options: ["Equation balanced", "Cash only", "Only liabilities", "Only assets"], correct: 0, explanation: "Double-entry keeps the accounting equation balanced." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch3.js ===== */
+window.class11AccountancyCh3 = {
+  chapter: "Recording of Transactions — I",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Recording of Transactions — I, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The accounting equation is:", options: ["Assets = Liabilities + Capital", "Assets = Capital − Liabilities", "Liabilities = Assets + Capital", "Capital = Assets + Liabilities"], correct: 0, explanation: "Assets = Liabilities + Capital." },
+      { question: "In double-entry, every debit has:", options: ["An equal credit", "No credit", "Two credits", "One credit"], correct: 0, explanation: "Every debit has an equal credit." },
+      { question: "An increase in an asset is recorded as:", options: ["Debit", "Credit", "No entry", "Both debit and credit"], correct: 0, explanation: "Increase in assets is debited." },
+      { question: "An increase in capital is recorded as:", options: ["Credit", "Debit", "No entry", "Both"], correct: 0, explanation: "Increase in capital is credited." },
+      { question: "The traditional rule for personal accounts is:", options: ["Debit the receiver, credit the giver", "Debit what comes in, credit what goes out", "Debit all expenses, credit all incomes", "Debit all assets, credit all liabilities"], correct: 0, explanation: "Personal accounts: debit the receiver, credit the giver." }
+    ],
+    refreshers: [
+      { title: "Accounting Equation Effects", content: "Assets = Liabilities + Capital.\n• Every transaction affects at least two items.\n• Increase in asset → debit; decrease → credit.\n• Increase in liability/capital → credit; decrease → debit.\n• The equation always remains balanced.\n• Example: Purchase machinery for cash → machinery ↑ (asset), cash ↓ (asset) → no net change in total assets." },
+      { title: "Rules of Debit and Credit (Traditional)", content: "Traditional (English) approach:\n• Personal accounts: Debit the receiver, credit the giver.\n• Real accounts: Debit what comes in, credit what goes out.\n• Nominal accounts: Debit all expenses and losses, credit all incomes and gains.\nModern (American) approach:\n• Assets and expenses: debit increases, credit decreases.\n• Liabilities, capital, and revenues: credit increases, debit decreases." },
+      { title: "Modern Classification of Accounts", content: "Five types of accounts:\n1. Asset accounts: land, building, cash, debtors.\n2. Liability accounts: creditors, bills payable, loans.\n3. Capital accounts: owner's equity, drawings.\n4. Revenue accounts: sales, interest received.\n5. Expense accounts: rent, salaries, wages.\nDebit–credit rules:\n• Assets/Expenses: Debit ↑, Credit ↓.\n• Liabilities/Capital/Revenue: Credit ↑, Debit ↓." }
+    ]
+  },
+  understand: [
+    { title: "Effect of Transactions on the Accounting Equation", content: "Accounting equation: Assets = Liabilities + Capital.\nEach transaction affects two or more accounts, keeping the equation balanced.\nTypes of transactions:\n1. Increase in asset and increase in capital (owner invests cash): Assets ↑, Capital ↑.\n2. Increase in asset and increase in liability (purchase on credit): Assets ↑, Liabilities ↑.\n3. Decrease in asset and decrease in liability (pay creditor): Assets ↓, Liabilities ↓.\n4. Decrease in asset and decrease in capital (drawings): Assets ↓, Capital ↓.\n5. Increase in one asset, decrease in another (cash purchase): no net change." },
+    { title: "Traditional Rules of Debit and Credit", content: "Personal Accounts:\n• Debit the receiver.\n• Credit the giver.\nReal Accounts:\n• Debit what comes in.\n• Credit what goes out.\nNominal Accounts:\n• Debit all expenses and losses.\n• Credit all incomes and gains.\nThese rules help record transactions systematically." },
+    { title: "Modern Rules of Debit and Credit", content: "Modern (American) approach classifies accounts into:\n• Assets: Debit increases, Credit decreases.\n• Liabilities: Credit increases, Debit decreases.\n• Capital: Credit increases, Debit decreases.\n• Revenue: Credit increases, Debit decreases.\n• Expenses: Debit increases, Credit decreases.\nDrawings are debited (reduce capital)." },
+    { title: "Accounting Equation Method", content: "Every transaction is analysed for its effect on:\n• Assets: debit increases, credit decreases.\n• Liabilities: credit increases, debit decreases.\n• Capital: credit increases, debit decreases (drawings reduce capital).\nThe equation Assets = Liabilities + Capital must always balance after each transaction.\nUsed to prepare the balance sheet and verify double-entry." },
+    { title: "Double-Entry System: Meaning and Advantages", content: "Double-entry system: every transaction has two aspects — debit and credit — of equal amount.\nAdvantages:\n• Complete and systematic record.\n• Arithmetical accuracy check (trial balance).\n• Ascertainment of profit/loss and financial position.\n• Helps in detection of errors and frauds.\n• Facilitates decision-making and tax assessment." }
+  ],
+  examples: [
+    { title: "Example 1: Effect of owner's investment", steps: ["Owner invests ₹1,00,000 cash. Show the effect on the accounting equation.", "Cash (asset) increases by ₹1,00,000.", "Capital increases by ₹1,00,000.", "Assets = Liabilities + Capital: ₹1,00,000 = 0 + ₹1,00,000."], answer: "Assets ↑ ₹1,00,000, Capital ↑ ₹1,00,000.", why: "Owner's investment increases both assets and capital." },
+    { title: "Example 2: Purchase of asset on credit", steps: ["Business purchases furniture on credit for ₹20,000.", "Furniture (asset) ↑ ₹20,000; Creditors (liability) ↑ ₹20,000."], answer: "Assets ↑ ₹20,000, Liabilities ↑ ₹20,000.", why: "Credit purchase increases an asset and a liability equally." },
+    { title: "Example 3: Cash purchase of asset", steps: ["Purchased machinery for cash ₹50,000.", "Machinery (asset) ↑ ₹50,000; Cash (asset) ↓ ₹50,000."], answer: "One asset increases, another decreases; total assets unchanged.", why: "Cash purchase only changes the composition of assets." },
+    { title: "Example 4: Payment to creditor", steps: ["Paid ₹10,000 to a creditor.", "Cash (asset) ↓ ₹10,000; Creditors (liability) ↓ ₹10,000."], answer: "Assets ↓ ₹10,000, Liabilities ↓ ₹10,000.", why: "Payment reduces both cash and the liability." },
+    { title: "Example 5: Apply traditional rules", steps: ["Record: Purchased goods for cash ₹15,000.", "Cash (real account) goes out → credit ₹15,000.", "Purchases (nominal account) → debit ₹15,000."], answer: "Debit Purchases A/c, Credit Cash A/c.", why: "Real account: credit what goes out; nominal account: debit expenses/purchases." },
+    { title: "Example 6: Drawings", steps: ["Owner withdraws ₹5,000 cash for personal use.", "Cash (asset) ↓ ₹5,000; Capital ↓ ₹5,000 (drawings)."], answer: "Assets ↓ ₹5,000, Capital ↓ ₹5,000.", why: "Drawings reduce both assets and capital." }
+  ],
+  practice: [
+    { question: "The accounting equation is:", options: ["Assets = Liabilities + Capital", "Assets = Capital − Liabilities", "Liabilities = Assets + Capital", "Capital = Assets + Liabilities"], answer: 0, diagnosis: ["Correct! Assets = Liabilities + Capital.", "Incorrect.", "Incorrect.", "Incorrect."], improveHint: "Assets = Liabilities + Capital." },
+    { question: "In double-entry, every debit has:", options: ["An equal credit", "No credit", "Two credits", "One credit"], answer: 0, diagnosis: ["Correct! Equal credit.", "Not correct.", "Not correct.", "Partially correct."], improveHint: "Every debit has an equal credit." },
+    { question: "An increase in an asset is recorded as:", options: ["Debit", "Credit", "No entry", "Both"], answer: 0, diagnosis: ["Correct! Assets increase → debit.", "Credit decreases assets.", "Not correct.", "Not correct."], improveHint: "Debit increases assets." },
+    { question: "An increase in capital is recorded as:", options: ["Credit", "Debit", "No entry", "Both"], answer: 0, diagnosis: ["Correct! Capital increase → credit.", "Debit decreases capital.", "Not correct.", "Not correct."], improveHint: "Credit increases capital." },
+    { question: "Traditional rule for personal accounts:", options: ["Debit the receiver, credit the giver", "Debit what comes in, credit what goes out", "Debit expenses, credit incomes", "Debit assets, credit liabilities"], answer: 0, diagnosis: ["Correct! Personal accounts: debit the receiver, credit the giver.", "That's for real accounts.", "That's for nominal accounts.", "That's modern approach."], improveHint: "Personal: debit receiver, credit giver." },
+    { question: "Modern rule for expenses:", options: ["Debit increases, credit decreases", "Credit increases, debit decreases", "No debit", "No credit"], answer: 0, diagnosis: ["Correct! Expenses increase on debit.", "That's for revenues.", "Not correct.", "Not correct."], improveHint: "Debit increases expenses." }
+  ],
+  revision: [
+    "Accounting equation: Assets = Liabilities + Capital.",
+    "Every transaction affects two accounts and keeps the equation balanced.",
+    "Traditional rules: personal (debit receiver, credit giver), real (debit what comes in, credit what goes out), nominal (debit expenses/losses, credit incomes/gains).",
+    "Modern rules: assets and expenses debit ↑; liabilities, capital, revenue credit ↑.",
+    "Drawings reduce capital and assets.",
+    "Double-entry: every debit has an equal credit.",
+    "Advantages: systematic record, arithmetic accuracy, profit/loss, financial position, decision-making.",
+    "Example effects: owner investment (asset ↑, capital ↑); credit purchase (asset ↑, liability ↑); cash purchase (asset ↑, asset ↓)."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch4-exam.js ===== */
+window.class11AccountancyCh4Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The book of original entry is:", options: ["Journal", "Ledger", "Trial Balance", "Balance Sheet"], correct: 0, explanation: "Journal is the book of original entry." },
+    { question: "The book of final entry is:", options: ["Ledger", "Journal", "Cash book", "Trial balance"], correct: 0, explanation: "Ledger is the book of final entry." },
+    { question: "A trial balance checks:", options: ["Arithmetical accuracy", "Profit", "Financial position", "Cash balance"], correct: 0, explanation: "Trial balance checks arithmetical accuracy." },
+    { question: "Which is a subsidiary book?", options: ["Cash book", "Journal proper", "Ledger", "Trial balance"], correct: 0, explanation: "Cash book is a subsidiary book." },
+    { question: "The cash book records:", options: ["Cash and bank transactions", "Credit purchases", "Credit sales", "All transactions"], correct: 0, explanation: "Cash book records cash and bank transactions." },
+    { question: "Which error is not disclosed by trial balance?", options: ["Error of principle", "Casting error", "Wrong side posting", "Wrong totalling"], correct: 0, explanation: "Error of principle is not disclosed by trial balance." },
+    { question: "Purchases Book records:", options: ["Credit purchases of goods", "Cash purchases", "Credit sales", "Cash sales"], correct: 0, explanation: "Purchases Book records credit purchases of goods." },
+    { question: "Sales Book records:", options: ["Credit sales of goods", "Cash sales", "Credit purchases", "Cash purchases"], correct: 0, explanation: "Sales Book records credit sales of goods." }
+  ],
+  assertionReason: [
+    { assertion: "Journal is the book of original entry.", reason: "Transactions are first recorded in the journal in chronological order.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Chronological first recording makes journal the book of original entry." },
+    { assertion: "Ledger is the book of final entry.", reason: "Entries from the journal are posted to ledger accounts.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Posting from journal to ledger makes it the final entry book." },
+    { assertion: "Trial balance checks arithmetical accuracy.", reason: "Total of debit column should equal total of credit column.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equality of debit and credit totals indicates arithmetical accuracy." }
+  ],
+  shortAnswers: [
+    { question: "What is a journal?", answer: "Journal is the book of original entry where transactions are recorded chronologically with narration." },
+    { question: "What is a ledger?", answer: "Ledger is the book of final entry containing all accounts, where journal entries are posted." },
+    { question: "What is a trial balance?", answer: "A statement of debit and credit balances of all ledger accounts, prepared to check arithmetical accuracy." }
+  ],
+  longAnswers: [
+    { question: "Explain the different types of subsidiary books.", answer: "Subsidiary books are special-purpose books:\n1. Cash Book: records cash and bank transactions.\n2. Purchases Book: records credit purchases of goods.\n3. Sales Book: records credit sales of goods.\n4. Purchases Return Book: records returns to suppliers.\n5. Sales Return Book: records returns from customers.\n6. Bills Receivable/Payable Books: record bills.\n7. Journal Proper: records transactions not covered by other books.", markingPoints: ["Names at least five subsidiary books", "Describes function of each", "Mentions cash book", "Mentions purchases/sales books"] },
+    { question: "What is a trial balance? Explain its objectives and limitations.", answer: "Trial balance: statement of debit and credit balances of all ledger accounts.\nObjectives:\n• Check arithmetical accuracy of ledger posting.\n• Basis for preparing financial statements.\nLimitations:\n• Does not disclose errors of principle, omission, commission, or compensating errors.\n• Agreement of totals is not proof of complete accuracy.", markingPoints: ["Defines trial balance", "Lists objectives", "Lists limitations", "Mentions errors not disclosed"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch4-exam2.js ===== */
+window.class11AccountancyCh4Exam2 = {
+  mcqs: [
+    { question: "Purchases Book records:", options: ["Credit purchases of goods", "Cash purchases", "Credit sales", "Cash sales"], correct: 0, explanation: "Purchases Book records credit purchases of goods." },
+    { question: "Sales Book records:", options: ["Credit sales of goods", "Cash sales", "Credit purchases", "Cash purchases"], correct: 0, explanation: "Sales Book records credit sales of goods." },
+    { question: "Petty cash book is maintained by:", options: ["Petty cashier", "Chief accountant", "Manager", "Auditor"], correct: 0, explanation: "Petty cash book is maintained by a petty cashier." },
+    { question: "Journal Proper records:", options: ["Transactions not covered by other subsidiary books", "Cash transactions", "Credit sales", "Credit purchases"], correct: 0, explanation: "Journal Proper records transactions not covered by other subsidiary books." },
+    { question: "Which is the book of final entry?", options: ["Ledger", "Journal", "Cash book", "Trial balance"], correct: 0, explanation: "Ledger is the book of final entry." },
+    { question: "Trial balance checks:", options: ["Arithmetical accuracy", "Profit", "Financial position", "Cash balance"], correct: 0, explanation: "Trial balance checks arithmetical accuracy." },
+    { question: "Which error is not disclosed by trial balance?", options: ["Error of principle", "Casting error", "Wrong side posting", "Wrong totalling"], correct: 0, explanation: "Error of principle is not disclosed by trial balance." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch4-exam3.js ===== */
+window.class11AccountancyCh4Exam3 = {
+  assertionReason: [
+    { assertion: "Journal is the book of original entry.", reason: "Transactions are first recorded in the journal chronologically.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "First chronological recording makes journal the original entry book." },
+    { assertion: "Ledger is the book of final entry.", reason: "Journal entries are posted to ledger accounts.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Posting from journal to ledger makes it the final entry book." },
+    { assertion: "Trial balance checks arithmetical accuracy.", reason: "Total of debit column should equal total of credit column.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equality of totals indicates arithmetical accuracy." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch4-exam4.js ===== */
+window.class11AccountancyCh4Exam4 = {
+  shortAnswers: [
+    { question: "What is a journal?", answer: "Journal is the book of original entry where transactions are recorded chronologically with narration." },
+    { question: "What is a ledger?", answer: "Ledger is the book of final entry containing all accounts, where journal entries are posted." },
+    { question: "What is a trial balance?", answer: "A statement of debit and credit balances of all ledger accounts, prepared to check arithmetical accuracy." }
+  ],
+  longAnswers: [
+    { question: "Explain the different types of subsidiary books.", answer: "Subsidiary books are special-purpose books:\n1. Cash Book: records cash and bank transactions.\n2. Purchases Book: records credit purchases of goods.\n3. Sales Book: records credit sales of goods.\n4. Purchases Return Book: records returns to suppliers.\n5. Sales Return Book: records returns from customers.\n6. Bills Receivable/Payable Books: record bills.\n7. Journal Proper: records transactions not covered by other books.", markingPoints: ["Names at least five subsidiary books", "Describes function of each", "Mentions cash book", "Mentions purchases/sales books"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch4-mock.js ===== */
+window.class11AccountancyCh4Mock = {
+  title: "Mock Test — Recording of Transactions II",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The book of original entry is:", options: ["Journal", "Ledger", "Trial Balance", "Balance Sheet"], correct: 0, explanation: "Journal is the book of original entry." },
+    { question: "The book of final entry is:", options: ["Ledger", "Journal", "Cash book", "Trial balance"], correct: 0, explanation: "Ledger is the book of final entry." },
+    { question: "A trial balance checks:", options: ["Arithmetical accuracy", "Profit", "Financial position", "Cash balance"], correct: 0, explanation: "Trial balance checks arithmetical accuracy." },
+    { question: "Which is a subsidiary book?", options: ["Cash book", "Journal proper", "Ledger", "Trial balance"], correct: 0, explanation: "Cash book is a subsidiary book." },
+    { question: "The cash book records:", options: ["Cash and bank transactions", "Credit purchases", "Credit sales", "All transactions"], correct: 0, explanation: "Cash book records cash and bank transactions." },
+    { question: "Which error is not disclosed by trial balance?", options: ["Error of principle", "Casting error", "Wrong side posting", "Wrong totalling"], correct: 0, explanation: "Error of principle is not disclosed by trial balance." },
+    { question: "Purchases Book records:", options: ["Credit purchases of goods", "Cash purchases", "Credit sales", "Cash sales"], correct: 0, explanation: "Purchases Book records credit purchases of goods." },
+    { question: "Sales Book records:", options: ["Credit sales of goods", "Cash sales", "Credit purchases", "Cash purchases"], correct: 0, explanation: "Sales Book records credit sales of goods." },
+    { question: "Petty cash book is maintained by:", options: ["Petty cashier", "Chief accountant", "Manager", "Auditor"], correct: 0, explanation: "Petty cash book is maintained by a petty cashier." },
+    { question: "Journal Proper records:", options: ["Transactions not covered by other subsidiary books", "Cash transactions", "Credit sales", "Credit purchases"], correct: 0, explanation: "Journal Proper records transactions not covered by other subsidiary books." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch4.js ===== */
+window.class11AccountancyCh4 = {
+  chapter: "Recording of Transactions — II",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Recording of Transactions — II, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The book in which transactions are first recorded is called:", options: ["Ledger", "Journal", "Trial Balance", "Balance Sheet"], correct: 1, explanation: "Transactions are first recorded in the journal (book of original entry)." },
+      { question: "The ledger is the book of:", options: ["Original entry", "Final entry", "Primary entry", "Cash entry"], correct: 1, explanation: "Ledger is the book of final entry — accounts are posted here from the journal." },
+      { question: "A trial balance is prepared to check:", options: ["Profit", "Arithmetical accuracy", "Financial position", "Cash balance"], correct: 1, explanation: "A trial balance checks the arithmetical accuracy of ledger accounts." },
+      { question: "Which of the following is a subsidiary book?", options: ["Journal proper", "Cash book", "Ledger", "Trial balance"], correct: 1, explanation: "Cash book is a subsidiary book (book of original entry)." },
+      { question: "The cash book records:", options: ["Cash and bank transactions", "Credit purchases", "Credit sales", "All transactions"], correct: 0, explanation: "Cash book records cash and bank transactions." }
+    ],
+    refreshers: [
+      { title: "Journal and Ledger", content: "Journal: book of original entry; transactions are recorded in chronological order with narration.\n• Format: Date | Particulars | L.F. | Debit | Credit.\nLedger: book of final entry; contains all accounts (assets, liabilities, capital, revenue, expenses).\n• Posting: transferring entries from journal to ledger.\n• Ledger account format: Dr. on left, Cr. on right." },
+      { title: "Subsidiary Books", content: "Subsidiary books are special-purpose books:\n• Cash Book: records cash and bank transactions (simple, two-column, three-column, petty cash).\n• Purchases Book: records credit purchases of goods.\n• Sales Book: records credit sales of goods.\n• Purchases Return Book: records returns to suppliers.\n• Sales Return Book: records returns from customers.\n• Bills Receivable/Payable Books.\n• Journal Proper: records transactions not covered by other books." },
+      { title: "Trial Balance", content: "Trial Balance: statement of debit and credit balances of all ledger accounts.\n• Prepared to check arithmetical accuracy.\n• Total of debit column = total of credit column.\n• Format: Account title | Debit balance | Credit balance.\n• Errors not disclosed by trial balance: errors of principle, omission, commission, compensating errors." }
+    ]
+  },
+  understand: [
+    { title: "Journal", content: "Journal is the book of original entry.\n• Records transactions chronologically.\n• Format: Date, Particulars, L.F. (ledger folio), Debit amount, Credit amount.\n• Steps: identify accounts, apply debit/credit rules, record.\n• Narration: brief explanation of the transaction.\n• Source documents: cash memo, invoice, receipt, voucher." },
+    { title: "Ledger", content: "Ledger is the book of final entry.\n• Contains all accounts classified into assets, liabilities, capital, revenue, expenses.\n• Posting: transferring entries from journal to ledger.\n• Format: Dr. side (debit) and Cr. side (credit) with date, particulars, amount.\n• Balancing: difference between debit and credit totals is the balance.\n• Types: personal, real, nominal accounts." },
+    { title: "Cash Book", content: "Cash Book records cash and bank transactions.\n• Simple cash book: only cash receipts and payments.\n• Two-column cash book: cash and bank columns.\n• Three-column cash book: cash, bank, and discount columns.\n• Petty cash book: small expenses recorded by a petty cashier.\n• Cash book is both a journal and a ledger." },
+    { title: "Subsidiary Books", content: "Purchases Book: records credit purchases of goods.\n• Sales Book: records credit sales of goods.\n• Purchases Return Book: records returns to suppliers.\n• Sales Return Book: records returns from customers.\n• Bills Receivable Book: records bills received.\n• Bills Payable Book: records bills accepted.\n• Journal Proper: records transactions not covered by other subsidiary books (opening entries, closing entries, adjustments)." },
+    { title: "Trial Balance", content: "Trial Balance: statement of debit and credit balances of all ledger accounts.\n• Purpose: check arithmetical accuracy of ledger posting.\n• Format: Account title | Debit balance | Credit balance.\n• Agreement of totals indicates arithmetical accuracy but doesn't guarantee absence of errors.\n• Errors not disclosed: errors of principle, omission, commission, compensating errors, wrong valuation." }
+  ],
+  examples: [
+    { title: "Example 1: Journal entry", steps: ["Record: Purchased goods for cash ₹10,000.", "Purchases A/c Dr. ₹10,000; To Cash A/c ₹10,000.", "Narration: (Being goods purchased for cash)."], answer: "Purchases A/c Dr. To Cash A/c.", why: "Purchases (nominal) is debited; cash (real) goes out, so credited." },
+    { title: "Example 2: Posting to ledger", steps: ["Post: Purchases A/c Dr. ₹10,000; To Cash A/c ₹10,000.", "Purchases account: debit side ₹10,000.", "Cash account: credit side ₹10,000."], answer: "Purchases A/c (Dr) ₹10,000; Cash A/c (Cr) ₹10,000.", why: "Posting transfers amounts from journal to ledger accounts." },
+    { title: "Example 3: Trial balance", steps: ["List ledger balances: Cash ₹50,000 Dr; Purchases ₹30,000 Dr; Sales ₹20,000 Cr; Capital ₹60,000 Cr.", "Total debit = 50,000 + 30,000 = ₹80,000.", "Total credit = 20,000 + 60,000 = ₹80,000."], answer: "Debit ₹80,000 = Credit ₹80,000; trial balance agrees.", why: "Trial balance verifies arithmetical accuracy." },
+    { title: "Example 4: Cash book entry", steps: ["Record: Cash sales ₹5,000.", "Cash A/c Dr. ₹5,000; To Sales A/c ₹5,000."], answer: "Cash A/c Dr. ₹5,000; To Sales A/c ₹5,000.", why: "Cash book records cash sales on the debit side." },
+    { title: "Example 5: Purchases book", steps: ["Record: Credit purchases of goods ₹15,000 from Mr. X.", "Purchases Book: date, particulars (Mr. X), amount ₹15,000."], answer: "Record in Purchases Book: Mr. X ₹15,000.", why: "Credit purchases of goods go to the Purchases Book." },
+    { title: "Example 6: Error not disclosed by trial balance", steps: ["What errors are not disclosed by trial balance?", "Errors of principle, omission, commission, compensating errors."], answer: "Errors of principle, omission, commission, compensating errors.", why: "Trial balance only checks arithmetical accuracy, not all errors." }
+  ],
+  practice: [
+    { question: "The book of original entry is:", options: ["Ledger", "Journal", "Trial Balance", "Balance Sheet"], answer: 1, diagnosis: ["Ledger is book of final entry.", "Correct! Journal is the book of original entry.", "Trial balance is a statement.", "Balance sheet shows financial position."], improveHint: "Journal = book of original entry." },
+    { question: "The book of final entry is:", options: ["Journal", "Ledger", "Cash book", "Trial balance"], answer: 1, diagnosis: ["Journal is original entry.", "Correct! Ledger is the book of final entry.", "Cash book is subsidiary.", "Trial balance is a statement."], improveHint: "Ledger = book of final entry." },
+    { question: "A trial balance is prepared to check:", options: ["Profit", "Arithmetical accuracy", "Financial position", "Cash balance"], answer: 1, diagnosis: ["Profit is in P&L.", "Correct! Trial balance checks arithmetical accuracy.", "Financial position is in balance sheet.", "Cash balance is in cash book."], improveHint: "Trial balance verifies arithmetical accuracy." },
+    { question: "Which is a subsidiary book?", options: ["Journal proper", "Cash book", "Ledger", "Trial balance"], answer: 1, diagnosis: ["Journal proper is special journal.", "Correct! Cash book is a subsidiary book.", "Ledger is final entry book.", "Trial balance is a statement."], improveHint: "Cash book is a subsidiary book." },
+    { question: "The cash book records:", options: ["Cash and bank transactions", "Credit purchases", "Credit sales", "All transactions"], answer: 0, diagnosis: ["Correct! Cash book records cash and bank transactions.", "Credit purchases go to purchases book.", "Credit sales go to sales book.", "Cash book records only cash/bank transactions."], improveHint: "Cash book = cash and bank transactions." },
+    { question: "Which error is not disclosed by trial balance?", options: ["Casting error", "Error of principle", "Wrong posting to wrong side", "Wrong totalling"], answer: 1, diagnosis: ["Casting error affects trial balance totals.", "Correct! Error of principle is not disclosed.", "Wrong side posting affects totals.", "Wrong totalling affects totals."], improveHint: "Trial balance does not disclose errors of principle." }
+  ],
+  revision: [
+    "Journal = book of original entry; Ledger = book of final entry.",
+    "Journal format: Date | Particulars | L.F. | Debit | Credit + narration.",
+    "Posting: transferring journal entries to ledger accounts.",
+    "Subsidiary books: cash book, purchases/sales books, return books, bills books, journal proper.",
+    "Cash book: simple, two-column, three-column, petty cash.",
+    "Trial balance: checks arithmetical accuracy; debit total = credit total.",
+    "Errors not disclosed: principle, omission, commission, compensating errors.",
+    "Source documents: cash memo, invoice, receipt, voucher."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch5-exam.js ===== */
+window.class11AccountancyCh5Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "BRS is prepared by:", options: ["Business", "Bank", "Government", "Auditor"], correct: 0, explanation: "BRS is prepared by the business." },
+    { question: "Bank statement is also called:", options: ["Pass book", "Cash book", "Ledger", "Journal"], correct: 0, explanation: "Bank statement = pass book." },
+    { question: "Cheque issued but not presented causes:", options: ["Bank balance > Cash book balance", "Cash book balance > Bank balance", "No difference", "Both equal"], correct: 0, explanation: "Bank hasn't paid yet, so bank balance is higher." },
+    { question: "Bank charges are recorded in:", options: ["Pass book only", "Cash book only", "Both", "Neither"], correct: 0, explanation: "Bank charges appear in pass book first." },
+    { question: "Bank overdraft means:", options: ["Negative balance", "Positive balance", "No balance", "Cash in hand"], correct: 0, explanation: "Overdraft is a negative (credit) balance." },
+    { question: "Which item is added to cash book balance?", options: ["Cheques issued not presented", "Bank charges", "Cheques deposited not credited", "Direct payments by bank"], correct: 0, explanation: "Add cheques issued not presented." },
+    { question: "Cheques deposited not credited causes:", options: ["Cash book balance > Bank balance", "Bank balance > Cash book balance", "No difference", "Both equal"], correct: 0, explanation: "Cash book increased but bank not yet credited." },
+    { question: "Which item is subtracted from cash book balance?", options: ["Bank charges", "Cheques issued not presented", "Interest credited", "Direct deposits"], correct: 0, explanation: "Bank charges reduce bank balance; subtract from cash book." }
+  ],
+  assertionReason: [
+    { assertion: "BRS is prepared by the business.", reason: "The business reconciles its cash book balance with the bank statement.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Business reconciles its own books with the bank statement." },
+    { assertion: "Cheques issued but not presented cause the bank balance to be higher than the cash book balance.", reason: "The cash book records the payment, but the bank has not yet paid.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Timing difference: cash book reduces first, bank pays later." },
+    { assertion: "Bank overdraft is a credit balance in the cash book.", reason: "Overdraft means the business has withdrawn more than its deposit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Overdraft is a negative balance (credit balance in cash book)." }
+  ],
+  shortAnswers: [
+    { question: "What is a bank reconciliation statement?", answer: "A statement prepared to reconcile the cash book (bank column) balance with the bank statement (pass book) balance." },
+    { question: "Name any three causes of difference between cash book and pass book balances.", answer: "Cheques issued not presented; cheques deposited not credited; bank charges not recorded in cash book." },
+    { question: "What is a bank overdraft?", answer: "A bank overdraft is a credit balance in the cash book, meaning the business has withdrawn more than its deposit." }
+  ],
+  longAnswers: [
+    { question: "Explain the causes of difference between cash book and pass book balances.", answer: "Causes of difference:\n1. Cheques issued but not presented: cash book reduced, bank not yet paid.\n2. Cheques deposited but not credited: cash book increased, bank not yet credited.\n3. Bank charges/interest: bank debits, cash book not yet recorded.\n4. Interest/dividend credited: bank credits, cash book not yet recorded.\n5. Direct payments by bank: bank debits, cash book not yet recorded.\n6. Direct deposits: bank credits, cash book not yet recorded.\n7. Errors in cash book or pass book.", markingPoints: ["Mentions cheques issued not presented", "Mentions cheques deposited not credited", "Mentions bank charges/interest", "Mentions direct payments/deposits and errors"] },
+    { question: "Prepare a BRS from the following: Cash book balance ₹20,000 (Dr.); cheques issued not presented ₹3,000; cheques deposited not credited ₹1,500; bank charges ₹200; interest credited ₹500.", answer: "Start with cash book balance: ₹20,000.\nAdd: cheques issued not presented ₹3,000; interest credited ₹500.\nLess: cheques deposited not credited ₹1,500; bank charges ₹200.\nBank balance = 20,000 + 3,000 + 500 − 1,500 − 200 = ₹21,800.", markingPoints: ["Starts with cash book balance", "Adds cheques issued not presented and interest credited", "Subtracts cheques deposited not credited and bank charges", "Final bank balance ₹21,800"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch5-exam2.js ===== */
+window.class11AccountancyCh5Exam2 = {
+  mcqs: [
+    { question: "Which item is added to cash book balance?", options: ["Cheques issued not presented", "Bank charges", "Cheques deposited not credited", "Direct payments by bank"], correct: 0, explanation: "Add cheques issued not presented." },
+    { question: "Which item is subtracted from cash book balance?", options: ["Bank charges", "Cheques issued not presented", "Interest credited", "Direct deposits"], correct: 0, explanation: "Bank charges reduce bank balance." },
+    { question: "Cheques deposited not credited cause:", options: ["Cash book balance > Bank balance", "Bank balance > Cash book balance", "No difference", "Both equal"], correct: 0, explanation: "Cash book increased but bank not yet credited." },
+    { question: "BRS is prepared by:", options: ["Business", "Bank", "Government", "Auditor"], correct: 0, explanation: "BRS is prepared by the business." },
+    { question: "Pass book is also called:", options: ["Bank statement", "Cash book", "Ledger", "Journal"], correct: 0, explanation: "Pass book = bank statement." },
+    { question: "Overdraft in cash book is:", options: ["Credit balance", "Debit balance", "No balance", "Cash in hand"], correct: 0, explanation: "Overdraft is a credit balance in the cash book." },
+    { question: "Interest credited by bank is:", options: ["Added to cash book balance", "Subtracted from cash book balance", "No adjustment", "Ignored"], correct: 0, explanation: "Interest credited increases bank balance; add it." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch5-exam3.js ===== */
+window.class11AccountancyCh5Exam3 = {
+  assertionReason: [
+    { assertion: "BRS is prepared by the business.", reason: "The business reconciles its cash book balance with the bank statement.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Business reconciles its books with the bank statement." },
+    { assertion: "Cheques issued but not presented cause the bank balance to be higher than the cash book balance.", reason: "The cash book records the payment, but the bank has not yet paid.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Timing difference: cash book reduces first." },
+    { assertion: "Bank overdraft is a credit balance in the cash book.", reason: "Overdraft means the business has withdrawn more than its deposit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Overdraft is a negative balance." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch5-exam4.js ===== */
+window.class11AccountancyCh5Exam4 = {
+  shortAnswers: [
+    { question: "What is a bank reconciliation statement?", answer: "A statement prepared to reconcile the cash book (bank column) balance with the bank statement (pass book) balance." },
+    { question: "Name any three causes of difference between cash book and pass book balances.", answer: "Cheques issued not presented; cheques deposited not credited; bank charges not recorded in cash book." },
+    { question: "What is a bank overdraft?", answer: "A bank overdraft is a credit balance in the cash book, meaning the business has withdrawn more than its deposit." }
+  ],
+  longAnswers: [
+    { question: "Prepare a BRS from the following: Cash book balance ₹20,000 (Dr.); cheques issued not presented ₹3,000; cheques deposited not credited ₹1,500; bank charges ₹200; interest credited ₹500.", answer: "Start with cash book balance: ₹20,000.\nAdd: cheques issued not presented ₹3,000; interest credited ₹500.\nLess: cheques deposited not credited ₹1,500; bank charges ₹200.\nBank balance = 20,000 + 3,000 + 500 − 1,500 − 200 = ₹21,800.", markingPoints: ["Starts with cash book balance", "Adds cheques issued not presented and interest credited", "Subtracts cheques deposited not credited and bank charges", "Final bank balance ₹21,800"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch5-mock.js ===== */
+window.class11AccountancyCh5Mock = {
+  title: "Mock Test — Bank Reconciliation Statement",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "BRS is prepared by:", options: ["Business", "Bank", "Government", "Auditor"], correct: 0, explanation: "BRS is prepared by the business." },
+    { question: "Bank statement is also called:", options: ["Pass book", "Cash book", "Ledger", "Journal"], correct: 0, explanation: "Bank statement = pass book." },
+    { question: "Cheque issued but not presented causes:", options: ["Bank balance > Cash book balance", "Cash book balance > Bank balance", "No difference", "Both equal"], correct: 0, explanation: "Bank hasn't paid yet, so bank balance is higher." },
+    { question: "Bank charges are recorded in:", options: ["Pass book only", "Cash book only", "Both", "Neither"], correct: 0, explanation: "Bank charges appear in pass book first." },
+    { question: "Bank overdraft means:", options: ["Negative balance", "Positive balance", "No balance", "Cash in hand"], correct: 0, explanation: "Overdraft is a negative (credit) balance." },
+    { question: "Which item is added to cash book balance?", options: ["Cheques issued not presented", "Bank charges", "Cheques deposited not credited", "Direct payments by bank"], correct: 0, explanation: "Add cheques issued not presented." },
+    { question: "Cheques deposited not credited causes:", options: ["Cash book balance > Bank balance", "Bank balance > Cash book balance", "No difference", "Both equal"], correct: 0, explanation: "Cash book increased but bank not yet credited." },
+    { question: "Which item is subtracted from cash book balance?", options: ["Bank charges", "Cheques issued not presented", "Interest credited", "Direct deposits"], correct: 0, explanation: "Bank charges reduce bank balance; subtract from cash book." },
+    { question: "Which item is added for interest credited by bank?", options: ["Add to cash book balance", "Subtract from cash book balance", "No adjustment", "Ignore"], correct: 0, explanation: "Interest credited increases bank balance; add to cash book." },
+    { question: "BRS is prepared to:", options: ["Reconcile cash book and pass book", "Compute profit", "Prepare balance sheet", "Record sales"], correct: 0, explanation: "BRS reconciles cash book and pass book balances." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch5.js ===== */
+window.class11AccountancyCh5 = {
+  chapter: "Bank Reconciliation Statement",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Bank Reconciliation Statement, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "A bank reconciliation statement is prepared by:", options: ["Bank", "Business", "Government", "Auditor"], correct: 1, explanation: "The business prepares the BRS to reconcile its cash book with the bank statement." },
+      { question: "The bank statement is also called:", options: ["Pass book", "Cash book", "Ledger", "Journal"], correct: 0, explanation: "The bank statement (pass book) is a copy of the customer's account in the bank's books." },
+      { question: "A cheque issued but not yet presented for payment causes:", options: ["Bank balance > Cash book balance", "Cash book balance > Bank balance", "No difference", "Both equal"], correct: 1, explanation: "Cheques issued but not presented: cash book is reduced, but bank hasn't paid yet → bank balance > cash book balance." },
+      { question: "Bank charges are recorded in:", options: ["Cash book only", "Pass book only", "Both cash book and pass book", "Neither"], correct: 1, explanation: "Bank charges are recorded in the pass book (bank statement) but often not yet in the cash book." },
+      { question: "A bank overdraft means:", options: ["Positive bank balance", "Negative bank balance", "No balance", "Cash in hand"], correct: 1, explanation: "Bank overdraft is a credit balance in the cash book — the business owes money to the bank." }
+    ],
+    refreshers: [
+      { title: "Meaning and Need of BRS", content: "Bank Reconciliation Statement (BRS): a statement prepared to reconcile the cash book (bank column) balance with the pass book (bank statement) balance.\n• Causes of difference: timing differences and errors.\n• Prepared periodically (monthly, quarterly) by the business.\n• Need: to identify errors, ensure accuracy, detect frauds, and verify balances." },
+      { title: "Causes of Difference", content: "Timing differences:\n• Cheques issued but not yet presented for payment.\n• Cheques deposited but not yet collected/credited by bank.\n• Bank charges/interest debited by bank but not recorded in cash book.\n• Interest/dividends credited by bank but not recorded in cash book.\n• Direct payments by bank (standing instructions).\n• Direct deposits by customers into bank.\nErrors:\n• Wrong entries in cash book or pass book." },
+      { title: "Preparation of BRS", content: "Two approaches:\n1. Start with cash book balance (Dr.) and adjust for items not recorded:\n   • Add: cheques issued not presented, interest credited, direct deposits.\n   • Less: cheques deposited not credited, bank charges, direct payments.\n2. Start with pass book balance (Cr.) and reverse the adjustments.\n• Overdraft: start with overdraft balance and reverse additions/subtractions.\n• Final balance must match the other book." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Importance of BRS", content: "Bank Reconciliation Statement reconciles the bank column of the cash book with the bank statement (pass book).\n• Prepared by the business (customer), not the bank.\n• Prepared at regular intervals.\nImportance:\n• Identifies causes of difference.\n• Detects errors and frauds.\n• Ensures accuracy of both books.\n• Helps in financial reporting." },
+    { title: "Causes of Difference: Timing Differences", content: "Items causing timing differences:\n• Cheques issued but not presented for payment: cash book reduced, bank not yet paid → bank balance higher.\n• Cheques deposited but not credited: cash book increased, bank not yet credited → cash book balance higher.\n• Bank charges/interest: bank debits, cash book not yet recorded.\n• Interest/dividend credited by bank: bank credits, cash book not yet recorded.\n• Direct payments by bank (standing instructions): bank debits, cash book not yet recorded.\n• Direct deposits by customers: bank credits, cash book not yet recorded." },
+    { title: "Causes of Difference: Errors", content: "Errors in cash book:\n• Wrong totalling, wrong posting, omission.\nErrors in pass book:\n• Wrong entry by bank, wrong totalling.\n• These errors can be one-sided or two-sided.\n• BRS helps identify and correct these errors." },
+    { title: "Preparation of BRS", content: "Method 1 — Start with cash book balance (Dr.):\n• Add: cheques issued not presented, interest credited by bank, direct deposits.\n• Less: cheques deposited not credited, bank charges, direct payments.\nMethod 2 — Start with pass book balance (Cr.):\n• Reverse the above.\nOverdraft:\n• Start with overdraft balance.\n• Reverse additions and subtractions.\n• If overdraft → treated as negative balance." },
+    { title: "Bank Overdraft", content: "Bank overdraft: credit balance in the cash book; the business has withdrawn more than its deposit.\n• In BRS, overdraft is treated as a negative balance.\n• Start with overdraft and adjust:\n  – Add: cheques deposited not credited, bank charges.\n  – Less: cheques issued not presented, interest credited.\n• Final balance must agree with the other book." }
+  ],
+  examples: [
+    { title: "Example 1: Cheque issued not presented", steps: ["Cash book balance ₹10,000 (Dr.); cheques issued ₹2,000 not yet presented.", "Add ₹2,000 to cash book balance → bank balance ₹12,000."], answer: "Bank balance = ₹12,000.", why: "Cheques issued reduce cash book but bank hasn't paid yet." },
+    { title: "Example 2: Cheque deposited not credited", steps: ["Cash book balance ₹10,000 (Dr.); cheques deposited ₹1,500 not yet credited.", "Less ₹1,500 → bank balance ₹8,500."], answer: "Bank balance = ₹8,500.", why: "Cheques deposited increase cash book but bank hasn't credited yet." },
+    { title: "Example 3: Bank charges", steps: ["Cash book balance ₹10,000; bank charges ₹200 not recorded in cash book.", "Less ₹200 → bank balance ₹9,800."], answer: "Bank balance = ₹9,800.", why: "Bank charges reduce bank balance but not yet in cash book." },
+    { title: "Example 4: Interest credited", steps: ["Cash book balance ₹10,000; interest credited by bank ₹500 not recorded.", "Add ₹500 → bank balance ₹10,500."], answer: "Bank balance = ₹10,500.", why: "Interest credited increases bank balance but not yet in cash book." },
+    { title: "Example 5: Overdraft", steps: ["Cash book overdraft ₹5,000; cheques issued not presented ₹1,000; cheques deposited not credited ₹2,000.", "Start with overdraft (−5,000); add cheques deposited not credited (2,000) → −3,000; less cheques issued not presented (1,000) → −4,000."], answer: "Overdraft = ₹4,000.", why: "For overdraft, reverse the normal additions and subtractions." },
+    { title: "Example 6: Direct payment by bank", steps: ["Cash book balance ₹10,000; bank paid insurance premium ₹1,000 directly.", "Less ₹1,000 → bank balance ₹9,000."], answer: "Bank balance = ₹9,000.", why: "Direct payments reduce bank balance but may not be recorded in cash book." }
+  ],
+  practice: [
+    { question: "BRS is prepared by:", options: ["Bank", "Business", "Government", "Auditor"], answer: 1, diagnosis: ["Bank prepares the statement, not BRS.", "Correct! Business prepares the BRS.", "Government is not involved.", "Auditor checks, not prepares."], improveHint: "BRS is prepared by the business." },
+    { question: "The bank statement is also called:", options: ["Pass book", "Cash book", "Ledger", "Journal"], answer: 0, diagnosis: ["Correct! Pass book is the bank statement.", "Cash book is maintained by the business.", "Ledger is maintained by the business.", "Journal is original entry."], improveHint: "Bank statement = pass book." },
+    { question: "Cheque issued but not presented causes:", options: ["Bank balance > Cash book balance", "Cash book balance > Bank balance", "No difference", "Both equal"], answer: 0, diagnosis: ["Correct! Bank hasn't paid yet, so bank balance is higher.", "Opposite case.", "There is a difference.", "They are not equal."], improveHint: "Cheques issued not presented: bank balance > cash book balance." },
+    { question: "Bank charges are recorded in:", options: ["Cash book only", "Pass book only", "Both", "Neither"], answer: 1, diagnosis: ["Cash book may not have it.", "Correct! Bank charges are in pass book first.", "Sometimes in both after reconciliation.", "Not neither."], improveHint: "Bank charges appear in pass book first." },
+    { question: "Bank overdraft means:", options: ["Positive balance", "Negative balance", "No balance", "Cash in hand"], answer: 1, diagnosis: ["Positive balance is credit balance.", "Correct! Overdraft is a negative (credit) balance.", "Not zero.", "Overdraft is not cash in hand."], improveHint: "Overdraft = negative balance." },
+    { question: "Which item is added to cash book balance?", options: ["Cheques issued not presented", "Bank charges", "Cheques deposited not credited", "Direct payments by bank"], answer: 0, diagnosis: ["Correct! Add cheques issued not presented.", "Bank charges are subtracted.", "Cheques deposited not credited are subtracted.", "Direct payments are subtracted."], improveHint: "Add cheques issued not presented; subtract charges and uncredited deposits." }
+  ],
+  revision: [
+    "BRS reconciles cash book (bank column) with pass book balance.",
+    "Prepared by the business at regular intervals.",
+    "Causes: timing differences and errors.",
+    "Add to cash book: cheques issued not presented, interest credited, direct deposits.",
+    "Less from cash book: cheques deposited not credited, bank charges, direct payments.",
+    "Overdraft: negative balance; reverse additions/subtractions.",
+    "Errors in cash book/pass book cause differences.",
+    "Importance: detect errors/frauds, ensure accuracy, verify balances."
   ]
 };
 

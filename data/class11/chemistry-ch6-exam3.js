@@ -1,0 +1,7 @@
+window.class11ChemistryCh6Exam3 = {
+  assertionReason: [
+    { assertion: "Increasing pressure shifts the equilibrium of N₂(g) + 3H₂(g) ⇌ 2NH₃(g) towards products.", reason: "The product side has fewer moles of gas (2) than the reactant side (4).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "High pressure favours the side with fewer gas molecules — products." },
+    { assertion: "At equilibrium, the concentrations of reactants and products are constant but not necessarily equal.", reason: "Equilibrium means equal forward and reverse rates, not equal concentrations.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equilibrium is dynamic with equal rates; concentrations can be any constant values." },
+    { assertion: "A catalyst does not change the equilibrium constant of a reaction.", reason: "A catalyst lowers the activation energy equally for both forward and reverse reactions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Catalyst speeds both directions equally, so K (a ratio of rate constants) is unchanged." }
+  ]
+};

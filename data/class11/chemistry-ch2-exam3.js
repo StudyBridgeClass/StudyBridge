@@ -1,0 +1,7 @@
+window.class11ChemistryCh2Exam3 = {
+  assertionReason: [
+    { assertion: "The energy of an electron in a multi-electron atom depends on both n and l.", reason: "Electron–electron repulsion and shielding make orbitals with different l values have different energies even at the same n.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Shielding splits subshells of the same n (e.g. 2s < 2p), so energy depends on n and l." },
+    { assertion: "The 4s orbital is filled before the 3d orbital.", reason: "The (n + l) rule: 4s (n+l=4) has lower energy than 3d (n+l=5).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Lower (n+l) fills first — 4s has (n+l)=4 < 5 for 3d." },
+    { assertion: "The number of electrons in a given orbital is at most two.", reason: "Two electrons in the same orbital have opposite spins (m_s = +½, −½) to satisfy Pauli exclusion.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Pauli exclusion: maximum 2 electrons per orbital, opposite spins." }
+  ]
+};

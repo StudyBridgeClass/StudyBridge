@@ -1,0 +1,7 @@
+window.class11ChemistryCh3Exam3 = {
+  assertionReason: [
+    { assertion: "Atomic radius decreases across a period.", reason: "The effective nuclear charge increases while electrons are added to the same shell.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Stronger nuclear pull on electrons in the same shell → smaller radius." },
+    { assertion: "The first ionisation enthalpy of nitrogen is greater than that of oxygen.", reason: "Nitrogen has a half-filled 2p³ configuration, which is more stable than oxygen's 2p⁴.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Half-filled 2p³ gives extra stability → higher IE for N than O." },
+    { assertion: "Ionisation enthalpy decreases down a group.", reason: "Increasing atomic size and shielding by inner electrons reduce the effective nuclear force on outer electrons.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Larger size and shielding reduce nuclear pull on valence electrons → easier to remove." }
+  ]
+};

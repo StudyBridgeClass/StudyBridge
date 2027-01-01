@@ -1,0 +1,52 @@
+window.class11BiologyCh3 = {
+  chapter: "Plant Kingdom",
+  tagline: "Class 11 Biology — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Plant Kingdom, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Which group of plants has vascular tissue?", options: ["Algae", "Bryophytes", "Pteridophytes", "Thallophytes"], correct: 2, explanation: "Pteridophytes are the first plants with vascular tissue (xylem and phloem)." },
+      { question: "The dominant phase in the life cycle of a moss is:", options: ["Sporophyte", "Gametophyte", "Both equal", "None"], correct: 1, explanation: "In bryophytes, the gametophyte is the dominant phase." },
+      { question: "Which of the following is a gymnosperm?", options: ["Mango", "Pine", "Fern", "Moss"], correct: 1, explanation: "Pine is a gymnosperm." },
+      { question: "Algae are:", options: ["Heterotrophic", "Photosynthetic", "Parasitic", "Saprophytic"], correct: 1, explanation: "Algae are photosynthetic autotrophs." },
+      { question: "Seeds are produced by:", options: ["Bryophytes", "Pteridophytes", "Gymnosperms and angiosperms", "Algae"], correct: 2, explanation: "Seed-bearing plants: gymnosperms and angiosperms." }
+    ],
+    refreshers: [
+      { title: "Classification of Plants", content: "Plants are classified into:\n• Algae (Thallophyta) — simple, no vascular tissue.\n• Bryophytes — amphibians of the plant kingdom, no vascular tissue.\n• Pteridophytes — first vascular plants, no seeds.\n• Gymnosperms — naked seeds, no fruit.\n• Angiosperms — seeds enclosed in fruits (flowering plants).\n• Classification is based on:\n  – Presence/absence of vascular tissue.\n  – Presence/absence of seeds.\n  – Enclosed or naked seeds." },
+      { title: "Algae", content: "Algae are simple, photosynthetic, aquatic organisms.\n• Classes:\n  – Chlorophyceae (green algae): Chlamydomonas, Volvox, Ulothrix, Spirogyra.\n  – Phaeophyceae (brown algae): Laminaria, Sargassum, Fucus.\n  – Rhodophyceae (red algae): Porphyra, Polysiphonia, Gelidium.\n• Cell wall: cellulose (green), algin (brown), floridean starch (red).\n• Reproduction: vegetative, asexual (spores), sexual." },
+      { title: "Bryophytes, Pteridophytes, Gymnosperms, Angiosperms", content: "• Bryophytes: mosses, liverworts; gametophyte dominant; need water for fertilization.\n• Pteridophytes: ferns; sporophyte dominant; first vascular plants; need water for fertilization.\n• Gymnosperms: cycads, pines; naked seeds; no fruit; e.g., Pinus, Cycas, Ginkgo.\n• Angiosperms: flowering plants; seeds enclosed in fruits; divided into monocots and dicots.\n• Double fertilization occurs in angiosperms." }
+    ]
+  },
+  understand: [
+    { title: "Classification of Plants", content: "Plants are classified on the basis of:\n• Vascular tissue: absent in algae and bryophytes; present in pteridophytes and above.\n• Seeds: absent in algae, bryophytes, pteridophytes; present in gymnosperms and angiosperms.\n• Seed enclosure: naked in gymnosperms; enclosed in fruits in angiosperms.\nMajor groups:\nAlgae → Bryophytes → Pteridophytes → Gymnosperms → Angiosperms." },
+    { title: "Algae", content: "Simple, photosynthetic, aquatic organisms.\n• Chlorophyceae (green algae): chlorophyll a and b, cellulose cell wall; examples: Chlamydomonas, Volvox, Spirogyra.\n• Phaeophyceae (brown algae): chlorophyll a and c, fucoxanthin; cell wall of cellulose + algin; examples: Laminaria, Sargassum.\n• Rhodophyceae (red algae): chlorophyll a and d, phycoerythrin; cell wall of cellulose + pectin + polysulphate esters; examples: Porphyra, Polysiphonia.\n• Reproduction: vegetative, asexual (zoospores), sexual (isogamous, anisogamous, oogamous)." },
+    { title: "Bryophytes", content: "Called 'amphibians of the plant kingdom' (need water for fertilization).\n• Examples: mosses (Funaria), liverworts (Marchantia), hornworts (Anthoceros).\n• Gametophyte is the dominant phase; sporophyte is dependent on gametophyte.\n• Lack vascular tissue.\n• Reproduction: asexual (fragmentation, gemmae) and sexual (antheridium and archegonium).\n• Water is required for fertilization." },
+    { title: "Pteridophytes", content: "First vascular plants (ferns and their allies).\n• Examples: Selaginella, Equisetum, Pteris, Adiantum.\n• Sporophyte is dominant; gametophyte is small and free-living.\n• Have xylem and phloem; need water for fertilization.\n• Produce spores in sporangia.\n• Leaves may be microphylls (Selaginella) or macrophylls (ferns).\n• Heterospory in some (e.g., Selaginella, Salvinia) — leads to seed habit." },
+    { title: "Gymnosperms and Angiosperms", content: "Gymnosperms:\n• Naked seeds (not enclosed in fruits); no flowers.\n• Examples: Pinus, Cycas, Ginkgo, Cedrus.\n• Sporophyte dominant; heterosporous.\n• Ovules are naked; pollination by wind.\nAngiosperms:\n• Flowering plants; seeds enclosed in fruits.\n• Divided into monocots and dicots.\n• Double fertilization; triploid endosperm.\n• Most diverse plant group.\n• Examples: mango, wheat, rose." }
+  ],
+  examples: [
+    { title: "Example 1: Classify algae", steps: ["Classify algae based on pigments and cell wall.", "Chlorophyceae: green algae, chlorophyll a & b, cellulose wall.", "Phaeophyceae: brown algae, fucoxanthin, algin wall.", "Rhodophyceae: red algae, phycoerythrin, polysulphate esters."], answer: "Three classes: Chlorophyceae, Phaeophyceae, Rhodophyceae.", why: "Pigments and cell wall composition distinguish algal classes." },
+    { title: "Example 2: Why are bryophytes called amphibians?", steps: ["Explain the term 'amphibians of the plant kingdom'.", "Bryophytes live on land but need water for sexual reproduction.", "Water is required for the male gamete to swim to the female gamete."], answer: "Because they live in both water and land and require water for fertilization.", why: "Water is essential for fertilization in bryophytes." },
+    { title: "Example 3: Vascular tissue evolution", steps: ["Arrange the plant groups in order of appearance of vascular tissue.", "Algae: no vascular tissue.", "Bryophytes: no vascular tissue.", "Pteridophytes: first vascular tissue.", "Gymnosperms and angiosperms: well-developed vascular tissue."], answer: "Algae/Bryophytes → Pteridophytes → Gymnosperms/Angiosperms.", why: "Vascular tissue first appeared in pteridophytes." },
+    { title: "Example 4: Gymnosperms vs angiosperms", steps: ["Compare gymnosperms and angiosperms.", "Gymnosperms: naked seeds, no fruit, no flowers.", "Angiosperms: seeds in fruits, flowers present.", "Gymnosperms: e.g., Pinus; Angiosperms: e.g., mango."], answer: "Gymnosperms have naked seeds; angiosperms have seeds enclosed in fruits and bear flowers.", why: "Seed enclosure and presence of flowers distinguish the two groups." },
+    { title: "Example 5: Double fertilization", steps: ["What is double fertilization?", "In angiosperms: one male gamete fuses with egg → zygote (2n).", "Another male gamete fuses with two polar nuclei → endosperm (3n).", "This is double fertilization."], answer: "Double fertilization involves fusion of one male gamete with the egg and another with polar nuclei.", why: "It occurs only in angiosperms." },
+    { title: "Example 6: Heterospory", steps: ["What is heterospory and its significance?", "Production of two types of spores: microspores and megaspores.", "Found in some pteridophytes (Selaginella, Salvinia) and all gymnosperms/angiosperms.", "It leads to the seed habit."], answer: "Heterospory is the production of two types of spores and it is a precursor to the seed habit.", why: "Heterospory eventually led to seed evolution." }
+  ],
+  practice: [
+    { question: "Which group is called 'amphibians of the plant kingdom'?", options: ["Algae", "Bryophytes", "Pteridophytes", "Gymnosperms"], answer: 1, diagnosis: ["Algae are aquatic.", "Correct! Bryophytes need water for fertilization.", "Pteridophytes are vascular.", "Gymnosperms are seed plants."], improveHint: "Bryophytes need water for sexual reproduction." },
+    { question: "The first vascular plants are:", options: ["Algae", "Bryophytes", "Pteridophytes", "Angiosperms"], answer: 2, diagnosis: ["Algae lack vascular tissue.", "Bryophytes lack vascular tissue.", "Correct! Pteridophytes have xylem and phloem.", "Angiosperms are advanced."], improveHint: "Pteridophytes are the first plants with vascular tissue." },
+    { question: "Gymnosperms have:", options: ["Naked seeds", "Seeds in fruits", "No seeds", "No vascular tissue"], answer: 0, diagnosis: ["Correct! Gymnosperms have naked seeds.", "That's angiosperms.", "Gymnosperms produce seeds.", "They have vascular tissue."], improveHint: "Gymnosperm = naked seed." },
+    { question: "Which of the following is a green alga?", options: ["Spirogyra", "Sargassum", "Porphyra", "Pinus"], answer: 0, diagnosis: ["Correct! Spirogyra is a green alga.", "Sargassum is brown alga.", "Porphyra is red alga.", "Pinus is a gymnosperm."], improveHint: "Chlorophyceae (green algae) include Spirogyra." },
+    { question: "Double fertilization occurs in:", options: ["Bryophytes", "Pteridophytes", "Gymnosperms", "Angiosperms"], answer: 3, diagnosis: ["Not in bryophytes.", "Not in pteridophytes.", "Not in gymnosperms.", "Correct! Double fertilization is unique to angiosperms."], improveHint: "Double fertilization is an angiosperm feature." },
+    { question: "The dominant phase in the life cycle of a fern is:", options: ["Gametophyte", "Sporophyte", "Both equal", "None"], answer: 1, diagnosis: ["Gametophyte is small in ferns.", "Correct! Sporophyte is dominant in pteridophytes.", "Not equal.", "Both phases exist."], improveHint: "In pteridophytes (ferns), sporophyte is the dominant phase." }
+  ],
+  revision: [
+    "Plant groups: Algae → Bryophytes → Pteridophytes → Gymnosperms → Angiosperms.",
+    "Algae: Chlorophyceae, Phaeophyceae, Rhodophyceae (based on pigments and cell wall).",
+    "Bryophytes: amphibians of plant kingdom, gametophyte dominant, need water for fertilization.",
+    "Pteridophytes: first vascular plants, sporophyte dominant, need water for fertilization.",
+    "Gymnosperms: naked seeds, no fruit, e.g., Pinus, Cycas.",
+    "Angiosperms: seeds in fruits, flowers present, double fertilization, monocots and dicots.",
+    "Heterospory: production of two types of spores; leads to seed habit.",
+    "Double fertilization: unique to angiosperms (zygote 2n + endosperm 3n)."
+  ]
+};
