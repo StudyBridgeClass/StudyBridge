@@ -2967,3 +2967,36 @@ body.sepia .board-shell button:not([style*="#4fd37a"]):not(.active) {
     font-size: 0.88rem !important;
   }
 }
+
+/* ================================================================
+   MOBILE SIDEBAR FIX — scrollable + Settings/Theme always visible
+   ================================================================ */
+@media screen and (max-width: 768px) {
+  #sidebar {
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    display: flex !important;
+    flex-direction: column !important;
+    padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  #sidebar .sidebar-nav {
+    flex: 1 1 auto !important;
+    overflow-y: auto !important;
+  }
+
+  #sidebar .sidebar-footer,
+  #sidebar .sidebar-bottom,
+  #sidebar .theme-toggle,
+  #sidebar #settings-btn {
+    flex-shrink: 0 !important;
+  }
+
+  /* Make sure Settings / Theme buttons have breathing room */
+  #settings-btn {
+    margin-bottom: 8px !important;
+  }
+}
