@@ -90,7 +90,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function isClass10Chapter() {
     if (!currentUnitId) return false;
-    return currentUnitId.startsWith('class10-science-') || currentUnitId.startsWith('class10-maths-');
+    return currentUnitId.startsWith('class10-science-')
+      || currentUnitId.startsWith('class10-maths-')
+      || currentUnitId.startsWith('class11-physics-')
+      || currentUnitId.startsWith('class11-chemistry-')
+      || currentUnitId.startsWith('class11-maths-')
+      || currentUnitId.startsWith('class11-biology-');
   }
   const DEFAULT_TABS = [
     { id: 'summary', label: '📖 Summary' },
@@ -2877,7 +2882,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
     if (!opts || !res) return;
     const isCorrect = ans === m.correct;
     opts.querySelectorAll('.mcq-option').forEach(b => {
-      if (parseInt(b.dataset.index, 10) === ans) b.classList.add(isCorrect ? 'correct' : 'wrong');
+      if (parseInt(b.dataset.index, 10) === ans) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && parseInt(b.dataset.index, 10) === m.correct) b.classList.add('correct');
       b.disabled = true;
     });
     res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
@@ -2891,7 +2896,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
     if (!opts || !res) return;
     const isCorrect = ans === ar.correct;
     opts.querySelectorAll('.mcq-option').forEach(b => {
-      if (parseInt(b.dataset.index, 10) === ans) b.classList.add(isCorrect ? 'correct' : 'wrong');
+      if (parseInt(b.dataset.index, 10) === ans) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && parseInt(b.dataset.index, 10) === ar.correct) b.classList.add('correct');
       b.disabled = true;
     });
     res.className = 'fill-result ' + (isCorrect ? 'correct' : 'wrong');
@@ -2917,7 +2922,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
             res.textContent = '❌ Wrong. ' + (item.explanation || ''); addMistake('Exam-Style', item.question || item.q || '', item.options[optIndex], item.options[item.correct], item.explanation || '');
           }
           btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
-          optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.answer) b.classList.add('correct'); });
+          optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.correct) b.classList.add('correct'); });
         window._c10PyqSaved['mcq_' + qIndex] = optIndex;
         localStorage.setItem(pyqStoreKey, JSON.stringify(window._c10PyqSaved));
         if (typeof updateClass10PyqBadge === 'function') updateClass10PyqBadge();
@@ -2943,7 +2948,7 @@ container.querySelectorAll('.mcq-option').forEach(btn => {
             res.textContent = '❌ Wrong. ' + (item.explanation || ''); addMistake('Exam-Style', item.question || item.q || '', item.options[optIndex], item.options[item.correct], item.explanation || '');
           }
           btnEl.classList.add(isCorrect ? 'correct' : 'wrong');
-          optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.answer) b.classList.add('correct'); });
+          optsContainer.querySelectorAll('.mcq-option').forEach(b => { const oi = parseInt(b.dataset.index, 10); b.disabled = true; if (oi === optIndex) b.classList.add(isCorrect ? 'correct' : 'wrong'); if (!isCorrect && oi === item.correct) b.classList.add('correct'); });
         });
       });
     });
@@ -4097,4 +4102,9 @@ function renderClass10FullMock(container) {
 
   console.log('StudyBridge in-page runners READY:', typeof window.openBoardExamInPage, typeof window.openFullMockInPage);
 })();
+
+
+
+
+
 

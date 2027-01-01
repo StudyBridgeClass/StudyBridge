@@ -1,0 +1,7 @@
+window.class11PhysicsCh5Exam3 = {
+  assertionReason: [
+    { assertion: "A force can do zero work even if it is non-zero.", reason: "Work is zero when force is perpendicular to displacement.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "W = Fs cos 90° = 0, so the reason correctly explains the assertion." },
+    { assertion: "Friction always does negative work.", reason: "Kinetic friction opposes the relative motion of surfaces.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 1, explanation: "Friction can do positive work too (e.g. walking: friction pushes you forward); the second statement explains why friction often does negative work, but is not always the case." },
+    { assertion: "Power is a scalar quantity.", reason: "Power = work/time and work is a scalar.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Power = W/t; both W and t are scalars, so power is a scalar." }
+  ]
+};

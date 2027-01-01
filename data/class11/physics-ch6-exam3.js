@@ -1,0 +1,7 @@
+window.class11PhysicsCh6Exam3 = {
+  assertionReason: [
+    { assertion: "The moment of inertia of a body depends on the axis of rotation.", reason: "I = Σmᵢrᵢ², and rᵢ changes when the axis changes.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The distances rᵢ from the axis change with axis choice, so I changes — the reason explains the assertion." },
+    { assertion: "For a rigid body rotating about a fixed axis, all particles have the same angular velocity.", reason: "The body is rigid, so the relative positions of particles do not change.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "In a rigid body, all particles rotate through the same angle in the same time → same ω." },
+    { assertion: "A torque can change the angular momentum of a body.", reason: "τ = dL/dt, so a net torque produces a change in L.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "By τ = dL/dt, a net torque changes angular momentum." }
+  ]
+};

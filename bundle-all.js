@@ -524,6 +524,55 @@ const curriculum = {
           ],
           tabs: ['learn','examples','visual','quiz','revision','mymistakes'] }
       ]
+    },
+    {
+      id: 'class-11',
+      name: 'Class 11',
+      emoji: '🎓',
+      available: true,
+      subjects: [
+        {
+          id: 'physics11',
+          name: 'Physics',
+          emoji: '⚛️',
+          available: true,
+          units: [
+            { id: 'class11-physics-ch1', name: 'Ch 1: Units and Measurements', dataFile: 'data/class11/physics-ch1.js', dataRef: 'class11PhysicsCh1', available: true },
+            { id: 'class11-physics-ch2', name: 'Ch 2: Motion in a Straight Line', dataFile: 'data/class11/physics-ch2.js', dataRef: 'class11PhysicsCh2', available: true },
+            { id: 'class11-physics-ch3', name: 'Ch 3: Motion in a Plane', dataFile: 'data/class11/physics-ch3.js', dataRef: 'class11PhysicsCh3', available: true },
+            { id: 'class11-physics-ch4', name: 'Ch 4: Laws of Motion', dataFile: 'data/class11/physics-ch4.js', dataRef: 'class11PhysicsCh4', available: true },
+            { id: 'class11-physics-ch5', name: 'Ch 5: Work, Energy and Power', dataFile: 'data/class11/physics-ch5.js', dataRef: 'class11PhysicsCh5', available: true },
+            { id: 'class11-physics-ch6', name: 'Ch 6: System of Particles and Rotational Motion', dataFile: 'data/class11/physics-ch6.js', dataRef: 'class11PhysicsCh6', available: true },
+            { id: 'class11-physics-ch7', name: 'Ch 7: Gravitation', dataFile: 'data/class11/physics-ch7.js', dataRef: 'class11PhysicsCh7', available: true },
+            { id: 'class11-physics-ch8', name: 'Ch 8: Mechanical Properties of Solids', dataFile: 'data/class11/physics-ch8.js', dataRef: 'class11PhysicsCh8', available: true },
+            { id: 'class11-physics-ch9', name: 'Ch 9: Mechanical Properties of Fluids', dataFile: 'data/class11/physics-ch9.js', dataRef: 'class11PhysicsCh9', available: true },
+            { id: 'class11-physics-ch10', name: 'Ch 10: Thermal Properties of Matter', dataFile: 'data/class11/physics-ch10.js', dataRef: 'class11PhysicsCh10', available: true },
+            { id: 'class11-physics-ch11', name: 'Ch 11: Thermodynamics', dataFile: 'data/class11/physics-ch11.js', dataRef: 'class11PhysicsCh11', available: true },
+            { id: 'class11-physics-ch12', name: 'Ch 12: Kinetic Theory', dataFile: 'data/class11/physics-ch12.js', dataRef: 'class11PhysicsCh12', available: true },
+            { id: 'class11-physics-ch13', name: 'Ch 13: Oscillations', dataFile: 'data/class11/physics-ch13.js', dataRef: 'class11PhysicsCh13', available: true },
+            { id: 'class11-physics-ch14', name: 'Ch 14: Waves', dataFile: 'data/class11/physics-ch14.js', dataRef: 'class11PhysicsCh14', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+        { id: 'chemistry11', name: 'Chemistry', emoji: '🧪', available: false, units: [] },
+        { id: 'maths11', name: 'Maths', emoji: '📐', available: false, units: [] },
+        { id: 'biology11', name: 'Biology', emoji: '🧬', available: false, units: [] },
+        { id: 'accountancy11', name: 'Accountancy', emoji: '💼', available: false, units: [] },
+        { id: 'business11', name: 'Business Studies', emoji: '📊', available: false, units: [] },
+        { id: 'economics11', name: 'Economics', emoji: '💹', available: false, units: [] },
+        { id: 'history11', name: 'History', emoji: '🏛️', available: false, units: [] },
+        { id: 'political11', name: 'Political Science', emoji: '🗳️', available: false, units: [] },
+        { id: 'geography11', name: 'Geography', emoji: '🌍', available: false, units: [] },
+        { id: 'psychology11', name: 'Psychology', emoji: '🧠', available: false, units: [] }
+      ]
     }
   ],
   getClass: function(id) { return this.classes.find(c => c.id === id); },
@@ -535,6 +584,20 @@ const curriculum = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = curriculum;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -49461,6 +49524,4774 @@ window.class10BoardInternal = {
         { marks: 1, question: "Subject Enrichment (SST) — 5: I can analyse causes and consequences of key historical events.", options: ["Yes (1 mark)", "Not yet (0 marks)"], answer: 0, explanation: "Enrichment skill check." }
       ]
     }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch1.js ===== */
+window.class11PhysicsCh1 = {
+  chapter: "Units and Measurements",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Units and Measurements, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of length is:", options: ["metre", "kilogram", "second", "newton"], correct: 0, explanation: "Metre (m) is the SI base unit of length." },
+      { question: "1 km equals how many metres?", options: ["10", "100", "1000", "10000"], correct: 2, explanation: "1 km = 1000 m." },
+      { question: "Which is a derived quantity?", options: ["Mass", "Time", "Length", "Speed"], correct: 3, explanation: "Speed = distance/time, made from base quantities." },
+      { question: "The SI unit of mass is:", options: ["gram", "kilogram", "pound", "tonne"], correct: 1, explanation: "Kilogram (kg) is the SI base unit of mass." },
+      { question: "1 minute equals how many seconds?", options: ["30", "60", "100", "3600"], correct: 1, explanation: "1 minute = 60 seconds." }
+    ],
+    refreshers: [
+      { title: "SI Base Units", content: "There are 7 SI base units:\n• metre (m) — length\n• kilogram (kg) — mass\n• second (s) — time\n• ampere (A) — electric current\n• kelvin (K) — temperature\n• mole (mol) — amount of substance\n• candela (cd) — luminous intensity" },
+      { title: "Fundamental vs Derived Quantities", content: "Fundamental quantities are independent: length, mass, time, etc.\n• Derived quantities are made from fundamental ones: speed, force, energy, area, volume.\n• Example: Speed = distance / time." },
+      { title: "Prefixes you must know", content: "kilo (k) = 10³\n• centi (c) = 10⁻²\n• milli (m) = 10⁻³\n• micro (μ) = 10⁻⁶\n• nano (n) = 10⁻⁹\n• mega (M) = 10⁶\n• giga (G) = 10⁹" }
+    ]
+  },
+  understand: [
+    { title: "What is a Physical Quantity?", content: "A physical quantity is something that can be measured and expressed as a number + unit.\n• Example: length = 5 m, mass = 2 kg, time = 10 s.\n• Without a unit, the number has no meaning." },
+    { title: "Units and Measurements", content: "Measurement = numerical value × unit.\n• Example: 5 m means numerical value 5, unit metre.\n• We use SI units worldwide for consistency.\n• In physics, every measurement must have a unit." },
+    { title: "Significant Figures", content: "Significant figures tell us how precise a measurement is.\n• All non-zero digits are significant: 123 → 3 sig figs.\n• Zeros between non-zero digits are significant: 1002 → 4 sig figs.\n• Leading zeros are not significant: 0.0025 → 2 sig figs.\n• Trailing zeros after decimal are significant: 2.500 → 4 sig figs." },
+    { title: "Dimensional Analysis", content: "Dimensions express a quantity in terms of base dimensions: M (mass), L (length), T (time).\n• Speed: [M⁰ L¹ T⁻¹]\n• Force: [M¹ L¹ T⁻²]\n• Energy: [M¹ L² T⁻²]\n• Used to check correctness of equations and derive relations." },
+    { title: "Errors in Measurement", content: "No measurement is perfect.\n• Absolute error = |true value − measured value|\n• Relative error = absolute error / true value\n• Percentage error = relative error × 100%\n• Types: systematic errors, random errors, gross errors." }
+  ],
+  examples: [
+    { title: "Example 1: Convert 5 km to metres", steps: ["1 km = 1000 m", "5 km = 5 × 1000 m", "= 5000 m"], answer: "5 km = 5000 m.", why: "Use the conversion factor 1 km = 1000 m and multiply." },
+    { title: "Example 2: Find dimensions of Force", steps: ["Force = mass × acceleration", "mass → [M]", "acceleration = velocity/time = (L/T)/T = [L T⁻²]", "Force → [M] × [L T⁻²] = [M L T⁻²]"], answer: "Dimensions of force = [M L T⁻²].", why: "Write each quantity in terms of M, L, T and combine." },
+    { title: "Example 3: Count significant figures in 0.00340", steps: ["Leading zeros are not significant", "3 and 4 are significant", "Trailing zero after decimal is significant", "So 3 significant figures"], answer: "0.00340 has 3 significant figures.", why: "Ignore leading zeros; count from first non-zero digit to the last digit." },
+    { title: "Example 4: Find the dimensional formula of Pressure", steps: ["Pressure = Force / Area", "Force → [M L T⁻²]", "Area → [L²]", "Pressure → [M L T⁻²] / [L²] = [M L⁻¹ T⁻²]"], answer: "Dimensions of pressure = [M L⁻¹ T⁻²].", why: "Divide force dimensions by area dimensions." },
+    { title: "Example 5: Percentage error in area if radius error is 1%", steps: ["Area A = πr²", "Relative error in A = 2 × (relative error in r)", "= 2 × 1%", "= 2%"], answer: "Percentage error in area = 2%.", why: "For a power n, percentage error multiplies by n." },
+    { title: "Example 6: Check correctness of v = u + at using dimensions", steps: ["LHS: [v] = [L T⁻¹]", "RHS: [u] = [L T⁻¹]; [at] = [L T⁻²] × [T] = [L T⁻¹]", "Both sides have same dimensions → equation is dimensionally correct"], answer: "v = u + at is dimensionally correct.", why: "Principle of homogeneity: every term in an equation must have same dimensions." }
+  ],
+  practice: [
+    { question: "The SI unit of time is:", options: ["hour", "minute", "second", "day"], answer: 2, diagnosis: ["Hour is not the SI unit.", "Minute is not the SI unit.", "Correct! The SI base unit of time is second (s).", "Day is not the SI unit."], improveHint: "The SI base unit of time is second (s)." },
+    { question: "Which of these is a derived quantity?", options: ["Length", "Mass", "Time", "Area"], answer: 3, diagnosis: ["Length is a fundamental quantity.", "Mass is a fundamental quantity.", "Time is a fundamental quantity.", "Correct! Area = length × length, so it is derived."], improveHint: "Derived quantities are made from base quantities — Area = L²." },
+    { question: "Number of significant figures in 100.0 is:", options: ["1", "2", "3", "4"], answer: 3, diagnosis: ["You ignored trailing zeros.", "Count all significant digits.", "Trailing zero after decimal is significant — so 4.", "Correct! 1, 0, 0, 0 are all significant when a decimal point is present."], improveHint: "When a decimal point is present, trailing zeros are significant." },
+    { question: "Which of the following is a fundamental SI unit?", options: ["newton", "joule", "kilogram", "watt"], answer: 2, diagnosis: ["Newton is derived (kg·m/s²).", "Joule is derived (N·m).", "Correct! Kilogram (kg) is the SI base unit of mass.", "Watt is derived (J/s)."], improveHint: "Fundamental SI units include metre, kilogram, second, ampere, kelvin, mole, candela." },
+    { question: "1 nano is equal to:", options: ["10⁻³", "10⁻⁶", "10⁻⁹", "10⁻¹²"], answer: 2, diagnosis: ["10⁻³ is milli.", "10⁻⁶ is micro.", "Correct! nano (n) = 10⁻⁹.", "10⁻¹² is pico."], improveHint: "Prefix table: m = 10⁻³, μ = 10⁻⁶, n = 10⁻⁹, p = 10⁻¹²." },
+    { question: "The dimensional formula of velocity is:", options: ["[M L T⁻¹]", "[L T⁻¹]", "[M L T⁻²]", "[L² T⁻¹]"], answer: 1, diagnosis: ["Velocity is a derived quantity without mass dimension.", "Correct! Velocity = displacement/time → [L T⁻¹].", "That is acceleration.", "That is not velocity."], improveHint: "Velocity = displacement/time → [L]/[T] = [L T⁻¹]." }
+  ],
+  revision: [
+    "SI has 7 base units: m, kg, s, A, K, mol, cd.",
+    "Measurement = numerical value × unit.",
+    "Fundamental quantities: length, mass, time, etc.",
+    "Derived quantities: speed, force, energy, area.",
+    "Dimensions: [M], [L], [T].",
+    "Significant figures show precision.",
+    "Prefixes: k = 10³, c = 10⁻², m = 10⁻³, μ = 10⁻⁶, n = 10⁻⁹.",
+    "Errors: absolute, relative, percentage."
+  ]
+};
+
+
+/* ===== data/class10/english/ch1/english-ch1-exam.js ===== */
+
+
+/* ===== data/class10/english/ch1/english-ch1.js ===== */
+
+
+/* ===== data/class10/english-firstflight-test.js ===== */
+window.class10EnglishFirstFlightTest = {
+  "title": "StudyBridge English Book Test 1 — First Flight",
+  "disclaimer": "Original practice test based on CBSE 2026-27 blueprint. Not an official CBSE paper.",
+  "durationMinutes": 60,
+  "totalMarks": 35,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "In 'A Letter to God', what was Lencho's profession?", "options": ["Teacher", "Farmer", "Postman", "Shopkeeper"], "correct": 1, "explanation": "Lencho was a farmer who depended on his cornfield." },
+        { "type": "mcq", "marks": 1, "question": "Who wrote 'A Triumph of Surgery'?", "options": ["James Herriot", "Ruskin Bond", "Liam O'Flaherty", "Guy de Maupassant"], "correct": 0, "explanation": "James Herriot wrote 'A Triumph of Surgery'." },
+        { "type": "mcq", "marks": 1, "question": "In 'Nelson Mandela: Long Walk to Freedom', what does Mandela call the greatest wealth of his country?", "options": ["Gold", "Its people", "Land", "Diamonds"], "correct": 1, "explanation": "Mandela believed the people of South Africa were its greatest wealth." },
+        { "type": "mcq", "marks": 1, "question": "What did the thief in 'The Thief's Story' steal from Anil?", "options": ["A watch", "Money", "A book", "A bag"], "correct": 1, "explanation": "He stole Anil's money, then returned it." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Midnight Visitor', what is Fowler's profession?", "options": ["Detective", "Writer", "Spy", "Doctor"], "correct": 1, "explanation": "Fowler was a young writer." },
+        { "type": "mcq", "marks": 1, "question": "In 'From the Diary of Anne Frank', who was Mr. Keesing?", "options": ["Her father", "Her maths teacher", "Her neighbour", "Her doctor"], "correct": 1, "explanation": "Mr. Keesing was Anne's maths teacher." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Hundred Dresses', how many dresses did Wanda claim to have?", "options": ["Fifty", "Sixty", "Hundred", "Two hundred"], "correct": 2, "explanation": "Wanda said she had a hundred dresses lined up in her closet." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Sermon at Benares', what did Kisa Gotami realise after losing her son?", "options": ["Death is permanent for the poor", "Death is common to all", "Only rich people suffer", "Suffering is a punishment"], "correct": 1, "explanation": "She realised death is common to all and grief cannot bring back the dead." },
+        { "type": "mcq", "marks": 1, "question": "In 'Fire and Ice', what does 'ice' symbolise?", "options": ["Desire", "Hatred", "Love", "Fear"], "correct": 1, "explanation": "In the poem, 'ice' symbolises hatred." },
+        { "type": "mcq", "marks": 1, "question": "In 'Dust of Snow', what did the crow shake down on the poet?", "options": ["Rain", "Dust of snow", "Leaves", "Flowers"], "correct": 1, "explanation": "The crow shook down dust of snow on the poet." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Assertion & Reason (5 marks)",
+      "marks": 5,
+      "questions": [
+        { "type": "assertionReason", "marks": 1, "assertion": "Lencho called the post office employees 'a bunch of crooks'.", "reason": "He believed the money he received was less than what God had sent.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Lencho thought the post office staff had stolen part of the money." },
+        { "type": "assertionReason", "marks": 1, "assertion": "The tiger in 'A Tiger in the Zoo' is unhappy in the cage.", "reason": "The poet says the tiger should be in its natural habitat, not locked indoors.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "The poem shows the tiger longs for freedom in the wild." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Anil did not hand the thief over to the police.", "reason": "Anil was a cruel and unforgiving man.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 2, "explanation": "Anil was kind and gave the thief a second chance." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Madame Loisel was unhappy with her dress for the ball.", "reason": "She had no jewellery to wear with it.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "She borrowed a necklace from her friend because she lacked jewellery." },
+        { "type": "assertionReason", "marks": 1, "assertion": "The poet in 'Dust of Snow' says the day was 'saved'.", "reason": "The crow's action lifted his mood and changed his outlook.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "The simple natural moment of snow falling changed the poet's mood." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (8 marks)",
+      "marks": 8,
+      "questions": [
+        { "type": "short", "marks": 2, "question": "Why did Lencho write 'God' on the envelope?", "answer": "Lencho had complete faith in God. He believed God would send him the money and that the post office would deliver the letter to God." },
+        { "type": "short", "marks": 2, "question": "What did the postmaster do after reading Lencho's letter?", "answer": "The postmaster was amused but also deeply touched. He collected money from his employees and friends and sent it to Lencho as if it were from God." },
+        { "type": "short", "marks": 2, "question": "Why did the tiger in the zoo ignore the visitors?", "answer": "The tiger ignored the visitors because it was restless and unhappy. It wanted to be in the wild rather than locked in a cage." },
+        { "type": "short", "marks": 2, "question": "Why did the poet in 'Dust of Snow' say the day was saved?", "answer": "The crow shook dust of snow on the poet, which lifted his mood and changed his outlook, saving a part of the day he had regretted." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (12 marks)",
+      "marks": 12,
+      "questions": [
+        { "type": "long", "marks": 4, "question": "Explain how Anil's kindness changed the thief in 'The Thief's Story'.", "answer": "Anil trusted the thief and gave him food, shelter, and work. When the thief stole Anil's money, he later returned it because he was moved by Anil's trust and wanted to change his life. Anil gave him a second chance, which transformed him." },
+        { "type": "long", "marks": 4, "question": "Describe how Nelson Mandela's idea of freedom changed as he grew up.", "answer": "As a child, Mandela thought he was free to run in the fields, swim in the stream, and roast mealies. As a young man, he realised his freedom was taken away. He then began to hunger for the freedom of all his people, not just his own." },
+        { "type": "long", "marks": 4, "question": "How did the postmaster's act of kindness reflect the goodness in human beings in 'A Letter to God'?", "answer": "The postmaster was touched by Lencho's faith. He collected money from his employees and friends to help Lencho, even though it meant giving from his own salary. This act shows that human beings are kind and helpful." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/english-footprints-test.js ===== */
+window.class10EnglishFootprintsTest = {
+  "title": "StudyBridge English Book Test 2 — Footprints Without Feet",
+  "disclaimer": "Original practice test based on CBSE 2026-27 English blueprint. Not an official CBSE paper.",
+  "durationMinutes": 60,
+  "totalMarks": 35,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Who wrote the story 'A Triumph of Surgery'?", "options": ["James Herriot", "Ruskin Bond", "H.G. Wells", "Sinclair Lewis"], "correct": 0, "explanation": "James Herriot wrote 'A Triumph of Surgery'." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Thief's Story', what was the thief's name?", "options": ["Anil", "Hari Singh", "Ramlal", "Deepak"], "correct": 1, "explanation": "The thief called himself Hari Singh." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Midnight Visitor', what was Ausable's profession?", "options": ["Writer", "Secret agent", "Teacher", "Detective"], "correct": 1, "explanation": "Ausable was a secret agent." },
+        { "type": "mcq", "marks": 1, "question": "In 'A Question of Trust', what did Horace Danby do for a living?", "options": ["Bank robbery", "Locksmith", "Teacher", "Painter"], "correct": 1, "explanation": "Horace Danby made locks and robbed safes once a year." },
+        { "type": "mcq", "marks": 1, "question": "In 'Footprints Without Feet', where did Griffin take shelter?", "options": ["A hotel", "A London store", "A school", "A hospital"], "correct": 1, "explanation": "Griffin took shelter in a London store." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Making of a Scientist', who was Richard Ebright's teacher?", "options": ["Mr. Keesing", "Mrs. Smith", "Mrs. Brown", "Mr. Weiherer"], "correct": 3, "explanation": "Mr. Weiherer was his teacher." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Necklace', how long did the Loisels take to pay off the debt?", "options": ["5 years", "10 years", "15 years", "20 years"], "correct": 1, "explanation": "They took ten years to repay the debt." },
+        { "type": "mcq", "marks": 1, "question": "In 'Bholi', what was Bholi's real name?", "options": ["Sulekha", "Radha", "Meena", "Kamla"], "correct": 0, "explanation": "Bholi's real name was Sulekha." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Book That Saved the Earth', who was the Martian who found the book?", "options": ["Think-Tank", "Noodle", "Captain Omega", "Oop"], "correct": 1, "explanation": "Noodle was the Martian who found the book." },
+        { "type": "mcq", "marks": 1, "question": "In 'A Triumph of Surgery', what was Mrs. Pumphrey's dog's name?", "options": ["Tricki", "Bruno", "Tommy", "Rex"], "correct": 0, "explanation": "The dog's name was Tricki." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Assertion & Reason (5 marks)",
+      "marks": 5,
+      "questions": [
+        { "type": "assertionReason", "marks": 1, "assertion": "Griffin was a lawless person.", "reason": "He set fire to his landlord's house to escape.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Griffin's act of burning the house shows he was lawless." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Horace Danby was an honest man.", "reason": "He robbed a safe every year.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 3, "explanation": "Horace was not honest; he robbed safes." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Ausable was not afraid of Max.", "reason": "Ausable was a secret agent and stayed calm.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Ausable's calm nature helped him trick Max." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Matilda was unhappy with her life.", "reason": "She wanted a life of luxury and wealth.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Matilda's desire for luxury made her discontented." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Bholi's father sent her to school because he wanted her to become a teacher.", "reason": "The village head asked him to send her to school.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 3, "explanation": "He sent her to school because the village head asked him to, not to make her a teacher." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (8 marks)",
+      "marks": 8,
+      "questions": [
+        { "type": "short", "marks": 2, "question": "Why was Griffin wandering in the streets of London?", "answer": "Griffin had set fire to his landlord's house and become invisible. He had no clothes or money, so he wandered in the streets." },
+        { "type": "short", "marks": 2, "question": "Why did Horace Danby rob a safe every year?", "answer": "Horace Danby robbed a safe every year to buy rare and expensive books for his library." },
+        { "type": "short", "marks": 2, "question": "Why did Matilda's husband suggest she wear flowers?", "answer": "He suggested flowers because they were cheap and would look fine, but Matilda wanted jewels." },
+        { "type": "short", "marks": 2, "question": "Why was Bholi neglected at home?", "answer": "Bholi was neglected because she was not intelligent and had a stammer, so people thought she had no future." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (12 marks)",
+      "marks": 12,
+      "questions": [
+        { "type": "long", "marks": 4, "question": "Describe how Ausable outsmarted Max in 'The Midnight Visitor'.", "answer": "Ausable stayed calm and pretended that a balcony was outside his window. He told Max that the police were coming and that he had called them. When a knock came at the door, Max jumped out of the window onto what he thought was a balcony, but it was actually a drop to the ground. Thus Ausable outsmarted Max." },
+        { "type": "long", "marks": 4, "question": "Explain how education changed Bholi's life.", "answer": "Bholi was neglected and called ugly. Her teacher encouraged her and gave her confidence. She learned to speak and gained self-respect. When her marriage was arranged, she refused to marry a greedy man and chose to serve her parents. Education made her independent and confident." },
+        { "type": "long", "marks": 4, "question": "How did Anil's kindness change the thief in 'The Thief's Story'?", "answer": "Anil trusted the thief and gave him food, shelter, and work. When the thief stole Anil's money, he later returned it because he was moved by Anil's trust and wanted to change his life. Anil gave him a second chance, which transformed him." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/english-fullmock1.js ===== */
+window.class10EnglishFullMock1 = {
+  "title": "StudyBridge English Full Mock Paper 1 (Class 10)",
+  "disclaimer": "Original practice paper based on CBSE 2026-27 English blueprint. Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — Reading (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "caseBased", "marks": 4, "passage": "Read the passage: 'Trees are the best friends of human beings. They give us oxygen, fruits, shade, and timber. They also help in bringing rain and preventing soil erosion. But human beings are cutting them down at an alarming rate. If we do not plant more trees, the earth will become a desert.'", "questions": ["What do trees give us?", "Why is the earth in danger?", "What should we do?", "Suggest a title for the passage."], "answer": "1) Trees give oxygen, fruits, shade and timber. 2) The earth is in danger because people are cutting trees rapidly. 3) We should plant more trees. 4) 'Trees — Our Best Friends'." },
+        { "type": "caseBased", "marks": 4, "passage": "Read the passage: 'Reading books is a good habit. It increases our knowledge and improves our vocabulary. It also makes us think deeply. A person who reads regularly can express his ideas clearly. So, we should develop the habit of reading from childhood.'", "questions": ["What are the benefits of reading?", "Who can express ideas clearly?", "When should we develop reading habits?", "Give a suitable title."], "answer": "1) Reading increases knowledge, improves vocabulary and makes us think. 2) A person who reads regularly. 3) From childhood. 4) 'Reading — A Good Habit'." },
+        { "type": "short", "marks": 2, "question": "Write a short note on the importance of trees.", "answer": "Trees give oxygen, fruits, shade and timber. They bring rain and prevent soil erosion. We should plant and protect trees." },
+        { "type": "short", "marks": 2, "question": "Why is reading a good habit?", "answer": "Reading increases knowledge, improves vocabulary and helps us express ideas clearly." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Writing & Grammar (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Choose the correct spelling:", "options": ["Accomodate", "Accommodate", "Acomodate", "Accomadate"], "correct": 1, "explanation": "The correct spelling is 'Accommodate'." },
+        { "type": "mcq", "marks": 1, "question": "Identify the pronoun in: 'She is my sister.'", "options": ["She", "is", "my", "sister"], "correct": 0, "explanation": "'She' is a pronoun." },
+        { "type": "mcq", "marks": 1, "question": "Choose the correct article: '___ apple a day keeps the doctor away.'", "options": ["A", "An", "The", "No article"], "correct": 1, "explanation": "'An' is used before vowel sounds." },
+        { "type": "mcq", "marks": 1, "question": "Choose the correct preposition: 'He is good ___ mathematics.'", "options": ["in", "at", "on", "for"], "correct": 1, "explanation": "'Good at' is the correct phrase." },
+        { "type": "mcq", "marks": 1, "question": "Choose the correct tense: 'She ___ to school every day.'", "options": ["go", "goes", "going", "gone"], "correct": 1, "explanation": "Third person singular takes 'goes'." },
+        { "type": "short", "marks": 4, "question": "Write a letter to your friend inviting him/her to your birthday party.", "answer": "Dear Friend, I am happy to invite you to my birthday party on 10th January at 6 PM at my home. Please come with your family. Yours lovingly, [Your Name]." },
+        { "type": "short", "marks": 4, "question": "Write a paragraph on 'The Importance of Discipline'.", "answer": "Discipline is the key to success. It means following rules and regulations. A disciplined person is respected everywhere. It helps us achieve our goals and live a peaceful life." },
+        { "type": "short", "marks": 2, "question": "Rewrite the sentence in passive voice: 'The boy broke the window.'", "answer": "The window was broken by the boy." },
+        { "type": "short", "marks": 2, "question": "Fill in the blank with the correct form of the verb: 'He ___ (write) a letter yesterday.'", "answer": "wrote" },
+        { "type": "short", "marks": 2, "question": "Rewrite using 'too...to': 'He is very weak to walk.'", "answer": "He is too weak to walk." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Literature (40 marks)",
+      "marks": 40,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Who wrote 'A Letter to God'?", "options": ["Ruskin Bond", "G.L. Fuentes", "H.G. Wells", "James Herriot"], "correct": 1, "explanation": "G.L. Fuentes wrote 'A Letter to God'." },
+        { "type": "mcq", "marks": 1, "question": "What is the central theme of 'Fire and Ice'?", "options": ["Love", "Hatred and desire", "Nature", "Friendship"], "correct": 1, "explanation": "The poem talks about desire and hatred." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Necklace', what did Matilda borrow from her friend?", "options": ["A dress", "A necklace", "A ring", "A purse"], "correct": 1, "explanation": "She borrowed a necklace." },
+        { "type": "mcq", "marks": 1, "question": "Who was the author of 'The Thief's Story'?", "options": ["Ruskin Bond", "H.G. Wells", "James Herriot", "Sinclair Lewis"], "correct": 0, "explanation": "Ruskin Bond wrote it." },
+        { "type": "mcq", "marks": 1, "question": "In 'Bholi', what was the name of Bholi's teacher?", "options": ["Mrs. Brown", "Miss Ramlal", "Mrs. Sharma", "Miss Sulekha"], "correct": 1, "explanation": "Her teacher was Miss Ramlal." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Midnight Visitor', who was Fowler?", "options": ["A writer", "A secret agent", "A detective", "A thief"], "correct": 0, "explanation": "Fowler was a writer." },
+        { "type": "mcq", "marks": 1, "question": "What did the postmaster do for Lencho?", "options": ["Ignored him", "Collected money for him", "Reported him", "Sent him away"], "correct": 1, "explanation": "The postmaster collected money for Lencho." },
+        { "type": "mcq", "marks": 1, "question": "In 'Dust of Snow', what changed the poet's mood?", "options": ["Rain", "Snow falling from the crow", "Sunlight", "Wind"], "correct": 1, "explanation": "Snow falling from the crow changed his mood." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Hundred Dresses', how many dresses did Wanda say she had?", "options": ["Ten", "Fifty", "Hundred", "Two hundred"], "correct": 2, "explanation": "Wanda said she had a hundred dresses." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Sermon at Benares', who was Kisa Gotami?", "options": ["A queen", "A mother who lost her son", "A teacher", "A doctor"], "correct": 1, "explanation": "Kisa Gotami was a mother who lost her son." },
+        { "type": "short", "marks": 2, "question": "Why did Lencho write a letter to God?", "answer": "Lencho's crop was destroyed by hailstones. He needed money for seeds, so he wrote a letter to God asking for help." },
+        { "type": "short", "marks": 2, "question": "Why did the tiger in the zoo ignore the visitors?", "answer": "The tiger was unhappy in the cage and longed for the wild, so it ignored the visitors." },
+        { "type": "short", "marks": 2, "question": "Why did Matilda's husband suggest flowers?", "answer": "He suggested flowers because they were cheap and looked fine, but Matilda wanted jewellery." },
+        { "type": "short", "marks": 2, "question": "What did Anil teach the thief?", "answer": "Anil taught the thief the importance of trust, honesty and a better way of life." },
+        { "type": "short", "marks": 2, "question": "Why was Bholi's father worried about her?", "answer": "Bholi was not intelligent and had a stammer, so her father worried about her future and marriage." },
+        { "type": "long", "marks": 5, "question": "Explain how Lencho's faith in God was tested in 'A Letter to God'.", "answer": "Lencho's crops were destroyed. He wrote a letter to God asking for money. The postmaster and his employees collected money and sent it to him. When Lencho received less money, he thought the post office employees had stolen it and wrote another letter to God. His faith in God remained strong throughout." },
+        { "type": "long", "marks": 5, "question": "Describe the character of Griffin in 'Footprints Without Feet'.", "answer": "Griffin was a scientist who became invisible. He was lawless and selfish. He set fire to his landlord's house, stole food and clothes, and took shelter in a London store. He used his invisibility for wrong purposes and never cared for others." },
+        { "type": "long", "marks": 5, "question": "Explain the theme of 'The Necklace'.", "answer": "The story shows how pride and desire for luxury can ruin a person's life. Matilda borrowed a necklace, lost it, and spent ten years repaying the debt. In the end, she learned that the necklace was fake. The story teaches us to be content with what we have." },
+        { "type": "long", "marks": 5, "question": "How did education change Bholi's life?", "answer": "Bholi was neglected and called ugly. Her teacher encouraged her and gave her confidence. She learned to speak and gained self-respect. When her marriage was arranged, she refused to marry a greedy man and chose to serve her parents. Education made her independent and confident." },
+        { "type": "long", "marks": 5, "question": "Describe the character of Ausable in 'The Midnight Visitor'.", "answer": "Ausable was a secret agent. He was calm, clever and confident. When Max entered his room, Ausable did not panic. He invented a story about a balcony and tricked Max into jumping out of the window. His intelligence and presence of mind saved him." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/english-fullmock2.js ===== */
+window.class10EnglishFullMock2 = {
+  "title": "StudyBridge English Full Mock Paper 2 (Class 10)",
+  "disclaimer": "Original practice paper based on CBSE 2026-27 English blueprint. Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — Reading (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "caseBased", "marks": 4, "passage": "Read the passage: 'Water is the most precious gift of nature. It is essential for life. We need water for drinking, cooking, washing and farming. But water is being polluted and wasted every day. We must save water for our future.'", "questions": ["Why is water precious?", "How is water being wasted?", "What should we do?", "Give a title."], "answer": "1) Water is essential for life. 2) Water is polluted and wasted daily. 3) We must save water. 4) 'Save Water — Save Life'." },
+        { "type": "caseBased", "marks": 4, "passage": "Read the passage: 'Exercise is good for health. It keeps our body fit and mind fresh. A person who exercises daily is less likely to fall ill. It also helps to reduce stress. So, we should exercise every day.'", "questions": ["What are the benefits of exercise?", "Who is less likely to fall ill?", "What does exercise reduce?", "Give a title."], "answer": "1) Exercise keeps the body fit and mind fresh. 2) A person who exercises daily. 3) Stress. 4) 'Exercise for Health'." },
+        { "type": "short", "marks": 2, "question": "Why should we save water?", "answer": "Water is essential for life and is being wasted and polluted. We should save it for our future." },
+        { "type": "short", "marks": 2, "question": "How does exercise help us?", "answer": "Exercise keeps the body fit, mind fresh, reduces stress and prevents illness." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Writing & Grammar (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Choose the correct spelling:", "options": ["Necessary", "Neccessary", "Necesary", "Necassary"], "correct": 0, "explanation": "The correct spelling is 'Necessary'." },
+        { "type": "mcq", "marks": 1, "question": "Identify the verb in: 'He runs fast.'", "options": ["He", "runs", "fast", "none"], "correct": 1, "explanation": "'Runs' is the verb." },
+        { "type": "mcq", "marks": 1, "question": "Choose the correct article: '___ sun rises in the east.'", "options": ["A", "An", "The", "No article"], "correct": 2, "explanation": "'The' is used before unique things." },
+        { "type": "mcq", "marks": 1, "question": "Choose the correct preposition: 'She is afraid ___ dogs.'", "options": ["of", "from", "with", "at"], "correct": 0, "explanation": "'Afraid of' is correct." },
+        { "type": "mcq", "marks": 1, "question": "Choose the correct tense: 'They ___ football now.'", "options": ["play", "are playing", "played", "will play"], "correct": 1, "explanation": "Present continuous is used for actions happening now." },
+        { "type": "short", "marks": 4, "question": "Write a letter to your friend congratulating him/her on winning a prize.", "answer": "Dear Friend, I am very happy to know that you won the first prize in the debate competition. Congratulations! Keep it up. Yours lovingly, [Your Name]." },
+        { "type": "short", "marks": 4, "question": "Write a paragraph on 'The Value of Time'.", "answer": "Time is very precious. Once lost, it cannot be regained. A person who respects time succeeds in life. We should use our time wisely and not waste it." },
+        { "type": "short", "marks": 2, "question": "Rewrite in passive voice: 'She writes a letter.'", "answer": "A letter is written by her." },
+        { "type": "short", "marks": 2, "question": "Fill in the blank: 'He ___ (go) to Delhi last week.'", "answer": "went" },
+        { "type": "short", "marks": 2, "question": "Rewrite using 'too...to': 'The bag is very heavy to lift.'", "answer": "The bag is too heavy to lift." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Literature (40 marks)",
+      "marks": 40,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Who wrote 'The Sermon at Benares'?", "options": ["Ruskin Bond", "Betty Renshaw", "H.G. Wells", "James Herriot"], "correct": 1, "explanation": "Betty Renshaw wrote 'The Sermon at Benares'." },
+        { "type": "mcq", "marks": 1, "question": "In 'A Triumph of Surgery', what was the dog's name?", "options": ["Tricki", "Bruno", "Tommy", "Rex"], "correct": 0, "explanation": "The dog's name was Tricki." },
+        { "type": "mcq", "marks": 1, "question": "In 'The Thief's Story', what was the thief's name?", "options": ["Anil", "Hari Singh", "Ramlal", "Deepak"], "correct": 1, "explanation": "The thief called himself Hari Singh." },
+        { "type": "mcq", "marks": 1, "question": "Who was the author of 'The Midnight Visitor'?", "options": ["Robert Arthur", "Ruskin Bond", "H.G. Wells", "James Herriot"], "correct": 0, "explanation": "Robert Arthur wrote 'The Midnight Visitor'." },
+        { "type": "mcq", "marks": 1, "question": "In 'Bholi', what was Bholi's real name?", "options": ["Sulekha", "Radha", "Meena", "Kamla"], "correct": 0, "explanation": "Bholi's real name was Sulekha." },
+        { "type": "short", "marks": 2, "question": "Why did Lencho write a letter to God?", "answer": "His crop was destroyed by hailstones, so he asked God for money." },
+        { "type": "short", "marks": 2, "question": "Why did the tiger in the zoo ignore the visitors?", "answer": "The tiger was unhappy in the cage and longed for the wild." },
+        { "type": "short", "marks": 2, "question": "Why did Matilda's husband suggest flowers?", "answer": "He suggested flowers because they were cheap and would look fine." },
+        { "type": "short", "marks": 2, "question": "What did Anil teach the thief?", "answer": "Anil taught the thief the importance of trust, honesty and a better way of life." },
+        { "type": "short", "marks": 2, "question": "Why was Bholi's father worried about her?", "answer": "Bholi was not intelligent and had a stammer, so her father worried about her future." },
+        { "type": "long", "marks": 5, "question": "Explain how Lencho's faith in God was tested in 'A Letter to God'.", "answer": "Lencho's crops were destroyed. He wrote a letter to God asking for money. The postmaster and his employees collected money and sent it to him. When Lencho received less money, he thought the post office employees had stolen it and wrote another letter to God. His faith in God remained strong throughout." },
+        { "type": "long", "marks": 5, "question": "Describe the character of Griffin in 'Footprints Without Feet'.", "answer": "Griffin was a scientist who became invisible. He was lawless and selfish. He set fire to his landlord's house, stole food and clothes, and took shelter in a London store. He used his invisibility for wrong purposes and never cared for others." },
+        { "type": "long", "marks": 5, "question": "Explain the theme of 'The Necklace'.", "answer": "The story shows how pride and desire for luxury can ruin a person's life. Matilda borrowed a necklace, lost it, and spent ten years repaying the debt. In the end, she learned that the necklace was fake. The story teaches us to be content with what we have." },
+        { "type": "long", "marks": 5, "question": "How did education change Bholi's life?", "answer": "Bholi was neglected and called ugly. Her teacher encouraged her and gave her confidence. She learned to speak and gained self-respect. When her marriage was arranged, she refused to marry a greedy man and chose to serve her parents. Education made her independent and confident." },
+        { "type": "long", "marks": 5, "question": "Describe the character of Ausable in 'The Midnight Visitor'.", "answer": "Ausable was a secret agent. He was calm, clever and confident. When Max entered his room, Ausable did not panic. He invented a story about a balcony and tricked Max into jumping out of the window. His intelligence and presence of mind saved him." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/hindi-fullmock1.js ===== */
+window.class10HindiFullMock1 = {
+  "title": "StudyBridge Hindi Full Mock Paper 1 (Class 10)",
+  "disclaimer": "Original practice paper based on CBSE 2026-27 Hindi blueprint. Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — अपठित गद्यांश (Unseen Passage) (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "caseBased", "marks": 5, "passage": "मनुष्य के जीवन में शिक्षा का बहुत महत्व है। शिक्षा ही मनुष्य को सही और गलत का भेद बताती है। शिक्षित व्यक्ति समाज में सम्मान पाता है। शिक्षा से ही देश का विकास होता है। इसलिए हर बच्चे को शिक्षा अवश्य मिलनी चाहिए।", "questions": ["शिक्षा का मनुष्य के जीवन में क्या महत्व है?", "शिक्षित व्यक्ति को क्या मिलता है?", "देश का विकास किससे होता है?", "इस गद्यांश का उचित शीर्षक दीजिए।", "गद्यांश में किस बात पर ज़ोर दिया गया है?"], "answer": "1) शिक्षा मनुष्य को सही-गलत का भेद बताती है। 2) शिक्षित व्यक्ति समाज में सम्मान पाता है। 3) शिक्षा से देश का विकास होता है। 4) 'शिक्षा का महत्व'। 5) हर बच्चे को शिक्षा मिलनी चाहिए।" },
+        { "type": "caseBased", "marks": 5, "passage": "वृक्ष हमारे सच्चे मित्र हैं। वे हमें ऑक्सीजन, फल, छाया और लकड़ी देते हैं। वे वर्षा लाने और मिट्टी के कटाव को रोकने में भी मदद करते हैं। परंतु लोग उन्हें तेज़ी से काट रहे हैं। यदि हमने अधिक पेड़ नहीं लगाए, तो पृथ्वी मरुस्थल बन जाएगी।", "questions": ["वृक्ष हमें क्या-क्या देते हैं?", "वृक्ष किन कार्यों में मदद करते हैं?", "पृथ्वी मरुस्थल कब बन जाएगी?", "हमें क्या करना चाहिए?", "गद्यांश का शीर्षक लिखिए।"], "answer": "1) वृक्ष ऑक्सीजन, फल, छाया और लकड़ी देते हैं। 2) वर्षा लाने और मिट्टी का कटाव रोकने में। 3) यदि हम अधिक पेड़ नहीं लगाएँगे। 4) हमें अधिक पेड़ लगाने चाहिए। 5) 'वृक्ष — हमारे मित्र'।" }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — व्याकरण (Grammar) (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "संज्ञा किसे कहते हैं?", "options": ["जो काम करे", "जो नाम बताए", "जो विशेषता बताए", "जो क्रिया बताए"], "correct": 1, "explanation": "संज्ञा वह शब्द है जो किसी व्यक्ति, वस्तु, स्थान या भाव का नाम बताता है।" },
+        { "type": "mcq", "marks": 1, "question": "सर्वनाम का उदाहरण कौन है?", "options": ["राम", "वह", "सुंदर", "दौड़ना"], "correct": 1, "explanation": "'वह' सर्वनाम है।" },
+        { "type": "mcq", "marks": 1, "question": "'सुंदर' शब्द कौन-सा विशेषण है?", "options": ["गुणवाचक", "संख्यावाचक", "परिमाणवाचक", "सार्वनामिक"], "correct": 0, "explanation": "'सुंदर' गुणवाचक विशेषण है।" },
+        { "type": "mcq", "marks": 1, "question": "क्रिया के कितने भेद होते हैं?", "options": ["दो", "तीन", "चार", "पाँच"], "correct": 0, "explanation": "क्रिया के दो मुख्य भेद होते हैं: सकर्मक और अकर्मक।" },
+        { "type": "mcq", "marks": 1, "question": "'पुस्तक' शब्द का बहुवचन क्या है?", "options": ["पुस्तकें", "पुस्तकों", "पुस्तक", "पुस्तकी"], "correct": 0, "explanation": "'पुस्तक' का बहुवचन 'पुस्तकें' है।" },
+        { "type": "mcq", "marks": 1, "question": "'सत्य' का विलोम शब्द क्या है?", "options": ["असत्य", "झूठ", "सच", "धर्म"], "correct": 0, "explanation": "'सत्य' का विलोम 'असत्य' है।" },
+        { "type": "mcq", "marks": 1, "question": "'राजा' का स्त्रीलिंग क्या है?", "options": ["रानी", "राजकुमारी", "महारानी", "देवी"], "correct": 0, "explanation": "'राजा' का स्त्रीलिंग 'रानी' है।" },
+        { "type": "mcq", "marks": 1, "question": "'आकाश' का पर्यायवाची शब्द क्या है?", "options": ["गगन", "पृथ्वी", "सागर", "पर्वत"], "correct": 0, "explanation": "'आकाश' का पर्यायवाची 'गगन' है।" },
+        { "type": "mcq", "marks": 1, "question": "'विद्यालय' शब्द में कौन-सा समास है?", "options": ["तत्पुरुष", "द्वंद्व", "बहुव्रीहि", "अव्ययीभाव"], "correct": 0, "explanation": "'विद्यालय' में तत्पुरुष समास है।" },
+        { "type": "mcq", "marks": 1, "question": "'जल' शब्द का पर्यायवाची क्या है?", "options": ["पानी", "अग्नि", "वायु", "पृथ्वी"], "correct": 0, "explanation": "'जल' का पर्यायवाची 'पानी' है।" }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — पाठ्यपुस्तक (Literature) (30 marks)",
+      "marks": 30,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "'कबीर की साखियाँ' में कबीर ने किस पर कटाक्ष किया है?", "options": ["पंडितों पर", "राजाओं पर", "विद्यार्थियों पर", "किसानों पर"], "correct": 0, "explanation": "कबीर ने पंडितों के आडंबर पर कटाक्ष किया है।" },
+        { "type": "mcq", "marks": 1, "question": "'मीरा के पद' में मीरा किसकी भक्त हैं?", "options": ["कृष्ण", "राम", "शिव", "गणेश"], "correct": 0, "explanation": "मीरा कृष्ण की भक्त हैं।" },
+        { "type": "mcq", "marks": 1, "question": "'बालगोबिन भगत' के लेखक कौन हैं?", "options": ["रामवृक्ष बेनीपुरी", "यशपाल", "नागार्जुन", "मन्नू भंडारी"], "correct": 0, "explanation": "रामवृक्ष बेनीपुरी ने 'बालगोबिन भगत' लिखा है।" },
+        { "type": "mcq", "marks": 1, "question": "'हरिहर काका' के लेखक कौन हैं?", "options": ["मन्नू भंडारी", "यशपाल", "राही मासूम रज़ा", "नागार्जुन"], "correct": 0, "explanation": "मन्नू भंडारी ने 'हरिहर काका' लिखा है।" },
+        { "type": "mcq", "marks": 1, "question": "'टोपी शुक्ला' के लेखक कौन हैं?", "options": ["राही मासूम रज़ा", "मन्नू भंडारी", "यशपाल", "नागार्जुन"], "correct": 0, "explanation": "राही मासूम रज़ा ने 'टोपी शुक्ला' लिखा है।" },
+        { "type": "mcq", "marks": 1, "question": "'पर्वत प्रदेश में पावस' के कवि कौन हैं?", "options": ["सुमित्रानंदन पंत", "जयशंकर प्रसाद", "निराला", "महादेवी वर्मा"], "correct": 0, "explanation": "सुमित्रानंदन पंत ने यह कविता लिखी है।" },
+        { "type": "mcq", "marks": 1, "question": "'तताँरा वामीरो कथा' में तताँरा किस द्वीप का निवासी था?", "options": ["अंडमान", "लक्षद्वीप", "श्रीलंका", "मालदीव"], "correct": 0, "explanation": "तताँरा अंडमान द्वीप का निवासी था।" },
+        { "type": "mcq", "marks": 1, "question": "'एक कहानी यह भी' किसकी आत्मकथा है?", "options": ["मन्नू भंडारी", "यशपाल", "महादेवी वर्मा", "नागार्जुन"], "correct": 0, "explanation": "मन्नू भंडारी की आत्मकथा है।" },
+        { "type": "mcq", "marks": 1, "question": "'सपनों के-से दिन' किस विधा की रचना है?", "options": ["कहानी", "निबंध", "आत्मकथा", "कविता"], "correct": 2, "explanation": "यह आत्मकथात्मक रचना है।" },
+        { "type": "mcq", "marks": 1, "question": "'लखनवी अंदाज़' के लेखक कौन हैं?", "options": ["यशपाल", "रामवृक्ष बेनीपुरी", "नागार्जुन", "मन्नू भंडारी"], "correct": 0, "explanation": "यशपाल ने 'लखनवी अंदाज़' लिखा है।" },
+        { "type": "short", "marks": 2, "question": "कबीर ने पंडितों की किस बात पर कटाक्ष किया है?", "answer": "कबीर ने पंडितों के दिखावे, आडंबर और मूर्ति पूजा पर कटाक्ष किया है।" },
+        { "type": "short", "marks": 2, "question": "मीरा ने कृष्ण को किस रूप में पूजा है?", "answer": "मीरा ने कृष्ण को अपना पति और परम प्रभु मानकर भक्ति की है।" },
+        { "type": "short", "marks": 2, "question": "बालगोबिन भगत कैसे व्यक्ति थे?", "answer": "वे सरल, साधारण और कबीर के भक्त थे। वे राम नाम का जप करते थे।" },
+        { "type": "short", "marks": 2, "question": "'हरिहर काका' की कहानी का मुख्य संदेश क्या है?", "answer": "यह कहानी भूमि के लालच और पारिवारिक संबंधों के टूटने का संदेश देती है।" },
+        { "type": "short", "marks": 2, "question": "टोपी शुक्ला अपनी माँ से कैसा व्यवहार चाहता था?", "answer": "वह चाहता था कि उसकी माँ उसे प्यार करे और उसकी इच्छाएँ पूरी करे।" },
+        { "type": "long", "marks": 5, "question": "'कबीर की साखियाँ' का मुख्य भाव अपने शब्दों में लिखिए।", "answer": "कबीर की साखियाँ सरल और सीधी बातें हैं जो मानव जीवन को सुधारने का संदेश देती हैं। वे आडंबर, दिखावे, मूर्ति पूजा और अंधविश्वास का विरोध करते हैं। वे ईश्वर की सच्ची भक्ति और मानव प्रेम पर जोर देते हैं।" },
+        { "type": "long", "marks": 5, "question": "'हरिहर काका' कहानी में भूमि के लालच को कैसे दर्शाया गया है?", "answer": "कहानी में हरिहर काका की ज़मीन पर सबका लालच दिखाया गया है। उनके भाई, ठाकुर और गाँव वाले सभी ज़मीन पाना चाहते थे। इस लालच के कारण उन्होंने हरिहर काका के साथ विश्वासघात किया और उन्हें प्रताड़ित किया।" },
+        { "type": "long", "marks": 5, "question": "'टोपी शुक्ला' में टोपी और उसकी माँ के संबंध का वर्णन कीजिए।", "answer": "टोपी अपनी माँ से बहुत प्रेम करता था। उसकी माँ भी उसे बहुत प्यार करती थीं। टोपी चाहता था कि उसकी माँ उसकी हर बात सुने और उसकी इच्छाएँ पूरी करे। माँ के न रहने पर टोपी बहुत दुखी हुआ।" }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — रचनात्मक लेखन (Writing) (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "long", "marks": 5, "question": "अपने मित्र को जन्मदिन की बधाई देते हुए एक पत्र लिखिए।", "answer": "प्रिय मित्र, मैं तुम्हें तुम्हारे जन्मदिन की हार्दिक बधाई देता हूँ। मैं कामना करता हूँ कि तुम्हारा जीवन सुख, शांति और सफलता से भरा रहे। तुम्हारे जन्मदिन पर मैं तुम्हें एक उपहार भी भेज रहा हूँ। तुम्हारा मित्र, [तुम्हारा नाम]।" },
+        { "type": "long", "marks": 5, "question": "'वृक्षारोपण का महत्व' पर एक अनुच्छेद लिखिए।", "answer": "वृक्षारोपण का महत्व बहुत अधिक है। पेड़ हमें ऑक्सीजन, फल, छाया और लकड़ी देते हैं। वे वर्षा लाने और मिट्टी का कटाव रोकने में मदद करते हैं। पेड़ों से पर्यावरण साफ रहता है। इसलिए हमें अधिक से अधिक पेड़ लगाने चाहिए।" },
+        { "type": "long", "marks": 5, "question": "विद्यालय में आयोजित वार्षिक उत्सव के बारे में सूचना लिखिए।", "answer": "सूचना: [विद्यालय का नाम], [दिनांक]। सभी विद्यार्थियों को सूचित किया जाता है कि विद्यालय का वार्षिक उत्सव [दिनांक] को [समय] पर आयोजित किया जाएगा। कार्यक्रम में सांस्कृतिक कार्यक्रम, पुरस्कार वितरण और भाषण होंगे। सभी विद्यार्थी समय पर उपस्थित रहें। [हस्ताक्षर], प्रधानाचार्य।" },
+        { "type": "long", "marks": 5, "question": "'मेरा प्रिय त्योहार' पर एक निबंध लिखिए।", "answer": "मेरा प्रिय त्योहार दीपावली है। यह त्योहार रोशनी और खुशियों का प्रतीक है। इस दिन लोग अपने घरों को दीयों से सजाते हैं, मिठाइयाँ बाँटते हैं और एक-दूसरे को बधाई देते हैं। दीपावली से हमें अंधकार पर प्रकाश की जीत का संदेश मिलता है।" }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/hindi-fullmock2.js ===== */
+window.class10HindiFullMock2 = {
+  "title": "StudyBridge Hindi Full Mock Paper 2 (Class 10)",
+  "disclaimer": "Original practice paper based on CBSE 2026-27 Hindi blueprint. Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — अपठित गद्यांश (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "caseBased", "marks": 5, "passage": "समय सबसे मूल्यवान धन है। जो समय की कद्र करता है, वही जीवन में सफल होता है। समय बीतने पर वापस नहीं आता। इसलिए हमें अपने समय का सदुपयोग करना चाहिए।", "questions": ["समय को क्या कहा गया है?", "सफलता किसे मिलती है?", "बीता हुआ समय क्या वापस आता है?", "हमें क्या करना चाहिए?", "गद्यांश का शीर्षक लिखिए।"], "answer": "1) समय सबसे मूल्यवान धन है। 2) जो समय की कद्र करता है। 3) नहीं। 4) समय का सदुपयोग करना चाहिए। 5) 'समय का महत्व'।" },
+        { "type": "caseBased", "marks": 5, "passage": "पुस्तकें हमारी सच्ची मित्र होती हैं। वे हमें ज्ञान देती हैं और सही-गलत का भेद बताती हैं। अच्छी पुस्तकें पढ़ने से मनुष्य का चरित्र सुधरता है। इसलिए हर व्यक्ति को अच्छी पुस्तकें अवश्य पढ़नी चाहिए।", "questions": ["पुस्तकें कैसी मित्र होती हैं?", "वे हमें क्या देती हैं?", "अच्छी पुस्तकें पढ़ने से क्या होता है?", "हमें क्या पढ़ना चाहिए?", "गद्यांश का शीर्षक लिखिए।"], "answer": "1) सच्ची मित्र। 2) ज्ञान। 3) चरित्र सुधरता है। 4) अच्छी पुस्तकें। 5) 'पुस्तकें — सच्ची मित्र'।" }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — व्याकरण (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "'पुस्तक' शब्द का बहुवचन क्या है?", "options": ["पुस्तकें", "पुस्तकों", "पुस्तक", "पुस्तकी"], "correct": 0, "explanation": "'पुस्तक' का बहुवचन 'पुस्तकें' है।" },
+        { "type": "mcq", "marks": 1, "question": "'सत्य' का विलोम शब्द क्या है?", "options": ["असत्य", "झूठ", "सच", "धर्म"], "correct": 0, "explanation": "'सत्य' का विलोम 'असत्य' है।" },
+        { "type": "mcq", "marks": 1, "question": "'राजा' का स्त्रीलिंग क्या है?", "options": ["रानी", "राजकुमारी", "महारानी", "देवी"], "correct": 0, "explanation": "'राजा' का स्त्रीलिंग 'रानी' है।" },
+        { "type": "mcq", "marks": 1, "question": "'आकाश' का पर्यायवाची शब्द क्या है?", "options": ["गगन", "पृथ्वी", "सागर", "पर्वत"], "correct": 0, "explanation": "'आकाश' का पर्यायवाची 'गगन' है।" },
+        { "type": "mcq", "marks": 1, "question": "'जल' शब्द का पर्यायवाची क्या है?", "options": ["पानी", "अग्नि", "वायु", "पृथ्वी"], "correct": 0, "explanation": "'जल' का पर्यायवाची 'पानी' है।" },
+        { "type": "mcq", "marks": 1, "question": "'विद्यालय' शब्द में कौन-सा समास है?", "options": ["तत्पुरुष", "द्वंद्व", "बहुव्रीहि", "अव्ययीभाव"], "correct": 0, "explanation": "'विद्यालय' में तत्पुरुष समास है।" },
+        { "type": "mcq", "marks": 1, "question": "'सुंदर' शब्द कौन-सा विशेषण है?", "options": ["गुणवाचक", "संख्यावाचक", "परिमाणवाचक", "सार्वनामिक"], "correct": 0, "explanation": "'सुंदर' गुणवाचक विशेषण है।" },
+        { "type": "mcq", "marks": 1, "question": "संज्ञा किसे कहते हैं?", "options": ["जो काम करे", "जो नाम बताए", "जो विशेषता बताए", "जो क्रिया बताए"], "correct": 1, "explanation": "संज्ञा नाम बताती है।" },
+        { "type": "mcq", "marks": 1, "question": "सर्वनाम का उदाहरण कौन है?", "options": ["राम", "वह", "सुंदर", "दौड़ना"], "correct": 1, "explanation": "'वह' सर्वनाम है।" },
+        { "type": "mcq", "marks": 1, "question": "क्रिया के कितने मुख्य भेद होते हैं?", "options": ["दो", "तीन", "चार", "पाँच"], "correct": 0, "explanation": "क्रिया के दो मुख्य भेद: सकर्मक और अकर्मक।" }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — पाठ्यपुस्तक (30 marks)",
+      "marks": 30,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "'कबीर की साखियाँ' में कबीर ने किस पर कटाक्ष किया है?", "options": ["पंडितों पर", "राजाओं पर", "विद्यार्थियों पर", "किसानों पर"], "correct": 0, "explanation": "कबीर ने पंडितों के आडंबर पर कटाक्ष किया।" },
+        { "type": "mcq", "marks": 1, "question": "'मीरा के पद' में मीरा किसकी भक्त हैं?", "options": ["कृष्ण", "राम", "शिव", "गणेश"], "correct": 0, "explanation": "मीरा कृष्ण की भक्त हैं।" },
+        { "type": "mcq", "marks": 1, "question": "'बालगोबिन भगत' के लेखक कौन हैं?", "options": ["रामवृक्ष बेनीपुरी", "यशपाल", "नागार्जुन", "मन्नू भंडारी"], "correct": 0, "explanation": "रामवृक्ष बेनीपुरी ने 'बालगोबिन भगत' लिखा।" },
+        { "type": "mcq", "marks": 1, "question": "'हरिहर काका' के लेखक कौन हैं?", "options": ["मन्नू भंडारी", "यशपाल", "राही मासूम रज़ा", "नागार्जुन"], "correct": 0, "explanation": "मन्नू भंडारी ने 'हरिहर काका' लिखा।" },
+        { "type": "mcq", "marks": 1, "question": "'टोपी शुक्ला' के लेखक कौन हैं?", "options": ["राही मासूम रज़ा", "मन्नू भंडारी", "यशपाल", "नागार्जुन"], "correct": 0, "explanation": "राही मासूम रज़ा ने 'टोपी शुक्ला' लिखा।" },
+        { "type": "mcq", "marks": 1, "question": "'पर्वत प्रदेश में पावस' के कवि कौन हैं?", "options": ["सुमित्रानंदन पंत", "जयशंकर प्रसाद", "निराला", "महादेवी वर्मा"], "correct": 0, "explanation": "सुमित्रानंदन पंत ने यह कविता लिखी।" },
+        { "type": "mcq", "marks": 1, "question": "'तताँरा वामीरो कथा' में तताँरा किस द्वीप का निवासी था?", "options": ["अंडमान", "लक्षद्वीप", "श्रीलंका", "मालदीव"], "correct": 0, "explanation": "तताँरा अंडमान द्वीप का निवासी था।" },
+        { "type": "mcq", "marks": 1, "question": "'एक कहानी यह भी' किसकी आत्मकथा है?", "options": ["मन्नू भंडारी", "यशपाल", "महादेवी वर्मा", "नागार्जुन"], "correct": 0, "explanation": "मन्नू भंडारी की आत्मकथा है।" },
+        { "type": "mcq", "marks": 1, "question": "'सपनों के-से दिन' किस विधा की रचना है?", "options": ["कहानी", "निबंध", "आत्मकथा", "कविता"], "correct": 2, "explanation": "यह आत्मकथात्मक रचना है।" },
+        { "type": "mcq", "marks": 1, "question": "'लखनवी अंदाज़' के लेखक कौन हैं?", "options": ["यशपाल", "रामवृक्ष बेनीपुरी", "नागार्जुन", "मन्नू भंडारी"], "correct": 0, "explanation": "यशपाल ने 'लखनवी अंदाज़' लिखा।" },
+        { "type": "short", "marks": 2, "question": "कबीर ने पंडितों की किस बात पर कटाक्ष किया है?", "answer": "कबीर ने पंडितों के दिखावे, आडंबर और मूर्ति पूजा पर कटाक्ष किया।" },
+        { "type": "short", "marks": 2, "question": "मीरा ने कृष्ण को किस रूप में पूजा है?", "answer": "मीरा ने कृष्ण को अपना पति और परम प्रभु मानकर भक्ति की।" },
+        { "type": "short", "marks": 2, "question": "बालगोबिन भगत कैसे व्यक्ति थे?", "answer": "वे सरल, साधारण और कबीर के भक्त थे। वे राम नाम का जप करते थे।" },
+        { "type": "short", "marks": 2, "question": "'हरिहर काका' की कहानी का मुख्य संदेश क्या है?", "answer": "यह कहानी भूमि के लालच और पारिवारिक संबंधों के टूटने का संदेश देती है।" },
+        { "type": "short", "marks": 2, "question": "टोपी शुक्ला अपनी माँ से कैसा व्यवहार चाहता था?", "answer": "वह चाहता था कि उसकी माँ उसे प्यार करे और उसकी इच्छाएँ पूरी करे।" },
+        { "type": "long", "marks": 5, "question": "'कबीर की साखियाँ' का मुख्य भाव अपने शब्दों में लिखिए।", "answer": "कबीर की साखियाँ सरल और सीधी बातें हैं जो मानव जीवन को सुधारने का संदेश देती हैं। वे आडंबर, दिखावे, मूर्ति पूजा और अंधविश्वास का विरोध करते हैं। वे ईश्वर की सच्ची भक्ति और मानव प्रेम पर जोर देते हैं।" },
+        { "type": "long", "marks": 5, "question": "'हरिहर काका' कहानी में भूमि के लालच को कैसे दर्शाया गया है?", "answer": "कहानी में हरिहर काका की ज़मीन पर सबका लालच दिखाया गया है। उनके भाई, ठाकुर और गाँव वाले सभी ज़मीन पाना चाहते थे। इस लालच के कारण उन्होंने हरिहर काका के साथ विश्वासघात किया और उन्हें प्रताड़ित किया।" },
+        { "type": "long", "marks": 5, "question": "'टोपी शुक्ला' में टोपी और उसकी माँ के संबंध का वर्णन कीजिए।", "answer": "टोपी अपनी माँ से बहुत प्रेम करता था। उसकी माँ भी उसे बहुत प्यार करती थीं। टोपी चाहता था कि उसकी माँ उसकी हर बात सुने और उसकी इच्छाएँ पूरी करे। माँ के न रहने पर टोपी बहुत दुखी हुआ।" }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — रचनात्मक लेखन (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "long", "marks": 5, "question": "अपने मित्र को परीक्षा में सफल होने की बधाई देते हुए पत्र लिखिए।", "answer": "प्रिय मित्र, मुझे यह जानकर बहुत खुशी हुई कि तुमने परीक्षा में प्रथम स्थान प्राप्त किया है। तुम्हें हार्दिक बधाई! मेरी कामना है कि तुम आगे भी सफलता प्राप्त करो। तुम्हारा मित्र, [तुम्हारा नाम]।" },
+        { "type": "long", "marks": 5, "question": "'वृक्षारोपण का महत्व' पर एक अनुच्छेद लिखिए।", "answer": "वृक्षारोपण का महत्व बहुत अधिक है। पेड़ हमें ऑक्सीजन, फल, छाया और लकड़ी देते हैं। वे वर्षा लाने और मिट्टी का कटाव रोकने में मदद करते हैं। पेड़ों से पर्यावरण साफ रहता है। इसलिए हमें अधिक से अधिक पेड़ लगाने चाहिए।" },
+        { "type": "long", "marks": 5, "question": "विद्यालय में आयोजित वार्षिक उत्सव के बारे में सूचना लिखिए।", "answer": "सूचना: [विद्यालय का नाम], [दिनांक]। सभी विद्यार्थियों को सूचित किया जाता है कि विद्यालय का वार्षिक उत्सव [दिनांक] को [समय] पर आयोजित किया जाएगा। कार्यक्रम में सांस्कृतिक कार्यक्रम, पुरस्कार वितरण और भाषण होंगे। सभी विद्यार्थी समय पर उपस्थित रहें। [हस्ताक्षर], प्रधानाचार्य।" },
+        { "type": "long", "marks": 5, "question": "'मेरा प्रिय त्योहार' पर एक निबंध लिखिए।", "answer": "मेरा प्रिय त्योहार दीपावली है। यह त्योहार रोशनी और खुशियों का प्रतीक है। इस दिन लोग अपने घरों को दीयों से सजाते हैं, मिठाइयाँ बाँटते हैं और एक-दूसरे को बधाई देते हैं। दीपावली से हमें अंधकार पर प्रकाश की जीत का संदेश मिलता है।" }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/hindi-sanchayan-test.js ===== */
+window.class10HindiSanchayanTest = {
+  "title": "StudyBridge Hindi Book Test 2 — Sanchayan (संचयन)",
+  "disclaimer": "Original practice test based on CBSE 2026-27 Hindi blueprint. Not an official CBSE paper.",
+  "durationMinutes": 60,
+  "totalMarks": 35,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "'हरिहर काका' के लेखक कौन हैं?", "options": ["मन्नू भंडारी", "यशपाल", "रामवृक्ष बेनीपुरी", "नागार्जुन"], "correct": 0, "explanation": "मन्नू भंडारी ने 'हरिहर काका' लिखा है।" },
+        { "type": "mcq", "marks": 1, "question": "'सपनों के-से दिन' किस विधा की रचना है?", "options": ["कहानी", "निबंध", "आत्मकथा", "कविता"], "correct": 2, "explanation": "यह एक आत्मकथात्मक रचना है।" },
+        { "type": "mcq", "marks": 1, "question": "'टोपी शुक्ला' के लेखक कौन हैं?", "options": ["राही मासूम रज़ा", "मन्नू भंडारी", "यशपाल", "नागार्जुन"], "correct": 0, "explanation": "राही मासूम रज़ा ने 'टोपी शुक्ला' लिखा है।" },
+        { "type": "mcq", "marks": 1, "question": "'हरिहर काका' में हरिहर काका की ज़मीन किसने ले ली?", "options": ["गाँव वालों ने", "ठाकुरों ने", "सरकार ने", "उनके भाई ने"], "correct": 1, "explanation": "ठाकुरों ने हरिहर काका की ज़मीन ले ली।" },
+        { "type": "mcq", "marks": 1, "question": "'टोपी शुक्ला' में टोपी का पूरा नाम क्या था?", "options": ["इफ़्तिखार", "रमेश", "सुरेश", "महेश"], "correct": 0, "explanation": "टोपी का पूरा नाम इफ़्तिखार था।" },
+        { "type": "mcq", "marks": 1, "question": "'सपनों के-से दिन' में लेखक ने अपने बचपन के किस अनुभव का वर्णन किया है?", "options": ["स्कूल के दिन", "गाँव के दिन", "यात्रा के दिन", "बीमारी के दिन"], "correct": 0, "explanation": "लेखक ने अपने स्कूल के दिनों का वर्णन किया है।" },
+        { "type": "mcq", "marks": 1, "question": "'हरिहर काका' में हरिहर काका किसके पास रहते थे?", "options": ["अपने भाइयों के", "ठाकुरों के", "गाँव के मुखिया के", "अकेले"], "correct": 0, "explanation": "हरिहर काका अपने भाइयों के पास रहते थे।" },
+        { "type": "mcq", "marks": 1, "question": "'टोपी शुक्ला' में टोपी की माँ का नाम क्या था?", "options": ["रजिया", "सुनीता", "गंगा", "शांति"], "correct": 0, "explanation": "टोपी की माँ का नाम रजिया था।" },
+        { "type": "mcq", "marks": 1, "question": "'सपनों के-से दिन' में लेखक को सबसे ज़्यादा किस चीज़ से डर लगता था?", "options": ["स्कूल", "परीक्षा", "अध्यापक", "घर"], "correct": 1, "explanation": "लेखक को परीक्षा से डर लगता था।" },
+        { "type": "mcq", "marks": 1, "question": "'हरिहर काका' में हरिहर काका को किसने पीटा?", "options": ["ठाकुरों ने", "गाँव वालों ने", "उनके भाइयों ने", "पुलिस ने"], "correct": 2, "explanation": "उनके भाइयों ने उन्हें पीटा।" }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Assertion & Reason (5 marks)",
+      "marks": 5,
+      "questions": [
+        { "type": "assertionReason", "marks": 1, "assertion": "हरिहर काका अपने भाइयों के साथ खुश थे।", "reason": "उनके भाई उनकी ज़मीन लेना चाहते थे।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 3, "explanation": "हरिहर काका अपने भाइयों के साथ खुश नहीं थे क्योंकि वे ज़मीन लेना चाहते थे।" },
+        { "type": "assertionReason", "marks": 1, "assertion": "टोपी शुक्ला एक संवेदनशील बालक था।", "reason": "वह अपनी माँ से बहुत प्रेम करता था।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "टोपी की संवेदनशीलता उसके माँ के प्रेम में दिखती है।" },
+        { "type": "assertionReason", "marks": 1, "assertion": "लेखक को स्कूल जाना पसंद था।", "reason": "उसे परीक्षा से डर लगता था।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 3, "explanation": "लेखक को स्कूल जाना पसंद नहीं था और परीक्षा से डर लगता था।" },
+        { "type": "assertionReason", "marks": 1, "assertion": "हरिहर काका ने अपनी ज़मीन ठाकुरों को दे दी।", "reason": "उन्हें ठाकुरों पर भरोसा था।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 3, "explanation": "हरिहर काका ने ज़मीन नहीं दी, ठाकुरों ने छल से ले ली।" },
+        { "type": "assertionReason", "marks": 1, "assertion": "टोपी शुक्ला की माँ उसे बहुत प्यार करती थीं।", "reason": "वह उसकी हर इच्छा पूरी करती थीं।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "टोपी की माँ उसे बहुत प्यार करती थीं।" }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (8 marks)",
+      "marks": 8,
+      "questions": [
+        { "type": "short", "marks": 2, "question": "'हरिहर काका' की कहानी का मुख्य संदेश क्या है?", "answer": "यह कहानी भूमि के लालच और पारिवारिक संबंधों के टूटने का संदेश देती है। लालच के कारण भाई-भाई और गाँव वाले भी विश्वासघात करते हैं।" },
+        { "type": "short", "marks": 2, "question": "टोपी शुक्ला अपनी माँ से कैसा व्यवहार चाहता था?", "answer": "टोपी शुक्ला चाहता था कि उसकी माँ उसे प्यार करे, उसकी बात सुने और उसकी इच्छाएँ पूरी करे।" },
+        { "type": "short", "marks": 2, "question": "'सपनों के-से दिन' में लेखक को परीक्षा से डर क्यों लगता था?", "answer": "लेखक को परीक्षा से डर लगता था क्योंकि वह पढ़ाई में कमज़ोर था और उसे डर था कि वह फेल न हो जाए।" },
+        { "type": "short", "marks": 2, "question": "हरिहर काका को गाँव वालों ने क्यों मारा?", "answer": "गाँव वालों ने हरिहर काका को इसलिए मारा क्योंकि वे उनकी ज़मीन अपने नाम करवाना चाहते थे।" }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (12 marks)",
+      "marks": 12,
+      "questions": [
+        { "type": "long", "marks": 4, "question": "'हरिहर काका' कहानी में भूमि के लालच को कैसे दर्शाया गया है?", "answer": "कहानी में हरिहर काका की ज़मीन पर सबका लालच दिखाया गया है। उनके भाई, ठाकुर और गाँव वाले सभी ज़मीन पाना चाहते थे। इस लालच के कारण उन्होंने हरिहर काका के साथ विश्वासघात किया और उन्हें प्रताड़ित किया।" },
+        { "type": "long", "marks": 4, "question": "'टोपी शुक्ला' में टोपी और उसकी माँ के संबंध का वर्णन कीजिए।", "answer": "टोपी अपनी माँ से बहुत प्रेम करता था। उसकी माँ भी उसे बहुत प्यार करती थीं। टोपी चाहता था कि उसकी माँ उसकी हर बात सुने और उसकी इच्छाएँ पूरी करे। माँ के न रहने पर टोपी बहुत दुखी हुआ।" },
+        { "type": "long", "marks": 4, "question": "'सपनों के-से दिन' में लेखक के बचपन के अनुभवों का वर्णन कीजिए।", "answer": "लेखक ने अपने बचपन के स्कूल के दिनों का वर्णन किया है। उसे स्कूल जाना पसंद नहीं था और परीक्षा से डर लगता था। वह अपने दोस्तों के साथ खेलना पसंद करता था। उसने अपने अध्यापकों और सहपाठियों के साथ बिताए दिनों को याद किया है।" }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/hindi-sparsh-test.js ===== */
+window.class10HindiSparshTest = {
+  "title": "StudyBridge Hindi Book Test 1 — Sparsh (स्पर्श)",
+  "disclaimer": "Original practice test based on CBSE 2026-27 Hindi blueprint. Not an official CBSE paper.",
+  "durationMinutes": 60,
+  "totalMarks": 35,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "'कबीर की साखियाँ' में कबीर ने किस पर कटाक्ष किया है?", "options": ["पंडितों पर", "राजाओं पर", "विद्यार्थियों पर", "किसानों पर"], "correct": 0, "explanation": "कबीर ने पंडितों के दिखावे और आडंबर पर कटाक्ष किया है।" },
+        { "type": "mcq", "marks": 1, "question": "'मीरा के पद' में मीरा किसके प्रेम में डूबी हैं?", "options": ["कृष्ण", "राम", "शिव", "गणेश"], "correct": 0, "explanation": "मीरा कृष्ण की भक्त हैं।" },
+        { "type": "mcq", "marks": 1, "question": "'बालगोबिन भगत' के लेखक कौन हैं?", "options": ["रामवृक्ष बेनीपुरी", "यशपाल", "सर्वेश्वर दयाल सक्सेना", "नागार्जुन"], "correct": 0, "explanation": "रामवृक्ष बेनीपुरी ने 'बालगोबिन भगत' लिखा है।" },
+        { "type": "mcq", "marks": 1, "question": "'लखनवी अंदाज़' के लेखक कौन हैं?", "options": ["यशपाल", "रामवृक्ष बेनीपुरी", "नागार्जुन", "मन्नू भंडारी"], "correct": 0, "explanation": "यशपाल ने 'लखनवी अंदाज़' लिखा है।" },
+        { "type": "mcq", "marks": 1, "question": "'एक कहानी यह भी' किसकी आत्मकथा है?", "options": ["मन्नू भंडारी", "यशपाल", "महादेवी वर्मा", "सर्वेश्वर दयाल सक्सेना"], "correct": 0, "explanation": "मन्नू भंडारी की आत्मकथा 'एक कहानी यह भी' है।" },
+        { "type": "mcq", "marks": 1, "question": "'पर्वत प्रदेश में पावस' कविता के कवि कौन हैं?", "options": ["सुमित्रानंदन पंत", "जयशंकर प्रसाद", "सूर्यकांत त्रिपाठी निराला", "महादेवी वर्मा"], "correct": 0, "explanation": "सुमित्रानंदन पंत ने यह कविता लिखी है।" },
+        { "type": "mcq", "marks": 1, "question": "'तताँरा वामीरो कथा' में तताँरा किस द्वीप का निवासी था?", "options": ["अंडमान", "लक्षद्वीप", "श्रीलंका", "मालदीव"], "correct": 0, "explanation": "तताँरा अंडमान के द्वीप का निवासी था।" },
+        { "type": "mcq", "marks": 1, "question": "'अब कहाँ दूसरे के दुख से दुखी होने वाले' के लेखक कौन हैं?", "options": ["निदा फ़ाज़ली", "यशपाल", "रामवृक्ष बेनीपुरी", "मन्नू भंडारी"], "correct": 0, "explanation": "निदा फ़ाज़ली ने यह पाठ लिखा है।" },
+        { "type": "mcq", "marks": 1, "question": "'पतझर में टूटी पत्तियाँ' के लेखक कौन हैं?", "options": ["रवींद्रनाथ ठाकुर", "निदा फ़ाज़ली", "यशपाल", "मन्नू भंडारी"], "correct": 0, "explanation": "रवींद्रनाथ ठाकुर की रचना है।" },
+        { "type": "mcq", "marks": 1, "question": "'डायरी का एक पन्ना' में लेखिका किस दिन की बात कर रही हैं?", "options": ["26 जनवरी 1931", "15 अगस्त 1947", "26 जनवरी 1950", "2 अक्टूबर 1930"], "correct": 0, "explanation": "लेखिका 26 जनवरी 1931 की बात कर रही हैं।" }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Assertion & Reason (5 marks)",
+      "marks": 5,
+      "questions": [
+        { "type": "assertionReason", "marks": 1, "assertion": "कबीर ने मूर्ति पूजा का विरोध किया।", "reason": "कबीर मानते थे कि ईश्वर हर जगह है, मूर्ति में नहीं।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "कबीर ने मूर्ति पूजा का विरोध किया क्योंकि वे ईश्वर को सर्वव्यापी मानते थे।" },
+        { "type": "assertionReason", "marks": 1, "assertion": "मीरा ने कृष्ण को अपना पति माना।", "reason": "मीरा कृष्ण की परम भक्त थीं।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "मीरा की कृष्ण भक्ति के कारण ही उन्होंने कृष्ण को अपना पति माना।" },
+        { "type": "assertionReason", "marks": 1, "assertion": "बालगोबिन भगत एक साधारण गृहस्थ थे।", "reason": "वे कबीर के भक्त थे और राम नाम का जप करते थे।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "बालगोबिन भगत साधारण गृहस्थ थे और कबीर के भक्त थे।" },
+        { "type": "assertionReason", "marks": 1, "assertion": "लेखिका ने लखनवी अंदाज़ की नकल की।", "reason": "लेखिका को लखनऊ की संस्कृति पसंद थी।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 2, "explanation": "लेखिका ने नकल नहीं की, बल्कि उसे यह अंदाज़ पसंद आया।" },
+        { "type": "assertionReason", "marks": 1, "assertion": "पर्वत प्रदेश में पावस का दृश्य सुंदर है।", "reason": "बादलों से घिरे पर्वत और हरे-भरे पेड़ सुंदरता बढ़ाते हैं।", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "बादलों और हरियाली से पर्वत प्रदेश का दृश्य सुंदर लगता है।" }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (8 marks)",
+      "marks": 8,
+      "questions": [
+        { "type": "short", "marks": 2, "question": "कबीर ने पंडितों की किस बात पर कटाक्ष किया है?", "answer": "कबीर ने पंडितों के दिखावे, पूजा-पाठ के आडंबर और मूर्ति पूजा पर कटाक्ष किया है।" },
+        { "type": "short", "marks": 2, "question": "मीरा ने कृष्ण को किस रूप में पूजा है?", "answer": "मीरा ने कृष्ण को अपना पति और परम प्रभु मानकर उनकी भक्ति की है।" },
+        { "type": "short", "marks": 2, "question": "बालगोबिन भगत कैसे व्यक्ति थे?", "answer": "बालगोबिन भगत सरल, साधारण और कबीर के भक्त थे। वे राम नाम का जप करते थे और सबसे प्रेम करते थे।" },
+        { "type": "short", "marks": 2, "question": "तताँरा वामीरो की कथा का मुख्य संदेश क्या है?", "answer": "यह कथा प्रेम और बलिदान का संदेश देती है। तताँरा ने अपने प्रेम के लिए अपने प्राणों का बलिदान दिया।" }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (12 marks)",
+      "marks": 12,
+      "questions": [
+        { "type": "long", "marks": 4, "question": "'कबीर की साखियाँ' का मुख्य भाव क्या है? अपने शब्दों में लिखिए।", "answer": "कबीर की साखियाँ सरल और सीधी बातें हैं जो मानव जीवन को सुधारने का संदेश देती हैं। वे आडंबर, दिखावे, मूर्ति पूजा और अंधविश्वास का विरोध करते हैं। वे ईश्वर की सच्ची भक्ति और मानव प्रेम पर जोर देते हैं।" },
+        { "type": "long", "marks": 4, "question": "'बालगोबिन भगत' पाठ के आधार पर भगत के व्यक्तित्व का वर्णन कीजिए।", "answer": "बालगोबिन भगत सरल, निर्भय और सच्चे भक्त थे। वे कबीर के भक्त थे और राम नाम का जप करते थे। वे सबसे प्रेम करते थे, किसी से भेदभाव नहीं करते थे। वे मृत्यु को भी सहजता से स्वीकार करते थे।" },
+        { "type": "long", "marks": 4, "question": "'एक कहानी यह भी' में लेखिका ने अपने बचपन और शिक्षा के बारे में क्या बताया है?", "answer": "लेखिका मन्नू भंडारी ने बताया है कि उनका बचपन साधारण परिवार में बीता। उन्होंने शिक्षा के महत्व को समझा और अपने जीवन में स्वतंत्रता और आत्मसम्मान के लिए संघर्ष किया।" }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/maths-fullmock1.js ===== */
+window.class10MathsFullMock1 = {
+  "title": "StudyBridge Full Mock Paper 1 — Class 10 Mathematics",
+  "disclaimer": "Original paper based on CBSE 2026-27 Maths blueprint (Standard). Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs & Assertion-Reason (20 marks)",
+      "marks": 20,
+      "questions": [
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "HCF of 96 and 404 is:",
+          "options": [
+            "4",
+            "8",
+            "12",
+            "2"
+          ],
+          "correct": 0,
+          "explanation": "Euclid: 404=96×4+20; 96=20×4+16; 20=16×1+4; 16=4×4+0 → HCF 4."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "If one zero of p(x)=x²−5x+6 is 2, the other zero is:",
+          "options": [
+            "2",
+            "3",
+            "−3",
+            "5"
+          ],
+          "correct": 1,
+          "explanation": "Sum=5 → other=5−2=3."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The pair x+y=5, 2x+2y=10 has:",
+          "options": [
+            "Unique solution",
+            "No solution",
+            "Infinitely many solutions",
+            "Exactly two solutions"
+          ],
+          "correct": 2,
+          "explanation": "Ratios equal → coincident lines → infinite solutions."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Discriminant of 2x²−4x+3=0 is:",
+          "options": [
+            "−8",
+            "8",
+            "−16",
+            "16"
+          ],
+          "correct": 0,
+          "explanation": "D=b²−4ac=16−24=−8."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "10th term of AP 3, 7, 11, ... is:",
+          "options": [
+            "39",
+            "40",
+            "41",
+            "36"
+          ],
+          "correct": 0,
+          "explanation": "a=3,d=4 → a₁₀=3+9×4=39."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "In ΔABC, DE ∥ BC, AD=2 cm, DB=3 cm, AE=4 cm, then EC is:",
+          "options": [
+            "6 cm",
+            "5 cm",
+            "4.5 cm",
+            "8 cm"
+          ],
+          "correct": 0,
+          "explanation": "BPT: AD/DB=AE/EC → 2/3=4/EC → EC=6 cm."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Distance between (2,3) and (4,1) is:",
+          "options": [
+            "√8",
+            "√10",
+            "√12",
+            "2"
+          ],
+          "correct": 0,
+          "explanation": "d=√((4−2)²+(1−3)²)=√(4+4)=√8."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "If sin θ = 3/5, then cos θ =",
+          "options": [
+            "4/5",
+            "5/4",
+            "3/4",
+            "4/3"
+          ],
+          "correct": 0,
+          "explanation": "cosθ=√(1−9/25)=4/5."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The angle of elevation of top of a tower from a point 30 m away is 30°. Height of tower is:",
+          "options": [
+            "10√3 m",
+            "30√3 m",
+            "15 m",
+            "30 m"
+          ],
+          "correct": 0,
+          "explanation": "tan30°=h/30 → h=30/√3=10√3 m."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Number of tangents from a point on the circle is:",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "Infinite"
+          ],
+          "correct": 0,
+          "explanation": "A point ON circle → exactly 1 tangent."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Area of a sector of angle 90° and radius 14 cm is:",
+          "options": [
+            "154 cm²",
+            "77 cm²",
+            "308 cm²",
+            "38.5 cm²"
+          ],
+          "correct": 0,
+          "explanation": "(90/360)×(22/7)×14²=154 cm²."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Volume of a sphere of radius 3 cm is:",
+          "options": [
+            "36π cm³",
+            "27π cm³",
+            "12π cm³",
+            "9π cm³"
+          ],
+          "correct": 0,
+          "explanation": "V=4/3πr³=4/3π×27=36π."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "If mode=20 and mean=18, then median ≈ (empirical):",
+          "options": [
+            "18.67",
+            "19",
+            "20",
+            "21"
+          ],
+          "correct": 0,
+          "explanation": "Mode=3Median−2Mean → 20=3M−36 → M=56/3≈18.67."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Probability of getting a king from a deck of 52 cards is:",
+          "options": [
+            "1/13",
+            "1/26",
+            "1/52",
+            "4/13"
+          ],
+          "correct": 0,
+          "explanation": "4 kings/52=1/13."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The LCM of 12 and 18 is:",
+          "options": [
+            "36",
+            "24",
+            "72",
+            "18"
+          ],
+          "correct": 0,
+          "explanation": "12=2²×3, 18=2×3² → LCM=36."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "If α, β are zeroes of x²−7x+10, then α+β =",
+          "options": [
+            "7",
+            "−7",
+            "10",
+            "−10"
+          ],
+          "correct": 0,
+          "explanation": "Sum = −b/a = 7."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Sum of first 20 natural numbers is:",
+          "options": [
+            "210",
+            "190",
+            "200",
+            "220"
+          ],
+          "correct": 0,
+          "explanation": "S=n(n+1)/2=20×21/2=210."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which is NOT a measure of central tendency?",
+          "options": [
+            "Mean",
+            "Median",
+            "Mode",
+            "Range"
+          ],
+          "correct": 3,
+          "explanation": "Range is measure of dispersion."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "Every irrational number is a real number.",
+          "reason": "Real numbers include both rational and irrational numbers.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "Real = rational + irrational, so irrational are real."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "If discriminant D=0, quadratic equation has two distinct real roots.",
+          "reason": "D=0 means roots are real and equal.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 3,
+          "explanation": "A false (equal roots, not distinct); R true."
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Very Short Answer (10 marks)",
+      "marks": 10,
+      "questions": [
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Find HCF and LCM of 26 and 91.",
+          "answer": "26 = 2×13, 91 = 7×13 → HCF = 13, LCM = 2×7×13 = 182. Verify: 13×182 = 2366 = 26×91."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Find the zeroes of p(x) = x² − 3x − 10.",
+          "answer": "x² − 5x + 2x − 10 = x(x−5)+2(x−5) = (x−5)(x+2) → zeroes are 5 and −2."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Solve: 2x + y = 8 and x − y = 1.",
+          "answer": "Add: 3x = 9 → x = 3. Then y = 8 − 6 = 2. Answer: x = 3, y = 2."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Find the 15th term of AP 7, 10, 13, ...",
+          "answer": "a = 7, d = 3, n = 15 → a₁₅ = 7 + 14×3 = 49."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "If sin A = 12/13, find cos A.",
+          "answer": "cos²A = 1 − 144/169 = 25/169 → cos A = 5/13."
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (18 marks)",
+      "marks": 18,
+      "questions": [
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Prove that √5 is irrational.",
+          "answer": "1. Assume √5 = p/q with p,q coprime.\n2. 5 = p²/q² → p² = 5q².\n3. So 5 divides p² → 5 divides p. Let p = 5k.\n4. 25k² = 5q² → q² = 5k² → 5 divides q.\n5. p and q both divisible by 5 → contradicts coprime.\n6. Hence √5 is irrational."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Solve the quadratic equation x² − 5x + 6 = 0 by factorisation.",
+          "answer": "1. Split middle term: x² − 2x − 3x + 6 = 0.\n2. x(x−2) − 3(x−2) = 0.\n3. (x−2)(x−3) = 0.\n4. x = 2 or x = 3."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Find the sum of first 25 terms of AP 3, 6, 9, ...",
+          "answer": "1. a = 3, d = 3, n = 25.\n2. Sn = n/2 [2a + (n−1)d].\n3. S₂₅ = 25/2 [6 + 24×3] = 25/2 × 78.\n4. S₂₅ = 25 × 39 = 975."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Prove that the tangent at any point of a circle is perpendicular to the radius through the point of contact.",
+          "answer": "1. Given circle centre O, tangent AB at P.\n2. Take point Q on AB other than P, join OQ.\n3. Q lies outside circle → OQ > OP (radius).\n4. So OP is shortest distance from O to AB.\n5. Shortest distance is perpendicular → OP ⟂ AB.\n6. Hence tangent is perpendicular to radius at point of contact."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "A tower stands vertically on the ground. From a point 20 m away, angle of elevation of top is 60°. Find height of tower.",
+          "answer": "1. tan 60° = h/20.\n2. √3 = h/20.\n3. h = 20√3 m.\n4. Height ≈ 34.64 m."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Find the mean of the first 10 odd natural numbers.",
+          "answer": "1. Odd numbers: 1,3,5,...,19.\n2. Sum = 10² = 100.\n3. Mean = 100/10 = 10."
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (20 marks)",
+      "marks": 20,
+      "questions": [
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Prove the Basic Proportionality Theorem (BPT): If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, then the other two sides are divided in the same ratio.",
+          "answer": "1. Given ΔABC, DE ∥ BC intersecting AB at D and AC at E.\n2. Join BE and CD.\n3. Area(ΔBDE) = Area(ΔCDE) because same base DE and between same parallels DE ∥ BC.\n4. Area(ΔADE)/Area(ΔBDE) = AD/DB (same height from E).\n5. Area(ΔADE)/Area(ΔCDE) = AE/EC (same height from D).\n6. Since Area(ΔBDE)=Area(ΔCDE), AD/DB = AE/EC. Hence proved.",
+          "markingPoints": [
+            "Construction: join BE and CD",
+            "Area ΔBDE = Area ΔCDE",
+            "Ratio with same height AD/DB",
+            "Ratio with same height AE/EC",
+            "Conclusion AD/DB = AE/EC"
+          ]
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Solve the following system of linear equations by elimination method: 3x + 4y = 10 and 2x − 2y = 2.",
+          "answer": "1. Given: 3x+4y=10 ...(1), 2x−2y=2 ...(2).\n2. Multiply (2) by 2: 4x−4y=4 ...(3).\n3. Add (1) and (3): 7x = 14 → x = 2.\n4. Substitute x=2 in (2): 4−2y=2 → −2y=−2 → y=1.\n5. Answer: x = 2, y = 1.",
+          "markingPoints": [
+            "Multiply eq(2) by 2",
+            "Add equations to eliminate y",
+            "x=2",
+            "Substitute to get y=1",
+            "Final answer x=2, y=1"
+          ]
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less for the same journey. Find the speed of the train.",
+          "answer": "1. Let speed = x km/h.\n2. Time = 360/x; new time = 360/(x+5).\n3. Given 360/x − 360/(x+5) = 1.\n4. 360[(x+5)−x] / [x(x+5)] = 1 → 1800 = x²+5x.\n5. x²+5x−1800=0 → (x+45)(x−40)=0 → x=40 (speed positive).\n6. Speed = 40 km/h.",
+          "markingPoints": [
+            "Let speed x",
+            "Time difference equation",
+            "Simplify to quadratic",
+            "Factorise",
+            "x = 40 km/h"
+          ]
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60° and the angle of depression of its foot is 45°. Find the height of the tower.",
+          "answer": "1. Let tower height = H, horizontal distance = d.\n2. Angle of depression 45°: tan45° = 7/d → d = 7 m.\n3. Angle of elevation 60°: tan60° = (H−7)/d → √3 = (H−7)/7.\n4. H − 7 = 7√3 → H = 7 + 7√3.\n5. H = 7(1+√3) ≈ 7×2.732 ≈ 19.12 m.",
+          "markingPoints": [
+            "d = 7 m from 45°",
+            "tan60° equation",
+            "H−7 = 7√3",
+            "H = 7(1+√3)",
+            "≈19.12 m"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Section E — Case-Based Questions (12 marks)",
+      "marks": 12,
+      "questions": [
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "A gardener wants to fence a circular garden of radius 14 m. He also wants to make a triangular flower bed inside the garden. Use π = 22/7.",
+          "questions": [
+            "Find the circumference of the circular garden.",
+            "Find the area of the circular garden.",
+            "If the gardener fences only a semicircle, what is its perimeter?",
+            "What is the cost of fencing at ₹50 per metre for full circle?"
+          ],
+          "answer": "1. Circumference = 2πr = 2×(22/7)×14 = 88 m.\n2. Area = πr² = (22/7)×14×14 = 616 m².\n3. Semicircle perimeter = πr + 2r = 44 + 28 = 72 m.\n4. Cost = 88 × 50 = ₹4400."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "A survey of 50 students shows their favourite subject: Maths 15, Science 10, English 12, Hindi 8, Social 5.",
+          "questions": [
+            "Which subject is most liked?",
+            "What is the probability that a randomly chosen student likes Maths?",
+            "What fraction of students like Science?",
+            "If one more student is added who likes Maths, what is the new probability of Maths?"
+          ],
+          "answer": "1. Maths (15) is most liked.\n2. P(Maths) = 15/50 = 3/10 = 0.3.\n3. Science fraction = 10/50 = 1/5.\n4. New probability = 16/51 ≈ 0.314."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "A cylindrical water tank has radius 7 m and height 10 m. It is full of water.",
+          "questions": [
+            "Find the volume of the tank.",
+            "Find the curved surface area.",
+            "If water is pumped out at 22 m³ per hour, how long to empty the full tank?",
+            "Find the capacity in litres (1 m³ = 1000 L)."
+          ],
+          "answer": "1. V = πr²h = (22/7)×49×10 = 1540 m³.\n2. CSA = 2πrh = 2×(22/7)×7×10 = 440 m².\n3. Time = 1540 / 22 = 70 hours.\n4. Capacity = 1540 × 1000 = 15,40,000 litres."
+        }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/maths-fullmock2.js ===== */
+window.class10MathsFullMock2 = {
+  "title": "StudyBridge Full Mock Paper 2 — Class 10 Mathematics",
+  "disclaimer": "Original paper based on CBSE 2026-27 Maths blueprint. Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs & Assertion-Reason (20 marks)",
+      "marks": 20,
+      "questions": [
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The LCM of 18 and 24 is:",
+          "options": [
+            "72",
+            "48",
+            "96",
+            "144"
+          ],
+          "correct": 0,
+          "explanation": "18=2×3², 24=2³×3 → LCM=2³×3²=72."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "If zeroes of p(x)=x²−6x+8 are α and β, then αβ =",
+          "options": [
+            "8",
+            "6",
+            "−6",
+            "−8"
+          ],
+          "correct": 0,
+          "explanation": "Product of zeroes = c/a = 8."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The system x+2y=4, 3x+6y=12 has:",
+          "options": [
+            "Unique solution",
+            "No solution",
+            "Infinite solutions",
+            "Two solutions"
+          ],
+          "correct": 2,
+          "explanation": "Ratios equal → coincident lines → infinite solutions."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The roots of x²−7x+12=0 are:",
+          "options": [
+            "3 and 4",
+            "−3 and −4",
+            "2 and 6",
+            "1 and 12"
+          ],
+          "correct": 0,
+          "explanation": "(x−3)(x−4)=0 → x=3,4."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The 12th term of AP 2, 5, 8, ... is:",
+          "options": [
+            "35",
+            "32",
+            "38",
+            "41"
+          ],
+          "correct": 0,
+          "explanation": "a=2,d=3 → a₁₂=2+11×3=35."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Two triangles are similar if their corresponding angles are:",
+          "options": [
+            "Equal",
+            "Supplementary",
+            "Complementary",
+            "Different"
+          ],
+          "correct": 0,
+          "explanation": "AA similarity: equal corresponding angles."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Midpoint of segment joining (2,4) and (6,8) is:",
+          "options": [
+            "(4,6)",
+            "(8,12)",
+            "(3,5)",
+            "(4,5)"
+          ],
+          "correct": 0,
+          "explanation": "Midpoint=((2+6)/2,(4+8)/2)=(4,6)."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "If cos θ = 1/2, then θ =",
+          "options": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "correct": 2,
+          "explanation": "cos60°=1/2 → θ=60°."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "From a point 15 m away from tower base, angle of elevation is 45°. Height of tower:",
+          "options": [
+            "15 m",
+            "30 m",
+            "15√3 m",
+            "7.5 m"
+          ],
+          "correct": 0,
+          "explanation": "tan45°=h/15 → h=15 m."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Length of tangent from a point 5 cm away from centre of circle radius 3 cm is:",
+          "options": [
+            "4 cm",
+            "5 cm",
+            "8 cm",
+            "√34 cm"
+          ],
+          "correct": 0,
+          "explanation": "√(5²−3²)=√16=4 cm."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Area of a circle of radius 7 cm is:",
+          "options": [
+            "154 cm²",
+            "44 cm²",
+            "49 cm²",
+            "308 cm²"
+          ],
+          "correct": 0,
+          "explanation": "πr²=(22/7)×49=154."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Volume of a cone of radius 3 cm and height 4 cm is:",
+          "options": [
+            "12π cm³",
+            "36π cm³",
+            "16π cm³",
+            "48π cm³"
+          ],
+          "correct": 0,
+          "explanation": "V=1/3πr²h=1/3π×9×4=12π."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "If mean=25 and median=24, then mode ≈ (empirical):",
+          "options": [
+            "22",
+            "26",
+            "23",
+            "28"
+          ],
+          "correct": 0,
+          "explanation": "Mode=3Median−2Mean=72−50=22."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Probability of getting an even number on a die is:",
+          "options": [
+            "1/2",
+            "1/3",
+            "1/6",
+            "2/3"
+          ],
+          "correct": 0,
+          "explanation": "Even: 2,4,6 → 3/6=1/2."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "HCF of 36 and 48 is:",
+          "options": [
+            "12",
+            "6",
+            "18",
+            "24"
+          ],
+          "correct": 0,
+          "explanation": "36=2²×3², 48=2⁴×3 → HCF=12."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The discriminant of x²+4x+4=0 is:",
+          "options": [
+            "0",
+            "4",
+            "8",
+            "16"
+          ],
+          "correct": 0,
+          "explanation": "D=16−16=0."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The distance of point (3,4) from origin is:",
+          "options": [
+            "5",
+            "7",
+            "1",
+            "25"
+          ],
+          "correct": 0,
+          "explanation": "√(9+16)=√25=5."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Sum of first 15 odd numbers is:",
+          "options": [
+            "225",
+            "120",
+            "150",
+            "100"
+          ],
+          "correct": 0,
+          "explanation": "Sum of first n odd = n² = 15² = 225."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "If a line divides two sides of a triangle in same ratio, then it is parallel to third side.",
+          "reason": "This is converse of Basic Proportionality Theorem.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "Converse of BPT."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "The tangent at a point on a circle is perpendicular to the radius at that point.",
+          "reason": "Radius is the shortest distance from centre to tangent.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "Shortest distance is perpendicular."
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Very Short Answer (10 marks)",
+      "marks": 10,
+      "questions": [
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Find HCF and LCM of 72 and 120.",
+          "answer": "72 = 2³×3², 120 = 2³×3×5 → HCF = 2³×3 = 24, LCM = 2³×3²×5 = 360."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Find a quadratic polynomial whose sum and product of zeroes are 6 and 8.",
+          "answer": "p(x) = x² − (sum)x + product = x² − 6x + 8."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Solve: x + y = 7 and x − y = 3.",
+          "answer": "Add: 2x = 10 → x = 5. Then y = 7 − 5 = 2."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Find the 10th term of AP 5, 8, 11, ...",
+          "answer": "a=5, d=3 → a₁₀=5+9×3=32."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "If tan θ = 3/4, find sin θ.",
+          "answer": "Hypotenuse = √(3²+4²)=5 → sin θ = 3/5."
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (18 marks)",
+      "marks": 18,
+      "questions": [
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Prove that √2 is irrational.",
+          "answer": "1. Assume √2 = p/q, p and q coprime.\n2. 2 = p²/q² → p² = 2q².\n3. 2 divides p² → 2 divides p. Let p = 2k.\n4. 4k² = 2q² → q² = 2k² → 2 divides q.\n5. p and q both divisible by 2 → contradiction.\n6. Hence √2 is irrational."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Solve x² − 4x − 5 = 0 by factorisation.",
+          "answer": "1. x² − 5x + x − 5 = 0.\n2. x(x−5) + 1(x−5) = 0.\n3. (x−5)(x+1) = 0.\n4. x = 5 or x = −1."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Find the sum of first 20 terms of AP 2, 4, 6, ...",
+          "answer": "1. a=2, d=2, n=20.\n2. Sn = n/2 [2a + (n−1)d] = 10[4+38] = 10×42.\n3. S₂₀ = 420."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Prove that tangents drawn from an external point to a circle are equal in length.",
+          "answer": "1. Given circle centre O, external point P, tangents PA and PB.\n2. In ΔOAP and ΔOBP: OA=OB (radii), OP=OP (common), ∠OAP=∠OBP=90° (radius ⟂ tangent).\n3. By RHS congruence, ΔOAP ≅ ΔOBP.\n4. Hence PA = PB. Proved."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "The angle of elevation of top of a tree from a point on ground is 30°. If the tree is 10 m away from the point, find its height.",
+          "answer": "1. tan 30° = h/10.\n2. 1/√3 = h/10.\n3. h = 10/√3 = 10√3/3 ≈ 5.77 m."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Find the median of: 5, 3, 8, 7, 2, 9, 4.",
+          "answer": "1. Arrange: 2,3,4,5,7,8,9.\n2. n=7 (odd) → median = 4th term = 5."
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (20 marks)",
+      "marks": 20,
+      "questions": [
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Prove that the ratio of areas of two similar triangles is equal to the square of the ratio of their corresponding sides.",
+          "answer": "1. Given ΔABC ~ ΔPQR with ratio of sides AB/PQ = BC/QR = CA/RP = k.\n2. Draw altitudes AM and PN.\n3. Area(ΔABC)/Area(ΔPQR) = (1/2 × BC × AM)/(1/2 × QR × PN) = (BC/QR)×(AM/PN).\n4. ΔABM ~ ΔPQN (AA) → AM/PN = AB/PQ.\n5. So ratio = (AB/PQ)×(AB/PQ) = (AB/PQ)².\n6. Hence ratio of areas = square of ratio of corresponding sides.",
+          "markingPoints": [
+            "Given similarity ratio k",
+            "Draw altitudes",
+            "Ratio formula with altitudes",
+            "ΔABM ~ ΔPQN",
+            "Final ratio = k²"
+          ]
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Solve the quadratic equation 2x² − 5x + 3 = 0 using the quadratic formula.",
+          "answer": "1. a=2, b=−5, c=3.\n2. D = b²−4ac = 25−24 = 1.\n3. x = (−b ± √D)/2a = (5 ± 1)/4.\n4. x = 6/4 = 3/2 or x = 4/4 = 1.\n5. Roots are 3/2 and 1.",
+          "markingPoints": [
+            "Identify a,b,c",
+            "Compute D=1",
+            "Quadratic formula",
+            "Two roots 3/2 and 1"
+          ]
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "A sum of ₹2000 is invested at 5% per annum simple interest. Find the amount after 3 years. Also find the interest earned in each year if the annual interest forms an AP.",
+          "answer": "1. SI = P×R×T/100 = 2000×5×3/100 = 300.\n2. Amount = 2000+300 = ₹2300.\n3. Yearly interest = 2000×5×1/100 = ₹100 each year (constant).\n4. Interest sequence 100,100,100 is AP with d=0.\n5. Amount after 3 years = ₹2300.",
+          "markingPoints": [
+            "SI formula",
+            "SI=300",
+            "Yearly interest 100",
+            "AP d=0",
+            "Amount ₹2300"
+          ]
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "A solid metallic sphere of radius 6 cm is melted and recast into a cylinder of radius 3 cm. Find the height of the cylinder.",
+          "answer": "1. Volume of sphere = 4/3πr³ = 4/3π×216 = 288π cm³.\n2. Volume of cylinder = πR²h = π×9×h.\n3. Equate: 9πh = 288π → h = 32 cm.\n4. Height of cylinder = 32 cm.",
+          "markingPoints": [
+            "Sphere volume 288π",
+            "Cylinder volume π×9×h",
+            "Equate volumes",
+            "h=32 cm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Section E — Case-Based Questions (12 marks)",
+      "marks": 12,
+      "questions": [
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "A park is in the shape of a rectangle with a semicircular garden on one side. The rectangle is 20 m long and 14 m wide. Use π = 22/7.",
+          "questions": [
+            "Find the area of the rectangular part.",
+            "Find the area of the semicircular garden (diameter 14 m).",
+            "Find the total area of the park.",
+            "Find the perimeter of the rectangular part."
+          ],
+          "answer": "1. Rectangle area = 20×14 = 280 m².\n2. Semicircle radius=7 → area=1/2×(22/7)×49=77 m².\n3. Total=280+77=357 m².\n4. Rectangle perimeter=2(20+14)=68 m."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "The marks of 10 students in a test are: 15, 20, 25, 18, 22, 20, 28, 20, 16, 21.",
+          "questions": [
+            "Find the mean marks.",
+            "Find the median marks.",
+            "Find the mode.",
+            "How many students scored above the mean?"
+          ],
+          "answer": "1. Sum=15+20+25+18+22+20+28+20+16+21=205 → Mean=20.5.\n2. Arrange: 15,16,18,20,20,20,21,22,25,28 → median=(20+20)/2=20.\n3. Mode=20 (appears 3 times).\n4. Above 20.5: 21,22,25,28 → 4 students."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "A bag contains 5 red, 4 blue and 3 green balls. One ball is drawn at random.",
+          "questions": [
+            "Find the probability of drawing a red ball.",
+            "Find the probability of drawing a blue or green ball.",
+            "Find the probability of not drawing a red ball.",
+            "What is the total number of possible outcomes?"
+          ],
+          "answer": "1. Total = 5+4+3 = 12 → P(red) = 5/12.\n2. Blue or green = 4+3=7 → P = 7/12.\n3. Not red = 12−5 = 7 → P = 7/12.\n4. Total outcomes = 12."
+        }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/science-fullmock1.js ===== */
+window.class10ScienceFullMock1 = {
+  "title": "StudyBridge Full Mock Paper 1 — Class 10 Science",
+  "disclaimer": "Original paper based on CBSE 2026-27 Science blueprint. Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — Biology (30 marks)",
+      "marks": 30,
+      "questions": [
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which of the following is a plant hormone?",
+          "options": [
+            "Insulin",
+            "Auxin",
+            "Thyroxine",
+            "Adrenaline"
+          ],
+          "correct": 1,
+          "explanation": "Auxin is a plant hormone; others are animal hormones."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The gap between two neurons is called:",
+          "options": [
+            "Dendrite",
+            "Synapse",
+            "Axon",
+            "Impulse"
+          ],
+          "correct": 1,
+          "explanation": "Synapse is the gap between two neurons."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which part of the brain maintains posture and balance?",
+          "options": [
+            "Cerebrum",
+            "Cerebellum",
+            "Medulla",
+            "Hypothalamus"
+          ],
+          "correct": 1,
+          "explanation": "Cerebellum maintains posture and balance."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The tiny pores on the surface of leaves are called:",
+          "options": [
+            "Stomata",
+            "Xylem",
+            "Phloem",
+            "Lenticels"
+          ],
+          "correct": 0,
+          "explanation": "Stomata are tiny pores for gaseous exchange."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The enzyme present in saliva is:",
+          "options": [
+            "Pepsin",
+            "Trypsin",
+            "Salivary amylase",
+            "Lipase"
+          ],
+          "correct": 2,
+          "explanation": "Salivary amylase digests starch."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which blood vessels carry blood away from the heart?",
+          "options": [
+            "Veins",
+            "Arteries",
+            "Capillaries",
+            "Lymph vessels"
+          ],
+          "correct": 1,
+          "explanation": "Arteries carry blood away from heart."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The functional unit of kidney is:",
+          "options": [
+            "Neuron",
+            "Nephron",
+            "Alveoli",
+            "Villus"
+          ],
+          "correct": 1,
+          "explanation": "Nephron is the functional unit of kidney."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "Arteries have thick elastic walls.",
+          "reason": "Blood flows through arteries under high pressure.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "Thick elastic walls withstand high pressure."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "Xylem transports water in plants.",
+          "reason": "Xylem is made of dead cells and transports water upward.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "Xylem consists of dead cells and transports water upward."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "What is the role of the diaphragm in breathing?",
+          "answer": "During inhalation, diaphragm flattens and chest cavity increases, so air is sucked into lungs. During exhalation, diaphragm relaxes and moves up, pushing air out."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Why do herbivores have a longer small intestine than carnivores?",
+          "answer": "Herbivores eat cellulose-rich grass which is hard to digest, needing longer small intestine. Meat is easier to digest so carnivores have shorter small intestine."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "What is reflex action? Give one example.",
+          "answer": "Reflex action is an involuntary, rapid response to a stimulus controlled by spinal cord. Example: withdrawing hand from a hot object."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain the process of photosynthesis with raw materials and products.",
+          "answer": "1. CO2 enters through stomata and water is absorbed by roots.\n2. Sunlight is absorbed by chlorophyll.\n3. CO2 + water → glucose + oxygen in presence of sunlight and chlorophyll.\n4. Glucose stored as starch; oxygen released."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Differentiate between reflex action and walking.",
+          "answer": "1. Reflex action is involuntary; walking is voluntary.\n2. Reflex controlled by spinal cord; walking by cerebellum/cerebrum.\n3. Reflex is sudden/automatic; walking needs conscious control and balance."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "A student destarched a potted plant, covered one leaf with black paper, kept it in sunlight for 4 hours, then tested with iodine solution.",
+          "questions": [
+            "Why was the plant destarched?",
+            "Why was one leaf covered with black paper?",
+            "What colour change appears in the uncovered leaf with iodine?",
+            "What does this experiment prove?"
+          ],
+          "answer": "1. To remove existing starch so new starch can be detected.\n2. To prevent photosynthesis in that leaf (control).\n3. Blue-black colour (starch present).\n4. Sunlight is essential for photosynthesis."
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Explain the human digestive system with functions of main parts.",
+          "answer": "1. Mouth: teeth chew food; saliva (amylase) digests starch.\n2. Oesophagus: carries food to stomach by peristalsis.\n3. Stomach: HCl + pepsin digest proteins.\n4. Small intestine: completes digestion; villi absorb nutrients.\n5. Large intestine: absorbs water; undigested food expelled via anus.",
+          "markingPoints": [
+            "Mouth saliva amylase",
+            "Oesophagus peristalsis",
+            "Stomach HCl+pepsin",
+            "Small intestine villi absorption",
+            "Large intestine water absorption"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Chemistry (25 marks)",
+      "marks": 25,
+      "questions": [
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which of the following is a strong acid?",
+          "options": [
+            "Acetic acid",
+            "Citric acid",
+            "Hydrochloric acid",
+            "Carbonic acid"
+          ],
+          "correct": 2,
+          "explanation": "HCl is a strong acid (completely ionises)."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The pH of a neutral solution is:",
+          "options": [
+            "0",
+            "7",
+            "14",
+            "1"
+          ],
+          "correct": 1,
+          "explanation": "Neutral pH = 7."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which gas is produced when zinc reacts with dilute sulphuric acid?",
+          "options": [
+            "Oxygen",
+            "Hydrogen",
+            "Carbon dioxide",
+            "Chlorine"
+          ],
+          "correct": 1,
+          "explanation": "Zn + H2SO4 → ZnSO4 + H2."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Baking soda is chemically:",
+          "options": [
+            "NaCl",
+            "NaHCO3",
+            "Na2CO3",
+            "CaCO3"
+          ],
+          "correct": 1,
+          "explanation": "Baking soda = sodium hydrogen carbonate NaHCO3."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which of these is a saturated hydrocarbon?",
+          "options": [
+            "Ethene",
+            "Ethyne",
+            "Ethane",
+            "Propene"
+          ],
+          "correct": 2,
+          "explanation": "Ethane (C2H6) has only single bonds."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The functional group in ethanoic acid is:",
+          "options": [
+            "–OH",
+            "–CHO",
+            "–COOH",
+            "–CO–"
+          ],
+          "correct": 2,
+          "explanation": "Carboxylic acid group –COOH."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which salt is used to remove permanent hardness of water?",
+          "options": [
+            "Baking soda",
+            "Washing soda",
+            "Common salt",
+            "Bleaching powder"
+          ],
+          "correct": 1,
+          "explanation": "Washing soda (Na2CO3·10H2O) removes permanent hardness."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "Acids turn blue litmus red.",
+          "reason": "Acids release H+ ions in aqueous solution.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "H+ ions cause acids to turn blue litmus red."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Why does an aqueous solution of acid conduct electricity?",
+          "answer": "Acids dissociate in water to produce H+ ions (and anions). These free ions carry current, so the solution conducts electricity."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain the reaction of acids with metal carbonates with an example.",
+          "answer": "1. Acid + metal carbonate → salt + water + CO2.\n2. Example: Na2CO3 + 2HCl → 2NaCl + H2O + CO2.\n3. CO2 turns limewater milky."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "What is a homologous series? Give two examples.",
+          "answer": "1. Homologous series: group of organic compounds with same functional group and similar properties; successive members differ by CH2.\n2. Examples: alkanes (CH4, C2H6, C3H8) and alcohols (CH3OH, C2H5OH)."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "A student observed that when he added a few drops of phenolphthalein to NaOH solution it turned pink. When he added dilute HCl drop by drop to this pink solution, the colour disappeared.",
+          "questions": [
+            "Why did phenolphthalein turn pink in NaOH?",
+            "What type of reaction occurs on adding HCl to NaOH?",
+            "Why did the pink colour disappear after adding HCl?",
+            "Write the balanced chemical equation for the reaction."
+          ],
+          "answer": "1. NaOH is basic, so phenolphthalein turns pink.\n2. Neutralisation reaction.\n3. After neutralisation solution becomes neutral/acidic, phenolphthalein turns colourless.\n4. NaOH + HCl → NaCl + H2O."
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Explain the cleaning action of soap.",
+          "answer": "1. Soap molecules have hydrophobic tails and hydrophilic heads.\n2. Tails attach to oil/grease, heads attach to water.\n3. Molecules form micelles trapping dirt in centre.\n4. Rinsing washes away micelles with dirt.\n5. In hard water, soap forms scum with Ca2+/Mg2+ ions, reducing cleaning.",
+          "markingPoints": [
+            "Hydrophobic tail / hydrophilic head",
+            "Tails attach oil",
+            "Micelle formation",
+            "Rinsing removes dirt",
+            "Hard water scum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Physics (25 marks)",
+      "marks": 25,
+      "questions": [
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The SI unit of electric current is:",
+          "options": [
+            "Volt",
+            "Ampere",
+            "Ohm",
+            "Watt"
+          ],
+          "correct": 1,
+          "explanation": "Current unit is ampere (A)."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "For a concave mirror, focal length is:",
+          "options": [
+            "Positive",
+            "Negative",
+            "Zero",
+            "Infinite"
+          ],
+          "correct": 1,
+          "explanation": "Concave mirror f is negative under sign convention."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "A convex mirror is used as a rear-view mirror.",
+          "reason": "Convex mirror gives a wider field of view and always forms an erect diminished image.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "Wide field + erect diminished image suitable for rear view."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "State Ohm's law.",
+          "answer": "At constant temperature, potential difference across a conductor is directly proportional to current: V = IR."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Why is a fuse connected in series in a circuit?",
+          "answer": "Fuse is connected in series so that all current passes through it. If excess current flows, fuse melts and breaks the circuit, protecting appliances."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain the difference between a concave and convex lens.",
+          "answer": "1. Convex lens is thicker in middle, converges light.\n2. Concave lens is thinner in middle, diverges light.\n3. Convex lens has positive power; concave lens has negative power.\n4. Convex lens can form real or virtual image; concave lens always forms virtual, erect, diminished image."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain the heating effect of electric current with formula.",
+          "answer": "1. Current passing through a resistor produces heat: H = I²Rt.\n2. It depends on current, resistance and time.\n3. Applications: heater, iron, fuse, bulb filament."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain the formation of a rainbow.",
+          "answer": "1. Sunlight enters water droplets after rain.\n2. Droplets disperse light into seven colours.\n3. Light undergoes internal reflection inside droplet.\n4. Refraction again at exit separates colours; red appears on top and violet at bottom of arc."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "A student connected a bulb, a cell, a switch and an ammeter in series. He also connected a voltmeter across the bulb. On closing the switch, the bulb glowed and ammeter gave a reading.",
+          "questions": [
+            "Why is ammeter connected in series?",
+            "Why is voltmeter connected in parallel across bulb?",
+            "If ammeter reading is 0.5 A and voltmeter 3 V, find resistance of bulb.",
+            "What happens if the switch is opened?"
+          ],
+          "answer": "1. Ammeter measures current and has low resistance; series connection ensures same current flows through it.\n2. Voltmeter measures potential difference across bulb and has high resistance; parallel connection avoids diverting current.\n3. R = V/I = 3/0.5 = 6 Ω.\n4. Circuit breaks, current stops, bulb goes off."
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Explain the working of an electric motor with a labelled sketch description.",
+          "answer": "1. Motor converts electrical energy to mechanical energy.\n2. Principle: force on current-carrying coil in magnetic field.\n3. Parts: armature coil, N-S magnets, split ring commutator, brushes.\n4. Coil rotates due to force (Fleming's left-hand rule).\n5. Commutator reverses current every half rotation to keep rotation continuous.",
+          "markingPoints": [
+            "Energy conversion",
+            "Principle of force",
+            "Parts: coil, magnets, commutator, brushes",
+            "Rotation by force",
+            "Commutator reverses current"
+          ]
+        }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/science-fullmock2.js ===== */
+window.class10ScienceFullMock2 = {
+  "title": "StudyBridge Full Mock Paper 2 — Class 10 Science",
+  "disclaimer": "Original paper based on CBSE 2026-27 Science blueprint. Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — Biology (30 marks)",
+      "marks": 30,
+      "questions": [
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Study the diagram. This eye defect is:",
+          "diagramSvg": "<svg viewBox='0 0 360 140' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;background:#1e1e1e;border-radius:6px;'><path d='M 60 70 Q 180 20 300 70 Q 180 120 60 70 Z' fill='none' stroke='#4fd37a' stroke-width='2'/><path d='M 285 50 Q 320 70 285 90' fill='none' stroke='#4fd37a' stroke-width='3'/><line x1='10' y1='60' x2='270' y2='70' stroke='#fff' stroke-width='1.5'/><line x1='10' y1='80' x2='270' y2='70' stroke='#fff' stroke-width='1.5'/><circle cx='235' cy='70' r='4' fill='#ff5c5c'/><text x='210' y='100' fill='#ff5c5c' font-size='10'>image before retina</text></svg>",
+          "options": [
+            "Hypermetropia",
+            "Myopia",
+            "Presbyopia",
+            "Astigmatism"
+          ],
+          "correct": 1,
+          "explanation": "Image forms in front of retina → myopia (short-sightedness)."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The gap between two neurons is called:",
+          "options": [
+            "Dendrite",
+            "Synapse",
+            "Axon",
+            "Impulse"
+          ],
+          "correct": 1,
+          "explanation": "Synapse is the gap between two neurons."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which plant hormone promotes cell elongation?",
+          "options": [
+            "Insulin",
+            "Auxin",
+            "Thyroxine",
+            "Adrenaline"
+          ],
+          "correct": 1,
+          "explanation": "Auxin promotes cell elongation."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which part of brain controls involuntary actions like heartbeat?",
+          "options": [
+            "Cerebrum",
+            "Cerebellum",
+            "Medulla",
+            "Hypothalamus"
+          ],
+          "correct": 2,
+          "explanation": "Medulla controls involuntary actions."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which enzyme in stomach digests proteins?",
+          "options": [
+            "Amylase",
+            "Pepsin",
+            "Lipase",
+            "Trypsin"
+          ],
+          "correct": 1,
+          "explanation": "Pepsin digests proteins in acidic medium."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The pigment that absorbs sunlight in plants is:",
+          "options": [
+            "Haemoglobin",
+            "Chlorophyll",
+            "Melanin",
+            "Carotene"
+          ],
+          "correct": 1,
+          "explanation": "Chlorophyll absorbs sunlight for photosynthesis."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which blood component carries oxygen?",
+          "options": [
+            "WBC",
+            "Platelets",
+            "RBC",
+            "Plasma"
+          ],
+          "correct": 2,
+          "explanation": "RBC (haemoglobin) carries oxygen."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which organ filters nitrogenous waste from blood?",
+          "options": [
+            "Liver",
+            "Kidney",
+            "Heart",
+            "Lungs"
+          ],
+          "correct": 1,
+          "explanation": "Kidney filters waste from blood."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "Veins have valves.",
+          "reason": "Valves prevent backflow of blood in veins.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "Valves prevent backflow in low-pressure veins."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "Phloem transports food in plants.",
+          "reason": "Phloem is made of living cells and transports food in both directions.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "Phloem living cells transport food bidirectionally."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "What is the role of villi in small intestine?",
+          "answer": "Villi are finger-like projections that increase surface area for absorption of digested food."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Why is blood called connective tissue?",
+          "answer": "Blood connects different body parts by transporting oxygen, nutrients, hormones and wastes; it has plasma (matrix) and cells."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "What is phototropism? Give example.",
+          "answer": "Movement of plant part towards or away from light is phototropism. Example: shoot bends towards light."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain the structure of a neuron.",
+          "answer": "1. Neuron has cell body (cyton) with nucleus.\n2. Dendrites receive impulses.\n3. Axon carries impulse away from cell body.\n4. Axon ends in nerve endings that pass impulse to next neuron/muscle."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Differentiate between arteries and veins.",
+          "answer": "1. Arteries carry blood away from heart; veins carry blood to heart.\n2. Arteries have thick elastic walls; veins have thin walls with valves.\n3. Arteries carry oxygenated blood (except pulmonary); veins carry deoxygenated blood (except pulmonary)."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "Study the food chain diagram and answer:",
+          "diagramSvg": "<svg viewBox='0 0 500 120' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;background:#1e1e1e;border-radius:6px;'><rect x='20' y='35' width='100' height='50' fill='none' stroke='#4fd37a' stroke-width='2'/><text x='50' y='65' fill='#fff' font-size='12'>Grass</text><line x1='120' y1='60' x2='180' y2='60' stroke='#4fd37a' stroke-width='2'/><polygon points='170,55 170,65 185,60' fill='#4fd37a'/><rect x='180' y='35' width='100' height='50' fill='none' stroke='#4fd37a' stroke-width='2'/><text x='210' y='65' fill='#fff' font-size='12'>Deer</text><line x1='280' y1='60' x2='340' y2='60' stroke='#4fd37a' stroke-width='2'/><polygon points='330,55 330,65 345,60' fill='#4fd37a'/><rect x='340' y='35' width='100' height='50' fill='none' stroke='#4fd37a' stroke-width='2'/><text x='370' y='65' fill='#fff' font-size='12'>Lion</text></svg>",
+          "questions": [
+            "Which organism is the producer?",
+            "Which is the primary consumer?",
+            "If grass has 10,000 J energy, how much energy reaches lion (10% law)?",
+            "What happens to energy at each trophic level?"
+          ],
+          "answer": "1. Grass is the producer.\n2. Deer is the primary consumer.\n3. Grass 10,000 J → Deer 1,000 J → Lion 100 J.\n4. Energy decreases at each level (90% lost as heat)."
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Explain human respiratory system with mechanism of breathing.",
+          "answer": "1. Air enters through nose → nasal cavity → trachea → bronchi → bronchioles → alveoli.\n2. Alveoli are site of gaseous exchange.\n3. Inhalation: diaphragm flattens, ribs move up, chest cavity increases, air enters lungs.\n4. Exhalation: diaphragm relaxes, ribs move down, chest cavity decreases, air pushed out.\n5. Oxygen diffuses into blood; CO2 diffuses out.",
+          "markingPoints": [
+            "Path of air",
+            "Alveoli gas exchange",
+            "Inhalation mechanism",
+            "Exhalation mechanism",
+            "O2/CO2 diffusion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Chemistry (25 marks)",
+      "marks": 25,
+      "questions": [
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which of these is a weak acid?",
+          "options": [
+            "HCl",
+            "H2SO4",
+            "CH3COOH",
+            "HNO3"
+          ],
+          "correct": 2,
+          "explanation": "Acetic acid (CH3COOH) is a weak acid."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which indicator turns red in acidic solution?",
+          "options": [
+            "Litmus",
+            "Phenolphthalein",
+            "Methyl orange",
+            "Turmeric"
+          ],
+          "correct": 0,
+          "explanation": "Litmus turns red in acid."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The formula of washing soda is:",
+          "options": [
+            "NaHCO3",
+            "Na2CO3·10H2O",
+            "NaCl",
+            "CaCO3"
+          ],
+          "correct": 1,
+          "explanation": "Washing soda = Na2CO3·10H2O."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which gas turns limewater milky?",
+          "options": [
+            "O2",
+            "H2",
+            "CO2",
+            "N2"
+          ],
+          "correct": 2,
+          "explanation": "CO2 turns limewater milky."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which of the following is an unsaturated hydrocarbon?",
+          "options": [
+            "Ethane",
+            "Propane",
+            "Ethene",
+            "Methane"
+          ],
+          "correct": 2,
+          "explanation": "Ethene (C2H4) has a double bond."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The functional group in ethanol is:",
+          "options": [
+            "–COOH",
+            "–OH",
+            "–CHO",
+            "–CO–"
+          ],
+          "correct": 1,
+          "explanation": "Ethanol has alcohol group –OH."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Which salt is used in plaster of Paris?",
+          "options": [
+            "NaCl",
+            "CaSO4·½H2O",
+            "NaHCO3",
+            "CaCO3"
+          ],
+          "correct": 1,
+          "explanation": "Plaster of Paris = CaSO4·½H2O."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "Bases turn red litmus blue.",
+          "reason": "Bases release OH− ions in aqueous solution.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "OH− ions make bases turn red litmus blue."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Why does dry HCl gas not turn blue litmus red?",
+          "answer": "Dry HCl gas does not dissociate to give H+ ions without water, so it does not turn blue litmus red."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain neutralisation reaction with example.",
+          "answer": "1. Acid + Base → Salt + Water.\n2. Example: HCl + NaOH → NaCl + H2O.\n3. Heat is released (exothermic)."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "What is soap? How does it form scum with hard water?",
+          "answer": "1. Soap is sodium or potassium salt of long-chain fatty acid.\n2. In hard water, Ca2+ and Mg2+ ions react with soap to form insoluble scum.\n3. Scum reduces cleaning action of soap."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "A student added zinc granules to dilute HCl in a test tube and brought a burning splint near the mouth of the tube. He heard a pop sound.",
+          "questions": [
+            "Which gas is produced?",
+            "Write the balanced equation.",
+            "Why does a pop sound occur?",
+            "What type of reaction is this?"
+          ],
+          "answer": "1. Hydrogen gas.\n2. Zn + 2HCl → ZnCl2 + H2.\n3. Pop sound confirms hydrogen gas (burns with pop).\n4. Single displacement reaction."
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Explain the carbon compounds: saturated vs unsaturated with examples and their reactions.",
+          "answer": "1. Saturated compounds have only single bonds (alkanes: methane, ethane).\n2. Unsaturated compounds have double/triple bonds (alkenes, alkynes).\n3. Saturated compounds undergo substitution reactions.\n4. Unsaturated compounds undergo addition reactions.\n5. Unsaturated hydrocarbons burn with sooty flame; saturated with clean flame.",
+          "markingPoints": [
+            "Saturated single bonds",
+            "Unsaturated double/triple bonds",
+            "Substitution vs addition",
+            "Examples alkanes/alkenes",
+            "Sooty vs clean flame"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Physics (25 marks)",
+      "marks": 25,
+      "questions": [
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "Study the ray diagram. The mirror shown is:",
+          "diagramSvg": "<svg viewBox='0 0 420 140' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;background:#1e1e1e;border-radius:6px;'><line x1='20' y1='70' x2='400' y2='70' stroke='#fff' stroke-width='1.5'/><path d='M 330 20 Q 380 70 330 120' fill='none' stroke='#4fd37a' stroke-width='3'/><line x1='40' y1='45' x2='330' y2='45' stroke='#4fd37a' stroke-width='1.5'/><line x1='40' y1='95' x2='330' y2='95' stroke='#4fd37a' stroke-width='1.5'/><line x1='330' y1='45' x2='250' y2='70' stroke='#4fd37a' stroke-width='1.5'/><line x1='330' y1='95' x2='250' y2='70' stroke='#4fd37a' stroke-width='1.5'/><circle cx='250' cy='70' r='3' fill='#fff'/><text x='245' y='88' fill='#fff' font-size='10'>F</text><circle cx='330' cy='70' r='3' fill='#fff'/><text x='335' y='88' fill='#fff' font-size='10'>P</text></svg>",
+          "options": [
+            "Convex mirror",
+            "Concave mirror",
+            "Plane mirror",
+            "Cylindrical mirror"
+          ],
+          "correct": 1,
+          "explanation": "Parallel rays converge at F → concave (converging) mirror."
+        },
+        {
+          "type": "mcq",
+          "marks": 1,
+          "question": "The SI unit of potential difference is:",
+          "options": [
+            "Ampere",
+            "Volt",
+            "Ohm",
+            "Watt"
+          ],
+          "correct": 1,
+          "explanation": "Potential difference unit is volt (V)."
+        },
+        {
+          "type": "assertionReason",
+          "marks": 1,
+          "assertion": "A fuse is connected in series in a circuit.",
+          "reason": "Excess current melts the fuse and breaks the circuit.",
+          "options": [
+            "Both A and R are true and R is the correct explanation of A",
+            "Both A and R are true but R is NOT the correct explanation of A",
+            "A is true but R is false",
+            "A is false but R is true"
+          ],
+          "correct": 0,
+          "explanation": "Series connection ensures full current passes through fuse."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Define refractive index.",
+          "answer": "Refractive index n = speed of light in vacuum / speed of light in medium = c/v."
+        },
+        {
+          "type": "vsa",
+          "marks": 2,
+          "question": "Why are appliances connected in parallel in domestic wiring?",
+          "answer": "In parallel each appliance gets same voltage and can be switched on/off independently."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain Ohm's law and derive V = IR.",
+          "answer": "1. Ohm's law: at constant temperature, V ∝ I.\n2. V = I × R (R = resistance).\n3. R = V/I, SI unit ohm (Ω)."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain the heating effect of current with formula and two applications.",
+          "answer": "1. Current through resistor produces heat: H = I²Rt.\n2. Depends on current, resistance and time.\n3. Applications: electric heater, iron, fuse, bulb filament."
+        },
+        {
+          "type": "sa",
+          "marks": 3,
+          "question": "Explain dispersion of light through a prism.",
+          "answer": "1. White light splits into VIBGYOR on passing through prism.\n2. Red bends least, violet bends most.\n3. Different wavelengths bend by different amounts → dispersion.\n4. Rainbow forms by dispersion + internal reflection in droplets."
+        },
+        {
+          "type": "caseBased",
+          "marks": 4,
+          "passage": "Study the circuit diagram and answer:",
+          "diagramSvg": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;background:#1e1e1e;border-radius:6px;'><rect x='60' y='40' width='300' height='140' fill='none' stroke='#4fd37a' stroke-width='2'/><line x1='190' y1='30' x2='190' y2='50' stroke='#fff' stroke-width='2'/><line x1='205' y1='30' x2='205' y2='50' stroke='#fff' stroke-width='2'/><text x='170' y='25' fill='#fff' font-size='10'>Cell</text><circle cx='60' cy='110' r='12' fill='none' stroke='#fff' stroke-width='2'/><text x='57' y='114' fill='#fff' font-size='10'>A</text><circle cx='210' cy='180' r='12' fill='none' stroke='#fff' stroke-width='2'/><text x='207' y='184' fill='#fff' font-size='10'>B</text><path d='M 150 180 L 150 210 L 270 210 L 270 180' fill='none' stroke='#aaa' stroke-dasharray='4 3'/><circle cx='210' cy='210' r='12' fill='none' stroke='#fff' stroke-width='2'/><text x='207' y='214' fill='#fff' font-size='10'>V</text></svg>",
+          "questions": [
+            "Why is ammeter A connected in series?",
+            "Why is voltmeter V connected in parallel across bulb B?",
+            "If ammeter reads 0.4 A and voltmeter 2.4 V, find resistance of bulb.",
+            "What happens if switch is opened?"
+          ],
+          "answer": "1. Ammeter has low resistance; series ensures same current passes through it.\n2. Voltmeter has high resistance; parallel measures potential difference across bulb without diverting current.\n3. R = V/I = 2.4 / 0.4 = 6 Ω.\n4. Circuit breaks, current stops, bulb goes off."
+        },
+        {
+          "type": "longAnswer",
+          "marks": 5,
+          "question": "Explain the magnetic field due to a current-carrying straight wire and solenoid.",
+          "answer": "1. Straight wire: concentric circular field lines around wire.\n2. Direction given by right-hand thumb rule.\n3. Field strength decreases with distance from wire.\n4. Solenoid: uniform magnetic field inside, like bar magnet.\n5. Solenoid has N and S poles; field outside similar to bar magnet.",
+          "markingPoints": [
+            "Concentric circles around wire",
+            "Right-hand thumb rule",
+            "Field decreases with distance",
+            "Uniform inside solenoid",
+            "Solenoid behaves like bar magnet"
+          ]
+        }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/sst-economics-test.js ===== */
+window.class10SstEconomicsTest = {
+  "title": "StudyBridge SST Book Test 4 — Economics (35 marks)",
+  "disclaimer": "Original practice test based on CBSE 2026-27 SST blueprint. Not an official CBSE paper.",
+  "durationMinutes": 60,
+  "totalMarks": 35,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "What is the primary sector of the economy?", "options": ["Agriculture", "Manufacturing", "Services", "Banking"], "correct": 0, "explanation": "Agriculture is in the primary sector." },
+        { "type": "mcq", "marks": 1, "question": "Which sector employs the largest number of people in India?", "options": ["Primary sector", "Secondary sector", "Tertiary sector", "Public sector"], "correct": 0, "explanation": "The primary sector employs the largest number of people." },
+        { "type": "mcq", "marks": 1, "question": "What is GDP?", "options": ["Gross Domestic Product", "Gross Development Plan", "General Domestic Product", "Gross Domestic Price"], "correct": 0, "explanation": "GDP stands for Gross Domestic Product." },
+        { "type": "mcq", "marks": 1, "question": "Which sector is known as the service sector?", "options": ["Tertiary sector", "Primary sector", "Secondary sector", "Industrial sector"], "correct": 0, "explanation": "The tertiary sector is the service sector." },
+        { "type": "mcq", "marks": 1, "question": "What is the main aim of the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)?", "options": ["To provide employment in rural areas", "To provide loans", "To build schools", "To provide healthcare"], "correct": 0, "explanation": "MGNREGA provides employment in rural areas." },
+        { "type": "mcq", "marks": 1, "question": "Which is a primary activity?", "options": ["Farming", "Banking", "Teaching", "Manufacturing"], "correct": 0, "explanation": "Farming is a primary activity." },
+        { "type": "mcq", "marks": 1, "question": "What is the role of the tertiary sector in the economy?", "options": ["It provides services", "It grows crops", "It makes goods", "It mines minerals"], "correct": 0, "explanation": "The tertiary sector provides services." },
+        { "type": "mcq", "marks": 1, "question": "What is disguised unemployment?", "options": ["When more people work than needed", "When people are not working", "When people are working in cities", "When people are working abroad"], "correct": 0, "explanation": "Disguised unemployment means more workers than needed." },
+        { "type": "mcq", "marks": 1, "question": "Which is a secondary activity?", "options": ["Manufacturing", "Mining", "Fishing", "Banking"], "correct": 0, "explanation": "Manufacturing is a secondary activity." },
+        { "type": "mcq", "marks": 1, "question": "What is the main source of income for rural people?", "options": ["Agriculture", "Banking", "Teaching", "Manufacturing"], "correct": 0, "explanation": "Agriculture is the main source of income for rural people." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Assertion & Reason (5 marks)",
+      "marks": 5,
+      "questions": [
+        { "type": "assertionReason", "marks": 1, "assertion": "Agriculture is the primary sector.", "reason": "It involves natural resources.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Primary sector uses natural resources." },
+        { "type": "assertionReason", "marks": 1, "assertion": "The tertiary sector is the service sector.", "reason": "It provides services like banking and teaching.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Tertiary sector provides services." },
+        { "type": "assertionReason", "marks": 1, "assertion": "MGNREGA provides employment in rural areas.", "reason": "It guarantees work for rural people.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "MGNREGA ensures work for rural households." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Disguised unemployment is found in agriculture.", "reason": "More people work than needed on small farms.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Agriculture often has disguised unemployment." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Manufacturing is a secondary activity.", "reason": "It involves processing raw materials into finished goods.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Secondary sector processes raw materials." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (8 marks)",
+      "marks": 8,
+      "questions": [
+        { "type": "short", "marks": 2, "question": "What are the three sectors of the economy?", "answer": "The three sectors are primary (agriculture), secondary (manufacturing) and tertiary (services)." },
+        { "type": "short", "marks": 2, "question": "What is disguised unemployment?", "answer": "Disguised unemployment is when more people are employed than actually needed for the work." },
+        { "type": "short", "marks": 2, "question": "What is the role of the secondary sector?", "answer": "The secondary sector processes raw materials into finished goods." },
+        { "type": "short", "marks": 2, "question": "Why is agriculture important in India?", "answer": "Agriculture is the main source of income for rural people and employs the largest number of people." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (12 marks)",
+      "marks": 12,
+      "questions": [
+        { "type": "long", "marks": 4, "question": "Explain the three sectors of the Indian economy with examples.", "answer": "Primary sector includes agriculture, fishing and mining. Secondary sector includes manufacturing and construction. Tertiary sector includes services like banking, teaching and transport. All three sectors contribute to the economy." },
+        { "type": "long", "marks": 4, "question": "What is disguised unemployment and how can it be removed?", "answer": "Disguised unemployment is when more people work than needed. It can be removed by creating more jobs in the secondary and tertiary sectors, providing training and promoting rural industries." },
+        { "type": "long", "marks": 4, "question": "Describe the importance of the tertiary sector in the Indian economy.", "answer": "The tertiary sector provides services like banking, education, health, transport and communication. It contributes to GDP, creates jobs and supports the primary and secondary sectors." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/sst-fullmock1.js ===== */
+window.class10SstFullMock1 = {
+  "title": "StudyBridge SST Full Mock Paper 1 (Class 10)",
+  "disclaimer": "Original practice paper based on CBSE 2026-27 SST blueprint. Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — History (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Who wrote 'The Rise of Nationalism in Europe'?", "options": ["Ernest Renan", "Karl Marx", "Friedrich List", "Giuseppe Mazzini"], "correct": 0, "explanation": "Ernest Renan wrote this essay." },
+        { "type": "mcq", "marks": 1, "question": "In which year was the Treaty of Vienna signed?", "options": ["1815", "1820", "1830", "1848"], "correct": 0, "explanation": "Treaty of Vienna was signed in 1815." },
+        { "type": "mcq", "marks": 1, "question": "The Non-Cooperation Movement was launched in:", "options": ["1920", "1930", "1942", "1919"], "correct": 0, "explanation": "It began in 1920." },
+        { "type": "mcq", "marks": 1, "question": "The Jallianwala Bagh massacre took place in:", "options": ["1919", "1920", "1930", "1942"], "correct": 0, "explanation": "It happened on 13 April 1919." },
+        { "type": "mcq", "marks": 1, "question": "Who led the Salt March in 1930?", "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Subhas Chandra Bose", "Bal Gangadhar Tilak"], "correct": 0, "explanation": "Gandhi led the Dandi March." },
+        { "type": "short", "marks": 2, "question": "What was the Treaty of Vienna?", "answer": "Signed in 1815 to restore monarchies defeated by Napoleon and maintain balance of power in Europe." },
+        { "type": "short", "marks": 2, "question": "Why did Gandhi withdraw the Non-Cooperation Movement?", "answer": "After the Chauri Chaura incident turned violent." },
+        { "type": "short", "marks": 2, "question": "What was the main aim of the Salt March?", "answer": "To break the British salt law and unite Indians against British rule." },
+        { "type": "short", "marks": 2, "question": "Who were the key leaders in the unification of Italy?", "answer": "Giuseppe Mazzini, Count Cavour and Giuseppe Garibaldi." },
+        { "type": "long", "marks": 4, "question": "Explain the causes and effects of the Non-Cooperation Movement.", "answer": "Launched in 1920 against British rule due to Rowlatt Act, Jallianwala Bagh massacre and Khilafat issue. People boycotted British goods, schools and courts. It united Indians and weakened British authority, but was withdrawn after Chauri Chaura." },
+        { "type": "long", "marks": 4, "question": "Describe the process of the unification of Germany.", "answer": "Germany was unified under Otto von Bismarck of Prussia through wars with Denmark, Austria and France. In 1871, the German Empire was proclaimed with Kaiser Wilhelm I as Emperor." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Geography (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Which soil is best for growing cotton?", "options": ["Black soil", "Red soil", "Laterite soil", "Alluvial soil"], "correct": 0, "explanation": "Black soil is ideal for cotton." },
+        { "type": "mcq", "marks": 1, "question": "Which is the largest river basin in India?", "options": ["Ganga basin", "Godavari basin", "Indus basin", "Brahmaputra basin"], "correct": 0, "explanation": "Ganga basin is the largest." },
+        { "type": "mcq", "marks": 1, "question": "Which crop is a kharif crop?", "options": ["Rice", "Wheat", "Mustard", "Gram"], "correct": 0, "explanation": "Rice is grown in monsoon (kharif)." },
+        { "type": "mcq", "marks": 1, "question": "Which mineral is called black diamond?", "options": ["Coal", "Iron", "Gold", "Mica"], "correct": 0, "explanation": "Coal is black diamond." },
+        { "type": "mcq", "marks": 1, "question": "Which river is known as the Sorrow of Bihar?", "options": ["Kosi", "Ganga", "Yamuna", "Son"], "correct": 0, "explanation": "Kosi causes frequent floods in Bihar." },
+        { "type": "short", "marks": 2, "question": "Why is black soil good for cotton?", "answer": "It retains moisture well and is rich in minerals." },
+        { "type": "short", "marks": 2, "question": "What is kharif farming?", "answer": "Crops sown in monsoon (June–July) and harvested in September–October, e.g. rice, maize, cotton." },
+        { "type": "short", "marks": 2, "question": "Why is coal called black diamond?", "answer": "Because it is a valuable fossil fuel used for energy and industry." },
+        { "type": "short", "marks": 2, "question": "What is intensive subsistence farming?", "answer": "Farming in high population areas using small plots and more labour to grow food for the family." },
+        { "type": "long", "marks": 4, "question": "Explain the importance of soil conservation.", "answer": "Soil conservation prevents erosion and maintains fertility. Methods: contour ploughing, terracing, strip cropping, shelter belts, crop rotation." },
+        { "type": "long", "marks": 4, "question": "Describe the major crops grown in India and their requirements.", "answer": "Rice (hot and wet), wheat (cool and dry), cotton (black soil), tea (warm and moist), sugarcane (hot and humid)." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Political Science (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Which of the following is a challenge of democracy?", "options": ["Corruption", "Equality", "Freedom", "Justice"], "correct": 0, "explanation": "Corruption is a challenge." },
+        { "type": "mcq", "marks": 1, "question": "What is the main function of a political party?", "options": ["To contest elections", "To run schools", "To make laws directly", "To collect taxes"], "correct": 0, "explanation": "Parties contest elections and form governments." },
+        { "type": "mcq", "marks": 1, "question": "Which of the following is a national party of India?", "options": ["Indian National Congress", "DMK", "Shiv Sena", "Akali Dal"], "correct": 0, "explanation": "Congress is a national party." },
+        { "type": "mcq", "marks": 1, "question": "What is the minimum age to vote in India?", "options": ["18 years", "21 years", "16 years", "25 years"], "correct": 0, "explanation": "Voting age is 18 years." },
+        { "type": "mcq", "marks": 1, "question": "What is meant by communalism?", "options": ["Politics based on religion", "Politics based on economy", "Politics based on education", "Politics based on language"], "correct": 0, "explanation": "Communalism means politics based on religion." },
+        { "type": "short", "marks": 2, "question": "What are the main challenges to democracy?", "answer": "Corruption, casteism, communalism, regionalism, poverty and inequality." },
+        { "type": "short", "marks": 2, "question": "What is the role of political parties in a democracy?", "answer": "They contest elections, form governments, make policies and represent people's interests." },
+        { "type": "short", "marks": 2, "question": "What is communalism?", "answer": "Politics based on religion, where one religious group is played against another." },
+        { "type": "short", "marks": 2, "question": "Why is casteism a challenge to democracy?", "answer": "Casteism divides society, promotes inequality and prevents equal opportunities." },
+        { "type": "long", "marks": 4, "question": "Explain the major challenges faced by democracy in India.", "answer": "Corruption, casteism, communalism, poverty, illiteracy and regionalism weaken democratic institutions and equality. Education, transparency and active participation can strengthen democracy." },
+        { "type": "long", "marks": 4, "question": "How can we strengthen democracy in India?", "answer": "By educating citizens, ensuring transparency, fighting corruption, promoting equality, respecting minority rights and encouraging active participation." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Economics (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "What is the primary sector of the economy?", "options": ["Agriculture", "Manufacturing", "Services", "Banking"], "correct": 0, "explanation": "Agriculture is primary." },
+        { "type": "mcq", "marks": 1, "question": "Which sector employs the largest number of people in India?", "options": ["Primary sector", "Secondary sector", "Tertiary sector", "Public sector"], "correct": 0, "explanation": "Primary sector employs the most." },
+        { "type": "mcq", "marks": 1, "question": "What is GDP?", "options": ["Gross Domestic Product", "Gross Development Plan", "General Domestic Product", "Gross Domestic Price"], "correct": 0, "explanation": "GDP = Gross Domestic Product." },
+        { "type": "mcq", "marks": 1, "question": "What is the main aim of MGNREGA?", "options": ["To provide employment in rural areas", "To provide loans", "To build schools", "To provide healthcare"], "correct": 0, "explanation": "MGNREGA guarantees rural employment." },
+        { "type": "mcq", "marks": 1, "question": "What is disguised unemployment?", "options": ["When more people work than needed", "When people are not working", "When people work in cities", "When people work abroad"], "correct": 0, "explanation": "More workers than needed." },
+        { "type": "short", "marks": 2, "question": "What are the three sectors of the economy?", "answer": "Primary (agriculture), secondary (manufacturing) and tertiary (services)." },
+        { "type": "short", "marks": 2, "question": "What is disguised unemployment?", "answer": "When more people are employed than actually needed." },
+        { "type": "short", "marks": 2, "question": "What is the role of the secondary sector?", "answer": "It processes raw materials into finished goods." },
+        { "type": "short", "marks": 2, "question": "Why is agriculture important in India?", "answer": "It is the main source of income for rural people and employs the largest number of people." },
+        { "type": "long", "marks": 4, "question": "Explain the three sectors of the Indian economy with examples.", "answer": "Primary: agriculture, fishing, mining. Secondary: manufacturing, construction. Tertiary: banking, teaching, transport." },
+        { "type": "long", "marks": 4, "question": "Describe the importance of the tertiary sector in the Indian economy.", "answer": "It provides services like banking, education, health, transport and communication. It contributes to GDP, creates jobs and supports the other sectors." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/sst-fullmock2.js ===== */
+window.class10SstFullMock2 = {
+  "title": "StudyBridge SST Full Mock Paper 2 (Class 10)",
+  "disclaimer": "Original practice paper based on CBSE 2026-27 SST blueprint. Not the official CBSE sample paper.",
+  "durationMinutes": 180,
+  "totalMarks": 80,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — History (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Who was the architect of German unification?", "options": ["Otto von Bismarck", "Giuseppe Mazzini", "Count Cavour", "Napoleon"], "correct": 0, "explanation": "Bismarck led German unification." },
+        { "type": "mcq", "marks": 1, "question": "The Civil Disobedience Movement started with:", "options": ["Dandi March", "Quit India Movement", "Non-Cooperation Movement", "Khilafat Movement"], "correct": 0, "explanation": "Dandi March started it." },
+        { "type": "mcq", "marks": 1, "question": "Which nation was unified in 1861?", "options": ["Italy", "Germany", "France", "Britain"], "correct": 0, "explanation": "Italy unified in 1861." },
+        { "type": "mcq", "marks": 1, "question": "Who led the Khilafat Movement?", "options": ["Muhammad Ali and Shaukat Ali", "Mahatma Gandhi", "Jinnah", "Tilak"], "correct": 0, "explanation": "Ali brothers led it." },
+        { "type": "mcq", "marks": 1, "question": "The Quit India Movement was launched in:", "options": ["1942", "1930", "1920", "1947"], "correct": 0, "explanation": "Quit India began in 1942." },
+        { "type": "short", "marks": 2, "question": "What was the Rowlatt Act?", "answer": "A law passed in 1919 allowing detention without trial, which led to protests." },
+        { "type": "short", "marks": 2, "question": "Why was the Simon Commission opposed?", "answer": "It had no Indian members, so Indians protested against it." },
+        { "type": "short", "marks": 2, "question": "What was the main aim of the Civil Disobedience Movement?", "answer": "To break colonial laws peacefully and demand complete independence." },
+        { "type": "short", "marks": 2, "question": "Who was Giuseppe Mazzini?", "answer": "An Italian revolutionary who founded secret societies for Italian unification." },
+        { "type": "long", "marks": 4, "question": "How did the Salt March become a turning point in the freedom struggle?", "answer": "It showed Indians could defy British laws peacefully, united people across classes and regions, and started the Civil Disobedience Movement." },
+        { "type": "long", "marks": 4, "question": "Describe the causes of the Quit India Movement.", "answer": "Failure of Cripps Mission, discontent with British rule during WWII, and demand for immediate independence led to Quit India in 1942." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Geography (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Which state has the largest area under forest cover?", "options": ["Madhya Pradesh", "Kerala", "Punjab", "Rajasthan"], "correct": 0, "explanation": "MP has the largest forest area." },
+        { "type": "mcq", "marks": 1, "question": "Which type of farming is practised in high population areas?", "options": ["Intensive subsistence farming", "Commercial farming", "Plantation farming", "Shifting farming"], "correct": 0, "explanation": "Intensive subsistence farming is used in densely populated areas." },
+        { "type": "mcq", "marks": 1, "question": "Which is a non-renewable resource?", "options": ["Coal", "Solar energy", "Wind energy", "Water"], "correct": 0, "explanation": "Coal is non-renewable." },
+        { "type": "mcq", "marks": 1, "question": "Which state is the leading producer of tea in India?", "options": ["Assam", "Kerala", "Punjab", "Gujarat"], "correct": 0, "explanation": "Assam leads tea production." },
+        { "type": "mcq", "marks": 1, "question": "Which dam is built on the Narmada River?", "options": ["Sardar Sarovar Dam", "Bhakra Nangal Dam", "Hirakud Dam", "Tehri Dam"], "correct": 0, "explanation": "Sardar Sarovar is on Narmada." },
+        { "type": "short", "marks": 2, "question": "What are renewable resources?", "answer": "Resources that can be renewed or replenished naturally, like solar energy, wind, water and forests." },
+        { "type": "short", "marks": 2, "question": "Why is tea grown in Assam?", "answer": "Assam has a warm, moist climate and well-drained soil suitable for tea." },
+        { "type": "short", "marks": 2, "question": "What is soil erosion?", "answer": "The removal of top fertile soil by wind or water." },
+        { "type": "short", "marks": 2, "question": "What is a multipurpose river project?", "answer": "A project that serves multiple purposes like irrigation, electricity, flood control and drinking water." },
+        { "type": "long", "marks": 4, "question": "What are the causes and effects of river pollution in India?", "answer": "Causes: industrial waste, sewage, agricultural chemicals, religious offerings. Effects: harm to aquatic life, poor water quality, health problems. Solutions: treat waste before release." },
+        { "type": "long", "marks": 4, "question": "Describe the importance of forests in India.", "answer": "Forests provide oxygen, timber, fuel, fruits and habitat for wildlife. They bring rain, prevent soil erosion and regulate climate." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Political Science (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Which is a regional party?", "options": ["DMK", "Indian National Congress", "BJP", "CPI"], "correct": 0, "explanation": "DMK is regional (Tamil Nadu)." },
+        { "type": "mcq", "marks": 1, "question": "Which is the main challenge to democracy regarding minorities?", "options": ["Protection of their rights", "Ignoring them", "Banning their parties", "Forcing them to migrate"], "correct": 0, "explanation": "Protecting minority rights is key." },
+        { "type": "mcq", "marks": 1, "question": "Which of the following is NOT a challenge to democracy?", "options": ["Equality", "Corruption", "Casteism", "Communalism"], "correct": 0, "explanation": "Equality is a democratic value." },
+        { "type": "mcq", "marks": 1, "question": "What is meant by 'communalism'?", "options": ["Politics based on religion", "Politics based on economy", "Politics based on education", "Politics based on language"], "correct": 0, "explanation": "Politics based on religion." },
+        { "type": "mcq", "marks": 1, "question": "Who is the head of the state government in India?", "options": ["Chief Minister", "Prime Minister", "President", "Governor"], "correct": 0, "explanation": "CM heads the state government." },
+        { "type": "short", "marks": 2, "question": "What is the difference between a national and a regional party?", "answer": "A national party has presence across states, while a regional party is limited to a particular state or region." },
+        { "type": "short", "marks": 2, "question": "What is the role of the Election Commission?", "answer": "It conducts free and fair elections and enforces the model code of conduct." },
+        { "type": "short", "marks": 2, "question": "What is a coalition government?", "answer": "A government formed by two or more parties together when no single party gets a majority." },
+        { "type": "short", "marks": 2, "question": "Why is minority rights protection important in a democracy?", "answer": "It ensures equality and prevents domination of the majority over minorities." },
+        { "type": "long", "marks": 4, "question": "Describe the role of political parties in a democracy.", "answer": "Parties contest elections, form governments, make policies and laws, represent people's interests and educate voters." },
+        { "type": "long", "marks": 4, "question": "Explain the challenges of casteism and communalism to Indian democracy.", "answer": "Casteism and communalism divide society, promote inequality and violence, and weaken democratic values of equality and fraternity." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Economics (20 marks)",
+      "marks": 20,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Which sector is known as the service sector?", "options": ["Tertiary sector", "Primary sector", "Secondary sector", "Industrial sector"], "correct": 0, "explanation": "Tertiary = service sector." },
+        { "type": "mcq", "marks": 1, "question": "Which is a primary activity?", "options": ["Farming", "Banking", "Teaching", "Manufacturing"], "correct": 0, "explanation": "Farming is primary." },
+        { "type": "mcq", "marks": 1, "question": "Which is a secondary activity?", "options": ["Manufacturing", "Mining", "Fishing", "Banking"], "correct": 0, "explanation": "Manufacturing is secondary." },
+        { "type": "mcq", "marks": 1, "question": "What is the main source of income for rural people?", "options": ["Agriculture", "Banking", "Teaching", "Manufacturing"], "correct": 0, "explanation": "Agriculture is the main rural income source." },
+        { "type": "mcq", "marks": 1, "question": "What is the aim of MGNREGA?", "options": ["Rural employment", "Urban housing", "Free education", "Healthcare"], "correct": 0, "explanation": "MGNREGA guarantees rural employment." },
+        { "type": "short", "marks": 2, "question": "What is GDP and why is it important?", "answer": "GDP is the total value of goods and services produced in a country in a year. It measures economic growth." },
+        { "type": "short", "marks": 2, "question": "Why is disguised unemployment a problem?", "answer": "It hides real unemployment and lowers productivity and income." },
+        { "type": "short", "marks": 2, "question": "How can disguised unemployment be removed?", "answer": "By creating jobs in secondary and tertiary sectors, providing training and promoting rural industries." },
+        { "type": "short", "marks": 2, "question": "What is the difference between primary and secondary sectors?", "answer": "Primary uses natural resources (farming, mining); secondary processes raw materials into goods (manufacturing)." },
+        { "type": "long", "marks": 4, "question": "Explain the importance of the primary sector in India.", "answer": "It provides food, raw materials and employment to a large population, especially in rural areas." },
+        { "type": "long", "marks": 4, "question": "How can employment opportunities be increased in rural areas?", "answer": "By developing irrigation, promoting small industries, providing skill training, microfinance and MGNREGA-type schemes." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/sst-geography-test.js ===== */
+window.class10SstGeographyTest = {
+  "title": "StudyBridge SST Book Test 2 — Geography (35 marks)",
+  "disclaimer": "Original practice test based on CBSE 2026-27 SST blueprint. Not an official CBSE paper.",
+  "durationMinutes": 60,
+  "totalMarks": 35,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Which soil is best for growing cotton?", "options": ["Black soil", "Red soil", "Laterite soil", "Alluvial soil"], "correct": 0, "explanation": "Black soil is ideal for cotton." },
+        { "type": "mcq", "marks": 1, "question": "Which is the largest river basin in India?", "options": ["Ganga basin", "Godavari basin", "Indus basin", "Brahmaputra basin"], "correct": 0, "explanation": "Ganga basin is the largest river basin in India." },
+        { "type": "mcq", "marks": 1, "question": "Which crop is a kharif crop?", "options": ["Rice", "Wheat", "Mustard", "Gram"], "correct": 0, "explanation": "Rice is grown in the monsoon season (kharif)." },
+        { "type": "mcq", "marks": 1, "question": "Which state has the largest area under forest cover?", "options": ["Madhya Pradesh", "Kerala", "Punjab", "Rajasthan"], "correct": 0, "explanation": "Madhya Pradesh has the largest forest area." },
+        { "type": "mcq", "marks": 1, "question": "Which mineral is called 'black diamond'?", "options": ["Coal", "Iron", "Gold", "Mica"], "correct": 0, "explanation": "Coal is known as black diamond." },
+        { "type": "mcq", "marks": 1, "question": "Which type of farming is practised in areas of high population pressure?", "options": ["Intensive subsistence farming", "Commercial farming", "Plantation farming", "Shifting farming"], "correct": 0, "explanation": "Intensive subsistence farming is used in densely populated areas." },
+        { "type": "mcq", "marks": 1, "question": "Which river is known as the 'Sorrow of Bihar'?", "options": ["Kosi", "Ganga", "Yamuna", "Son"], "correct": 0, "explanation": "Kosi river causes frequent floods in Bihar." },
+        { "type": "mcq", "marks": 1, "question": "Which is a non-renewable resource?", "options": ["Coal", "Solar energy", "Wind energy", "Water"], "correct": 0, "explanation": "Coal is non-renewable." },
+        { "type": "mcq", "marks": 1, "question": "Which state is the leading producer of tea in India?", "options": ["Assam", "Kerala", "Punjab", "Gujarat"], "correct": 0, "explanation": "Assam is the largest tea producer." },
+        { "type": "mcq", "marks": 1, "question": "Which dam is built on the Narmada River?", "options": ["Sardar Sarovar Dam", "Bhakra Nangal Dam", "Hirakud Dam", "Tehri Dam"], "correct": 0, "explanation": "Sardar Sarovar Dam is on the Narmada River." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Assertion & Reason (5 marks)",
+      "marks": 5,
+      "questions": [
+        { "type": "assertionReason", "marks": 1, "assertion": "Black soil is good for cotton.", "reason": "Black soil retains moisture well.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Black soil holds moisture and suits cotton." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Coal is a renewable resource.", "reason": "It is formed over millions of years.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 3, "explanation": "Coal is non-renewable because it takes millions of years to form." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Kosi is called the Sorrow of Bihar.", "reason": "It causes frequent floods in Bihar.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Kosi floods Bihar often, hence the name." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Assam is the leading tea producer.", "reason": "Assam has favourable climate and soil for tea.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Assam's climate and soil suit tea cultivation." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Intensive subsistence farming is practised in high population areas.", "reason": "It requires more labour and small landholdings.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "High population pressure leads to intensive farming." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (8 marks)",
+      "marks": 8,
+      "questions": [
+        { "type": "short", "marks": 2, "question": "Why is black soil good for cotton?", "answer": "Black soil retains moisture well and is rich in minerals like calcium, magnesium and iron, making it ideal for cotton." },
+        { "type": "short", "marks": 2, "question": "What is kharif farming?", "answer": "Kharif crops are sown in the monsoon season (June–July) and harvested in September–October. Examples: rice, maize, cotton." },
+        { "type": "short", "marks": 2, "question": "Why is coal called black diamond?", "answer": "Coal is called black diamond because it is a valuable fossil fuel used for energy and industry, just like diamond is precious." },
+        { "type": "short", "marks": 2, "question": "What is intensive subsistence farming?", "answer": "It is a type of farming practised in areas of high population pressure, where farmers use small plots of land and more labour to grow food for their families." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (12 marks)",
+      "marks": 12,
+      "questions": [
+        { "type": "long", "marks": 4, "question": "Explain the importance of soil conservation.", "answer": "Soil conservation is important to prevent soil erosion and maintain fertility. Methods include contour ploughing, terracing, strip cropping, shelter belts and crop rotation. Without conservation, soil becomes infertile and farming becomes difficult." },
+        { "type": "long", "marks": 4, "question": "Describe the major crops grown in India and their requirements.", "answer": "Major crops include rice (hot and wet climate), wheat (cool and dry climate), cotton (black soil), tea (warm and moist climate), and sugarcane (hot and humid climate). Each crop needs specific soil, temperature and rainfall." },
+        { "type": "long", "marks": 4, "question": "What are the causes and effects of river pollution in India?", "answer": "River pollution is caused by industrial waste, sewage, agricultural chemicals and religious offerings. It affects aquatic life, reduces water quality and causes health problems. We must treat waste before releasing it into rivers." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/sst-history-test.js ===== */
+window.class10SstHistoryTest = {
+  "title": "StudyBridge SST Book Test 1 — History (35 marks)",
+  "disclaimer": "Original practice test based on CBSE 2026-27 SST blueprint. Not an official CBSE paper.",
+  "durationMinutes": 60,
+  "totalMarks": 35,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Who wrote 'The Rise of Nationalism in Europe'?", "options": ["Ernest Renan", "Karl Marx", "Friedrich List", "Giuseppe Mazzini"], "correct": 0, "explanation": "Ernest Renan wrote this famous essay." },
+        { "type": "mcq", "marks": 1, "question": "In which year was the Treaty of Vienna signed?", "options": ["1815", "1820", "1830", "1848"], "correct": 0, "explanation": "Treaty of Vienna was signed in 1815." },
+        { "type": "mcq", "marks": 1, "question": "Who was the architect of the German unification?", "options": ["Otto von Bismarck", "Giuseppe Mazzini", "Count Cavour", "Napoleon"], "correct": 0, "explanation": "Otto von Bismarck led German unification." },
+        { "type": "mcq", "marks": 1, "question": "The Non-Cooperation Movement was launched in:", "options": ["1920", "1930", "1942", "1919"], "correct": 0, "explanation": "Non-Cooperation Movement began in 1920." },
+        { "type": "mcq", "marks": 1, "question": "The Jallianwala Bagh massacre took place in:", "options": ["1919", "1920", "1930", "1942"], "correct": 0, "explanation": "Jallianwala Bagh massacre happened on 13 April 1919." },
+        { "type": "mcq", "marks": 1, "question": "Who led the Salt March in 1930?", "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Subhas Chandra Bose", "Bal Gangadhar Tilak"], "correct": 0, "explanation": "Mahatma Gandhi led the Dandi Salt March in 1930." },
+        { "type": "mcq", "marks": 1, "question": "The Civil Disobedience Movement started with:", "options": ["Dandi March", "Quit India Movement", "Non-Cooperation Movement", "Khilafat Movement"], "correct": 0, "explanation": "The Dandi March started Civil Disobedience." },
+        { "type": "mcq", "marks": 1, "question": "Which nation was unified in 1861?", "options": ["Italy", "Germany", "France", "Britain"], "correct": 0, "explanation": "Italy was unified in 1861." },
+        { "type": "mcq", "marks": 1, "question": "Who was the leader of the Khilafat Movement?", "options": ["Muhammad Ali and Shaukat Ali", "Mahatma Gandhi", "Jinnah", "Tilak"], "correct": 0, "explanation": "The Ali brothers led the Khilafat Movement." },
+        { "type": "mcq", "marks": 1, "question": "The Quit India Movement was launched in:", "options": ["1942", "1930", "1920", "1947"], "correct": 0, "explanation": "Quit India Movement began in 1942." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Assertion & Reason (5 marks)",
+      "marks": 5,
+      "questions": [
+        { "type": "assertionReason", "marks": 1, "assertion": "The Treaty of Vienna was signed in 1815.", "reason": "It aimed to restore the monarchies that Napoleon had defeated.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "The Treaty of Vienna restored old monarchies after Napoleon's defeat." },
+        { "type": "assertionReason", "marks": 1, "assertion": "The Non-Cooperation Movement was a success.", "reason": "It united people across India against British rule.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "It brought people together against British rule." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Gandhi withdrew the Non-Cooperation Movement.", "reason": "The Chauri Chaura incident turned violent.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Gandhi stopped the movement after violence at Chauri Chaura." },
+        { "type": "assertionReason", "marks": 1, "assertion": "The Salt March was an important event.", "reason": "It broke the salt law and united people.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "It challenged British rule and united Indians." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Italy was unified in 1861.", "reason": "Giuseppe Mazzini and Count Cavour played key roles.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Both leaders helped unify Italy." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (8 marks)",
+      "marks": 8,
+      "questions": [
+        { "type": "short", "marks": 2, "question": "What was the Treaty of Vienna?", "answer": "The Treaty of Vienna was signed in 1815 to restore the monarchies that Napoleon had defeated and to create a balance of power in Europe." },
+        { "type": "short", "marks": 2, "question": "Why did Gandhi withdraw the Non-Cooperation Movement?", "answer": "Gandhi withdrew the Non-Cooperation Movement after the Chauri Chaura incident, where a crowd turned violent and killed policemen." },
+        { "type": "short", "marks": 2, "question": "What was the main aim of the Salt March?", "answer": "The Salt March aimed to break the British salt law and unite Indians against British rule." },
+        { "type": "short", "marks": 2, "question": "Who were the key leaders in the unification of Italy?", "answer": "Giuseppe Mazzini, Count Cavour and Giuseppe Garibaldi were the key leaders in the unification of Italy." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (12 marks)",
+      "marks": 12,
+      "questions": [
+        { "type": "long", "marks": 4, "question": "Explain the causes and effects of the Non-Cooperation Movement.", "answer": "The Non-Cooperation Movement was launched in 1920 against British rule. Causes included the Rowlatt Act, Jallianwala Bagh massacre and Khilafat issue. People boycotted British goods, schools and courts. It united Indians and weakened British authority, but was withdrawn after the Chauri Chaura incident." },
+        { "type": "long", "marks": 4, "question": "How did the Salt March become a turning point in the freedom struggle?", "answer": "The Salt March in 1930 was led by Gandhi to break the British salt law. It showed that Indians could defy British laws peacefully. It united people across classes and regions, and started the Civil Disobedience Movement." },
+        { "type": "long", "marks": 4, "question": "Describe the process of the unification of Germany.", "answer": "Germany was unified under Otto von Bismarck, the Prime Minister of Prussia. Through wars with Denmark, Austria and France, Bismarck united the German states. In 1871, the German Empire was proclaimed with Kaiser Wilhelm I as Emperor." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class10/sst-political-test.js ===== */
+window.class10SstPoliticalTest = {
+  "title": "StudyBridge SST Book Test 3 — Political Science (35 marks)",
+  "disclaimer": "Original practice test based on CBSE 2026-27 SST blueprint. Not an official CBSE paper.",
+  "durationMinutes": 60,
+  "totalMarks": 35,
+  "sections": [
+    {
+      "id": "A",
+      "name": "Section A — MCQs (10 marks)",
+      "marks": 10,
+      "questions": [
+        { "type": "mcq", "marks": 1, "question": "Which of the following is a challenge of democracy?", "options": ["Corruption", "Equality", "Freedom", "Justice"], "correct": 0, "explanation": "Corruption is a challenge to democracy." },
+        { "type": "mcq", "marks": 1, "question": "What is the main function of a political party?", "options": ["To contest elections", "To run schools", "To make laws directly", "To collect taxes"], "correct": 0, "explanation": "Political parties contest elections and form governments." },
+        { "type": "mcq", "marks": 1, "question": "Which of the following is a national party of India?", "options": ["Indian National Congress", "DMK", "Shiv Sena", "Akali Dal"], "correct": 0, "explanation": "Congress is a national party." },
+        { "type": "mcq", "marks": 1, "question": "What is the minimum age to vote in India?", "options": ["18 years", "21 years", "16 years", "25 years"], "correct": 0, "explanation": "The voting age in India is 18 years." },
+        { "type": "mcq", "marks": 1, "question": "What does 'casteism' mean?", "options": ["Discrimination based on caste", "Equality among castes", "Caste-based education", "Caste-based farming"], "correct": 0, "explanation": "Casteism is discrimination based on caste." },
+        { "type": "mcq", "marks": 1, "question": "Which of the following is a regional party?", "options": ["DMK", "Indian National Congress", "BJP", "CPI"], "correct": 0, "explanation": "DMK is a regional party in Tamil Nadu." },
+        { "type": "mcq", "marks": 1, "question": "Which is the main challenge to democracy regarding minorities?", "options": ["Protection of their rights", "Ignoring them", "Banning their parties", "Forcing them to migrate"], "correct": 0, "explanation": "Protecting minority rights is a key challenge." },
+        { "type": "mcq", "marks": 1, "question": "Which of the following is NOT a challenge to democracy?", "options": ["Equality", "Corruption", "Casteism", "Communalism"], "correct": 0, "explanation": "Equality is a democratic value, not a challenge." },
+        { "type": "mcq", "marks": 1, "question": "What is meant by 'communalism'?", "options": ["Politics based on religion", "Politics based on economy", "Politics based on education", "Politics based on language"], "correct": 0, "explanation": "Communalism means politics based on religion." },
+        { "type": "mcq", "marks": 1, "question": "Who is the head of the state government in India?", "options": ["Chief Minister", "Prime Minister", "President", "Governor"], "correct": 0, "explanation": "The Chief Minister heads the state government." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Section B — Assertion & Reason (5 marks)",
+      "marks": 5,
+      "questions": [
+        { "type": "assertionReason", "marks": 1, "assertion": "Corruption is a challenge to democracy.", "reason": "It weakens the faith of people in democratic institutions.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Corruption reduces trust in democracy." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Political parties are essential for democracy.", "reason": "They contest elections and form governments.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Parties are essential because they organise elections and governance." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Casteism is a challenge to democracy.", "reason": "It divides society and promotes inequality.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Casteism divides people and harms equality." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Communalism is harmful to democracy.", "reason": "It promotes division based on religion.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Communalism divides society on religious lines." },
+        { "type": "assertionReason", "marks": 1, "assertion": "Regional parties can be important in a democracy.", "reason": "They represent regional interests and issues.", "options": ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], "correct": 0, "explanation": "Regional parties raise regional issues." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Section C — Short Answer (8 marks)",
+      "marks": 8,
+      "questions": [
+        { "type": "short", "marks": 2, "question": "What are the main challenges to democracy?", "answer": "Main challenges include corruption, casteism, communalism, regionalism, poverty and inequality." },
+        { "type": "short", "marks": 2, "question": "What is the role of political parties in a democracy?", "answer": "Political parties contest elections, form governments, make policies and represent people's interests." },
+        { "type": "short", "marks": 2, "question": "What is communalism?", "answer": "Communalism is politics based on religion, where one religious group is played against another." },
+        { "type": "short", "marks": 2, "question": "Why is casteism a challenge to democracy?", "answer": "Casteism divides society, promotes inequality and prevents equal opportunities for all." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Section D — Long Answer (12 marks)",
+      "marks": 12,
+      "questions": [
+        { "type": "long", "marks": 4, "question": "Explain the major challenges faced by democracy in India.", "answer": "Democracy in India faces challenges like corruption, casteism, communalism, poverty, illiteracy and regionalism. These weaken democratic institutions and equality. To strengthen democracy, we need education, transparency and active participation of citizens." },
+        { "type": "long", "marks": 4, "question": "Describe the role of political parties in a democracy.", "answer": "Political parties contest elections, form governments, make policies and laws, and represent people's interests. They also educate voters and provide a link between citizens and the government." },
+        { "type": "long", "marks": 4, "question": "How can we strengthen democracy in India?", "answer": "We can strengthen democracy by educating citizens, ensuring transparency, fighting corruption, promoting equality, respecting minority rights, and encouraging active participation in elections and public affairs." }
+      ]
+    }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch1-exam.js ===== */
+window.class11PhysicsCh1Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Which of the following is a dimensionless quantity?", options: ["Velocity", "Acceleration", "Strain", "Force"], correct: 2, explanation: "Strain = change in length / original length → dimensionless." },
+    { question: "The dimensional formula of Planck's constant is:", options: ["[M L² T⁻¹]", "[M L² T⁻²]", "[M L T⁻¹]", "[M L² T⁻³]"], correct: 0, explanation: "E = hν → h = E/ν → [M L² T⁻²] / [T⁻¹] = [M L² T⁻¹]." },
+    { question: "The number of significant figures in 0.00450 is:", options: ["2", "3", "4", "5"], correct: 1, explanation: "Leading zeros are not significant; 4, 5, 0 → 3 significant figures." },
+    { question: "Which of the following is not a fundamental SI unit?", options: ["metre", "kilogram", "newton", "second"], correct: 2, explanation: "Newton is a derived unit (kg·m/s²)." },
+    { question: "If the percentage error in mass is 2% and in velocity is 3%, the percentage error in kinetic energy is:", options: ["5%", "7%", "8%", "11%"], correct: 2, explanation: "KE = ½mv² → % error = 2% + 2×3% = 8%." },
+    { question: "The SI unit of electric current is:", options: ["volt", "ampere", "ohm", "watt"], correct: 1, explanation: "Ampere (A) is the SI base unit of current." },
+    { question: "Which of the following has the same dimensions as energy?", options: ["Power", "Force", "Work", "Momentum"], correct: 2, explanation: "Work and energy have the same dimensions [M L² T⁻²]." },
+    { question: "The dimensional formula of pressure is:", options: ["[M L⁻¹ T⁻²]", "[M L T⁻²]", "[M L² T⁻²]", "[M L⁻¹ T⁻¹]"], correct: 0, explanation: "Pressure = Force/Area = [M L T⁻²] / [L²] = [M L⁻¹ T⁻²]." }
+  ],
+  assertionReason: [
+    { assertion: "Dimensional analysis can be used to derive relations among physical quantities.", reason: "It is based on the principle of homogeneity of dimensions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Dimensional analysis uses homogeneity — both are true and related." },
+    { assertion: "A dimensionless quantity has no unit.", reason: "Dimensionless quantities are ratios of similar quantities.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 1, explanation: "Both statements are true, but the second is not the exact explanation of the first." },
+    { assertion: "All derived quantities have units.", reason: "Derived quantities are formed from fundamental quantities.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Derived quantities formed from fundamental quantities have units." }
+  ],
+  shortAnswers: [
+    { question: "Define a physical quantity with two examples.", answer: "A physical quantity is a measurable property expressed as a number and a unit. Examples: length (5 m), mass (2 kg)." },
+    { question: "What are significant figures? Give an example.", answer: "Significant figures indicate the precision of a measurement. Example: 2.500 has 4 significant figures." },
+    { question: "State the principle of homogeneity of dimensions.", answer: "Only quantities with the same dimensions can be added or subtracted; this is used to check the correctness of equations." }
+  ],
+  longAnswers: [
+    { question: "Explain the types of errors in measurement.", answer: "Errors are of three main types: (1) Systematic errors — due to faulty instruments or procedures, (2) Random errors — unpredictable variations, (3) Gross errors — human mistakes while reading or recording.", markingPoints: ["Mentions systematic errors", "Mentions random errors", "Mentions gross errors", "Gives ways to reduce errors"] },
+    { question: "Using dimensional analysis, derive the relation for the time period of a simple pendulum.", answer: "Let T depend on length l, acceleration due to gravity g, and mass m. T = k·l^a·g^b·m^c. Writing dimensions: [T] = [L]^a·[L T⁻²]^b·[M]^c. Equating powers: M: c=0; L: a+b=0; T: 1 = −2b → b = −1/2 → a = 1/2. Hence T = k·√(l/g).", markingPoints: ["Assumes T depends on l, g, m", "Writes dimensional equation", "Solves for a, b, c", "Gives final relation T = k√(l/g)"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch1-mock.js ===== */
+window.class11PhysicsCh1Mock = {
+  title: "Mock Test — Units and Measurements",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Which of the following is a fundamental quantity?", options: ["Force", "Energy", "Mass", "Power"], correct: 2, explanation: "Mass is a fundamental quantity." },
+    { question: "The SI unit of luminous intensity is:", options: ["candela", "lumen", "lux", "watt"], correct: 0, explanation: "Candela (cd) is the SI base unit of luminous intensity." },
+    { question: "Dimensional formula of power is:", options: ["[M L² T⁻³]", "[M L² T⁻²]", "[M L T⁻²]", "[M L² T⁻¹]"], correct: 0, explanation: "Power = Work/time = [M L² T⁻²]/[T] = [M L² T⁻³]." },
+    { question: "Number of significant figures in 0.00250 is:", options: ["2", "3", "4", "5"], correct: 1, explanation: "Leading zeros are not significant; 2, 5, 0 → 3 significant figures." },
+    { question: "1 parsec is approximately equal to:", options: ["3.26 light years", "9.46 × 10¹² km", "1.5 × 10¹¹ m", "3 × 10⁸ m"], correct: 0, explanation: "1 parsec ≈ 3.26 light years." },
+    { question: "Which of the following is a dimensionless quantity?", options: ["Strain", "Stress", "Force", "Pressure"], correct: 0, explanation: "Strain = change in length / original length → dimensionless." },
+    { question: "The least count of a vernier calliper is 0.01 cm. The number of significant figures in a reading of 2.30 cm is:", options: ["2", "3", "4", "5"], correct: 1, explanation: "2, 3, 0 → 3 significant figures (trailing zero after decimal is significant)." },
+    { question: "The dimensional formula of gravitational constant G is:", options: ["[M⁻¹ L³ T⁻²]", "[M⁻¹ L² T⁻²]", "[M L³ T⁻²]", "[M⁻¹ L³ T⁻¹]"], correct: 0, explanation: "F = G m₁m₂ / r² → G = F r² / (m₁m₂) → [M⁻¹ L³ T⁻²]." },
+    { question: "If the percentage error in radius of a sphere is 1%, the percentage error in its volume is:", options: ["1%", "2%", "3%", "6%"], correct: 2, explanation: "V = (4/3)πr³ → % error in V = 3 × (% error in r) = 3%." },
+    { question: "Which of the following quantities has the same dimensions as impulse?", options: ["Force", "Momentum", "Energy", "Power"], correct: 1, explanation: "Impulse = Force × time = change in momentum → same dimensions as momentum." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch1-exam2.js ===== */
+window.class11PhysicsCh1Exam2 = {
+  mcqs: [
+    { question: "The dimensional formula of angular momentum is:", options: ["[M L² T⁻¹]", "[M L T⁻¹]", "[M L² T⁻²]", "[M L T⁻²]"], correct: 0, explanation: "L = mvr → [M][L][L T⁻¹] = [M L² T⁻¹]." },
+    { question: "Which of the following is the largest unit of length?", options: ["parsec", "light year", "astronomical unit", "angstrom"], correct: 0, explanation: "1 parsec ≈ 3.26 light years." },
+    { question: "The number of significant figures in 5.00 × 10³ is:", options: ["1", "2", "3", "4"], correct: 2, explanation: "5, 0, 0 → 3 significant figures." },
+    { question: "If the error in measurement of a quantity is 5% and it is squared, the error in the square is:", options: ["5%", "10%", "15%", "20%"], correct: 1, explanation: "Error multiplies by the power → 2 × 5% = 10%." },
+    { question: "The dimensional formula of frequency is:", options: ["[T]", "[T⁻¹]", "[T⁻²]", "[M T⁻¹]"], correct: 1, explanation: "Frequency = 1/time → [T⁻¹]." },
+    { question: "Which pair has the same dimensions?", options: ["Work and power", "Torque and energy", "Force and momentum", "Pressure and force"], correct: 1, explanation: "Torque = Force × distance = [M L² T⁻²] = energy dimensions." },
+    { question: "The SI unit of amount of substance is:", options: ["gram", "mole", "kilogram", "candela"], correct: 1, explanation: "Mole (mol) is the SI base unit for amount of substance." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch1-exam3.js ===== */
+window.class11PhysicsCh1Exam3 = {
+  assertionReason: [
+    { assertion: "A unit is necessary for a measurement.", reason: "A measurement without a unit is meaningless.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "A measurement requires a unit; without it the number has no meaning." },
+    { assertion: "Significant figures depend on the least count of the measuring instrument.", reason: "Trailing zeros in a measurement can be significant.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 1, explanation: "Both true but second is not the exact explanation." },
+    { assertion: "Dimensional analysis cannot determine dimensionless constants.", reason: "Dimensional analysis only gives relations among dimensions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Dimensionless constants cannot be determined by dimensional analysis." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch1-exam4.js ===== */
+window.class11PhysicsCh1Exam4 = {
+  shortAnswers: [
+    { question: "What is the difference between accuracy and precision?", answer: "Accuracy is how close a measurement is to the true value; precision is how close repeated measurements are to each other." },
+    { question: "Define least count of an instrument.", answer: "Least count is the smallest value that can be measured with the instrument." },
+    { question: "What are the two types of errors?", answer: "Systematic errors (due to faults in instrument/procedure) and random errors (unpredictable variations)." }
+  ],
+  longAnswers: [
+    { question: "State the rules for determining significant figures. Give examples.", answer: "1) All non-zero digits are significant (123 → 3). 2) Zeros between non-zero digits are significant (1002 → 4). 3) Leading zeros are not significant (0.0025 → 2). 4) Trailing zeros after a decimal point are significant (2.500 → 4). 5) In scientific notation, all digits in the mantissa are significant.", markingPoints: ["All non-zero digits significant", "Zeros between non-zero digits significant", "Leading zeros not significant", "Trailing zeros after decimal significant"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch2-exam.js ===== */
+window.class11PhysicsCh2Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The dimensional formula of acceleration is:", options: ["[L T⁻²]", "[L T⁻¹]", "[L² T⁻²]", "[M L T⁻²]"], correct: 0, explanation: "Acceleration = velocity/time = [L T⁻¹]/[T] = [L T⁻²]." },
+    { question: "A body travels 10 m in the first 2 s and 20 m in the next 2 s. Its average speed is:", options: ["5 m/s", "7.5 m/s", "10 m/s", "15 m/s"], correct: 1, explanation: "Total distance = 30 m, total time = 4 s → avg speed = 7.5 m/s." },
+    { question: "Which of the following is always true for a moving body?", options: ["Distance ≥ |displacement|", "Distance = |displacement|", "Distance ≤ |displacement|", "Distance = displacement"], correct: 0, explanation: "Distance is the total path length, which is always ≥ magnitude of displacement." },
+    { question: "The velocity of a body at t = 2 s is 10 m/s and at t = 5 s is 22 m/s. Its acceleration is:", options: ["2 m/s²", "4 m/s²", "6 m/s²", "12 m/s²"], correct: 1, explanation: "a = (22 − 10)/(5 − 2) = 12/3 = 4 m/s²." },
+    { question: "A body is thrown vertically upward. At the highest point, its acceleration is:", options: ["zero", "g downward", "g upward", "infinite"], correct: 1, explanation: "Even at the highest point, acceleration due to gravity acts downward with magnitude g." },
+    { question: "The displacement of a particle in time t is x = 4t². Its velocity at t = 2 s is:", options: ["8 m/s", "16 m/s", "32 m/s", "4 m/s"], correct: 1, explanation: "v = dx/dt = 8t → at t = 2, v = 16 m/s." },
+    { question: "If a body moves with uniform acceleration, which of the following is constant?", options: ["velocity", "displacement", "acceleration", "speed"], correct: 2, explanation: "Uniform acceleration means acceleration is constant." },
+    { question: "The distance travelled by a body in the nth second is:", options: ["u + a(2n − 1)/2", "u + an", "u + a(n − 1)", "u + a/2"], correct: 0, explanation: "sₙ = u + a(2n − 1)/2." }
+  ],
+  assertionReason: [
+    { assertion: "Displacement can be zero even when distance is not zero.", reason: "Displacement depends only on initial and final positions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "When a body returns to its start, displacement = 0 because it depends only on initial and final positions." },
+    { assertion: "Average velocity can be zero while average speed is not zero.", reason: "Average velocity uses displacement while average speed uses distance.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Zero displacement gives zero average velocity, but distance is non-zero so average speed is non-zero." },
+    { assertion: "A body moving with uniform speed in a straight line has zero acceleration.", reason: "Acceleration is the rate of change of velocity.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Uniform speed in a straight line means velocity is constant, so acceleration is zero." }
+  ],
+  shortAnswers: [
+    { question: "Define displacement. How is it different from distance?", answer: "Displacement is the change in position of a body — a vector quantity with both magnitude and direction. Distance is the total path length travelled — a scalar quantity. Displacement depends only on initial and final positions, while distance depends on the actual path." },
+    { question: "State the three equations of motion for uniformly accelerated motion.", answer: "1) v = u + at  2) s = ut + ½at²  3) v² = u² + 2as, where u = initial velocity, v = final velocity, a = acceleration, t = time, s = displacement." },
+    { question: "What does the slope of a velocity–time graph represent?", answer: "The slope of a velocity–time graph represents acceleration. The area under the graph represents displacement." }
+  ],
+  longAnswers: [
+    { question: "Derive the equation v² = u² + 2as for uniformly accelerated motion.", answer: "From v = u + at, we get t = (v − u)/a. Substitute into s = ut + ½at²: s = u(v − u)/a + ½a[(v − u)/a]² = [u(v − u) + ½(v − u)²]/a. Multiply by 2a: 2as = 2u(v − u) + (v − u)² = 2uv − 2u² + v² − 2uv + u² = v² − u². Hence v² = u² + 2as.", markingPoints: ["Uses v = u + at to express t", "Substitutes t into s = ut + ½at²", "Simplifies algebraically", "Arrives at v² = u² + 2as"] },
+    { question: "Explain the graphical method of determining displacement and acceleration from a velocity–time graph.", answer: "In a velocity–time graph: (1) The slope of the line gives acceleration — a = Δv/Δt. (2) The area under the curve between two times gives the displacement — s = area under v–t graph. For a straight-line graph, the area is a trapezium: s = ½(u + v)t. For uniform acceleration, the graph is a straight line; for non-uniform acceleration, the curve's slope at any point gives instantaneous acceleration.", markingPoints: ["Slope of v–t graph = acceleration", "Area under v–t graph = displacement", "Mentions trapezium area formula", "Distinguishes uniform and non-uniform acceleration"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch2-exam2.js ===== */
+window.class11PhysicsCh2Exam2 = {
+  mcqs: [
+    { question: "A particle moves along a straight line with velocity v = 3t² + 2t. Its acceleration at t = 1 s is:", options: ["4 m/s²", "6 m/s²", "8 m/s²", "10 m/s²"], correct: 2, explanation: "a = dv/dt = 6t + 2 → at t = 1, a = 8 m/s²." },
+    { question: "The displacement of a particle is given by x = 2t³ − 3t² + 4t. Its velocity at t = 1 s is:", options: ["4 m/s", "6 m/s", "8 m/s", "10 m/s"], correct: 0, explanation: "v = dx/dt = 6t² − 6t + 4 → at t = 1, v = 6 − 6 + 4 = 4 m/s." },
+    { question: "A body starts from rest with uniform acceleration. The ratio of distances covered in the 1st, 2nd and 3rd seconds is:", options: ["1 : 2 : 3", "1 : 3 : 5", "1 : 4 : 9", "1 : 2 : 4"], correct: 1, explanation: "Distance in nth second ∝ (2n − 1) → 1 : 3 : 5." },
+    { question: "A car accelerates uniformly from 10 m/s to 20 m/s in 5 s. The distance covered is:", options: ["50 m", "75 m", "100 m", "150 m"], correct: 1, explanation: "s = ½(u + v)t = ½(10 + 20)(5) = 75 m." },
+    { question: "The velocity of a body is given by v = 2t − t². The time at which acceleration is zero is:", options: ["0.5 s", "1 s", "2 s", "4 s"], correct: 1, explanation: "a = dv/dt = 2 − 2t = 0 → t = 1 s." },
+    { question: "A ball is dropped from a height of 20 m. Taking g = 10 m/s², the time taken to reach the ground is:", options: ["1 s", "2 s", "3 s", "4 s"], correct: 1, explanation: "h = ½gt² → 20 = ½ × 10 × t² → t² = 4 → t = 2 s." },
+    { question: "Which of the following graphs is not possible for a moving body?", options: ["Position–time graph with negative slope", "Velocity–time graph parallel to time axis", "Distance–time graph going backward in time", "Acceleration–time graph with constant value"], correct: 2, explanation: "Time cannot go backward, so a distance–time graph cannot go backward along the time axis." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch2-exam3.js ===== */
+window.class11PhysicsCh2Exam3 = {
+  assertionReason: [
+    { assertion: "The magnitude of average velocity is always less than or equal to average speed.", reason: "Average velocity uses total displacement while average speed uses total distance.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Since distance ≥ |displacement|, average speed ≥ |average velocity| — and the reason explains why." },
+    { assertion: "A body can have zero velocity and non-zero acceleration at an instant.", reason: "At the highest point of vertical upward motion, velocity is zero but acceleration is g downward.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "At the highest point of upward motion, velocity is zero while acceleration is g — so the statement is true and the reason supports it." },
+    { assertion: "A body moving with uniform speed in a circle has non-zero acceleration.", reason: "Velocity is a vector and its direction changes continuously in circular motion.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Uniform speed in a circle → direction of velocity changes → acceleration is non-zero." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch2-exam4.js ===== */
+window.class11PhysicsCh2Exam4 = {
+  shortAnswers: [
+    { question: "What is meant by uniform acceleration?", answer: "Uniform acceleration means the velocity of a body changes by equal amounts in equal intervals of time. For example, an acceleration of 2 m/s² means velocity increases by 2 m/s every second." },
+    { question: "Define instantaneous velocity.", answer: "Instantaneous velocity is the velocity of a body at a particular instant of time. It is the limit of average velocity as the time interval becomes infinitesimally small: v = lim(Δt→0) Δx/Δt = dx/dt." },
+    { question: "What does the area under a velocity–time graph represent?", answer: "The area under a velocity–time graph represents the displacement of the body during that time interval." }
+  ],
+  longAnswers: [
+    { question: "Derive the equations of motion for uniformly accelerated motion using a velocity–time graph.", answer: "Consider a body moving with initial velocity u, final velocity v, uniform acceleration a, in time t. The velocity–time graph is a straight line AB.\n(1) v = u + at: slope of AB = (v − u)/t = a → v = u + at.\n(2) s = ut + ½at²: area under AB = area of rectangle + area of triangle = ut + ½(v − u)t = ut + ½at².\n(3) v² = u² + 2as: area under graph = ½(u + v)t = s. Substituting t = (v − u)/a gives s = ½(u + v)(v − u)/a = (v² − u²)/2a → v² = u² + 2as.", markingPoints: ["Draws/labels velocity–time graph", "Uses slope for v = u + at", "Uses area for s = ut + ½at²", "Eliminates t to get v² = u² + 2as"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch2-mock.js ===== */
+window.class11PhysicsCh2Mock = {
+  title: "Mock Test — Motion in a Straight Line",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Which of the following is a scalar quantity?", options: ["Displacement", "Velocity", "Speed", "Acceleration"], correct: 2, explanation: "Speed has magnitude only, so it is a scalar." },
+    { question: "The slope of a position–time graph gives:", options: ["acceleration", "velocity", "displacement", "distance"], correct: 1, explanation: "Slope of x–t graph = velocity." },
+    { question: "A body starts from rest and accelerates at 3 m/s² for 4 s. Its displacement is:", options: ["12 m", "24 m", "36 m", "48 m"], correct: 1, explanation: "s = ½at² = ½ × 3 × 16 = 24 m." },
+    { question: "The area under an acceleration–time graph gives:", options: ["displacement", "change in velocity", "distance", "speed"], correct: 1, explanation: "Area under a–t graph = change in velocity." },
+    { question: "A car moving at 10 m/s stops in 2 s. Its retardation is:", options: ["2 m/s²", "5 m/s²", "10 m/s²", "20 m/s²"], correct: 1, explanation: "a = (0 − 10)/2 = −5 m/s², so retardation = 5 m/s²." },
+    { question: "Which of the following can be zero even when distance is not zero?", options: ["Speed", "Displacement", "Acceleration", "Time"], correct: 1, explanation: "If the body returns to its starting point, displacement is zero while distance is not." },
+    { question: "The equation v² = u² + 2as is obtained by eliminating:", options: ["u", "a", "t", "s"], correct: 2, explanation: "It is derived by eliminating time t from the first two equations." },
+    { question: "A body moves 6 m east and then 8 m north. Its displacement is:", options: ["14 m", "10 m", "2 m", "48 m"], correct: 1, explanation: "Displacement = √(6² + 8²) = √100 = 10 m." },
+    { question: "For uniformly accelerated motion, the velocity–time graph is:", options: ["a straight line parallel to time axis", "a straight line with constant slope", "a parabola", "a circle"], correct: 1, explanation: "Constant acceleration → constant slope → straight line." },
+    { question: "If a body moves with uniform velocity, its acceleration is:", options: ["zero", "positive", "negative", "infinite"], correct: 0, explanation: "Uniform velocity means no change in velocity, so acceleration = 0." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch2.js ===== */
+window.class11PhysicsCh2 = {
+  chapter: "Motion in a Straight Line",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Motion in a Straight Line, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of displacement is:", options: ["metre", "second", "newton", "joule"], correct: 0, explanation: "Displacement is a length, so its SI unit is metre (m)." },
+      { question: "Speed is a:", options: ["vector quantity", "scalar quantity", "fundamental quantity", "unit"], correct: 1, explanation: "Speed has magnitude only, so it is a scalar." },
+      { question: "Acceleration is the rate of change of:", options: ["distance", "speed", "velocity", "force"], correct: 2, explanation: "Acceleration = change in velocity / time." },
+      { question: "1 km/h equals how many m/s?", options: ["5/18", "18/5", "1000", "3600"], correct: 0, explanation: "1 km/h = 1000 m / 3600 s = 5/18 m/s." },
+      { question: "The slope of a distance–time graph gives:", options: ["acceleration", "speed", "displacement", "force"], correct: 1, explanation: "Slope of distance–time graph = speed." }
+    ],
+    refreshers: [
+      { title: "Distance vs Displacement", content: "Distance is the total path length travelled — a scalar.\n• Displacement is the shortest straight-line change in position — a vector.\n• Example: walk 3 m east then 3 m west → distance = 6 m, displacement = 0." },
+      { title: "Speed vs Velocity", content: "Speed = distance / time (scalar).\n• Velocity = displacement / time (vector).\n• Average speed = total distance / total time.\n• Average velocity = total displacement / total time." },
+      { title: "Acceleration", content: "Acceleration = change in velocity / time = (v − u) / t.\n• Unit: m/s².\n• Positive acceleration = speeding up (in + direction).\n• Negative acceleration (retardation) = slowing down." }
+    ]
+  },
+  understand: [
+    { title: "Position, Path Length and Displacement", content: "Position is where an object is relative to a reference point.\n• Path length (distance) is the total length of the actual path — scalar, always positive.\n• Displacement is the change in position — vector, can be positive, negative or zero.\n• Displacement depends only on initial and final position." },
+    { title: "Average Speed and Average Velocity", content: "Average speed = total path length / total time.\n• Average velocity = total displacement / total time.\n• Average speed is always ≥ magnitude of average velocity.\n• They are equal only when the object moves in a straight line without reversing." },
+    { title: "Instantaneous Velocity and Speed", content: "Instantaneous velocity = limit of average velocity as time interval → 0.\n• v = dx/dt (slope of position–time graph).\n• Instantaneous speed = magnitude of instantaneous velocity.\n• The speedometer of a car shows instantaneous speed." },
+    { title: "Uniformly Accelerated Motion", content: "For constant acceleration a:\n• v = u + at\n• s = ut + ½at²\n• v² = u² + 2as\n• s = (u + v)t / 2\n• These are called the equations of motion." },
+    { title: "Graphical Representation", content: "Position–time graph: slope = velocity.\n• Velocity–time graph: slope = acceleration; area under curve = displacement.\n• Acceleration–time graph: area under curve = change in velocity.\n• Straight line → uniform motion; curve → non-uniform motion." }
+  ],
+  examples: [
+    { title: "Example 1: Distance and displacement", steps: ["A person walks 4 m east, then 3 m north.", "Distance = 4 + 3 = 7 m.", "Displacement = √(4² + 3²) = √25 = 5 m."], answer: "Distance = 7 m, displacement = 5 m.", why: "Distance is total path; displacement is the straight-line vector from start to finish." },
+    { title: "Example 2: Average speed and velocity", steps: ["A car travels 100 m in 5 s, then 100 m back in 5 s.", "Total distance = 200 m, total time = 10 s → avg speed = 20 m/s.", "Displacement = 100 − 100 = 0 m → avg velocity = 0 m/s."], answer: "Average speed = 20 m/s, average velocity = 0 m/s.", why: "Average velocity uses displacement, which is zero when the car returns to the start." },
+    { title: "Example 3: Using v = u + at", steps: ["A car starts from rest (u = 0) and accelerates at 2 m/s² for 5 s.", "v = u + at = 0 + 2 × 5."], answer: "v = 10 m/s.", why: "Use the first equation of motion when you know u, a and t and want v." },
+    { title: "Example 4: Using s = ut + ½at²", steps: ["A body starts from rest and accelerates at 4 m/s² for 3 s.", "s = 0 × 3 + ½ × 4 × 3².", "s = ½ × 4 × 9 = 18 m."], answer: "s = 18 m.", why: "Use the second equation when you need displacement from u, a and t." },
+    { title: "Example 5: Using v² = u² + 2as", steps: ["A car at 20 m/s brakes to rest (v = 0) with a = −5 m/s².", "0² = 20² + 2 × (−5) × s.", "0 = 400 − 10s → s = 40 m."], answer: "Stopping distance = 40 m.", why: "Use the third equation when time is not given." },
+    { title: "Example 6: Velocity–time graph", steps: ["A velocity–time graph is a straight line from (0, 0) to (4, 8).", "Slope = acceleration = 8/4 = 2 m/s².", "Area under graph = ½ × 4 × 8 = 16 m."], answer: "Acceleration = 2 m/s², displacement = 16 m.", why: "Slope gives acceleration; area under v–t graph gives displacement." }
+  ],
+  practice: [
+    { question: "Which of the following is a vector quantity?", options: ["Speed", "Distance", "Displacement", "Time"], answer: 2, diagnosis: ["Speed is a scalar.", "Distance is a scalar.", "Correct! Displacement has both magnitude and direction.", "Time is a scalar."], improveHint: "Vectors have magnitude and direction — displacement is a vector." },
+    { question: "The SI unit of acceleration is:", options: ["m/s", "m/s²", "m", "s"], answer: 1, diagnosis: ["m/s is the unit of speed.", "Correct! Acceleration = velocity/time → m/s².", "m is the unit of length.", "s is the unit of time."], improveHint: "Acceleration = change in velocity / time → (m/s)/s = m/s²." },
+    { question: "The slope of a velocity–time graph gives:", options: ["displacement", "speed", "acceleration", "distance"], answer: 2, diagnosis: ["Displacement is the area under the graph.", "Speed is not the slope.", "Correct! Slope of v–t graph = acceleration.", "Distance is not the slope."], improveHint: "Slope of v–t graph = change in velocity / time = acceleration." },
+    { question: "A body starts from rest and moves with uniform acceleration 2 m/s² for 4 s. Its velocity is:", options: ["4 m/s", "6 m/s", "8 m/s", "16 m/s"], answer: 2, diagnosis: ["That is a × t/2.", "Check the formula v = u + at.", "Correct! v = 0 + 2 × 4 = 8 m/s.", "That is ½at²."], improveHint: "Use v = u + at with u = 0." },
+    { question: "The area under a velocity–time graph gives:", options: ["acceleration", "displacement", "speed", "force"], answer: 1, diagnosis: ["Acceleration is the slope.", "Correct! Area under v–t graph = displacement.", "Speed is the magnitude of velocity.", "Force is not related to this area."], improveHint: "Area = velocity × time = displacement." },
+    { question: "If a body moves in a circle and returns to its starting point, its displacement is:", options: ["equal to the circumference", "zero", "half the circumference", "undefined"], answer: 1, diagnosis: ["Circumference is the distance, not displacement.", "Correct! Displacement = final − initial = 0.", "Half circumference is not displacement.", "Displacement is defined — it is zero."], improveHint: "Displacement depends only on initial and final position." }
+  ],
+  revision: [
+    "Distance is scalar; displacement is vector.",
+    "Speed = distance/time; velocity = displacement/time.",
+    "Acceleration = (v − u)/t, unit m/s².",
+    "Equations of motion: v = u + at, s = ut + ½at², v² = u² + 2as.",
+    "Slope of position–time graph = velocity.",
+    "Slope of velocity–time graph = acceleration.",
+    "Area under velocity–time graph = displacement.",
+    "Average speed ≥ magnitude of average velocity."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch3-exam.js ===== */
+window.class11PhysicsCh3Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Which of the following is a scalar quantity?", options: ["Displacement", "Velocity", "Speed", "Force"], correct: 2, explanation: "Speed has magnitude only, so it is a scalar." },
+    { question: "Two forces of 3 N and 4 N act at right angles. Their resultant is:", options: ["1 N", "5 N", "7 N", "12 N"], correct: 1, explanation: "R = √(3² + 4²) = 5 N." },
+    { question: "A vector A has components Aₓ = 3, Aᵧ = 4. Its magnitude is:", options: ["5", "7", "12", "1"], correct: 0, explanation: "A = √(3² + 4²) = 5." },
+    { question: "A projectile is launched at 45° with speed 20 m/s. Take g = 10 m/s². Its range is:", options: ["20 m", "40 m", "80 m", "160 m"], correct: 1, explanation: "R = u² sin 2θ/g = 400 × sin 90°/10 = 40 m." },
+    { question: "The time of flight of a projectile launched at u = 10 m/s at 30° (g = 10 m/s²) is:", options: ["0.5 s", "1 s", "2 s", "4 s"], correct: 1, explanation: "T = 2u sin θ/g = 2×10×0.5/10 = 1 s." },
+    { question: "In projectile motion, the acceleration along the horizontal direction is:", options: ["g", "−g", "zero", "u cos θ"], correct: 2, explanation: "There is no horizontal force, so horizontal acceleration is zero." },
+    { question: "The angular velocity of a body completing one revolution in 2 s is:", options: ["π rad/s", "2π rad/s", "π/2 rad/s", "4π rad/s"], correct: 0, explanation: "ω = 2π/T = 2π/2 = π rad/s." },
+    { question: "The relation between linear speed v and angular speed ω is:", options: ["v = ω/r", "v = ωr", "v = ω²r", "v = r/ω"], correct: 1, explanation: "v = ωr for circular motion." }
+  ],
+  assertionReason: [
+    { assertion: "A vector can be resolved into two perpendicular components.", reason: "The components along x and y axes are independent of each other.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Vector resolution gives Aₓ = A cos θ and Aᵧ = A sin θ; the perpendicular components act independently." },
+    { assertion: "In uniform circular motion, the speed is constant but velocity is not.", reason: "The direction of velocity changes continuously in circular motion.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Speed is the magnitude of velocity; in a circle, direction keeps changing, so velocity changes." },
+    { assertion: "The maximum range of a projectile is u²/g.", reason: "Range R = u² sin 2θ/g is maximum at θ = 45°.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "At θ = 45°, sin 2θ = 1, so R_max = u²/g." }
+  ],
+  shortAnswers: [
+    { question: "Define a vector quantity with two examples.", answer: "A vector quantity has both magnitude and direction. Examples: displacement and velocity." },
+    { question: "What is the range of a projectile? Write its formula.", answer: "Range is the horizontal distance covered by a projectile during its flight. R = u² sin 2θ / g." },
+    { question: "Define uniform circular motion.", answer: "Uniform circular motion is the motion of a body along a circular path with constant speed. Its velocity changes direction continuously, so it has centripetal acceleration." }
+  ],
+  longAnswers: [
+    { question: "Derive the expressions for time of flight, maximum height and range of a projectile.", answer: "For a projectile launched with speed u at angle θ: Horizontal velocity uₓ = u cos θ (constant); vertical velocity uᵧ = u sin θ (with acceleration −g).\nTime of flight: vertical displacement = 0 → 0 = u sin θ·T − ½gT² → T = 2u sin θ/g.\nMaximum height: at highest point vertical velocity = 0 → 0 = (u sin θ)² − 2gH → H = u² sin²θ/(2g).\nRange: R = u cos θ × T = u cos θ × 2u sin θ/g = u² (2 sin θ cos θ)/g = u² sin 2θ/g.", markingPoints: ["Resolves velocity into components", "Uses vertical displacement zero for T", "Uses vertical velocity zero at max height for H", "Uses R = u cos θ × T and simplifies with sin 2θ"] },
+    { question: "Explain the concept of resolution of vectors and its use in projectile motion.", answer: "Resolution of a vector means splitting it into two perpendicular components. For a vector A at angle θ: Aₓ = A cos θ and Aᵧ = A sin θ, with A = √(Aₓ² + Aᵧ²). In projectile motion, the initial velocity u is resolved into uₓ = u cos θ (horizontal) and uᵧ = u sin θ (vertical). Because horizontal and vertical motions are independent, the x-motion has no acceleration (constant velocity) while the y-motion has acceleration −g. This lets us apply 1-D equations separately along x and y to find time of flight, height and range.", markingPoints: ["Defines resolution with formulas", "Resolves initial velocity of projectile", "Explains independence of x and y motion", "Connects to finding T, H, R"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch3-exam2.js ===== */
+window.class11PhysicsCh3Exam2 = {
+  mcqs: [
+    { question: "A vector of magnitude 10 makes 60° with the x-axis. Its x-component is:", options: ["5", "8.66", "10", "0"], correct: 0, explanation: "Aₓ = 10 cos 60° = 10 × ½ = 5." },
+    { question: "The angle between two equal vectors for their resultant to have the same magnitude as each is:", options: ["0°", "60°", "90°", "120°"], correct: 3, explanation: "For R = A with |A| = |B| = A: A² = A² + A² + 2A² cos θ → cos θ = −½ → θ = 120°." },
+    { question: "A body moves in a circle of radius 4 m with angular speed 2 rad/s. Its linear speed is:", options: ["2 m/s", "4 m/s", "8 m/s", "16 m/s"], correct: 2, explanation: "v = ωr = 2 × 4 = 8 m/s." },
+    { question: "For a projectile, the path followed is a:", options: ["straight line", "parabola", "circle", "hyperbola"], correct: 1, explanation: "Eliminating t from x = u cos θ·t and y = u sin θ·t − ½gt² gives y = x tan θ − gx²/(2u² cos²θ) — a parabola." },
+    { question: "A projectile is launched at 30° with speed 40 m/s. Its maximum height (g = 10 m/s²) is:", options: ["10 m", "20 m", "30 m", "40 m"], correct: 1, explanation: "H = u² sin²θ/(2g) = 1600 × 0.25/20 = 20 m." },
+    { question: "The resultant of two vectors is maximum when the angle between them is:", options: ["0°", "45°", "90°", "180°"], correct: 0, explanation: "R = A + B when θ = 0° (vectors parallel)." },
+    { question: "In uniform circular motion, the work done by the centripetal force is:", options: ["positive", "negative", "zero", "infinite"], correct: 2, explanation: "Centripetal force is perpendicular to displacement, so work done is zero." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch3-exam3.js ===== */
+window.class11PhysicsCh3Exam3 = {
+  assertionReason: [
+    { assertion: "The horizontal and vertical motions of a projectile are independent of each other.", reason: "The horizontal motion has zero acceleration while the vertical motion has acceleration g downward.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Because aₓ = 0 and aᵧ = −g, the two motions do not affect each other — this independence is the reason." },
+    { assertion: "In uniform circular motion, the acceleration is non-zero even though speed is constant.", reason: "Acceleration depends on the change in velocity, which includes change in direction.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Velocity is a vector; even with constant speed, the direction changes, so velocity changes → acceleration is non-zero." },
+    { assertion: "The maximum possible range of a projectile on level ground is u²/g.", reason: "Range R = u² sin 2θ/g is maximum when 2θ = 90°, i.e. θ = 45°.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "sin 2θ = 1 at θ = 45°, giving R_max = u²/g." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch3-exam4.js ===== */
+window.class11PhysicsCh3Exam4 = {
+  shortAnswers: [
+    { question: "What is meant by resolution of a vector?", answer: "Resolution of a vector is the process of splitting it into two perpendicular components along the x and y axes, such that Aₓ = A cos θ and Aᵧ = A sin θ." },
+    { question: "Define angular velocity and give its SI unit.", answer: "Angular velocity is the rate of change of angular displacement. SI unit: radian per second (rad/s)." },
+    { question: "Why is the acceleration of a body in uniform circular motion directed towards the centre?", answer: "Because the velocity vector changes direction continuously towards the centre; the change in velocity is always directed towards the centre, so the acceleration (centripetal acceleration) is also towards the centre." }
+  ],
+  longAnswers: [
+    { question: "State and explain the parallelogram law of vector addition. Derive the expression for the magnitude of the resultant.", answer: "Parallelogram law: If two vectors A and B act at a point and are represented by the adjacent sides of a parallelogram, their resultant R is given by the diagonal through that point.\nDerivation: Place A and B with angle θ between them. By the cosine rule in the triangle formed by A, B and R: R² = A² + B² + 2AB cos θ, so R = √(A² + B² + 2AB cos θ). The direction of R with respect to A is given by tan α = B sin θ / (A + B cos θ).", markingPoints: ["States the parallelogram law", "Sets up triangle with A, B and R", "Applies cosine rule to get R", "Gives direction formula tan α"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch3-mock.js ===== */
+window.class11PhysicsCh3Mock = {
+  title: "Mock Test — Motion in a Plane",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Which of the following is a vector quantity?", options: ["Distance", "Speed", "Acceleration", "Time"], correct: 2, explanation: "Acceleration has magnitude and direction, so it is a vector." },
+    { question: "The resultant of two vectors of magnitudes 8 and 6 acting at 90° is:", options: ["2", "10", "14", "48"], correct: 1, explanation: "R = √(8² + 6²) = √100 = 10." },
+    { question: "The horizontal component of a projectile's velocity is:", options: ["u sin θ", "u cos θ", "u tan θ", "zero"], correct: 1, explanation: "Horizontal component = u cos θ and stays constant." },
+    { question: "The maximum height of a projectile launched at speed u at angle θ is:", options: ["u² sin²θ / g", "u² sin²θ / (2g)", "u² sin 2θ / g", "u² / (2g)"], correct: 1, explanation: "H = u² sin²θ / (2g)." },
+    { question: "The range of a projectile is maximum when the launch angle is:", options: ["30°", "45°", "60°", "75°"], correct: 1, explanation: "R = u² sin 2θ/g is maximum at θ = 45°." },
+    { question: "In uniform circular motion, the acceleration is:", options: ["zero", "along the velocity", "towards the centre", "away from the centre"], correct: 2, explanation: "Centripetal acceleration points towards the centre." },
+    { question: "A body moves in a circle of radius 5 m with speed 10 m/s. Its centripetal acceleration is:", options: ["2 m/s²", "5 m/s²", "20 m/s²", "50 m/s²"], correct: 2, explanation: "a_c = v²/r = 100/5 = 20 m/s²." },
+    { question: "The angle between two perpendicular vectors is:", options: ["0°", "45°", "90°", "180°"], correct: 2, explanation: "Perpendicular vectors are at 90° to each other." },
+    { question: "1 radian is approximately:", options: ["30°", "45°", "57.3°", "90°"], correct: 2, explanation: "1 rad ≈ 57.3°." },
+    { question: "For a projectile, the vertical component of velocity at the highest point is:", options: ["maximum", "u sin θ", "zero", "u cos θ"], correct: 2, explanation: "At the highest point, the vertical velocity is zero." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch3.js ===== */
+window.class11PhysicsCh3 = {
+  chapter: "Motion in a Plane",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Motion in a Plane, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Which of the following is a vector quantity?", options: ["Speed", "Distance", "Displacement", "Time"], correct: 2, explanation: "Displacement has both magnitude and direction, so it is a vector." },
+      { question: "The SI unit of acceleration is:", options: ["m/s", "m/s²", "m", "s"], correct: 1, explanation: "Acceleration = velocity/time → (m/s)/s = m/s²." },
+      { question: "The horizontal component of velocity in projectile motion:", options: ["changes with time", "remains constant", "becomes zero at the top", "increases"], correct: 1, explanation: "There is no horizontal acceleration, so the horizontal component of velocity stays constant." },
+      { question: "One radian is approximately equal to:", options: ["45°", "57.3°", "90°", "180°"], correct: 1, explanation: "1 radian ≈ 57.3°." },
+      { question: "The resultant of two perpendicular vectors of magnitudes 3 and 4 is:", options: ["5", "7", "1", "12"], correct: 0, explanation: "Resultant = √(3² + 4²) = √25 = 5." }
+    ],
+    refreshers: [
+      { title: "Scalars and Vectors", content: "Scalars have magnitude only: speed, distance, mass, time, temperature.\n• Vectors have magnitude and direction: displacement, velocity, acceleration, force.\n• Vectors must be added using the triangle or parallelogram law, not simple addition." },
+      { title: "Vector Components", content: "Any vector A can be split into perpendicular components:\n• Aₓ = A cos θ (horizontal)\n• Aᵧ = A sin θ (vertical)\n• Magnitude A = √(Aₓ² + Aᵧ²)\n• Direction: tan θ = Aᵧ / Aₓ." },
+      { title: "Projectile Basics", content: "A projectile is an object thrown into the air, moving under gravity only.\n• Horizontal motion: constant velocity u cos θ.\n• Vertical motion: accelerated with a = −g.\n• Path: parabola (for small heights, ignoring air resistance)." }
+    ]
+  },
+  understand: [
+    { title: "Scalars and Vectors", content: "A scalar quantity has only magnitude — e.g. speed, distance, mass, time.\n• A vector quantity has both magnitude and direction — e.g. displacement, velocity, acceleration, force.\n• Two vectors are equal only if they have the same magnitude and direction.\n• A vector is represented by an arrow: its length shows magnitude, its head shows direction." },
+    { title: "Addition of Vectors", content: "Triangle law: place vectors head-to-tail; the closing side gives the resultant.\n• Parallelogram law: if two vectors act at a point, the diagonal of the parallelogram gives their resultant.\n• Resultant magnitude: R = √(A² + B² + 2AB cos θ), where θ is the angle between them.\n• Special cases: θ = 0° → R = A + B; θ = 180° → R = |A − B|; θ = 90° → R = √(A² + B²)." },
+    { title: "Resolution of Vectors", content: "A vector can be resolved into two perpendicular components.\n• Aₓ = A cos θ along x-axis\n• Aᵧ = A sin θ along y-axis\n• This is useful in 2-D motion: treat x and y motions independently.\n• For projectile motion, motion along x and y can be analysed separately." },
+    { title: "Projectile Motion", content: "A projectile launched at speed u at angle θ:\n• Horizontal: x = (u cos θ)t (constant velocity)\n• Vertical: y = (u sin θ)t − ½gt² (uniform acceleration −g)\n• Time of flight: T = 2u sin θ / g\n• Maximum height: H = u² sin²θ / (2g)\n• Horizontal range: R = u² sin 2θ / g\n• Maximum range at θ = 45°: R_max = u² / g" },
+    { title: "Uniform Circular Motion", content: "When a body moves in a circle with constant speed, its velocity direction changes continuously.\n• Angular velocity: ω = θ/t = 2π/T (unit: rad/s)\n• Linear speed: v = ωr\n• Centripetal acceleration: a_c = v²/r = ω²r, directed towards the centre\n• It is called uniform circular motion because speed is constant, though velocity is not." }
+  ],
+  examples: [
+    { title: "Example 1: Resultant of two perpendicular vectors", steps: ["Two vectors of magnitudes 6 and 8 act at 90°.", "R = √(6² + 8²) = √(36 + 64) = √100", "R = 10."], answer: "Resultant = 10 units.", why: "For perpendicular vectors use R = √(A² + B²)." },
+    { title: "Example 2: Resolve a vector into components", steps: ["A force of 50 N acts at 30° to the horizontal.", "Fₓ = 50 cos 30° = 50 × √3/2 ≈ 43.3 N", "Fᵧ = 50 sin 30° = 50 × ½ = 25 N"], answer: "Horizontal component ≈ 43.3 N, vertical component = 25 N.", why: "Use Fₓ = F cos θ and Fᵧ = F sin θ." },
+    { title: "Example 3: Time of flight of a projectile", steps: ["A ball is launched at u = 20 m/s at θ = 30°. Take g = 10 m/s².", "T = 2u sin θ / g = 2 × 20 × sin 30° / 10", "= 40 × 0.5 / 10 = 2 s"], answer: "Time of flight = 2 s.", why: "Use T = 2u sin θ / g for a projectile on level ground." },
+    { title: "Example 4: Maximum height of a projectile", steps: ["u = 20 m/s, θ = 30°, g = 10 m/s².", "H = u² sin²θ / (2g) = (20² × (sin 30°)²) / (2 × 10)", "= (400 × 0.25) / 20 = 100/20 = 5 m"], answer: "Maximum height = 5 m.", why: "Use H = u² sin²θ / (2g)." },
+    { title: "Example 5: Range of a projectile", steps: ["u = 20 m/s, θ = 30°, g = 10 m/s².", "R = u² sin 2θ / g = (20² × sin 60°) / 10", "= (400 × √3/2) / 10 = 200√3/10 = 20√3 ≈ 34.6 m"], answer: "Range ≈ 34.6 m.", why: "Use R = u² sin 2θ / g." },
+    { title: "Example 6: Centripetal acceleration", steps: ["A body moves in a circle of radius 2 m at 4 m/s.", "a_c = v²/r = 4²/2 = 16/2 = 8 m/s²."], answer: "Centripetal acceleration = 8 m/s² towards the centre.", why: "Use a_c = v²/r for uniform circular motion." }
+  ],
+  practice: [
+    { question: "Which of the following is a vector quantity?", options: ["Speed", "Mass", "Velocity", "Time"], answer: 2, diagnosis: ["Speed is a scalar.", "Mass is a scalar.", "Correct! Velocity has both magnitude and direction.", "Time is a scalar."], improveHint: "Vectors have magnitude and direction — velocity is a vector." },
+    { question: "The resultant of two vectors of magnitudes 5 and 12 acting at 90° is:", options: ["7", "13", "17", "60"], answer: 1, diagnosis: ["That is the difference, not the resultant.", "Correct! R = √(5² + 12²) = √169 = 13.", "That would be if they were parallel.", "That is the product, not the resultant."], improveHint: "For perpendicular vectors: R = √(A² + B²)." },
+    { question: "In projectile motion, the horizontal component of velocity:", options: ["increases with time", "decreases with time", "remains constant", "becomes zero at the top"], answer: 2, diagnosis: ["No horizontal force acts, so it does not increase.", "No horizontal force acts, so it does not decrease.", "Correct! Horizontal velocity remains constant because aₓ = 0.", "Only the vertical component becomes zero at the top."], improveHint: "With no horizontal acceleration, u cos θ stays constant." },
+    { question: "The maximum range of a projectile is achieved at a launch angle of:", options: ["30°", "45°", "60°", "90°"], answer: 1, diagnosis: ["At 30° range is less than maximum.", "Correct! R = u² sin 2θ / g is maximum when 2θ = 90° → θ = 45°.", "At 60° range is the same as 30°, less than at 45°.", "At 90° the projectile goes straight up — range is zero."], improveHint: "sin 2θ is maximum (= 1) when 2θ = 90°, so θ = 45°." },
+    { question: "The centripetal acceleration of a body in uniform circular motion is directed:", options: ["along the velocity", "opposite to velocity", "towards the centre", "away from the centre"], answer: 2, diagnosis: ["Centripetal acceleration is perpendicular to velocity.", "It is not opposite to velocity.", "Correct! Centripetal acceleration always points towards the centre.", "That would be centrifugal, a pseudo force."], improveHint: "'Centripetal' means centre-seeking." },
+    { question: "1 radian is equal to approximately:", options: ["30°", "45°", "57.3°", "90°"], answer: 2, diagnosis: ["30° is π/6 rad.", "45° is π/4 rad.", "Correct! 1 rad = 180°/π ≈ 57.3°.", "90° is π/2 rad."], improveHint: "1 rad = 180°/π ≈ 57.3°." }
+  ],
+  revision: [
+    "Scalars: magnitude only. Vectors: magnitude + direction.",
+    "Resultant: R = √(A² + B² + 2AB cos θ).",
+    "Components: Aₓ = A cos θ, Aᵧ = A sin θ.",
+    "Projectile: x-motion constant velocity, y-motion accelerated with −g.",
+    "Time of flight T = 2u sin θ / g.",
+    "Max height H = u² sin²θ / (2g).",
+    "Range R = u² sin 2θ / g; max range at 45°.",
+    "Uniform circular motion: a_c = v²/r = ω²r, directed towards centre."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch4-exam.js ===== */
+window.class11PhysicsCh4Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A body of mass 4 kg is acted upon by a force of 12 N. Its acceleration is:", options: ["2 m/s²", "3 m/s²", "4 m/s²", "48 m/s²"], correct: 1, explanation: "a = F/m = 12/4 = 3 m/s²." },
+    { question: "Which of the following has the same unit as impulse?", options: ["force", "momentum", "energy", "power"], correct: 1, explanation: "Impulse = change in momentum, so both have unit kg·m/s or N·s." },
+    { question: "Newton's third law explains:", options: ["why a body stays at rest", "rocket propulsion", "free fall", "circular motion"], correct: 1, explanation: "Rocket propulsion works by expelling gases backward, producing equal forward thrust." },
+    { question: "A 1 kg ball hits a wall at 10 m/s and rebounds at 10 m/s. The change in momentum is:", options: ["0", "10 kg·m/s", "20 kg·m/s", "100 kg·m/s"], correct: 2, explanation: "Taking direction into account: Δp = m(v_f − v_i) = 1×(10 − (−10)) = 20 kg·m/s." },
+    { question: "The force required to keep a 2 kg body moving in a circle of radius 4 m at 6 m/s is:", options: ["9 N", "18 N", "36 N", "72 N"], correct: 1, explanation: "F_c = mv²/r = 2×36/4 = 18 N." },
+    { question: "Static friction is:", options: ["always equal to μN", "self-adjusting up to a maximum value", "always greater than kinetic friction", "independent of normal reaction"], correct: 1, explanation: "Static friction adjusts itself to balance the applied force up to f_s,max = μ_s N." },
+    { question: "A body of mass 5 kg is in equilibrium. The net force on it is:", options: ["5 N", "50 N", "0 N", "10 N"], correct: 2, explanation: "Equilibrium means net force = 0." },
+    { question: "The rate of change of momentum of a body is equal to:", options: ["its velocity", "applied net force", "its kinetic energy", "its acceleration"], correct: 1, explanation: "By Newton's second law, dp/dt = F_net." }
+  ],
+  assertionReason: [
+    { assertion: "A passenger in a moving bus tends to fall forward when the bus suddenly stops.", reason: "Due to inertia of motion, the upper part of the passenger's body continues to move forward.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Inertia of motion keeps the body moving forward while the bus stops." },
+    { assertion: "Action and reaction forces do not cancel each other.", reason: "They act on different bodies.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Because they act on different bodies, they cannot cancel." },
+    { assertion: "Impulse is a vector quantity.", reason: "Impulse is the product of force and time, and force is a vector.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Impulse = F × Δt; since F is a vector, impulse is a vector." }
+  ],
+  shortAnswers: [
+    { question: "State Newton's second law of motion.", answer: "The rate of change of momentum of a body is directly proportional to the applied net force and takes place in the direction of the force. F = dp/dt = ma (for constant mass)." },
+    { question: "Define impulse. Write its formula.", answer: "Impulse is the product of force and the time interval for which it acts. It equals the change in momentum: J = F Δt = Δp = mv − mu." },
+    { question: "Why do action and reaction forces not cancel each other?", answer: "Because they act on different bodies. Cancellation requires forces to act on the same body." }
+  ],
+  longAnswers: [
+    { question: "State and explain Newton's three laws of motion with examples.", answer: "First law: A body continues in its state of rest or uniform motion in a straight line unless acted upon by a net external force. Example: a book stays on a table until pushed. Second law: The rate of change of momentum is proportional to the applied force and is in the direction of the force. F = dp/dt = ma. Example: a cricket ball hit with more force moves faster. Third law: For every action there is an equal and opposite reaction, acting on different bodies. Example: rocket propulsion.", markingPoints: ["First law with example", "Second law with F = ma", "Third law with action-reaction", "Correct examples for each"] },
+    { question: "Derive the relation F = ma from Newton's second law.", answer: "Newton's second law: F ∝ dp/dt, where p = mv. For constant mass, dp/dt = m(dv/dt) = m a. Therefore F = k m a. In SI units, choosing k = 1 gives F = ma. This shows that force is the product of mass and acceleration.", markingPoints: ["Starts with F ∝ dp/dt", "Uses p = mv", "Constant mass assumption", "Arrives at F = ma"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch4-exam2.js ===== */
+window.class11PhysicsCh4Exam2 = {
+  mcqs: [
+    { question: "A force of 10 N acts on a mass of 2 kg for 5 s. The change in velocity is:", options: ["5 m/s", "10 m/s", "25 m/s", "50 m/s"], correct: 2, explanation: "a = F/m = 5 m/s²; Δv = a t = 5×5 = 25 m/s." },
+    { question: "The SI unit of force is the newton, which equals:", options: ["kg·m/s", "kg·m/s²", "kg/m/s²", "kg·m²/s²"], correct: 1, explanation: "1 N = 1 kg·m/s²." },
+    { question: "A body of mass m is moving with velocity v. Its momentum is:", options: ["mv²", "mv", "½mv²", "m/v"], correct: 1, explanation: "Linear momentum p = mv." },
+    { question: "The friction that acts when two surfaces are at rest relative to each other is:", options: ["kinetic friction", "static friction", "rolling friction", "fluid friction"], correct: 1, explanation: "Static friction acts when there is no relative motion between the surfaces." },
+    { question: "A 500 kg car moving at 20 m/s stops in 10 s. The average braking force is:", options: ["500 N", "1000 N", "2000 N", "5000 N"], correct: 1, explanation: "F = mΔv/Δt = 500×20/10 = 1000 N." },
+    { question: "The centripetal acceleration of a body in circular motion is:", options: ["v/r", "v²/r", "vr²", "v²r"], correct: 1, explanation: "a_c = v²/r." },
+    { question: "Which law explains the recoil of a gun?", options: ["First law", "Second law", "Third law", "Law of gravitation"], correct: 2, explanation: "Recoil is due to Newton's third law: the gun pushes the bullet forward, the bullet pushes the gun backward." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch4-exam3.js ===== */
+window.class11PhysicsCh4Exam3 = {
+  assertionReason: [
+    { assertion: "A body can have zero velocity but non-zero acceleration.", reason: "Acceleration is the rate of change of velocity, not the velocity itself.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "At the highest point of a vertical throw, v = 0 but a = g ≠ 0." },
+    { assertion: "Friction is a self-adjusting force.", reason: "Static friction adjusts its magnitude to balance the applied force up to a maximum limit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Static friction takes whatever value is needed to prevent motion, up to f_s,max." },
+    { assertion: "Inertia is directly proportional to mass.", reason: "A heavier body resists changes in its state of motion more strongly.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Mass is the measure of inertia; greater mass means greater inertia." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch4-exam4.js ===== */
+window.class11PhysicsCh4Exam4 = {
+  shortAnswers: [
+    { question: "Define inertia and state its types.", answer: "Inertia is the tendency of a body to resist changes in its state of rest or uniform motion. Types: inertia of rest, inertia of motion, and inertia of direction." },
+    { question: "What is the relation between impulse and momentum?", answer: "Impulse is equal to the change in momentum: J = F Δt = Δp = mv − mu." },
+    { question: "Define centripetal force.", answer: "Centripetal force is the force required to keep a body moving in a circular path, directed towards the centre of the circle. F_c = mv²/r." }
+  ],
+  longAnswers: [
+    { question: "Explain the working of a rocket based on Newton's third law of motion.", answer: "A rocket expels hot gases downward/backward at high speed. According to Newton's third law, the gases exert an equal and opposite force on the rocket, pushing it upward/forward. This upward thrust accelerates the rocket. The thrust equals the rate of change of momentum of the expelled gases: F = (Δm/Δt)v.", markingPoints: ["Mentions backward expulsion of gases", "Applies third law (equal and opposite force)", "Explains forward thrust on rocket", "Uses F = (Δm/Δt)v"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch4-mock.js ===== */
+window.class11PhysicsCh4Mock = {
+  title: "Mock Test — Laws of Motion",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Newton's first law of motion is also known as the law of:", options: ["gravitation", "inertia", "action-reaction", "conservation of momentum"], correct: 1, explanation: "Newton's first law is the law of inertia." },
+    { question: "A force of 15 N acts on a 3 kg mass. Its acceleration is:", options: ["3 m/s²", "5 m/s²", "12 m/s²", "45 m/s²"], correct: 1, explanation: "a = F/m = 15/3 = 5 m/s²." },
+    { question: "The SI unit of impulse is:", options: ["N", "N·s", "J", "W"], correct: 1, explanation: "Impulse = force × time → N·s." },
+    { question: "Action and reaction forces:", options: ["act on the same body", "act on different bodies", "act in the same direction", "do not act simultaneously"], correct: 1, explanation: "Action and reaction act on different bodies simultaneously." },
+    { question: "A 2 kg ball moving at 6 m/s is stopped in 2 s. The average force is:", options: ["2 N", "4 N", "6 N", "12 N"], correct: 2, explanation: "F = Δp/Δt = (2 × 6)/2 = 6 N." },
+    { question: "The centripetal force acting on a body in circular motion is directed:", options: ["along velocity", "away from centre", "towards centre", "tangent to path"], correct: 2, explanation: "Centripetal force always acts towards the centre of the circle." },
+    { question: "Inertia depends on:", options: ["speed", "mass", "shape", "velocity"], correct: 1, explanation: "Mass is the measure of inertia." },
+    { question: "The relation between impulse and momentum change is:", options: ["Impulse = Δp", "Impulse = 2Δp", "Impulse = Δp/t", "Impulse = p/t"], correct: 0, explanation: "Impulse = change in momentum = mv − mu." },
+    { question: "A body is in equilibrium if the net force acting on it is:", options: ["maximum", "zero", "equal to weight", "infinite"], correct: 1, explanation: "Equilibrium means net force = 0." },
+    { question: "Friction between two surfaces depends on:", options: ["area of contact only", "nature of surfaces and normal reaction", "speed only", "colour of surfaces"], correct: 1, explanation: "Friction depends on the nature of the surfaces and the normal reaction (f = μN)." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch4.js ===== */
+window.class11PhysicsCh4 = {
+  chapter: "Laws of Motion",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Laws of Motion, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of force is:", options: ["joule", "newton", "watt", "pascal"], correct: 1, explanation: "Newton (N) is the SI unit of force; 1 N = 1 kg·m/s²." },
+      { question: "Inertia depends on:", options: ["velocity", "mass", "shape", "colour"], correct: 1, explanation: "Inertia is the resistance to change in state of motion; it depends on mass." },
+      { question: "Momentum is defined as:", options: ["mass × acceleration", "mass × velocity", "force × time", "force × distance"], correct: 1, explanation: "Linear momentum p = m v." },
+      { question: "The rate of change of momentum is equal to:", options: ["force", "impulse", "work", "power"], correct: 0, explanation: "By Newton's second law, F = dp/dt." },
+      { question: "A body is in equilibrium when the net force on it is:", options: ["maximum", "zero", "equal to mg", "infinite"], correct: 1, explanation: "Equilibrium means net force = 0 (and net torque = 0)." }
+    ],
+    refreshers: [
+      { title: "Newton's First Law (Law of Inertia)", content: "A body remains at rest or in uniform straight-line motion unless acted upon by a net external force.\n• This is also called the law of inertia.\n• Inertia depends on mass: heavier bodies resist changes in motion more.\n• Example: passengers jerk forward when a bus brakes suddenly." },
+      { title: "Newton's Second Law", content: "The rate of change of momentum of a body is proportional to the applied force and takes place in the direction of the force.\n• F = dp/dt = d(mv)/dt\n• For constant mass: F = m a\n• Unit: 1 N = force that gives 1 kg mass an acceleration of 1 m/s²." },
+      { title: "Newton's Third Law", content: "For every action there is an equal and opposite reaction.\n• Action and reaction act on different bodies.\n• They are equal in magnitude and opposite in direction.\n• Example: when you push a wall, the wall pushes you back with equal force." }
+    ]
+  },
+  understand: [
+    { title: "Newton's First Law and Inertia", content: "A body continues in its state of rest or uniform motion in a straight line unless an external force acts on it.\n• Called the law of inertia.\n• Inertia of rest: a book on a table stays at rest.\n• Inertia of motion: passengers move forward when a vehicle stops.\n• Inertia depends on mass — mass is the measure of inertia." },
+    { title: "Newton's Second Law", content: "F = dp/dt, where p = mv is linear momentum.\n• For constant mass: F = m a.\n• It is a vector equation: F and a are in the same direction.\n• If F = 0, then a = 0 → constant velocity (first law is a special case).\n• Unit: 1 newton = 1 kg·m/s²." },
+    { title: "Impulse and Momentum", content: "Impulse = Force × time interval = change in momentum.\n• J = F Δt = Δp = mv − mu.\n• Impulse is a vector; unit: N·s or kg·m/s.\n• Large force acting for a short time produces the same impulse as a small force acting for a long time.\n• Example: airbags increase contact time to reduce force on the passenger." },
+    { title: "Newton's Third Law and Action–Reaction", content: "Every action has an equal and opposite reaction.\n• The two forces act on different bodies.\n• They are simultaneous — neither is the 'cause' of the other.\n• Examples: walking (foot pushes ground backward, ground pushes foot forward), rocket propulsion.\n• Action–reaction pairs never cancel because they act on different objects." },
+    { title: "Friction and Circular Motion Force", content: "Friction opposes relative motion between surfaces.\n• Static friction: f_s ≤ μ_s N (self-adjusting).\n• Kinetic friction: f_k = μ_k N.\n• For a body in circular motion: centripetal force F_c = mv²/r = mω²r is required, directed towards the centre.\n• Example: friction between tyres and road provides centripetal force for a car turning." }
+  ],
+  examples: [
+    { title: "Example 1: Force from Newton's second law", steps: ["A 5 kg body accelerates at 3 m/s².", "F = m a = 5 × 3."], answer: "F = 15 N.", why: "Use F = ma when mass and acceleration are known." },
+    { title: "Example 2: Impulse and change in momentum", steps: ["A 2 kg ball moving at 10 m/s is stopped in 0.5 s.", "Initial momentum p_i = 2 × 10 = 20 kg·m/s.", "Final p_f = 0 → Δp = 20 kg·m/s.", "Impulse = Δp = 20 N·s; average force = Δp/Δt = 20/0.5 = 40 N."], answer: "Impulse = 20 N·s, average force = 40 N.", why: "Impulse equals change in momentum; divide by time to get average force." },
+    { title: "Example 3: Two masses connected by a string (Atwood-style)", steps: ["Masses m₁ = 3 kg, m₂ = 2 kg hang over a frictionless pulley. g = 10 m/s².", "a = (m₁ − m₂)g / (m₁ + m₂) = (3 − 2)×10 / 5 = 2 m/s².", "Tension T = 2m₁m₂g / (m₁ + m₂) = 2×3×2×10/5 = 24 N."], answer: "a = 2 m/s², T = 24 N.", why: "Apply Newton's second law to each mass and solve the two equations." },
+    { title: "Example 4: Static friction on an incline", steps: ["A block of mass 2 kg is on a rough incline of 30° with μ_s = 0.5. g = 10 m/s².", "Component of weight along incline = mg sin 30° = 2×10×0.5 = 10 N.", "Normal reaction N = mg cos 30° = 20 × √3/2 ≈ 17.3 N.", "Max static friction f_s,max = μ_s N = 0.5 × 17.3 ≈ 8.66 N.", "Since 10 N > 8.66 N, the block tends to slide."], answer: "The block will slide because mg sin 30° > μ_s N.", why: "Compare the driving component mg sin θ with the maximum static friction μ_s N." },
+    { title: "Example 5: Centripetal force in circular motion", steps: ["A 0.5 kg stone tied to a 1 m string moves in a horizontal circle at 4 m/s.", "F_c = mv²/r = 0.5 × 16 / 1 = 8 N."], answer: "Centripetal force = 8 N towards the centre.", why: "Use F_c = mv²/r for circular motion." },
+    { title: "Example 6: Rocket thrust (third law)", steps: ["A rocket expels 10 kg of gas per second at 200 m/s relative to the rocket.", "By Newton's third law, thrust = rate of change of momentum of gases.", "F = Δm/Δt × v = 10 × 200 = 2000 N."], answer: "Thrust = 2000 N upward.", why: "The backward expelled gas produces an equal forward thrust on the rocket." }
+  ],
+  practice: [
+    { question: "Newton's first law is also known as the law of:", options: ["gravitation", "inertia", "action–reaction", "momentum"], answer: 1, diagnosis: ["Gravitation is a different law.", "Correct! Newton's first law is the law of inertia.", "Action–reaction is the third law.", "Momentum is related to the second law."], improveHint: "First law = law of inertia: a body resists change in its state of motion." },
+    { question: "The SI unit of impulse is:", options: ["N", "N·s", "J", "W"], answer: 1, diagnosis: ["N is the unit of force.", "Correct! Impulse = Force × time → N·s (also kg·m/s).", "J is the unit of work/energy.", "W is the unit of power."], improveHint: "Impulse = F × Δt, so unit = N × s = N·s." },
+    { question: "A 10 kg body is acted upon by a net force of 20 N. Its acceleration is:", options: ["0.5 m/s²", "2 m/s²", "10 m/s²", "200 m/s²"], answer: 1, diagnosis: ["You divided wrong.", "Correct! a = F/m = 20/10 = 2 m/s².", "That is m/F, not F/m.", "You multiplied instead of dividing."], improveHint: "Use F = ma → a = F/m." },
+    { question: "Action and reaction forces act:", options: ["on the same body", "on different bodies", "in the same direction", "one after another"], answer: 1, diagnosis: ["If on the same body they would cancel — they don't.", "Correct! Action and reaction act on different bodies.", "They are opposite in direction.", "They act simultaneously."], improveHint: "Third law: action and reaction act on different bodies simultaneously." },
+    { question: "The centripetal force required for a body in circular motion is:", options: ["mv/r", "mv²/r", "mω/r", "mv²r"], answer: 1, diagnosis: ["Missing square on v.", "Correct! F_c = mv²/r.", "ω relates as v = ωr; the formula is mω²r.", "That is mv² × r, wrong dimension."], improveHint: "F_c = mv²/r = mω²r." },
+    { question: "A force of 10 N acts on a 2 kg body for 3 s. The change in momentum is:", options: ["6 kg·m/s", "15 kg·m/s", "30 kg·m/s", "60 kg·m/s"], answer: 2, diagnosis: ["That is F/t.", "That is F/m.", "Correct! Δp = F × t = 10 × 3 = 30 kg·m/s.", "That is 2×30."], improveHint: "Impulse = F × Δt = Δp." }
+  ],
+  revision: [
+    "First law: a body stays at rest or in uniform motion unless a net external force acts — law of inertia.",
+    "Second law: F = dp/dt = ma (for constant mass).",
+    "Third law: action and reaction are equal, opposite, and act on different bodies.",
+    "Impulse J = F Δt = Δp = mv − mu.",
+    "Momentum p = mv (vector).",
+    "Friction: static f_s ≤ μ_s N; kinetic f_k = μ_k N.",
+    "Centripetal force F_c = mv²/r = mω²r, directed towards the centre.",
+    "1 N = 1 kg·m/s²."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch6-exam.js ===== */
+window.class11PhysicsCh6Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Two masses 1 kg and 3 kg are placed at x = 0 and x = 4 m. Their centre of mass is at:", options: ["1 m", "2 m", "3 m", "4 m"], correct: 2, explanation: "X_cm = (1×0 + 3×4)/(1+3) = 12/4 = 3 m." },
+    { question: "The torque on a body is zero when the force:", options: ["acts along the line through the axis", "is maximum", "is perpendicular to r", "acts at the edge"], correct: 0, explanation: "τ = rF sin θ is zero when θ = 0° or 180°, i.e. force acts through the axis." },
+    { question: "The moment of inertia of a disc of mass 4 kg and radius 0.5 m about its central axis is:", options: ["0.25 kg·m²", "0.5 kg·m²", "1 kg·m²", "2 kg·m²"], correct: 1, explanation: "I = ½MR² = ½ × 4 × 0.25 = 0.5 kg·m²." },
+    { question: "A body of I = 0.2 kg·m² rotates at 20 rad/s. Its angular momentum is:", options: ["2 kg·m²/s", "4 kg·m²/s", "8 kg·m²/s", "0.01 kg·m²/s"], correct: 1, explanation: "L = Iω = 0.2 × 20 = 4 kg·m²/s." },
+    { question: "The parallel axis theorem is I = :", options: ["I_cm + Md²", "I_cm − Md²", "I_cm × Md²", "I_cm / Md²"], correct: 0, explanation: "I = I_cm + Md²." },
+    { question: "A wheel rotates with constant angular acceleration 2 rad/s² from rest. Its angular velocity after 5 s is:", options: ["2 rad/s", "5 rad/s", "10 rad/s", "25 rad/s"], correct: 2, explanation: "ω = ω₀ + αt = 0 + 2×5 = 10 rad/s." },
+    { question: "A solid sphere and a ring of the same mass and radius roll without slipping with the same velocity. Which has greater total KE?", options: ["solid sphere", "ring", "both same", "cannot say"], correct: 1, explanation: "Ring has larger I (MR² vs 2/5 MR²), so its rotational KE is larger." },
+    { question: "The rotational analogue of linear momentum p = mv is:", options: ["Iω", "Iα", "½Iω²", "mω"], correct: 0, explanation: "Angular momentum L = Iω." }
+  ],
+  assertionReason: [
+    { assertion: "The centre of mass of a system of particles moves as if all external forces act on it.", reason: "Internal forces cancel in pairs by Newton's third law.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Internal forces are equal and opposite, so they cancel, leaving only external forces to affect the CM." },
+    { assertion: "Angular momentum is conserved when the net external torque is zero.", reason: "Torque is the rate of change of angular momentum.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "τ = dL/dt; if τ = 0, dL/dt = 0, so L is constant." },
+    { assertion: "A body can have zero angular momentum even if it is rotating.", reason: "Angular momentum is a vector and can cancel if rotation occurs in opposite senses.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 1, explanation: "The assertion is true (e.g. two equal opposite spins), but the reason given is not the correct general explanation for a single rotating rigid body." }
+  ],
+  shortAnswers: [
+    { question: "Define centre of mass.", answer: "The centre of mass is the point at which the entire mass of a system may be considered concentrated for the purpose of studying its translational motion." },
+    { question: "What is torque? Write its formula.", answer: "Torque is the turning effect of a force about an axis. τ = r × F = rF sin θ, where r is the position vector and F the force." },
+    { question: "State the law of conservation of angular momentum.", answer: "If the net external torque acting on a system is zero, its total angular momentum remains constant: I₁ω₁ = I₂ω₂." }
+  ],
+  longAnswers: [
+    { question: "Derive the relation τ = Iα for a rigid body rotating about a fixed axis.", answer: "For a particle of mass mᵢ at distance rᵢ from the axis, the tangential force is Fᵢ = mᵢaᵢ = mᵢ(rᵢα). Its torque about the axis is τᵢ = rᵢFᵢ = mᵢrᵢ²α. Summing over all particles: Στᵢ = (Σmᵢrᵢ²)α = Iα. Hence τ = Iα.", markingPoints: ["Considers a particle at rᵢ", "Tangential acceleration aᵢ = rᵢα", "Torque τᵢ = mᵢrᵢ²α", "Sums to get τ = Iα"] },
+    { question: "Explain why an ice skater spins faster when she pulls her arms in.", answer: "When the skater pulls her arms in, her moment of inertia I decreases because the mass is closer to the axis of rotation (I = Σmr²). Since no external torque acts on her, her angular momentum L = Iω is conserved. As I decreases, ω must increase to keep Iω constant. Hence she spins faster.", markingPoints: ["I decreases on pulling arms in", "No external torque → L conserved", "L = Iω constant", "ω increases as I decreases"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch6-exam2.js ===== */
+window.class11PhysicsCh6Exam2 = {
+  mcqs: [
+    { question: "Three masses 1 kg, 2 kg, 3 kg are at x = 0, 2, 4 m. The centre of mass is at:", options: ["2 m", "2.33 m", "3 m", "4 m"], correct: 1, explanation: "X_cm = (1×0 + 2×2 + 3×4)/(1+2+3) = (0+4+12)/6 = 16/6 ≈ 2.33 m." },
+    { question: "The moment of inertia of a rod of mass M and length L about an axis through its centre perpendicular to its length is:", options: ["ML²/12", "ML²/3", "ML²/6", "ML²/2"], correct: 0, explanation: "Rod about centre: I = ML²/12." },
+    { question: "A force of 10 N acts at 2 m from a pivot at 30° to the arm. The torque is:", options: ["10 N·m", "20 N·m", "10√3 N·m", "5 N·m"], correct: 0, explanation: "τ = rF sin θ = 2×10×sin 30° = 20×0.5 = 10 N·m." },
+    { question: "The radius of gyration of a uniform disc about its central axis is:", options: ["R", "R/2", "R/√2", "R√2"], correct: 2, explanation: "I = ½MR² = Mk² → k² = R²/2 → k = R/√2." },
+    { question: "The angular momentum of a particle of mass m moving in a circle of radius r with speed v is:", options: ["mvr", "mv/r", "mv²r", "½mvr"], correct: 0, explanation: "L = mvr for circular motion." },
+    { question: "A flywheel with I = 5 kg·m² decelerates from 10 rad/s to rest in 5 s. The torque applied is:", options: ["5 N·m", "10 N·m", "25 N·m", "50 N·m"], correct: 1, explanation: "α = Δω/Δt = 10/5 = 2 rad/s²; τ = Iα = 5×2 = 10 N·m." },
+    { question: "Which of the following is conserved if the net external force and net external torque are both zero?", options: ["only linear momentum", "only angular momentum", "both linear and angular momentum", "neither"], correct: 2, explanation: "F_net = 0 → p conserved; τ_net = 0 → L conserved. Both are conserved." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch6-exam3.js ===== */
+window.class11PhysicsCh6Exam3 = {
+  assertionReason: [
+    { assertion: "The moment of inertia of a body depends on the axis of rotation.", reason: "I = Σmᵢrᵢ², and rᵢ changes when the axis changes.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The distances rᵢ from the axis change with axis choice, so I changes — the reason explains the assertion." },
+    { assertion: "For a rigid body rotating about a fixed axis, all particles have the same angular velocity.", reason: "The body is rigid, so the relative positions of particles do not change.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "In a rigid body, all particles rotate through the same angle in the same time → same ω." },
+    { assertion: "A torque can change the angular momentum of a body.", reason: "τ = dL/dt, so a net torque produces a change in L.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "By τ = dL/dt, a net torque changes angular momentum." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch6-exam4.js ===== */
+window.class11PhysicsCh6Exam4 = {
+  shortAnswers: [
+    { question: "Define moment of inertia. What are its SI units?", answer: "Moment of inertia is the rotational analogue of mass; it measures a body's resistance to change in its rotational motion about an axis. I = Σmᵢrᵢ². SI unit: kg·m²." },
+    { question: "State the parallel axis theorem.", answer: "The moment of inertia of a body about any axis is equal to the moment of inertia about a parallel axis through its centre of mass plus the product of mass and the square of the distance between the two axes: I = I_cm + Md²." },
+    { question: "What is the relation between torque and angular momentum?", answer: "Torque is the rate of change of angular momentum: τ = dL/dt (for a system with a fixed axis or about the centre of mass)." }
+  ],
+  longAnswers: [
+    { question: "Derive an expression for the moment of inertia of a uniform rod of mass M and length L about an axis through its centre perpendicular to its length.", answer: "Consider the rod along the x-axis from −L/2 to L/2, with mass per unit length λ = M/L. Take an element of length dx at distance x from the centre: dm = λ dx. Its moment of inertia about the central perpendicular axis is dI = dm·x² = λx²dx. Integrate: I = ∫_{−L/2}^{L/2} λx² dx = λ [x³/3]_{−L/2}^{L/2} = λ (L³/12) = (M/L)(L³/12) = ML²/12.", markingPoints: ["Takes element dm = λ dx at distance x", "dI = dm·x²", "Integrates from −L/2 to L/2", "Gets I = ML²/12"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch6-mock.js ===== */
+window.class11PhysicsCh6Mock = {
+  title: "Mock Test — System of Particles and Rotational Motion",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The centre of mass of a uniform rod lies at:", options: ["one end", "midpoint", "quarter point", "outside the rod"], correct: 1, explanation: "For a uniform rod, CM is at the midpoint." },
+    { question: "The SI unit of torque is:", options: ["N", "N·m", "J", "W"], correct: 1, explanation: "Torque = force × distance → N·m." },
+    { question: "Moment of inertia of a uniform ring of mass M and radius R about its central axis is:", options: ["½MR²", "MR²", "2/5 MR²", "ML²/12"], correct: 1, explanation: "Ring about its central axis: I = MR²." },
+    { question: "Angular momentum of a rigid body rotating about a fixed axis is:", options: ["I/ω", "Iω", "Iω²", "½Iω²"], correct: 1, explanation: "L = Iω." },
+    { question: "If the net external torque on a system is zero, then:", options: ["linear momentum is conserved", "angular momentum is conserved", "kinetic energy is conserved", "moment of inertia is conserved"], correct: 1, explanation: "τ_net = 0 → dL/dt = 0 → L is conserved." },
+    { question: "The rotational KE of a body with I = 2 kg·m² and ω = 3 rad/s is:", options: ["3 J", "6 J", "9 J", "18 J"], correct: 2, explanation: "KE = ½Iω² = ½ × 2 × 9 = 9 J." },
+    { question: "Radius of gyration k is given by:", options: ["I/M", "√(I/M)", "I²/M", "MI"], correct: 1, explanation: "I = Mk² → k = √(I/M)." },
+    { question: "The moment of inertia of a solid sphere of mass M and radius R about a diameter is:", options: ["(1/2)MR²", "(2/5)MR²", "(2/3)MR²", "MR²"], correct: 1, explanation: "Solid sphere about a diameter: I = 2/5 MR²." },
+    { question: "Torque is the rotational analogue of:", options: ["mass", "force", "velocity", "momentum"], correct: 1, explanation: "Torque plays the role of force in rotational motion." },
+    { question: "An ice skater pulls her arms in while spinning. Her angular velocity:", options: ["decreases", "increases", "stays the same", "becomes zero"], correct: 1, explanation: "I decreases and L = Iω is conserved, so ω increases." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch6.js ===== */
+window.class11PhysicsCh6 = {
+  chapter: "System of Particles and Rotational Motion",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting System of Particles and Rotational Motion, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The centre of mass of a uniform rod lies at:", options: ["one end", "its midpoint", "quarter length", "outside the rod"], correct: 1, explanation: "For a uniform rod, the centre of mass is at its geometric midpoint." },
+      { question: "The SI unit of torque is:", options: ["newton", "newton-metre", "joule", "watt"], correct: 1, explanation: "Torque = force × perpendicular distance, so unit is N·m." },
+      { question: "Moment of inertia depends on:", options: ["mass only", "distribution of mass about the axis", "speed", "force"], correct: 1, explanation: "I = Σmᵢrᵢ² depends on both mass and how it is distributed relative to the axis." },
+      { question: "Angular momentum L is given by:", options: ["Iω", "Iα", "½Iω²", "Fr"], correct: 0, explanation: "Angular momentum L = Iω for a rigid body about a fixed axis." },
+      { question: "The law of conservation of angular momentum states that L is constant when:", options: ["external torque = 0", "net force = 0", "moment of inertia = 0", "angular velocity = 0"], correct: 0, explanation: "If net external torque is zero, angular momentum is conserved." }
+    ],
+    refreshers: [
+      { title: "Centre of Mass", content: "The centre of mass is the point where the entire mass of a system can be considered concentrated.\n• For two particles: X = (m₁x₁ + m₂x₂)/(m₁ + m₂).\n• For a uniform symmetric body, it lies at the geometric centre.\n• Motion of centre of mass: F_ext = M a_cm." },
+      { title: "Torque and Couple", content: "Torque (moment of force) about an axis: τ = r × F = rF sin θ.\n• Unit: N·m; vector, direction given by right-hand rule.\n• A couple consists of two equal and opposite forces with different lines of action.\n• Torque of a couple = force × perpendicular distance between the forces." },
+      { title: "Moment of Inertia", content: "Moment of inertia is the rotational analogue of mass: I = Σmᵢrᵢ².\n• Depends on mass and its distribution about the axis.\n• Unit: kg·m².\n• Standard results: ring (MR²), disc (½MR²), solid sphere (2/5 MR²), rod about centre (ML²/12)." }
+    ]
+  },
+  understand: [
+    { title: "Centre of Mass", content: "The centre of mass (CM) is the point where the total mass of a system may be assumed to be concentrated.\n• For two masses m₁ at x₁ and m₂ at x₂: X_cm = (m₁x₁ + m₂x₂)/(m₁ + m₂).\n• The CM moves as if all external forces act on the total mass: F_ext = M a_cm.\n• Internal forces do not affect the motion of the CM.\n• For a uniform symmetric body, CM is at the geometric centre." },
+    { title: "Torque and Angular Momentum", content: "Torque is the rotational analogue of force: τ = r × F = rF sin θ.\n• Unit: N·m; direction from right-hand rule.\n• Angular momentum of a particle: L = r × p = mvr sin θ.\n• For a rigid body about a fixed axis: L = Iω.\n• Relation: τ = dL/dt (rotational analogue of F = dp/dt)." },
+    { title: "Moment of Inertia and Radius of Gyration", content: "Moment of inertia I = Σmᵢrᵢ² measures resistance to rotational change.\n• Unit: kg·m².\n• Radius of gyration k: I = Mk², where M is total mass.\n• Parallel axis theorem: I = I_cm + Md².\n• Perpendicular axis theorem (plane lamina): I_z = I_x + I_y.\n• Standard: ring MR², disc ½MR², solid sphere (2/5)MR², hollow sphere (2/3)MR², rod about centre ML²/12." },
+    { title: "Rotational Motion and Equations", content: "For a rigid body rotating about a fixed axis with constant angular acceleration α:\n• ω = ω₀ + αt\n• θ = ω₀t + ½αt²\n• ω² = ω₀² + 2αθ\n• Rotational KE = ½Iω².\n• Work done by torque: W = τθ; power P = τω." },
+    { title: "Conservation of Angular Momentum", content: "If the net external torque on a system is zero, its total angular momentum remains constant: I₁ω₁ = I₂ω₂.\n• Example: an ice skater pulls arms in → I decreases → ω increases.\n• Example: a planet moves faster near the Sun (smaller r → larger v).\n• This is the rotational analogue of conservation of linear momentum." }
+  ],
+  examples: [
+    { title: "Example 1: Centre of mass of two particles", steps: ["m₁ = 2 kg at x = 0, m₂ = 3 kg at x = 5 m.", "X_cm = (2×0 + 3×5)/(2+3)", "= 15/5 = 3 m."], answer: "Centre of mass is at x = 3 m.", why: "Use X_cm = (m₁x₁ + m₂x₂)/(m₁ + m₂)." },
+    { title: "Example 2: Torque about a point", steps: ["A force of 20 N acts at 0.5 m from the pivot, perpendicular to the arm.", "τ = r F sin θ = 0.5 × 20 × sin 90°", "= 10 N·m."], answer: "Torque = 10 N·m.", why: "Use τ = rF sin θ; for perpendicular force sin θ = 1." },
+    { title: "Example 3: Moment of inertia of a disc", steps: ["A uniform disc of mass 2 kg and radius 0.5 m rotates about its central axis.", "I = ½MR² = ½ × 2 × (0.5)²", "= 1 × 0.25 = 0.25 kg·m²."], answer: "I = 0.25 kg·m².", why: "For a disc about its central axis, I = ½MR²." },
+    { title: "Example 4: Angular momentum of a rigid body", steps: ["A wheel with I = 0.4 kg·m² rotates at ω = 10 rad/s.", "L = Iω = 0.4 × 10."], answer: "L = 4 kg·m²/s.", why: "Use L = Iω for rotation about a fixed axis." },
+    { title: "Example 5: Conservation of angular momentum (skater)", steps: ["Initial I₁ = 6 kg·m², ω₁ = 2 rad/s. Skater pulls arms in → I₂ = 2 kg·m².", "I₁ω₁ = I₂ω₂ → 6×2 = 2×ω₂", "ω₂ = 12/2 = 6 rad/s."], answer: "New angular velocity = 6 rad/s.", why: "When no external torque acts, Iω is constant." },
+    { title: "Example 6: Rotational kinetic energy", steps: ["A flywheel with I = 2 kg·m² rotates at ω = 5 rad/s.", "KE_rot = ½Iω² = ½ × 2 × 25", "= 25 J."], answer: "Rotational KE = 25 J.", why: "Use KE_rot = ½Iω²." }
+  ],
+  practice: [
+    { question: "The centre of mass of a uniform circular ring lies:", options: ["on the ring", "at its centre", "outside the ring", "at the edge"], answer: 1, diagnosis: ["The mass is distributed around the ring, not on it.", "Correct! By symmetry, the CM of a uniform ring is at its centre.", "The CM lies inside the body.", "That is not a single point of balance."], improveHint: "For a uniform symmetric body, the CM lies at the geometric centre." },
+    { question: "Torque is the rotational analogue of:", options: ["mass", "force", "velocity", "momentum"], answer: 1, diagnosis: ["Mass is the analogue of moment of inertia.", "Correct! Torque is the rotational analogue of force.", "Angular velocity is the analogue of velocity.", "Angular momentum is the analogue of momentum."], improveHint: "τ = r × F, just as F is the linear force." },
+    { question: "The moment of inertia of a solid sphere of mass M and radius R about its diameter is:", options: ["(1/2)MR²", "(2/5)MR²", "(2/3)MR²", "MR²"], answer: 1, diagnosis: ["½MR² is for a disc.", "Correct! I = (2/5)MR² for a solid sphere about a diameter.", "(2/3)MR² is for a hollow sphere.", "MR² is for a ring."], improveHint: "Solid sphere: 2/5 MR²; hollow sphere: 2/3 MR²." },
+    { question: "If the net external torque on a system is zero, which quantity is conserved?", options: ["linear momentum", "angular momentum", "kinetic energy", "moment of inertia"], answer: 1, diagnosis: ["Linear momentum needs zero net force.", "Correct! Zero net torque → angular momentum conserved.", "Energy conservation needs no dissipative forces.", "Moment of inertia can still change (e.g. skater)."], improveHint: "τ_net = 0 → dL/dt = 0 → L is constant." },
+    { question: "The radius of gyration k is related to moment of inertia by:", options: ["I = Mk", "I = Mk²", "I = M/k", "I = Mk³"], answer: 1, diagnosis: ["That is missing the square.", "Correct! I = Mk², where M is total mass.", "That is inverse.", "Wrong power."], improveHint: "k = √(I/M), so I = Mk²." },
+    { question: "A wheel rotates at 10 rad/s with I = 0.5 kg·m². Its rotational KE is:", options: ["5 J", "25 J", "50 J", "100 J"], answer: 1, diagnosis: ["That is Iω/2.", "Correct! KE = ½Iω² = ½ × 0.5 × 100 = 25 J.", "That is Iω².", "That is 2Iω."], improveHint: "Rotational KE = ½Iω²." }
+  ],
+  revision: [
+    "Centre of mass: X_cm = Σmᵢxᵢ / Σmᵢ; F_ext = M a_cm.",
+    "Torque τ = rF sin θ = r × F; unit N·m.",
+    "Angular momentum L = Iω = r × p; τ = dL/dt.",
+    "Moment of inertia I = Σmᵢrᵢ²; I = Mk² (radius of gyration).",
+    "Standard I: ring MR², disc ½MR², solid sphere 2/5 MR², hollow sphere 2/3 MR², rod about centre ML²/12.",
+    "Parallel axis theorem: I = I_cm + Md².",
+    "Rotational KE = ½Iω²; work by torque W = τθ; power P = τω.",
+    "Conservation of L: if τ_ext = 0, I₁ω₁ = I₂ω₂."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch5-exam.js ===== */
+window.class11PhysicsCh5Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A force of 20 N acts at 60° to the displacement of 5 m. Work done is:", options: ["50 J", "100 J", "86.6 J", "0 J"], correct: 0, explanation: "W = Fs cos 60° = 20×5×0.5 = 50 J." },
+    { question: "A 3 kg body accelerates from 2 m/s to 8 m/s. The work done is:", options: ["30 J", "60 J", "90 J", "120 J"], correct: 2, explanation: "W = ΔKE = ½×3×(64−4) = ½×3×60 = 90 J." },
+    { question: "A body falls freely from height h. Its speed at the ground is:", options: ["√(gh)", "√(2gh)", "2gh", "gh"], correct: 1, explanation: "mgh = ½mv² → v = √(2gh)." },
+    { question: "The power of a pump lifting 100 kg of water to 10 m in 20 s (g = 10 m/s²) is:", options: ["50 W", "500 W", "1000 W", "2000 W"], correct: 1, explanation: "W = mgh = 100×10×10 = 10000 J; P = 10000/20 = 500 W." },
+    { question: "Two bodies of equal masses move with velocities v and 2v. Ratio of their KE is:", options: ["1:2", "1:4", "2:1", "4:1"], correct: 1, explanation: "KE ∝ v² → ratio = v²:(2v)² = 1:4." },
+    { question: "In an elastic collision between two bodies of equal mass, one at rest:", options: ["both stop", "they exchange velocities", "they stick together", "first rebounds with double speed"], correct: 1, explanation: "Equal masses in 1-D elastic collision exchange velocities." },
+    { question: "Which of the following is NOT a unit of power?", options: ["watt", "joule/second", "horsepower", "joule·second"], correct: 3, explanation: "Joule·second is not a unit of power (it is a unit of action/angular momentum)." },
+    { question: "A spring is compressed by x and stores 50 J. If compressed by 2x, energy stored is:", options: ["100 J", "150 J", "200 J", "400 J"], correct: 2, explanation: "U = ½kx² ∝ x²; doubling x gives 4× energy = 200 J." }
+  ],
+  assertionReason: [
+    { assertion: "Work done by a centripetal force on a body in uniform circular motion is zero.", reason: "The centripetal force is always perpendicular to the displacement.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "W = Fs cos 90° = 0 because the force is perpendicular to velocity/displacement." },
+    { assertion: "Kinetic energy is always positive.", reason: "KE = ½mv² and v² is always non-negative for real v.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "v² ≥ 0, so KE ≥ 0." },
+    { assertion: "Mechanical energy is conserved in the presence of friction.", reason: "Friction is a non-conservative force that dissipates energy.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "The assertion is false (energy is not conserved mechanically with friction), but the reason is true." }
+  ],
+  shortAnswers: [
+    { question: "Define work and give its SI unit.", answer: "Work is the product of force and displacement in the direction of the force: W = F·s cos θ. SI unit: joule (J)." },
+    { question: "State the work-energy theorem.", answer: "The net work done by all forces acting on a body equals the change in its kinetic energy: W_net = K_f − K_i." },
+    { question: "Distinguish between elastic and inelastic collisions.", answer: "In an elastic collision, both momentum and kinetic energy are conserved. In an inelastic collision, momentum is conserved but kinetic energy is not." }
+  ],
+  longAnswers: [
+    { question: "State and prove the law of conservation of mechanical energy for a freely falling body.", answer: "Law: If only conservative forces do work on a system, its total mechanical energy (KE + PE) remains constant.\nProof: Consider a body of mass m at height h. Total energy E = mgh + 0 = mgh. At height x above the ground, PE = mgx; velocity v satisfies v² = 2g(h−x), so KE = ½mv² = mg(h−x). Total = mgx + mg(h−x) = mgh — constant. At the ground, PE = 0, v² = 2gh, KE = mgh = total. Hence energy is conserved.", markingPoints: ["States conservation law", "Computes energy at top: mgh", "Computes at intermediate height: PE + KE = mgh", "Shows total constant"] },
+    { question: "Define power. Derive P = F·v for a force acting on a moving body.", answer: "Power is the rate of doing work: P = dW/dt. For a constant force F doing work dW = F·ds in time dt, P = F·ds/dt = F·v, where v is the instantaneous velocity. For variable force, P = F⃗·v⃗ (dot product). SI unit: watt.", markingPoints: ["Defines power as rate of work", "Uses dW = F·ds", "Substitutes ds/dt = v", "Arrives at P = F·v"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch5-exam2.js ===== */
+window.class11PhysicsCh5Exam2 = {
+  mcqs: [
+    { question: "A 2 kg body is lifted 3 m vertically. Work done against gravity (g = 10 m/s²) is:", options: ["6 J", "20 J", "60 J", "600 J"], correct: 2, explanation: "W = mgh = 2×10×3 = 60 J." },
+    { question: "A car of mass 1000 kg moving at 20 m/s is brought to rest. Work done by brakes is:", options: ["−100 kJ", "−200 kJ", "−400 kJ", "−20 kJ"], correct: 1, explanation: "ΔKE = 0 − ½×1000×400 = −200,000 J = −200 kJ." },
+    { question: "The kinetic energy of a body is 100 J. Its momentum is (m = 2 kg):", options: ["10 kg·m/s", "20 kg·m/s", "40 kg·m/s", "50 kg·m/s"], correct: 1, explanation: "KE = p²/(2m) → p = √(2m·KE) = √(2×2×100) = √400 = 20 kg·m/s." },
+    { question: "A 0.5 kg ball falls from height 10 m. Its KE just before impact (g = 10 m/s²) is:", options: ["5 J", "25 J", "50 J", "100 J"], correct: 2, explanation: "KE = mgh = 0.5×10×10 = 50 J." },
+    { question: "A vehicle moves with constant velocity v against friction F. Power required is:", options: ["Fv", "F/v", "Fv²", "F²v"], correct: 0, explanation: "P = Fv when force and velocity are in the same direction." },
+    { question: "The energy stored in a spring of constant k stretched by x is:", options: ["kx", "kx²", "½kx²", "½kx"], correct: 2, explanation: "Spring PE = ½kx²." },
+    { question: "A ball of mass m strikes a wall normally at speed v and rebounds with same speed. Change in KE is:", options: ["mv²", "2mv²", "0", "½mv²"], correct: 2, explanation: "Speed is the same, so KE is unchanged; only momentum changes direction." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch5-exam3.js ===== */
+window.class11PhysicsCh5Exam3 = {
+  assertionReason: [
+    { assertion: "A force can do zero work even if it is non-zero.", reason: "Work is zero when force is perpendicular to displacement.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "W = Fs cos 90° = 0, so the reason correctly explains the assertion." },
+    { assertion: "Friction always does negative work.", reason: "Kinetic friction opposes the relative motion of surfaces.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 1, explanation: "Friction can do positive work too (e.g. walking: friction pushes you forward); the second statement explains why friction often does negative work, but is not always the case." },
+    { assertion: "Power is a scalar quantity.", reason: "Power = work/time and work is a scalar.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Power = W/t; both W and t are scalars, so power is a scalar." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch5-exam4.js ===== */
+window.class11PhysicsCh5Exam4 = {
+  shortAnswers: [
+    { question: "Define power and state its SI unit.", answer: "Power is the rate of doing work or rate of transferring energy: P = W/t. SI unit: watt (W), where 1 W = 1 J/s." },
+    { question: "What is meant by a conservative force? Give two examples.", answer: "A conservative force is one whose work is independent of the path taken and depends only on initial and final positions. Examples: gravity, spring force." },
+    { question: "State the law of conservation of energy.", answer: "Energy can neither be created nor destroyed; it can only be transformed from one form to another. The total energy of an isolated system remains constant." }
+  ],
+  longAnswers: [
+    { question: "Derive the expression for the work done by a variable force.", answer: "When a variable force F(x) acts along the x-axis, consider a small displacement dx over which the force is approximately constant. The small work done is dW = F(x) dx. The total work is the integral: W = ∫ F(x) dx from x_i to x_f. Geometrically, this is the area under the force–position graph. For a spring, F = kx, so W = ∫ kx dx = ½kx².", markingPoints: ["Considers small displacement dx", "dW = F(x) dx", "Integrates over limits", "Mentions area under F–x graph"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch5-mock.js ===== */
+window.class11PhysicsCh5Mock = {
+  title: "Mock Test — Work, Energy and Power",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The SI unit of work is:", options: ["newton", "joule", "watt", "pascal"], correct: 1, explanation: "Joule is the SI unit of work." },
+    { question: "Work done is zero when the angle between force and displacement is:", options: ["0°", "45°", "90°", "180°"], correct: 2, explanation: "cos 90° = 0, so W = 0." },
+    { question: "The kinetic energy of a body of mass 4 kg moving at 10 m/s is:", options: ["20 J", "40 J", "200 J", "400 J"], correct: 2, explanation: "KE = ½mv² = ½ × 4 × 100 = 200 J." },
+    { question: "The work-energy theorem states that net work done equals:", options: ["change in momentum", "change in kinetic energy", "change in potential energy", "change in power"], correct: 1, explanation: "W_net = ΔKE." },
+    { question: "The SI unit of power is:", options: ["joule", "watt", "newton", "pascal"], correct: 1, explanation: "Watt (W) = 1 J/s." },
+    { question: "A 10 kg body is raised to a height of 5 m. Its potential energy (g = 10 m/s²) is:", options: ["50 J", "100 J", "500 J", "1000 J"], correct: 2, explanation: "PE = mgh = 10 × 10 × 5 = 500 J." },
+    { question: "In a perfectly inelastic collision:", options: ["momentum is conserved", "kinetic energy is conserved", "both are conserved", "neither is conserved"], correct: 0, explanation: "Momentum is conserved; KE is not." },
+    { question: "If momentum is doubled, kinetic energy becomes:", options: ["2×", "4×", "8×", "same"], correct: 1, explanation: "KE = p²/(2m); doubling p quadruples KE." },
+    { question: "Which of the following is a conservative force?", options: ["friction", "gravity", "air resistance", "viscous drag"], correct: 1, explanation: "Gravity is conservative; the others are dissipative." },
+    { question: "A machine does 3000 J of work in 10 s. Its power is:", options: ["30 W", "300 W", "3000 W", "30000 W"], correct: 1, explanation: "P = W/t = 3000/10 = 300 W." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch5.js ===== */
+window.class11PhysicsCh5 = {
+  chapter: "Work, Energy and Power",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Work, Energy and Power, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of work is:", options: ["newton", "joule", "watt", "pascal"], correct: 1, explanation: "Joule (J) is the SI unit of work and energy; 1 J = 1 N·m." },
+      { question: "Work done is zero when the force is:", options: ["parallel to displacement", "antiparallel to displacement", "perpendicular to displacement", "along the motion"], correct: 2, explanation: "W = F·s cos θ; if θ = 90°, cos 90° = 0 → W = 0." },
+      { question: "The rate of doing work is called:", options: ["energy", "power", "momentum", "impulse"], correct: 1, explanation: "Power = work/time." },
+      { question: "The SI unit of power is:", options: ["joule", "newton", "watt", "pascal"], correct: 2, explanation: "Watt (W) = 1 J/s." },
+      { question: "The work-energy theorem states that work done by the net force equals:", options: ["change in momentum", "change in kinetic energy", "change in potential energy", "impulse"], correct: 1, explanation: "W_net = ΔK = K_f − K_i." }
+    ],
+    refreshers: [
+      { title: "Work Done by a Force", content: "Work = force × displacement × cos θ, where θ is the angle between force and displacement.\n• W = F·s cos θ = F⃗·s⃗ (dot product).\n• Unit: joule (J); 1 J = 1 N·m.\n• Work is positive if θ < 90°, negative if θ > 90°, zero if θ = 90°.\n• Work is a scalar quantity." },
+      { title: "Kinetic and Potential Energy", content: "Kinetic energy: KE = ½mv² — energy due to motion.\n• Potential energy (gravitational): PE = mgh — energy due to position.\n• Work-energy theorem: W_net = ΔKE = KE_f − KE_i.\n• Both are scalars and measured in joules." },
+      { title: "Power and Efficiency", content: "Power = rate of doing work = W/t.\n• SI unit: watt (W); 1 W = 1 J/s.\n• Power = F·v (instantaneous).\n• 1 horsepower ≈ 746 W.\n• Energy is conserved: energy can neither be created nor destroyed, only converted from one form to another." }
+    ]
+  },
+  understand: [
+    { title: "Work Done by a Constant Force", content: "Work done by a constant force F acting on a body that undergoes displacement s is W = F·s cos θ.\n• θ is the angle between F and s.\n• W = 0 if θ = 90° (e.g. centripetal force in circular motion).\n• W is negative if θ > 90° (e.g. friction opposes motion).\n• Unit: joule; dimension: [M L² T⁻²]." },
+    { title: "Work-Energy Theorem", content: "The net work done by all forces acting on a body equals the change in its kinetic energy: W_net = K_f − K_i = ½mv² − ½mu².\n• It connects work (force × displacement) with energy (½mv²).\n• Valid for constant and variable forces.\n• If W_net > 0, KE increases; if W_net < 0, KE decreases." },
+    { title: "Conservative and Non-Conservative Forces", content: "A conservative force does work independent of the path taken — it depends only on initial and final positions.\n• Examples: gravity, spring force, electrostatic force.\n• For conservative forces, a potential energy function can be defined: W = −ΔU.\n• Non-conservative forces (friction, air resistance) depend on the path.\n• Mechanical energy (KE + PE) is conserved only when conservative forces act." },
+    { title: "Conservation of Mechanical Energy", content: "If only conservative forces do work on a system, total mechanical energy (KE + PE) remains constant.\n• E = KE + PE = constant.\n• Example: a freely falling body — PE decreases by mgh while KE increases by mgh.\n• At any point: ½mv² + mgh = constant.\n• This is a direct consequence of the work-energy theorem for conservative forces." },
+    { title: "Power and Collisions", content: "Power is the rate of doing work: P = dW/dt.\n• Average power: P = W/t; instantaneous: P = F·v.\n• SI unit: watt (W); 1 kW = 1000 W.\n• Collisions: in an elastic collision, both momentum and kinetic energy are conserved.\n• In an inelastic collision, momentum is conserved but KE is not.\n• In a perfectly inelastic collision, bodies stick together and move with common velocity." }
+  ],
+  examples: [
+    { title: "Example 1: Work done by a force at an angle", steps: ["A force of 50 N acts at 60° to the horizontal, moving a body 10 m horizontally.", "W = F·s cos θ = 50 × 10 × cos 60°", "= 500 × 0.5 = 250 J."], answer: "Work = 250 J.", why: "Use W = Fs cos θ." },
+    { title: "Example 2: Work-energy theorem", steps: ["A 2 kg body moving at 4 m/s is accelerated to 8 m/s.", "K_i = ½ × 2 × 4² = 16 J; K_f = ½ × 2 × 8² = 64 J.", "W_net = K_f − K_i = 64 − 16 = 48 J."], answer: "Work done = 48 J.", why: "Net work = change in kinetic energy." },
+    { title: "Example 3: Potential energy and conservation", steps: ["A 5 kg body is dropped from height 20 m. g = 10 m/s².", "Initial PE = mgh = 5 × 10 × 20 = 1000 J; initial KE = 0.", "At ground: PE = 0, so KE = 1000 J.", "v = √(2gh) = √(2×10×20) = 20 m/s."], answer: "Speed at ground = 20 m/s.", why: "Total mechanical energy is conserved: mgh = ½mv²." },
+    { title: "Example 4: Power of a machine", steps: ["A machine does 6000 J of work in 20 s.", "P = W/t = 6000/20."], answer: "Power = 300 W.", why: "Use P = W/t." },
+    { title: "Example 5: Elastic collision (equal masses)", steps: ["A 1 kg ball moving at 6 m/s hits a stationary 1 kg ball elastically.", "For equal masses in 1-D elastic collision, velocities are exchanged.", "After collision: first ball stops (v₁ = 0), second moves at 6 m/s."], answer: "First ball stops; second moves at 6 m/s.", why: "In a 1-D elastic collision between equal masses, velocities swap." },
+    { title: "Example 6: Power from force and velocity", steps: ["A car engine applies 2000 N force at a speed of 15 m/s.", "P = F·v = 2000 × 15."], answer: "Power = 30,000 W = 30 kW.", why: "Instantaneous power P = Fv when F is along v." }
+  ],
+  practice: [
+    { question: "Work done is zero when the angle between force and displacement is:", options: ["0°", "45°", "90°", "180°"], answer: 2, diagnosis: ["At 0°, work is maximum positive.", "At 45°, work is positive.", "Correct! W = Fs cos 90° = 0.", "At 180°, work is maximum negative."], improveHint: "W = Fs cos θ; cos 90° = 0." },
+    { question: "The SI unit of power is:", options: ["joule", "newton", "watt", "pascal"], answer: 2, diagnosis: ["Joule is the unit of work/energy.", "Newton is the unit of force.", "Correct! Watt (W) = J/s.", "Pascal is the unit of pressure."], improveHint: "Power = work/time → J/s = watt." },
+    { question: "The work-energy theorem states that net work done equals:", options: ["change in momentum", "change in kinetic energy", "change in potential energy", "change in power"], answer: 1, diagnosis: ["That relates to impulse.", "Correct! W_net = ΔKE.", "That holds only for conservative forces.", "Power is the rate of work."], improveHint: "W_net = K_f − K_i." },
+    { question: "In a perfectly elastic collision:", options: ["only momentum is conserved", "only kinetic energy is conserved", "both momentum and kinetic energy are conserved", "neither is conserved"], answer: 2, diagnosis: ["That is inelastic.", "Inelastic conserves momentum, not KE.", "Correct! Both momentum and KE are conserved in elastic collisions.", "At least momentum is always conserved."], improveHint: "Elastic: KE conserved; inelastic: KE not conserved; momentum always conserved." },
+    { question: "A 2 kg body moving at 5 m/s has kinetic energy:", options: ["5 J", "10 J", "25 J", "50 J"], answer: 2, diagnosis: ["That is ½mv.", "That is mv.", "Correct! KE = ½ × 2 × 25 = 25 J.", "That is mv²."], improveHint: "KE = ½mv²." },
+    { question: "If the momentum of a body is doubled, its kinetic energy becomes:", options: ["2 times", "4 times", "8 times", "unchanged"], answer: 1, diagnosis: ["KE is proportional to p².", "Correct! KE = p²/(2m), so doubling p makes KE 4×.", "That would be for tripling.", "KE depends on v²."], improveHint: "KE = p²/(2m)." }
+  ],
+  revision: [
+    "Work W = F·s cos θ = F⃗·s⃗; unit J.",
+    "Work-energy theorem: W_net = ΔKE = ½mv² − ½mu².",
+    "KE = ½mv²; gravitational PE = mgh.",
+    "Conservative forces: gravity, spring; work independent of path.",
+    "Conservation of mechanical energy: KE + PE = constant.",
+    "Power P = W/t = F·v; SI unit watt (W).",
+    "Elastic collision: momentum and KE conserved.",
+    "Inelastic collision: momentum conserved, KE not conserved."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch7-exam.js ===== */
+window.class11PhysicsCh7Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Two masses of 2 kg and 3 kg are 1 m apart. The gravitational force between them is (G = 6.67 × 10⁻¹¹):", options: ["4 × 10⁻¹⁰ N", "4 × 10⁻¹¹ N", "6 × 10⁻¹¹ N", "2 × 10⁻¹¹ N"], correct: 0, explanation: "F = Gm₁m₂/r² = 6.67×10⁻¹¹ × 6 / 1 ≈ 4×10⁻¹⁰ N." },
+    { question: "The acceleration due to gravity at height h = R above Earth's surface is:", options: ["g/2", "g/4", "g/8", "g"], correct: 1, explanation: "g_h = g(R/(R+h))² = g(1/2)² = g/4." },
+    { question: "Escape velocity from a planet of mass M and radius R is proportional to:", options: ["√(M/R)", "√(M/R²)", "M/R", "√(R/M)"], correct: 0, explanation: "v_e = √(2GM/R) → proportional to √(M/R)." },
+    { question: "A satellite orbits at height equal to Earth's radius (r = 2R). Its orbital velocity is:", options: ["√(gR)", "√(gR/2)", "√(2gR)", "√(gR/4)"], correct: 1, explanation: "v_o = √(GM/(2R)) = √(gR/2)." },
+    { question: "The time period of a planet is 8 times that of Earth. Its orbital radius is:", options: ["2× Earth's", "4× Earth's", "8× Earth's", "16× Earth's"], correct: 1, explanation: "T² ∝ r³ → r ∝ T^(2/3) = 8^(2/3) = 4." },
+    { question: "The weight of a body at the centre of Earth is:", options: ["maximum", "zero", "half its surface weight", "same as surface weight"], correct: 1, explanation: "g = 0 at the centre, so weight = 0." },
+    { question: "Which of the following is true about gravitational force?", options: ["It can be attractive or repulsive", "It is always attractive", "It acts only between large masses", "It is a contact force"], correct: 1, explanation: "Gravitational force is always attractive and acts between all masses." },
+    { question: "Gravitational potential energy of a mass m at height h (h ≪ R) above Earth's surface is:", options: ["mgh", "−mgh", "mgR", "0"], correct: 0, explanation: "Near the surface, ΔU = mgh." }
+  ],
+  assertionReason: [
+    { assertion: "The value of g is the same for a heavy and a light body at the same place.", reason: "g = GM/R² is independent of the mass of the falling body.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "g depends only on the planet's mass and radius, not the falling object's mass." },
+    { assertion: "A satellite in orbit is in a state of apparent weightlessness.", reason: "The satellite and everything in it are in free fall towards Earth.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Everything inside is freely falling at g, so the normal reaction is zero → apparent weightlessness." },
+    { assertion: "Escape velocity does not depend on the mass of the body.", reason: "v_e = √(2GM/R) contains only the mass and radius of the planet.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The formula v_e = √(2GM/R) has no m of the projectile, so it is independent of the body's mass." }
+  ],
+  shortAnswers: [
+    { question: "State Newton's universal law of gravitation.", answer: "Every particle attracts every other particle with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between them. F = G m₁m₂/r²." },
+    { question: "Define escape velocity and write its formula.", answer: "Escape velocity is the minimum speed needed for a body to escape from a planet's gravitational field (to infinity). v_e = √(2GM/R) = √(2gR)." },
+    { question: "State Kepler's third law.", answer: "The square of the orbital period of a planet is proportional to the cube of the semi-major axis of its orbit: T² ∝ r³." }
+  ],
+  longAnswers: [
+    { question: "Derive the expression for the acceleration due to gravity at a height h above Earth's surface.", answer: "At height h above the surface, the distance from the centre is R + h. The gravitational force on mass m is F = GMm/(R+h)². Since F = mg_h, we get g_h = GM/(R+h)². Using g = GM/R², g_h = g R²/(R+h)² = g/(1 + h/R)². For h ≪ R, expanding: g_h ≈ g(1 − 2h/R).", markingPoints: ["Writes F = GMm/(R+h)²", "Equates F = mg_h", "Expresses g_h in terms of g", "Uses binomial approximation for h ≪ R"] },
+    { question: "Define escape velocity and derive its expression.", answer: "Escape velocity is the minimum speed with which a body must be projected from the surface of a planet so that it just escapes its gravitational field (reaches infinity with zero velocity).\nBy conservation of energy: initial KE + PE = final KE + PE at infinity. ½mv_e² − GMm/R = 0 + 0 → v_e² = 2GM/R → v_e = √(2GM/R) = √(2gR).", markingPoints: ["Defines escape velocity", "Applies energy conservation", "Sets final KE and PE zero at infinity", "Derives v_e = √(2GM/R)"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch7-exam2.js ===== */
+window.class11PhysicsCh7Exam2 = {
+  mcqs: [
+    { question: "The gravitational force between two bodies is inversely proportional to:", options: ["r", "r²", "r³", "√r"], correct: 1, explanation: "F ∝ 1/r² (inverse-square law)." },
+    { question: "The acceleration due to gravity on the Moon is about 1/6 of that on Earth. If your mass on Earth is 60 kg, your weight on the Moon is (g_E = 9.8 m/s²):", options: ["98 N", "60 N", "588 N", "10 N"], correct: 0, explanation: "W_M = m(g_E/6) = 60×9.8/6 ≈ 98 N." },
+    { question: "The period of a satellite in orbit of radius r is T. If the radius is made 4 times, the new period is:", options: ["2T", "4T", "8T", "16T"], correct: 2, explanation: "T ∝ r^(3/2); 4^(3/2) = 8 → T_new = 8T." },
+    { question: "The escape velocity from a planet of mass 8M and radius 2R is:", options: ["same as Earth", "2× Earth's", "4× Earth's", "half Earth's"], correct: 1, explanation: "v_e ∝ √(M/R) → √(8/2) = √4 = 2× Earth's." },
+    { question: "For a satellite in orbit, the centripetal force is provided by:", options: ["gravitational force", "friction", "tension", "normal reaction"], correct: 0, explanation: "Gravitational attraction provides the centripetal force for orbiting satellites." },
+    { question: "The gravitational potential at a distance r from a point mass M is:", options: ["−GM/r", "GM/r", "−GM/r²", "GM/r²"], correct: 0, explanation: "V = −GM/r (zero at infinity)." },
+    { question: "If the distance between two masses is doubled, the gravitational force becomes:", options: ["half", "quarter", "double", "four times"], correct: 1, explanation: "F ∝ 1/r² → doubling r makes F one-quarter." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch7-exam3.js ===== */
+window.class11PhysicsCh7Exam3 = {
+  assertionReason: [
+    { assertion: "The gravitational force is the weakest fundamental force but dominates astronomical scales.", reason: "It is always attractive and acts over very large distances without being screened.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Because gravity is always attractive and long-range, it dominates on astronomical scales even though it is weak locally." },
+    { assertion: "The acceleration due to gravity decreases with depth inside Earth.", reason: "Only the mass of the sphere of radius (R − d) contributes to g at depth d.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "By the shell theorem, only the inner mass contributes, giving g_d = g(1 − d/R)." },
+    { assertion: "Kepler's second law is a consequence of conservation of angular momentum.", reason: "The gravitational force is a central force, so torque about the Sun is zero.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Central force → zero torque → L constant → areal velocity constant (Kepler's second law)." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch7-exam4.js ===== */
+window.class11PhysicsCh7Exam4 = {
+  shortAnswers: [
+    { question: "Why is the acceleration due to gravity zero at the centre of Earth?", answer: "At the centre, the gravitational forces from all parts of Earth cancel by symmetry; also g_d = g(1 − d/R) = 0 when d = R." },
+    { question: "Define orbital velocity. Give its expression for a satellite near Earth's surface.", answer: "Orbital velocity is the speed required for a satellite to stay in a stable orbit. Near Earth's surface: v_o = √(GM/R) = √(gR) ≈ 7.9 km/s." },
+    { question: "State Kepler's second law of planetary motion.", answer: "The line joining a planet to the Sun sweeps out equal areas in equal intervals of time — i.e. the areal velocity of a planet is constant." }
+  ],
+  longAnswers: [
+    { question: "Derive the expression for the orbital velocity and time period of a satellite orbiting Earth at radius r.", answer: "For a satellite of mass m in circular orbit of radius r around Earth (mass M): gravitational force provides centripetal force: GMm/r² = mv_o²/r → v_o² = GM/r → v_o = √(GM/r).\nTime period T = 2πr/v_o = 2πr / √(GM/r) = 2π √(r³/GM).\nFor a near-Earth orbit (r ≈ R): v_o = √(gR) ≈ 7.9 km/s and T = 2π√(R/g) ≈ 84 min.", markingPoints: ["Equates gravitational force to centripetal force", "Derives v_o = √(GM/r)", "Derives T = 2π√(r³/GM)", "Gives near-Earth values"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch7-mock.js ===== */
+window.class11PhysicsCh7Mock = {
+  title: "Mock Test — Gravitation",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The SI unit of G is:", options: ["N·m²/kg²", "N·m/kg", "N/kg²", "N·m²/kg"], correct: 0, explanation: "G has units N·m²/kg²." },
+    { question: "Acceleration due to gravity on Earth's surface is about:", options: ["9.8 m/s²", "1.6 m/s²", "98 m/s²", "0"], correct: 0, explanation: "g ≈ 9.8 m/s² near Earth's surface." },
+    { question: "Escape velocity from Earth is approximately:", options: ["11.2 km/s", "7.9 km/s", "3 km/s", "30 km/s"], correct: 0, explanation: "v_e ≈ 11.2 km/s." },
+    { question: "Kepler's third law states that T² ∝:", options: ["r", "r²", "r³", "1/r"], correct: 2, explanation: "T² ∝ r³." },
+    { question: "Gravitational potential energy of two masses is zero at:", options: ["r = 0", "r = R", "r = infinity", "r = 2R"], correct: 2, explanation: "U = −Gm₁m₂/r → 0 as r → ∞." },
+    { question: "Orbital velocity of a near-Earth satellite is about:", options: ["7.9 km/s", "11.2 km/s", "3 km/s", "1 km/s"], correct: 0, explanation: "v_o ≈ 7.9 km/s near Earth's surface." },
+    { question: "The acceleration due to gravity at the centre of Earth is:", options: ["g", "0", "2g", "g/2"], correct: 1, explanation: "g = 0 at the centre of Earth." },
+    { question: "Kepler's second law is a consequence of conservation of:", options: ["energy", "linear momentum", "angular momentum", "mass"], correct: 2, explanation: "Equal areas in equal times → constant angular momentum." },
+    { question: "A geostationary satellite has a time period of:", options: ["1 hour", "12 hours", "24 hours", "365 days"], correct: 2, explanation: "Geostationary satellites orbit with T = 24 h." },
+    { question: "If mass of Earth were doubled and radius halved, g would become:", options: ["same", "2×", "4×", "8×"], correct: 3, explanation: "g ∝ M/R² → (2)/(1/4) = 8×." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch7.js ===== */
+window.class11PhysicsCh7 = {
+  chapter: "Gravitation",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Gravitation, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of gravitational constant G is:", options: ["N·m²/kg²", "N·m/kg²", "N·kg²/m²", "N/m²"], correct: 0, explanation: "From F = Gm₁m₂/r², G = Fr²/(m₁m₂) → unit N·m²/kg²." },
+      { question: "The value of acceleration due to gravity on Earth's surface is approximately:", options: ["9.8 m/s²", "1.6 m/s²", "98 m/s²", "0.98 m/s²"], correct: 0, explanation: "g ≈ 9.8 m/s² near Earth's surface." },
+      { question: "The gravitational force between two masses is:", options: ["attractive only", "repulsive only", "both attractive and repulsive", "zero"], correct: 0, explanation: "Gravity is always attractive." },
+      { question: "Escape velocity from Earth is approximately:", options: ["11.2 km/s", "7.9 km/s", "3.0 km/s", "2.4 km/s"], correct: 0, explanation: "v_e = √(2GM/R) ≈ 11.2 km/s for Earth." },
+      { question: "Kepler's third law states that T² is proportional to:", options: ["r", "r²", "r³", "1/r"], correct: 2, explanation: "Kepler's third law: T² ∝ r³ (law of periods)." }
+    ],
+    refreshers: [
+      { title: "Newton's Law of Gravitation", content: "Every particle attracts every other particle with a force proportional to the product of their masses and inversely proportional to the square of the distance between them.\n• F = G m₁m₂ / r².\n• G = 6.67 × 10⁻¹¹ N·m²/kg² (universal gravitational constant).\n• The force is always attractive and acts along the line joining the two masses." },
+      { title: "Acceleration Due to Gravity (g)", content: "g = GM/R² on the surface of a planet.\n• g = 9.8 m/s² on Earth.\n• Variation with height h: g_h = g(1 − 2h/R) for h ≪ R.\n• Variation with depth d: g_d = g(1 − d/R).\n• g is independent of the mass of the falling body." },
+      { title: "Kepler's Laws of Planetary Motion", content: "1. Law of orbits: planets move in elliptical orbits with the Sun at one focus.\n• 2. Law of areas: the line joining a planet to the Sun sweeps equal areas in equal times (areal velocity is constant).\n• 3. Law of periods: T² ∝ r³, i.e. the square of the orbital period is proportional to the cube of the semi-major axis." }
+    ]
+  },
+  understand: [
+    { title: "Universal Law of Gravitation", content: "Newton's universal law of gravitation: F = G m₁m₂ / r².\n• G is the universal gravitational constant: 6.67 × 10⁻¹¹ N·m²/kg².\n• The force is mutual — both masses attract each other with equal and opposite forces.\n• It is a central force and a conservative force.\n• It is the weakest of the four fundamental forces but dominates on astronomical scales." },
+    { title: "Acceleration Due to Gravity and Its Variation", content: "g = GM/R² at the surface of a planet.\n• Earth: g ≈ 9.8 m/s².\n• Above the surface (height h ≪ R): g_h ≈ g(1 − 2h/R).\n• Below the surface (depth d): g_d = g(1 − d/R).\n• At the centre of Earth: g = 0.\n• g is independent of the mass of the object — all bodies fall with the same acceleration in vacuum." },
+    { title: "Gravitational Potential Energy and Escape Velocity", content: "Gravitational PE of two masses: U = −Gm₁m₂/r (zero at infinity).\n• Near Earth's surface: PE = mgh (for h ≪ R).\n• Escape velocity: minimum speed needed to escape Earth's gravity: v_e = √(2GM/R) = √(2gR) ≈ 11.2 km/s.\n• Escape velocity is independent of the mass and direction of projection of the body." },
+    { title: "Kepler's Laws and Planetary Motion", content: "1. Law of orbits: every planet moves in an ellipse with the Sun at one focus.\n• 2. Law of areas: the radius vector from Sun to planet sweeps equal areas in equal intervals of time (consequence of conservation of angular momentum).\n• 3. Law of periods: T² ∝ a³, where a is the semi-major axis.\n• For circular orbits: T² = (4π²/GM) r³." },
+    { title: "Satellites and Orbital Velocity", content: "Orbital velocity of a satellite: v_o = √(GM/r) = √(gR²/r).\n• For a satellite near Earth's surface (r ≈ R): v_o ≈ 7.9 km/s.\n• Time period: T = 2π√(r³/GM).\n• A geostationary satellite has T = 24 h and orbits above the equator at height ≈ 36,000 km.\n• Weightlessness in a satellite: apparent weight is zero because the satellite and astronaut are in free fall together." }
+  ],
+  examples: [
+    { title: "Example 1: Gravitational force between two masses", steps: ["Two masses of 10 kg and 20 kg are 2 m apart. G = 6.67 × 10⁻¹¹ N·m²/kg².", "F = G m₁m₂ / r² = (6.67 × 10⁻¹¹ × 10 × 20) / 4", "= (6.67 × 10⁻¹¹ × 200) / 4 = 6.67 × 10⁻¹¹ × 50", "= 3.335 × 10⁻⁹ N."], answer: "F ≈ 3.34 × 10⁻⁹ N.", why: "Use F = Gm₁m₂/r² with masses in kg and distance in m." },
+    { title: "Example 2: Acceleration due to gravity on another planet", steps: ["A planet has mass 4 times Earth's mass and radius 2 times Earth's radius. g_E = 9.8 m/s².", "g_p = G M_p / R_p² = G (4M_E) / (2R_E)² = (4/4) × GM_E/R_E² = g_E.", "So g_p = 9.8 m/s²."], answer: "g on the planet = 9.8 m/s².", why: "Use g = GM/R² and substitute the ratios of mass and radius." },
+    { title: "Example 3: Escape velocity", steps: ["For Earth, M = 6 × 10²⁴ kg, R = 6.4 × 10⁶ m, G = 6.67 × 10⁻¹¹ N·m²/kg².", "v_e = √(2GM/R) = √(2 × 6.67×10⁻¹¹ × 6×10²⁴ / 6.4×10⁶)", "= √(2 × 6.67 × 6 / 6.4 × 10⁷) ≈ 1.12 × 10⁴ m/s."], answer: "v_e ≈ 11.2 km/s.", why: "Use v_e = √(2GM/R)." },
+    { title: "Example 4: Orbital velocity of a satellite", steps: ["A satellite orbits at radius r = 2R from Earth's centre. gR² = 6.4 × 10⁷ m²/s² approx? Use v_o = √(GM/r).", "v_o = √(GM/(2R)) = √(gR/2) where gR = 9.8 × 6.4×10⁶ ≈ 6.27×10⁷.", "v_o = √(6.27×10⁷ / 2) ≈ √(3.135×10⁷) ≈ 5.6 × 10³ m/s."], answer: "v_o ≈ 5.6 km/s.", why: "Use v_o = √(GM/r); for r = 2R, v_o is √2 times smaller than near-Earth orbital speed." },
+    { title: "Example 5: Kepler's third law", steps: ["A planet orbits the Sun with orbital radius 4 times that of Earth. T_E = 1 year.", "T² ∝ r³ → T_p² / T_E² = (r_p/r_E)³ = 4³ = 64.", "T_p = 8 T_E = 8 years."], answer: "T_p = 8 years.", why: "Use T² ∝ r³ (Kepler's third law)." },
+    { title: "Example 6: Gravitational potential energy", steps: ["Find PE of a 5 kg mass at height R above Earth's surface (R = Earth's radius).", "Distance from centre = 2R. U = −GMm/(2R).", "Using GM = gR²: U = −gR²m/(2R) = −½mgR."], answer: "U = −½mgR.", why: "Use U = −GMm/r with r = R + h = 2R." }
+  ],
+  practice: [
+    { question: "The SI unit of gravitational constant G is:", options: ["N·m²/kg²", "N·m/kg²", "N·kg²/m²", "N/m²"], answer: 0, diagnosis: ["That is missing a factor.", "Check the dimensions from F = Gm₁m₂/r².", "Correct! G has units N·m²/kg².", "That is pressure."], improveHint: "From F = Gm₁m₂/r², G = Fr²/(m₁m₂) → N·m²/kg²." },
+    { question: "The value of acceleration due to gravity at the centre of Earth is:", options: ["9.8 m/s²", "0", "infinite", "1.6 m/s²"], answer: 1, diagnosis: ["That is the surface value.", "Correct! At the centre, g = 0.", "g is finite everywhere.", "That is the value on the Moon."], improveHint: "g_d = g(1 − d/R); at d = R (centre), g = 0." },
+    { question: "Escape velocity from Earth is independent of:", options: ["mass of the body", "mass of Earth", "radius of Earth", "G"], answer: 0, diagnosis: ["Correct! v_e = √(2GM/R) does not contain the body's mass.", "It depends on Earth's mass.", "It depends on Earth's radius.", "It depends on G."], improveHint: "v_e = √(2GM/R) — only Earth's M and R matter, not the object's mass." },
+    { question: "Kepler's second law (law of areas) is a consequence of:", options: ["conservation of energy", "conservation of linear momentum", "conservation of angular momentum", "conservation of mass"], answer: 2, diagnosis: ["Energy conservation relates to Kepler's orbit shape, not area speed.", "Linear momentum is not conserved because the force is central.", "Correct! Equal areas in equal times → constant angular momentum.", "Mass conservation is unrelated."], improveHint: "Areal velocity = L/(2m) = constant when no external torque acts." },
+    { question: "The time period of a satellite close to Earth's surface is about:", options: ["24 hours", "84 minutes", "1 hour", "12 hours"], answer: 1, diagnosis: ["That is a geostationary satellite's period.", "Correct! T ≈ 84 minutes for a near-Earth orbit.", "Too short.", "Too long."], improveHint: "T = 2π√(R/g) ≈ 84 min for a near-Earth satellite." },
+    { question: "Gravitational potential energy of two masses is taken as zero at:", options: ["Earth's surface", "the centre of Earth", "infinity", "the Moon"], answer: 2, diagnosis: ["That is a convenient reference only for mgh.", "PE is not zero at the centre of Earth.", "Correct! By convention, gravitational PE is zero at infinite separation.", "Not a standard reference."], improveHint: "U = −Gm₁m₂/r, which tends to zero as r → ∞." }
+  ],
+  revision: [
+    "Newton's law: F = Gm₁m₂/r²; G = 6.67 × 10⁻¹¹ N·m²/kg².",
+    "g = GM/R²; Earth surface g ≈ 9.8 m/s².",
+    "Variation: g_h ≈ g(1 − 2h/R); g_d = g(1 − d/R); g = 0 at Earth's centre.",
+    "Gravitational PE: U = −Gm₁m₂/r (zero at infinity).",
+    "Escape velocity: v_e = √(2GM/R) ≈ 11.2 km/s for Earth.",
+    "Kepler's laws: ellipse; equal areas in equal times; T² ∝ r³.",
+    "Orbital velocity: v_o = √(GM/r) ≈ 7.9 km/s near Earth.",
+    "Geostationary satellite: T = 24 h, height ≈ 36,000 km, above equator."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch8-exam.js ===== */
+window.class11PhysicsCh8Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A wire of cross-section 4 × 10⁻⁶ m² is subjected to a force of 200 N. The stress is:", options: ["5 × 10⁷ Pa", "5 × 10⁸ Pa", "2 × 10⁷ Pa", "8 × 10⁻⁴ Pa"], correct: 0, explanation: "Stress = F/A = 200/(4×10⁻⁶) = 5×10⁷ Pa." },
+    { question: "A wire of length 1 m and area 1 × 10⁻⁶ m² extends by 0.5 mm under a load of 50 N. Young's modulus is:", options: ["1 × 10¹¹ Pa", "2 × 10¹¹ Pa", "5 × 10¹⁰ Pa", "1 × 10⁹ Pa"], correct: 0, explanation: "Y = FL/(AΔL) = (50×1)/(1×10⁻⁶×0.5×10⁻³) = 50/0.5×10⁻⁹ = 1×10¹¹ Pa." },
+    { question: "Which of the following is more elastic?", options: ["steel", "rubber", "water", "air"], correct: 0, explanation: "Steel has larger Young's modulus than rubber, so it is more elastic (more resistant to deformation)." },
+    { question: "If the volume of a material decreases by 0.2% under a pressure of 4 × 10⁵ Pa, its bulk modulus is:", options: ["2 × 10⁸ Pa", "8 × 10⁷ Pa", "2 × 10⁷ Pa", "4 × 10⁵ Pa"], correct: 0, explanation: "B = ΔP/(ΔV/V) = 4×10⁵/(0.2/100) = 4×10⁵/2×10⁻³ = 2×10⁸ Pa." },
+    { question: "The energy stored in a wire of stiffness 1000 N/m stretched by 2 cm is:", options: ["0.2 J", "0.4 J", "0.1 J", "2 J"], correct: 0, explanation: "U = ½k(ΔL)² = ½×1000×(0.02)² = 500×4×10⁻⁴ = 0.2 J." },
+    { question: "Poisson's ratio for most materials lies between:", options: ["0 and 0.5", "0.5 and 1", "1 and 2", "−1 and 0"], correct: 0, explanation: "Theoretical range is −1 to 0.5; for most solids it lies between 0 and 0.5." },
+    { question: "The stress–strain curve becomes non-linear beyond:", options: ["origin", "proportional limit", "fracture point", "yield point"], correct: 1, explanation: "Hooke's law holds up to the proportional limit; beyond it the curve is non-linear." },
+    { question: "A material with large Young's modulus is:", options: ["easily stretched", "very stiff", "very soft", "a liquid"], correct: 1, explanation: "Large Y means high stiffness — large stress needed for small strain." }
+  ],
+  assertionReason: [
+    { assertion: "Steel is more elastic than rubber.", reason: "Steel has a larger Young's modulus than rubber.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "More elastic means larger modulus; steel has larger Y than rubber, so the reason explains the assertion." },
+    { assertion: "Liquids cannot sustain shear stress.", reason: "Liquids have zero shear modulus.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "G = 0 for liquids, so they cannot resist shear stress." },
+    { assertion: "The elastic potential energy stored in a stretched wire is ½k(ΔL)².", reason: "Work done against the restoring force is stored as elastic PE.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Work done in stretching = average force × extension = ½k(ΔL)², stored as elastic PE." }
+  ],
+  shortAnswers: [
+    { question: "Define stress and strain with their SI units.", answer: "Stress is the internal restoring force per unit area: σ = F/A, SI unit N/m² (Pa). Strain is the fractional deformation: ΔL/L, which is dimensionless." },
+    { question: "State Hooke's law.", answer: "Within the elastic limit, the stress applied to a body is directly proportional to the strain produced: stress ∝ strain, or stress = E × strain." },
+    { question: "Why are gases less elastic than solids?", answer: "Gases have very small bulk modulus compared to solids and zero shear modulus, so they deform much more easily under the same stress — hence less elastic." }
+  ],
+  longAnswers: [
+    { question: "Draw and explain the stress–strain curve for a ductile material.", answer: "Plot stress (y-axis) vs strain (x-axis).\n(1) From O to A: straight line — proportional limit; Hooke's law holds, slope = Young's modulus.\n(2) A to B: elastic limit — beyond A, strain increases faster than stress but body still returns to original shape.\n(3) B to C: yield point/plastic region — permanent deformation begins.\n(4) C to D: strain hardening — material withstands more stress.\n(5) D: fracture point — the material breaks.\nArea under the curve up to the fracture gives the energy absorbed per unit volume (toughness).", markingPoints: ["Axes labelled stress and strain", "Proportional limit and elastic limit marked", "Yield point and plastic region explained", "Fracture point and toughness mentioned"] },
+    { question: "Derive the expression for elastic potential energy stored in a stretched wire.", answer: "Let a wire of length L, area A, Young's modulus Y be stretched by ΔL under force F. Within elastic limit, F = (YA/L) ΔL = k ΔL.\nWork done in stretching from 0 to ΔL is the area under the F–ΔL graph: W = ½ F ΔL = ½ k (ΔL)².\nSubstituting F = YA ΔL/L: W = ½ (YA/L) (ΔL)² = ½ × stress × strain × volume.\nEnergy density u = W/volume = ½ × stress × strain = ½ Y (strain)².", markingPoints: ["F = kΔL within elastic limit", "Work = area under F–ΔL = ½FΔL", "Substitutes F in terms of Y, A, L", "Gets energy density ½ stress × strain"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch8-exam2.js ===== */
+window.class11PhysicsCh8Exam2 = {
+  mcqs: [
+    { question: "A wire stretches by 1 mm under a load. If the load is doubled, the extension becomes:", options: ["0.5 mm", "1 mm", "2 mm", "4 mm"], correct: 2, explanation: "Within elastic limit, ΔL ∝ F; doubling F doubles ΔL to 2 mm." },
+    { question: "The SI unit of compressibility is:", options: ["Pa", "Pa⁻¹", "N/m", "J"], correct: 1, explanation: "Compressibility k = 1/B → unit Pa⁻¹." },
+    { question: "A material has Y = 2 × 10¹¹ Pa and is subjected to a strain of 10⁻³. The stress is:", options: ["2 × 10⁸ Pa", "2 × 10¹⁴ Pa", "2 × 10⁻¹⁴ Pa", "2 × 10⁵ Pa"], correct: 0, explanation: "stress = Y × strain = 2×10¹¹ × 10⁻³ = 2×10⁸ Pa." },
+    { question: "A wire of radius r and length L is stretched by force F. If radius is doubled (same F, L, material), extension becomes:", options: ["same", "half", "one-quarter", "four times"], correct: 2, explanation: "ΔL = FL/(AY) and A ∝ r²; doubling r makes A 4×, so ΔL becomes ¼." },
+    { question: "Which is true for an elastomer like rubber?", options: ["obeys Hooke's law up to fracture", "shows large elastic range and hysteresis", "has very high Young's modulus", "cannot be stretched"], correct: 1, explanation: "Elastomers like rubber show large elastic deformation and elastic hysteresis." },
+    { question: "The area under the stress–strain curve up to the fracture point represents:", options: ["Young's modulus", "toughness (energy per unit volume)", "bulk modulus", "Poisson's ratio"], correct: 1, explanation: "Area under stress–strain curve = energy absorbed per unit volume = toughness." },
+    { question: "If a wire is stretched by 0.1% and its lateral strain is 0.025%, Poisson's ratio is:", options: ["0.25", "0.4", "4", "0.5"], correct: 0, explanation: "σ = lateral/longitudinal strain = 0.025/0.1 = 0.25." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch8-exam3.js ===== */
+window.class11PhysicsCh8Exam3 = {
+  assertionReason: [
+    { assertion: "A wire can be stretched beyond its elastic limit without breaking.", reason: "Beyond the elastic limit the material undergoes plastic deformation and does not return to its original length.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Beyond the elastic limit, plastic deformation occurs, so it stretches permanently — hence the assertion is true and the reason explains why." },
+    { assertion: "The modulus of elasticity has the same unit as stress.", reason: "Modulus = stress/strain and strain is dimensionless.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Since strain has no unit, modulus has the same unit as stress — the reason correctly explains the assertion." },
+    { assertion: "A hollow shaft is stronger than a solid shaft of the same mass and material.", reason: "For the same mass, a hollow shaft has a larger radius and hence greater moment of inertia.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "A hollow shaft distributes mass farther from the axis, giving greater resistance to twisting/bending." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch8-exam4.js ===== */
+window.class11PhysicsCh8Exam4 = {
+  shortAnswers: [
+    { question: "Distinguish between stress and strain.", answer: "Stress is the internal restoring force per unit area (N/m², Pa), while strain is the fractional deformation produced (dimensionless). Stress causes strain; the ratio is the modulus of elasticity." },
+    { question: "What is Poisson's ratio? Give its theoretical range.", answer: "Poisson's ratio is the ratio of lateral strain to longitudinal strain: σ = lateral strain / longitudinal strain. Theoretical range: −1 to 0.5; for most materials it is between 0 and 0.5." },
+    { question: "Define bulk modulus and compressibility.", answer: "Bulk modulus B = −ΔP/(ΔV/V): ratio of pressure change to fractional volume change. Compressibility k = 1/B is the reciprocal of bulk modulus." }
+  ],
+  longAnswers: [
+    { question: "Explain the terms: elastic limit, yield point, plastic deformation, and fracture point using a stress–strain graph.", answer: "1. Proportional limit: the straight-line part where Hooke's law holds (stress ∝ strain). 2. Elastic limit: the maximum stress up to which the body returns to its original shape when the load is removed. 3. Yield point: the stress at which the material begins to undergo plastic deformation (permanent change of shape). 4. Plastic region: beyond yield point, deformation increases rapidly for small increase in stress. 5. Fracture point: the maximum stress the material can withstand before it breaks. The area under the curve gives the energy absorbed per unit volume (toughness).", markingPoints: ["Mentions proportional limit with Hooke's law", "Defines elastic limit", "Defines yield point and plastic region", "Mentions fracture point and area under curve"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch8-mock.js ===== */
+window.class11PhysicsCh8Mock = {
+  title: "Mock Test — Mechanical Properties of Solids",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The SI unit of stress is:", options: ["N", "N/m²", "J", "W"], correct: 1, explanation: "Stress = F/A → N/m² (Pa)." },
+    { question: "Strain is:", options: ["a vector", "dimensionless", "a unit", "a force"], correct: 1, explanation: "Strain = ΔL/L → dimensionless." },
+    { question: "Hooke's law states that within the elastic limit, stress is proportional to:", options: ["volume", "strain", "time", "area"], correct: 1, explanation: "stress ∝ strain." },
+    { question: "Young's modulus is:", options: ["stress × strain", "stress/strain", "strain/stress", "force/area"], correct: 1, explanation: "Y = longitudinal stress / longitudinal strain." },
+    { question: "A wire of length 2 m and area 2 × 10⁻⁶ m² stretches by 2 mm under 200 N force. Y is:", options: ["1 × 10¹¹ Pa", "2 × 10¹¹ Pa", "4 × 10¹¹ Pa", "2 × 10⁹ Pa"], correct: 0, explanation: "Y = FL/(AΔL) = (200×2)/(2×10⁻⁶×2×10⁻³) = 400/4×10⁻⁹ = 1×10¹¹ Pa." },
+    { question: "Bulk modulus is defined as:", options: ["−ΔP/(ΔV/V)", "ΔV/V / ΔP", "F/A", "stress/strain in shear"], correct: 0, explanation: "B = −ΔP/(ΔV/V)." },
+    { question: "For liquids, the shear modulus is:", options: ["very high", "zero", "negative", "infinite"], correct: 1, explanation: "Liquids cannot resist shear stress, so G = 0." },
+    { question: "The energy density of a strained wire is:", options: ["stress × strain", "½ stress × strain", "2 stress × strain", "stress/strain"], correct: 1, explanation: "u = ½ × stress × strain." },
+    { question: "Poisson's ratio is the ratio of:", options: ["longitudinal strain to lateral strain", "lateral strain to longitudinal strain", "stress to strain", "strain to stress"], correct: 1, explanation: "σ = lateral strain / longitudinal strain." },
+    { question: "A steel wire and a rubber wire of same dimensions are stretched by the same force. Which stretches more?", options: ["steel", "rubber", "both equally", "neither"], correct: 1, explanation: "Rubber has much smaller Young's modulus than steel, so it stretches more." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch8.js ===== */
+window.class11PhysicsCh8 = {
+  chapter: "Mechanical Properties of Solids",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Mechanical Properties of Solids, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of stress is:", options: ["joule", "newton", "pascal", "watt"], correct: 2, explanation: "Stress = force/area → N/m² = pascal (Pa)." },
+      { question: "Strain is a:", options: ["vector quantity", "dimensionless quantity", "unit", "force"], correct: 1, explanation: "Strain is a ratio of lengths → dimensionless, no unit." },
+      { question: "Hooke's law states that stress is proportional to:", options: ["volume", "strain", "temperature", "mass"], correct: 1, explanation: "Within elastic limit, stress ∝ strain." },
+      { question: "The modulus of elasticity is defined as:", options: ["stress × strain", "stress / strain", "strain / stress", "stress + strain"], correct: 1, explanation: "Modulus = stress/strain." },
+      { question: "The SI unit of Young's modulus is:", options: ["N", "N/m", "N/m²", "m"], correct: 2, explanation: "Young's modulus = stress/strain → N/m² (Pa)." }
+    ],
+    refreshers: [
+      { title: "Stress and Strain", content: "Stress = internal restoring force per unit area = F/A. Unit: N/m² or pascal (Pa).\n• Strain = change in dimension / original dimension (dimensionless).\n• Types of stress: tensile, compressive, shearing, hydraulic.\n• Types of strain: longitudinal, shear, volumetric." },
+      { title: "Hooke's Law and Modulus of Elasticity", content: "Within the elastic limit, stress ∝ strain: stress = E × strain.\n• E is the modulus of elasticity.\n• Young's modulus Y = longitudinal stress / longitudinal strain.\n• Bulk modulus B = normal stress / volumetric strain.\n• Shear modulus G = shear stress / shear strain.\n• Unit of all moduli: N/m² (Pa)." },
+      { title: "Elastic Potential Energy", content: "When a wire is stretched, work done is stored as elastic potential energy.\n• Energy density u = ½ × stress × strain = ½ E (strain)².\n• Total energy U = ½ F ΔL = ½ k (ΔL)².\n• For a stretched wire: U = ½ × (Y A / L) × (ΔL)².\n• Elastic after-effect: delay in regaining original shape after removing load." }
+    ]
+  },
+  understand: [
+    { title: "Stress and Strain", content: "Stress is the internal restoring force per unit area set up inside a body when deformed: σ = F/A.\n• Unit: N/m² or Pa.\n• Longitudinal stress: force perpendicular to cross-section; can be tensile (stretching) or compressive (compressing).\n• Shear stress: force parallel to cross-section.\n• Volumetric stress: uniform pressure changing volume.\n• Strain is the fractional deformation: longitudinal strain = ΔL/L; shear strain = θ; volumetric strain = ΔV/V." },
+    { title: "Hooke's Law and Young's Modulus", content: "Hooke's law: within the elastic limit, stress is directly proportional to strain.\n• Young's modulus Y = (F/A) / (ΔL/L) = FL / (A ΔL).\n• Unit: N/m² (Pa).\n• Y is a measure of stiffness: larger Y → stiffer material (steel > rubber).\n• Young's modulus applies to longitudinal (tensile/compressive) deformation of solids." },
+    { title: "Bulk Modulus and Shear Modulus", content: "Bulk modulus B = − (ΔP) / (ΔV/V).\n• Negative sign shows volume decreases with pressure increase.\n• Compressibility k = 1/B.\n• Shear modulus (modulus of rigidity) G = shear stress / shear strain.\n• For solids, B and G are positive; for liquids and gases, G = 0 (they cannot sustain shear).\n• Poisson's ratio σ = lateral strain / longitudinal strain (theoretical range −1 to 0.5)." },
+    { title: "Stress–Strain Curve and Elastic Hysteresis", content: "A stress–strain graph shows: proportional limit (Hooke's law holds), elastic limit (permanent deformation begins), yield point, and fracture point.\n• Within elastic limit, the body returns to original shape.\n• Beyond elastic limit, permanent (plastic) deformation occurs.\n• Elastomers (e.g. rubber) show a large elastic range and hysteresis.\n• Area under stress–strain curve = energy stored per unit volume." },
+    { title: "Elastic Potential Energy and Applications", content: "Work done in stretching a wire is stored as elastic PE: U = ½ F ΔL = ½ k(ΔL)².\n• Energy density u = ½ stress × strain = ½ Y (strain)².\n• Applications: bridges and cranes use materials with high Y; rubber used where large elastic deformation is needed; beams designed to minimise bending.\n• Elastic after-effect: material regains shape slowly after removing load." }
+  ],
+  examples: [
+    { title: "Example 1: Stress in a wire", steps: ["A force of 100 N is applied to a wire of cross-sectional area 2 × 10⁻⁶ m².", "Stress = F/A = 100 / (2 × 10⁻⁶)", "= 5 × 10⁷ N/m²."], answer: "Stress = 5 × 10⁷ Pa.", why: "Use σ = F/A." },
+    { title: "Example 2: Young's modulus", steps: ["A wire of length 2 m and area 1 × 10⁻⁶ m² stretches by 1 mm under a force of 100 N.", "Y = FL / (A ΔL) = (100 × 2) / (1×10⁻⁶ × 1×10⁻³)", "= 200 / 1×10⁻⁹ = 2 × 10¹¹ N/m²."], answer: "Y = 2 × 10¹¹ Pa.", why: "Use Y = FL/(AΔL)." },
+    { title: "Example 3: Bulk modulus", steps: ["A liquid's volume decreases by 0.1% when pressure increases by 2 × 10⁵ Pa.", "B = ΔP / (ΔV/V) = (2 × 10⁵) / (0.1/100)", "= 2 × 10⁵ / 10⁻³ = 2 × 10⁸ Pa."], answer: "B = 2 × 10⁸ Pa.", why: "Use B = ΔP/(ΔV/V)." },
+    { title: "Example 4: Elastic potential energy", steps: ["A wire of stiffness k = 2000 N/m is stretched by 0.01 m.", "U = ½ k (ΔL)² = ½ × 2000 × (0.01)²", "= 1000 × 10⁻⁴ = 0.1 J."], answer: "U = 0.1 J.", why: "Use U = ½k(ΔL)²." },
+    { title: "Example 5: Energy density", steps: ["Stress = 4 × 10⁷ Pa, strain = 2 × 10⁻³.", "u = ½ × stress × strain = ½ × 4×10⁷ × 2×10⁻³", "= 4 × 10⁴ J/m³."], answer: "Energy density = 4 × 10⁴ J/m³.", why: "Use u = ½ stress × strain." },
+    { title: "Example 6: Poisson's ratio", steps: ["A wire's length increases by 0.2% and its diameter decreases by 0.05%.", "Lateral strain = 0.05/100 = 5 × 10⁻⁴; longitudinal strain = 0.2/100 = 2 × 10⁻³.", "Poisson's ratio σ = lateral strain / longitudinal strain = (5×10⁻⁴)/(2×10⁻³) = 0.25."], answer: "σ = 0.25.", why: "Use σ = lateral strain / longitudinal strain." }
+  ],
+  practice: [
+    { question: "The SI unit of stress is:", options: ["N", "N/m", "N/m²", "J"], answer: 2, diagnosis: ["N is force.", "N/m is surface tension.", "Correct! Stress = F/A → N/m² = Pa.", "J is energy."], improveHint: "Stress = force/area → N/m²." },
+    { question: "Strain is a:", options: ["vector", "dimensionless quantity", "unit", "force"], answer: 1, diagnosis: ["Strain has no direction.", "Correct! Strain = ΔL/L → dimensionless.", "It is a ratio, not a unit.", "Strain is not a force."], improveHint: "Strain is the ratio of two lengths → no unit." },
+    { question: "Hooke's law holds within the:", options: ["plastic region", "elastic limit", "fracture point", "yield point"], answer: 1, diagnosis: ["Plastic region is beyond the elastic limit.", "Correct! Hooke's law holds up to the elastic limit (proportional limit).", "Fracture is the breaking point.", "Yield point is where plastic deformation begins."], improveHint: "Within elastic limit, stress ∝ strain." },
+    { question: "Young's modulus is defined as:", options: ["stress × strain", "stress / strain", "strain / stress", "force × area"], answer: 1, diagnosis: ["That is not the modulus.", "Correct! Y = longitudinal stress / longitudinal strain.", "That is compliance.", "That is not the definition."], improveHint: "Modulus = stress/strain." },
+    { question: "Which of the following has zero shear modulus?", options: ["steel", "copper", "water", "glass"], answer: 2, diagnosis: ["Steel has high shear modulus.", "Copper has high shear modulus.", "Correct! Liquids cannot sustain shear stress → G = 0.", "Glass is a solid with non-zero G."], improveHint: "Liquids and gases have G = 0." },
+    { question: "The energy density in a stretched wire is given by:", options: ["stress × strain", "½ × stress × strain", "2 × stress × strain", "stress / strain"], answer: 1, diagnosis: ["Missing the ½ factor.", "Correct! u = ½ × stress × strain.", "Factor of 2 is wrong.", "That is the modulus."], improveHint: "u = ½ × stress × strain." }
+  ],
+  revision: [
+    "Stress = F/A (N/m² or Pa); strain = ΔL/L (dimensionless).",
+    "Hooke's law: stress ∝ strain within elastic limit.",
+    "Young's modulus Y = (F/A)/(ΔL/L) = FL/(AΔL).",
+    "Bulk modulus B = −ΔP/(ΔV/V); compressibility k = 1/B.",
+    "Shear modulus G = shear stress / shear strain; G = 0 for fluids.",
+    "Poisson's ratio σ = lateral strain / longitudinal strain (−1 to 0.5).",
+    "Elastic PE: U = ½k(ΔL)²; energy density u = ½ stress × strain.",
+    "Stress–strain curve: proportional limit → elastic limit → yield point → fracture."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch9-exam.js ===== */
+window.class11PhysicsCh9Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A tank contains water to a depth of 10 m. The gauge pressure at the bottom (ρ = 1000, g = 10) is:", options: ["10⁴ Pa", "10⁵ Pa", "10⁶ Pa", "10³ Pa"], correct: 1, explanation: "P = ρgh = 1000×10×10 = 10⁵ Pa." },
+    { question: "A hydraulic lift has small piston area 0.02 m² and large piston area 0.5 m². Force on small piston is 200 N. Force on large piston is:", options: ["2000 N", "4000 N", "5000 N", "1000 N"], correct: 2, explanation: "F₂ = F₁(A₂/A₁) = 200×(0.5/0.02) = 200×25 = 5000 N." },
+    { question: "A body floats in water with 3/4 of its volume submerged. Its density (g/cm³) is:", options: ["0.25", "0.5", "0.75", "1.0"], correct: 2, explanation: "For floating, ρ_body/ρ_water = V_submerged/V_total = 3/4 = 0.75." },
+    { question: "Water flows through a horizontal pipe with area 2×10⁻² m² at 1 m/s. At a constriction of area 5×10⁻³ m², speed is:", options: ["2 m/s", "4 m/s", "0.25 m/s", "8 m/s"], correct: 1, explanation: "A₁v₁ = A₂v₂ → v₂ = (2×10⁻²×1)/(5×10⁻³) = 4 m/s." },
+    { question: "The excess pressure inside a soap bubble of radius 2 cm (T = 0.05 N/m) is:", options: ["5 Pa", "10 Pa", "2.5 Pa", "20 Pa"], correct: 1, explanation: "ΔP = 4T/r = 4×0.05/0.02 = 0.2/0.02 = 10 Pa." },
+    { question: "Surface tension has the same unit as:", options: ["force", "energy per unit area", "pressure", "power"], correct: 1, explanation: "Surface tension = N/m = J/m² = energy per unit area." },
+    { question: "The coefficient of viscosity of a liquid generally ____ with increase in temperature.", options: ["increases", "decreases", "remains constant", "becomes zero"], correct: 1, explanation: "For most liquids, viscosity decreases as temperature rises because intermolecular forces weaken." },
+    
+    { question: "In a streamline flow, speed is largest where:", options: ["area of cross-section is smallest", "area of cross-section is largest", "pressure is highest", "viscosity is highest"], correct: 0, explanation: "By continuity A₁v₁ = A₂v₂, smaller area → larger speed." }
+  ],
+  assertionReason: [
+    { assertion: "Pressure at the same level in a liquid at rest is the same.", reason: "Pressure in a static fluid depends only on depth.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For a static fluid, P = P₀ + ρgh depends only on depth, so points at the same depth have equal pressure." },
+    { assertion: "A body floats in a liquid if its weight is equal to the buoyant force.", reason: "For floating equilibrium, net force on the body is zero.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equilibrium requires net force = 0 → buoyant force = weight." },
+    { assertion: "Bernoulli's equation does not apply to viscous fluids.", reason: "Viscosity dissipates energy, violating energy conservation in the form used in Bernoulli's equation.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Bernoulli assumes no viscous dissipation; viscosity converts mechanical energy into heat." }
+  ],
+  shortAnswers: [
+    { question: "State Pascal's law.", answer: "Pressure applied to an enclosed fluid is transmitted equally in all directions and undiminished to every part of the fluid and the walls of the container." },
+    { question: "State Archimedes' principle.", answer: "When a body is wholly or partially immersed in a fluid at rest, it experiences an upward buoyant force equal to the weight of the fluid displaced by it." },
+    { question: "Define surface tension and give its SI unit.", answer: "Surface tension is the tangential force per unit length acting along the free surface of a liquid. T = F/L; SI unit: N/m." }
+  ],
+  longAnswers: [
+    { question: "Derive Bernoulli's equation from the principle of conservation of energy.", answer: "Consider a tube of varying cross-section carrying an incompressible, non-viscous fluid in streamline flow. In a small time, work done by pressure at end 1 is P₁A₁v₁Δt and at end 2 is −P₂A₂v₂Δt. By continuity, A₁v₁ = A₂v₂ = Av, so net work W = (P₁ − P₂) A v Δt.\nChange in KE = ½ρ A v Δt (v₂² − v₁²); change in PE = ρ A v Δt g(h₂ − h₁).\nBy work–energy theorem: (P₁ − P₂) = ½ρ(v₂² − v₁²) + ρg(h₂ − h₁).\nRearranging: P₁ + ½ρv₁² + ρgh₁ = P₂ + ½ρv₂² + ρgh₂ → P + ½ρv² + ρgh = constant.", markingPoints: ["Uses continuity to equate volumes", "Work done by pressure difference", "Applies work-energy theorem", "Rearranges to P + ½ρv² + ρgh = constant"] },
+    { question: "Explain Stokes' law and derive the expression for terminal velocity of a sphere falling through a viscous fluid.", answer: "Stokes' law: viscous drag on a sphere of radius r moving with velocity v through a fluid of viscosity η is F = 6πηrv.\nFor a sphere of density ρ falling in a fluid of density σ: effective weight = (4/3)πr³(ρ − σ)g, acting downward; viscous drag 6πηrv and buoyancy act upward. At terminal velocity v_t, net force = 0: (4/3)πr³(ρ − σ)g = 6πηr v_t → v_t = (2/9) r²(ρ − σ) g / η.", markingPoints: ["States Stokes' law", "Lists forces: weight, buoyancy, drag", "Sets net force zero at terminal velocity", "Derives v_t = (2/9)r²(ρ−σ)g/η"] }
+  ]
+};
+
+
+
+
+
+
+/* ===== data/class11/physics-ch9-exam2.js ===== */
+window.class11PhysicsCh9Exam2 = {
+  mcqs: [
+    { question: "Atmospheric pressure is approximately:", options: ["1.013 × 10⁵ Pa", "1.013 × 10³ Pa", "1.013 × 10⁷ Pa", "1 Pa"], correct: 0, explanation: "1 atm ≈ 1.013 × 10⁵ Pa." },
+    { question: "A body of volume 2×10⁻³ m³ is immersed in a liquid of density 800 kg/m³. Buoyant force (g = 10) is:", options: ["16 N", "1.6 N", "160 N", "0.16 N"], correct: 0, explanation: "F_B = ρVg = 800 × 2×10⁻³ × 10 = 16 N." },
+    { question: "If the radius of a capillary tube is halved, the capillary rise becomes:", options: ["half", "double", "four times", "one-quarter"], correct: 1, explanation: "h ∝ 1/r → halving r doubles h." },
+    { question: "The terminal velocity of a sphere of radius 2 mm in a fluid with η = 0.1 Pa·s and density difference 1000 kg/m³ (g = 10) is:", options: ["0.089 m/s", "0.89 m/s", "0.0089 m/s", "8.9 m/s"], correct: 0, explanation: "v_t = (2/9)r²(ρ−σ)g/η = (2/9)(4×10⁻⁶)(1000×10)/0.1 = (2/9)(0.04)/0.1 ≈ 0.089 m/s." },
+    { question: "The excess pressure inside a liquid drop of radius 1 mm and T = 0.07 N/m is:", options: ["70 Pa", "140 Pa", "280 Pa", "35 Pa"], correct: 1, explanation: "ΔP = 2T/r = 2×0.07/0.001 = 140 Pa." },
+    { question: "The Venturi meter works on the principle of:", options: ["Pascal's law", "Archimedes' principle", "Bernoulli's equation", "Stokes' law"], correct: 2, explanation: "Venturi meter uses Bernoulli's equation and continuity." },
+    { question: "The angle of contact for water in a clean glass tube is:", options: ["0° to 8° (acute)", "90°", "180°", "obtuse"], correct: 0, explanation: "Water wets glass; the angle of contact is very small (acute, near 0°)." }
+  ]
+};
+
+
+
+/* ===== data/class11/physics-ch9-exam3.js ===== */
+window.class11PhysicsCh9Exam3 = {
+  assertionReason: [
+    { assertion: "The pressure at the bottom of a tank depends on the shape of the tank.", reason: "Pressure in a liquid depends only on depth and density.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "The assertion is false — pressure depends only on depth, not shape — but the reason is true." },
+    { assertion: "A needle floats on water though it is denser than water.", reason: "Surface tension provides an upward force supporting the needle.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Surface tension acts like a stretched membrane and supports the needle." },
+    { assertion: "The speed of efflux from a small hole at depth h equals √(2gh).", reason: "This follows from Bernoulli's equation applied between the free surface and the hole.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Bernoulli's equation between the free surface (P = P₀, v ≈ 0) and the hole (P = P₀) gives v = √(2gh) — Torricelli's law." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch9-exam4.js ===== */
+window.class11PhysicsCh9Exam4 = {
+  shortAnswers: [
+    { question: "Define viscosity and state its SI unit.", answer: "Viscosity is the internal friction between adjacent layers of a fluid in relative motion. Newton's law: F = ηA(dv/dx). SI unit of η: Pa·s." },
+    { question: "What is meant by terminal velocity?", answer: "Terminal velocity is the constant maximum velocity attained by a body falling through a viscous fluid when the net downward force (weight minus buoyancy) just balances the upward viscous drag." },
+    { question: "Explain why a soap bubble has excess pressure of 4T/r while a liquid drop has 2T/r.", answer: "A soap bubble has two surfaces (inner and outer), so the effective surface tension force is doubled → ΔP = 4T/r. A liquid drop has only one surface, so ΔP = 2T/r." }
+  ],
+  longAnswers: [
+    { question: "State and explain the applications of Bernoulli's equation (any two).", answer: "1. Venturi meter: A constriction in a pipe increases fluid speed and decreases pressure (Bernoulli + continuity). The pressure difference between the wide and narrow sections measures the flow rate.\n2. Aerofoil lift: Air flows faster over the curved upper surface of an aerofoil than below it. By Bernoulli's equation, higher speed → lower pressure → net upward force (lift).\n3. Atomiser/Bunsen burner: Fast-moving air creates low pressure, drawing liquid up a tube.", markingPoints: ["States Bernoulli's equation", "Applies to Venturi meter with continuity", "Applies to aerofoil lift (pressure difference)", "Explains atomiser or Bunsen burner"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch9-mock.js ===== */
+window.class11PhysicsCh9Mock = {
+  title: "Mock Test — Mechanical Properties of Fluids",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The SI unit of pressure is:", options: ["newton", "pascal", "joule", "watt"], correct: 1, explanation: "Pressure = F/A → N/m² = pascal." },
+    { question: "Pressure at depth h in a liquid of density ρ is:", options: ["ρgh", "ρg/h", "ρh/g", "gh/ρ"], correct: 0, explanation: "Gauge pressure at depth h: P = ρgh." },
+    { question: "Bernoulli's theorem is based on conservation of:", options: ["mass", "momentum", "energy", "charge"], correct: 2, explanation: "Bernoulli's equation is a statement of energy conservation." },
+    { question: "The equation of continuity A₁v₁ = A₂v₂ is based on conservation of:", options: ["mass", "energy", "momentum", "charge"], correct: 0, explanation: "Continuity is mass conservation for incompressible fluid." },
+    { question: "A body of volume 0.01 m³ is immersed in water. The buoyant force (g = 10 m/s², ρ = 1000) is:", options: ["10 N", "100 N", "1000 N", "1 N"], correct: 1, explanation: "F_B = ρVg = 1000×0.01×10 = 100 N." },
+    { question: "The SI unit of coefficient of viscosity is:", options: ["Pa·s", "Pa/s", "N/s", "J/s"], correct: 0, explanation: "η has units Pa·s." },
+    { question: "The excess pressure inside a liquid drop of radius r is:", options: ["T/r", "2T/r", "4T/r", "T/(2r)"], correct: 1, explanation: "For a liquid drop: ΔP = 2T/r." },
+    { question: "Capillary rise is given by:", options: ["h = 2T cos θ/(ρgr)", "h = T cos θ/(ρgr)", "h = 2T/(ρgr)", "h = ρgr/(2T cos θ)"], correct: 0, explanation: "h = 2T cos θ/(ρgr)." },
+    { question: "Terminal velocity of a sphere is proportional to:", options: ["r", "r²", "1/r", "1/r²"], correct: 1, explanation: "v_t ∝ r²." },
+    { question: "Torricelli's law for efflux speed is:", options: ["v = √(2gh)", "v = √(gh)", "v = 2gh", "v = gh"], correct: 0, explanation: "v = √(2gh)." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch9.js ===== */
+window.class11PhysicsCh9 = {
+  chapter: "Mechanical Properties of Fluids",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Mechanical Properties of Fluids, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of pressure is:", options: ["newton", "pascal", "joule", "watt"], correct: 1, explanation: "Pressure = force/area → N/m² = pascal (Pa)." },
+      { question: "The pressure at depth h in a liquid of density ρ is:", options: ["ρgh", "ρg/h", "ρh/g", "gh/ρ"], correct: 0, explanation: "Gauge pressure at depth h: P = ρgh." },
+      { question: "Bernoulli's theorem is based on conservation of:", options: ["mass", "momentum", "energy", "charge"], correct: 2, explanation: "Bernoulli's equation is a statement of conservation of energy for flowing fluids." },
+      { question: "The SI unit of coefficient of viscosity is:", options: ["Pa·s", "Pa/s", "N/s", "N·m"], correct: 0, explanation: "η has units Pa·s (or N·s/m²)." },
+      { question: "Surface tension has the SI unit:", options: ["N/m", "N/m²", "J/m²", "N·m"], correct: 0, explanation: "Surface tension = force/length → N/m. (Equivalent to J/m² also.)" }
+    ],
+    refreshers: [
+      { title: "Pressure in a Fluid", content: "Pressure P = F/A; unit pascal (Pa) = N/m².\n• At depth h in a liquid: P = P₀ + ρgh (absolute), ρgh is gauge pressure.\n• Pressure at the same level in a connected fluid at rest is the same (Pascal's principle for fluids).\n• Atmospheric pressure ≈ 1.013 × 10⁵ Pa." },
+      { title: "Pascal's Law and Archimedes' Principle", content: "Pascal's law: pressure applied to an enclosed fluid is transmitted equally in all directions. Used in hydraulic lifts.\n• Archimedes' principle: upward buoyant force = weight of displaced fluid = ρ V g.\n• Apparent weight in fluid = actual weight − buoyant force.\n• Flotation: body floats when buoyant force = its weight (ρ_body < ρ_fluid)." },
+      { title: "Continuity and Bernoulli's Equation", content: "Equation of continuity: A₁v₁ = A₂v₂ (conservation of mass for incompressible fluid).\n• Bernoulli's equation: P + ½ρv² + ρgh = constant (conservation of energy).\n• Speed increases when area decreases; pressure decreases where speed is high (Venturi effect).\n• Applies to steady, streamline, non-viscous, incompressible flow." }
+    ]
+  },
+  understand: [
+    { title: "Pressure and Pascal's Law", content: "Pressure P = F/A; unit Pa (N/m²).\n• Pressure in a fluid at rest depends on depth: P = P₀ + ρgh.\n• Pascal's law: pressure applied to an enclosed fluid is transmitted equally in all directions.\n• Hydraulic lift: F₂/A₂ = F₁/A₁ → F₂ = F₁(A₂/A₁).\n• Atmospheric pressure ≈ 1.013 × 10⁵ Pa = 1 atm." },
+    { title: "Buoyancy and Archimedes' Principle", content: "Archimedes' principle: the buoyant force on a body immersed in a fluid equals the weight of the fluid displaced by it.\n• F_B = ρ_fluid × V_displaced × g.\n• Apparent weight = actual weight − buoyant force.\n• A body floats if its weight equals the buoyant force (density of body < density of fluid).\n• Applications: ships, submarines, hydrometer, hot-air balloons." },
+    { title: "Continuity Equation and Bernoulli's Theorem", content: "Equation of continuity: A₁v₁ = A₂v₂ (mass conservation).\n• Bernoulli's equation: P + ½ρv² + ρgh = constant.\n• Applies to steady, non-viscous, incompressible, irrotational flow.\n• Applications: Venturi meter, aerofoil lift, atomiser, Bunsen burner.\n• Torricelli's law (efflux speed): v = √(2gh)." },
+    { title: "Viscosity and Stokes' Law", content: "Viscosity is the internal friction between layers of a flowing fluid.\n• Newton's law of viscosity: F = η A (dv/dx), where η = coefficient of viscosity.\n• Unit: Pa·s (or poise; 1 poise = 0.1 Pa·s).\n• Stokes' law: viscous drag on a sphere = 6πηrv.\n• Terminal velocity: v_t = (2/9)(r²(ρ − σ)g)/η.\n• For most liquids, η decreases as temperature rises." },
+    { title: "Surface Tension and Capillarity", content: "Surface tension is the force per unit length acting along the surface of a liquid: T = F/L.\n• Unit: N/m; dimension [M T⁻²].\n• Surface energy = surface tension × change in area.\n• Excess pressure inside a liquid drop: ΔP = 2T/r; inside a bubble: ΔP = 4T/r.\n• Capillary rise: h = 2T cos θ / (ρ g r).\n• Angle of contact θ determines whether the meniscus is concave or convex." }
+  ],
+  examples: [
+    { title: "Example 1: Pressure at depth", steps: ["A tank has water to a depth of 5 m. Take ρ = 1000 kg/m³, g = 10 m/s².", "Gauge pressure P = ρgh = 1000 × 10 × 5", "= 50,000 Pa = 50 kPa."], answer: "Gauge pressure = 50 kPa.", why: "Use P = ρgh for gauge pressure at depth h." },
+    { title: "Example 2: Hydraulic lift (Pascal's law)", steps: ["A hydraulic lift has piston areas 0.01 m² and 1 m². A force of 100 N is applied to the small piston.", "F₂/A₂ = F₁/A₁ → F₂ = F₁(A₂/A₁) = 100 × (1/0.01)", "= 100 × 100 = 10,000 N."], answer: "Output force = 10,000 N.", why: "Use Pascal's law: F₁/A₁ = F₂/A₂." },
+    { title: "Example 3: Buoyant force", steps: ["A body of volume 0.002 m³ is completely immersed in water (ρ = 1000 kg/m³, g = 10 m/s²).", "F_B = ρ V g = 1000 × 0.002 × 10 = 20 N."], answer: "Buoyant force = 20 N.", why: "Use Archimedes' principle F_B = ρVg." },
+    { title: "Example 4: Continuity equation", steps: ["Water flows through a pipe with area 0.01 m² at 2 m/s. The pipe narrows to 0.005 m².", "A₁v₁ = A₂v₂ → 0.01×2 = 0.005×v₂", "v₂ = 0.02/0.005 = 4 m/s."], answer: "Speed in narrow section = 4 m/s.", why: "Use the equation of continuity A₁v₁ = A₂v₂." },
+    { title: "Example 5: Bernoulli's equation (efflux)", steps: ["A tank has water at height 5 m with a small hole near the bottom.", "Torricelli's law: v = √(2gh) = √(2×10×5) = √100"], answer: "v = 10 m/s.", why: "Use Torricelli's law v = √(2gh) for efflux speed." },
+    { title: "Example 6: Capillary rise", steps: ["Water rises in a capillary tube of radius 0.5 mm. Surface tension T = 0.07 N/m, θ = 0°, ρ = 1000 kg/m³, g = 10 m/s².", "h = 2T cos θ / (ρ g r) = (2 × 0.07 × 1) / (1000 × 10 × 0.5 × 10⁻³)", "= 0.14 / 5 = 0.028 m = 2.8 cm."], answer: "Capillary rise = 2.8 cm.", why: "Use h = 2T cos θ/(ρgr)." }
+  ],
+  practice: [
+    { question: "The SI unit of pressure is:", options: ["newton", "pascal", "joule", "watt"], answer: 1, diagnosis: ["Newton is force.", "Correct! Pressure = F/A → N/m² = Pa.", "Joule is energy.", "Watt is power."], improveHint: "Pressure = force/area → N/m² = pascal." },
+    { question: "Bernoulli's theorem is a statement of conservation of:", options: ["mass", "momentum", "energy", "charge"], answer: 2, diagnosis: ["Continuity equation is mass conservation.", "Momentum conservation gives force relations.", "Correct! Bernoulli's equation is energy conservation for fluids.", "Charge conservation is unrelated."], improveHint: "Bernoulli: P + ½ρv² + ρgh = constant → energy conservation." },
+    { question: "The buoyant force on a body immersed in a fluid depends on:", options: ["mass of the body", "volume of the body immersed and density of fluid", "shape of the body only", "speed of the body"], answer: 1, diagnosis: ["Mass does not enter directly.", "Correct! F_B = ρ_fluid V_displaced g.", "Shape doesn't matter for buoyancy (Archimedes' principle).", "Buoyancy is static."], improveHint: "F_B = ρ_fluid × V_displaced × g." },
+    { question: "The equation of continuity is a consequence of conservation of:", options: ["energy", "mass", "momentum", "charge"], answer: 1, diagnosis: ["Bernoulli is energy conservation.", "Correct! A₁v₁ = A₂v₂ → mass conservation for incompressible flow.", "Momentum gives force equations.", "Charge conservation is unrelated."], improveHint: "A₁v₁ = A₂v₂ comes from mass conservation." },
+    { question: "The excess pressure inside a soap bubble of radius r and surface tension T is:", options: ["T/r", "2T/r", "4T/r", "T/(2r)"], answer: 2, diagnosis: ["Missing factor of 4.", "That is the excess pressure inside a liquid drop.", "Correct! For a soap bubble (two surfaces), ΔP = 4T/r.", "That is wrong."], improveHint: "Soap bubble has 2 surfaces → ΔP = 4T/r; liquid drop → 2T/r." },
+    { question: "The terminal velocity of a sphere falling through a viscous fluid is proportional to:", options: ["r", "r²", "1/r", "1/r²"], answer: 1, diagnosis: ["Wrong power.", "Correct! v_t = (2/9) r²(ρ − σ)g/η ∝ r².", "Inverse is wrong.", "Wrong."], improveHint: "v_t ∝ r²." }
+  ],
+  revision: [
+    "Pressure P = F/A; unit Pa; at depth h: P = P₀ + ρgh.",
+    "Pascal's law: pressure transmitted equally in enclosed fluid; hydraulic lift F₁/A₁ = F₂/A₂.",
+    "Archimedes' principle: buoyant force = weight of displaced fluid = ρVg.",
+    "Continuity equation: A₁v₁ = A₂v₂ (mass conservation).",
+    "Bernoulli: P + ½ρv² + ρgh = constant (energy conservation); Torricelli v = √(2gh).",
+    "Viscosity: F = ηA(dv/dx); Stokes' law F = 6πηrv; terminal velocity v_t = (2/9)r²(ρ−σ)g/η.",
+    "Surface tension T = F/L (N/m); excess pressure: drop 2T/r, bubble 4T/r.",
+    "Capillary rise: h = 2T cos θ/(ρgr)."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch10-exam.js ===== */
+window.class11PhysicsCh10Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A temperature of 25 °C equals:", options: ["298.15 K", "273 K", "25 K", "310 K"], correct: 0, explanation: "T(K) = 25 + 273.15 = 298.15 K." },
+    { question: "A metal rod of length 1 m (α = 2 × 10⁻⁵ /°C) is heated through 50 °C. Increase in length is:", options: ["1 mm", "2 mm", "0.5 mm", "10 mm"], correct: 0, explanation: "ΔL = LαΔT = 1 × 2×10⁻⁵ × 50 = 1×10⁻³ m = 1 mm." },
+    { question: "How much heat is required to convert 100 g of ice at 0 °C to water at 0 °C? (L_f = 3.34 × 10⁵ J/kg)", options: ["3.34 × 10⁴ J", "3.34 × 10⁵ J", "3.34 × 10⁶ J", "334 J"], correct: 0, explanation: "Q = mL = 0.1 × 3.34×10⁵ = 3.34×10⁴ J." },
+    { question: "A body cools from 60 °C to 50 °C in 10 minutes in surroundings at 25 °C. The average rate of cooling is:", options: ["0.5 °C/min", "1 °C/min", "2 °C/min", "5 °C/min"], correct: 1, explanation: "Rate = (60−50)/10 = 1 °C/min." },
+    { question: "The thermal resistance of a rod is given by:", options: ["kA/L", "L/(kA)", "kL/A", "A/(kL)"], correct: 1, explanation: "R = L/(kA) — analogous to electrical resistance." },
+    { question: "Two rods of the same material and cross-section are joined in series. Their lengths are L and 2L. The ratio of temperature differences across them (for steady state) is:", options: ["1:2", "2:1", "1:1", "1:3"], correct: 0, explanation: "In series, same heat current H; ΔT = H·R = H·L/(kA), so ΔT ∝ L → ratio 1:2." },
+    { question: "Stefan–Boltzmann law gives radiated power proportional to:", options: ["T", "T²", "T⁴", "T³"], correct: 2, explanation: "E = σAT⁴, so power ∝ T⁴." },
+    { question: "Water is a good coolant because it has:", options: ["low specific heat", "high specific heat", "high thermal conductivity", "low density"], correct: 1, explanation: "Water has high specific heat (4200 J/(kg·K)), so it absorbs a lot of heat per degree rise." }
+  ],
+  assertionReason: [
+    { assertion: "During the melting of ice, the temperature remains constant even though heat is supplied.", reason: "The heat supplied is used to change the phase (latent heat), not to increase kinetic energy.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Latent heat is used to break bonds during melting, so temperature stays constant." },
+    { assertion: "A metal spoon feels colder than a wooden spoon at the same room temperature.", reason: "Metals have higher thermal conductivity than wood.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Metal conducts heat away from your hand faster, making it feel colder — high k is the reason." },
+    { assertion: "Newton's law of cooling is a special case of Stefan–Boltzmann law.", reason: "For small temperature differences, (T⁴ − T_s⁴) ≈ 4T_s³(T − T_s).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Approximating T⁴ − T_s⁴ for small (T − T_s) gives a linear cooling law — Newton's law." }
+  ],
+  shortAnswers: [
+    { question: "Define specific heat capacity and state its SI unit.", answer: "Specific heat capacity is the heat required to raise the temperature of unit mass of a substance by 1 K: s = Q/(mΔT). SI unit: J/(kg·K)." },
+    { question: "What is latent heat? Why does temperature remain constant during a phase change?", answer: "Latent heat is the heat per unit mass absorbed or released during a phase change at constant temperature: L = Q/m. During melting/boiling, heat is used to break or form intermolecular bonds, so temperature does not change." },
+    { question: "State Newton's law of cooling.", answer: "For small temperature differences, the rate of loss of heat from a body is directly proportional to the excess of its temperature over the surroundings: dQ/dt ∝ (T − T_s)." }
+  ],
+  longAnswers: [
+    { question: "Derive the relation for the rate of heat conduction through a rod and define thermal conductivity.", answer: "Consider a rod of length L and cross-section A with ends at temperatures T₁ and T₂ (T₁ > T₂) in steady state. Heat flows from hot to cold end. Experimentally, the rate of heat flow H ∝ A(T₁ − T₂)/L. Thus H = kA(T₁ − T₂)/L, where k is the thermal conductivity of the material. Unit: W/(m·K). k is the measure of a material's ability to conduct heat; metals have high k, insulators low." , markingPoints: ["Sets up steady-state rod", "Proportionality H ∝ AΔT/L", "Introduces k with formula", "Gives unit W/(m·K)"] },
+    { question: "What is calorimetry? Explain the principle of mixtures with an example.", answer: "Calorimetry is the measurement of heat exchanged in physical or chemical processes, using an insulated calorimeter. Principle of mixtures: when two bodies at different temperatures are mixed in an insulated container, the heat lost by the hotter body equals the heat gained by the colder body. m₁s₁(T₁ − T) = m₂s₂(T − T₂), where T is the final common temperature. Example: mixing 100 g of water at 80 °C with 200 g at 20 °C gives T = (100×80 + 200×20)/300 = 40 °C.", markingPoints: ["Defines calorimetry", "States heat lost = heat gained", "Writes m₁s₁(T₁−T) = m₂s₂(T−T₂)", "Solves example to find final T"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch10-exam2.js ===== */
+window.class11PhysicsCh10Exam2 = {
+  mcqs: [
+    { question: "The temperature 0 °C in Fahrenheit is:", options: ["0 °F", "32 °F", "212 °F", "100 °F"], correct: 1, explanation: "t(°F) = (9/5)(0) + 32 = 32 °F." },
+    { question: "A steel rod of length 2 m expands by 0.4 mm when heated by 20 °C. Its coefficient of linear expansion α is:", options: ["1 × 10⁻⁵ /°C", "2 × 10⁻⁵ /°C", "4 × 10⁻⁵ /°C", "0.4 × 10⁻⁵ /°C"], correct: 0, explanation: "α = ΔL/(LΔT) = (0.4×10⁻³)/(2×20) = 1×10⁻⁵ /°C." },
+    { question: "The volume expansion coefficient γ of a solid is related to α by:", options: ["γ = α", "γ = 2α", "γ = 3α", "γ = α/3"], correct: 2, explanation: "γ ≈ 3α." },
+    { question: "A body cools from 50 °C to 40 °C in 8 min in surroundings at 20 °C. Using Newton's law with average temperature 45 °C, the cooling constant K is about:", options: ["0.1 /min", "0.06 /min", "0.4 /min", "0.25 /min"], correct: 1, explanation: "Rate = 10/8 = 1.25 °C/min; excess = 45 − 20 = 25 °C → K = 1.25/25 = 0.05 ≈ 0.06 /min." },
+    { question: "Two bodies at temperatures 300 K and 600 K radiate heat. Ratio of their radiated powers per unit area is:", options: ["1:2", "1:4", "1:16", "1:8"], correct: 2, explanation: "E ∝ T⁴ → (300/600)⁴ = (1/2)⁴ = 1:16." },
+    { question: "If a cavity has a small hole and is maintained at temperature T, the radiation escaping through the hole approximates that of:", options: ["a black body", "a white body", "a transparent body", "a mirror"], correct: 0, explanation: "A small hole in a cavity behaves as a black body (ferry's black body)." },
+    { question: "What is the amount of heat required to raise 500 g of water from 30 °C to 80 °C? (s = 4200 J/(kg·K))", options: ["21000 J", "105000 J", "42000 J", "84000 J"], correct: 1, explanation: "Q = msΔT = 0.5×4200×50 = 105000 J." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch10-exam3.js ===== */
+window.class11PhysicsCh10Exam3 = {
+  assertionReason: [
+    { assertion: "Metals are good conductors of heat.", reason: "Metals have free electrons that carry heat rapidly.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Free electrons in metals increase thermal conductivity, making them good conductors." },
+    { assertion: "Water has an anomalous expansion between 0 °C and 4 °C.", reason: "The density of water decreases from 0 °C to 4 °C and then increases.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "The assertion is true, but the reason has the direction reversed: density actually increases from 0 °C to 4 °C, then decreases." },
+    { assertion: "The rate of heat flow through a composite slab is the same through each layer in steady state.", reason: "In steady state, temperature does not change with time at any point.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Steady state means no accumulation of heat, so the heat current is the same through each layer." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch10-exam4.js ===== */
+window.class11PhysicsCh10Exam4 = {
+  shortAnswers: [
+    { question: "State the principle of calorimetry.", answer: "In an insulated system, heat lost by the hotter body equals heat gained by the colder body: m₁s₁(T₁ − T) = m₂s₂(T − T₂), where T is the final temperature." },
+    { question: "Define coefficient of linear expansion.", answer: "The coefficient of linear expansion α is the fractional change in length per unit rise in temperature: α = (ΔL/L)/ΔT. Unit: per °C or per K." },
+    { question: "Why does a lake not freeze from the bottom up?", answer: "Water has maximum density at 4 °C. In winter, cooler water at the surface (below 4 °C) is less dense and stays at the top, freezing first and insulating the water below — so freezing happens at the surface." }
+  ],
+  longAnswers: [
+    { question: "Explain Newton's law of cooling and derive its differential form. Describe an experiment to verify it.", answer: "Newton's law of cooling: for small temperature differences, the rate of loss of heat from a body is proportional to the excess temperature over the surroundings: dQ/dt = k_s A (T − T_s).\nUsing dQ = ms dT: ms dT/dt = k_s A (T − T_s) → dT/dt = −K (T − T_s), where K = k_s A/(ms).\nExperiment: Heat a calorimeter with water to about 80 °C, note temperatures at equal intervals as it cools. Plot log(T − T_s) vs t; a straight line with slope −K verifies the law.", markingPoints: ["States law in words", "Writes rate ∝ (T − T_s)", "Derives dT/dt = −K(T − T_s)", "Describes experimental verification with graph"] },
+    { question: "Derive the expression for the rate of heat flow through a composite slab made of two materials in series.", answer: "Consider two slabs in series: slab 1 (thickness L₁, conductivity k₁), slab 2 (thickness L₂, conductivity k₂) between temperatures T₁ and T₂ with interface temperature T'. In steady state the heat current H is the same through both:\nH = k₁A(T₁ − T')/L₁ = k₂A(T' − T₂)/L₂.\nFrom these: T₁ − T' = H L₁/(k₁A), T' − T₂ = H L₂/(k₂A).\nAdding: T₁ − T₂ = H (L₁/k₁ + L₂/k₂)/A → H = A(T₁ − T₂)/(L₁/k₁ + L₂/k₂).\nThus the equivalent thermal resistance is R_eq = R₁ + R₂, where R = L/(kA).", markingPoints: ["Sets up two slabs with interface T'", "Same heat current in steady state", "Writes equations for each slab", "Adds to get H = AΔT/(R₁+R₂)"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch10-mock.js ===== */
+window.class11PhysicsCh10Mock = {
+  title: "Mock Test — Thermal Properties of Matter",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The SI unit of temperature is:", options: ["°C", "K", "°F", "J"], correct: 1, explanation: "Kelvin (K) is the SI base unit of temperature." },
+    { question: "37 °C in kelvin is:", options: ["273 K", "310 K", "373 K", "100 K"], correct: 1, explanation: "T(K) = 37 + 273 = 310 K." },
+    { question: "Heat required to raise 2 kg of water by 10 K (s = 4200 J/(kg·K)) is:", options: ["4200 J", "42000 J", "84000 J", "8400 J"], correct: 2, explanation: "Q = msΔT = 2×4200×10 = 84000 J." },
+    { question: "During boiling, the temperature of a liquid:", options: ["increases", "decreases", "remains constant", "becomes zero"], correct: 2, explanation: "At the boiling point, heat is used as latent heat; temperature is constant." },
+    { question: "The SI unit of thermal conductivity is:", options: ["W/(m·K)", "W/m²", "J/(kg·K)", "W/K"], correct: 0, explanation: "k has units W·m⁻¹·K⁻¹." },
+    { question: "Water has maximum density at:", options: ["0 °C", "4 °C", "100 °C", "20 °C"], correct: 1, explanation: "Density of water is maximum at 4 °C." },
+    { question: "Newton's law of cooling says the cooling rate is proportional to:", options: ["the body's temperature", "the excess temperature over surroundings", "the mass", "the specific heat"], correct: 1, explanation: "Rate ∝ (T − T_surroundings) for small differences." },
+    { question: "The latent heat of fusion of ice is approximately:", options: ["3.34 × 10⁵ J/kg", "2.26 × 10⁶ J/kg", "4200 J/kg", "100 J/kg"], correct: 0, explanation: "L_f of ice ≈ 3.34×10⁵ J/kg." },
+    { question: "Which mode of heat transfer does not require a medium?", options: ["conduction", "convection", "radiation", "diffusion"], correct: 2, explanation: "Radiation is electromagnetic and requires no medium." },
+    { question: "A rod of length 2 m, area 0.02 m², k = 200 W/(m·K), ends at 100 °C and 0 °C. Heat current is:", options: ["200 W", "400 W", "100 W", "800 W"], correct: 0, explanation: "H = kAΔT/L = 200×0.02×100/2 = 200 W." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch10.js ===== */
+window.class11PhysicsCh10 = {
+  chapter: "Thermal Properties of Matter",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Thermal Properties of Matter, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of temperature is:", options: ["degree Celsius", "kelvin", "degree Fahrenheit", "joule"], correct: 1, explanation: "Kelvin (K) is the SI base unit of thermodynamic temperature." },
+      { question: "Normal human body temperature is about:", options: ["37 °C", "50 °C", "20 °C", "100 °C"], correct: 0, explanation: "Normal body temperature is ≈ 37 °C (98.6 °F)." },
+      { question: "Heat required to raise the temperature of 1 kg of a substance by 1 K is called its:", options: ["latent heat", "specific heat capacity", "thermal conductivity", "calorific value"], correct: 1, explanation: "Specific heat capacity s = Q/(mΔT); unit J/(kg·K)." },
+      { question: "During melting, the temperature of a pure substance:", options: ["increases", "decreases", "remains constant", "becomes zero"], correct: 2, explanation: "At the melting point, heat supplied is used as latent heat; temperature stays constant." },
+      { question: "The SI unit of thermal conductivity is:", options: ["W/(m·K)", "W/m²", "J/(kg·K)", "W/K"], correct: 0, explanation: "Thermal conductivity k has units W·m⁻¹·K⁻¹." }
+    ],
+    refreshers: [
+      { title: "Temperature and Heat", content: "Temperature is a measure of the average kinetic energy of particles — it determines direction of heat flow.\n• Heat is energy in transit due to temperature difference; unit joule (J).\n• SI unit of temperature: kelvin (K); T(K) = t(°C) + 273.15.\n• Fahrenheit: t(°F) = (9/5)t(°C) + 32." },
+      { title: "Specific Heat and Latent Heat", content: "Specific heat capacity s = Q/(mΔT) — heat needed per unit mass per kelvin rise; unit J/(kg·K).\n• Molar specific heat = s × molar mass; unit J/(mol·K).\n• Latent heat L = Q/m — heat per unit mass for a phase change at constant temperature.\n• Water: latent heat of fusion ≈ 3.34 × 10⁵ J/kg; vaporisation ≈ 2.26 × 10⁶ J/kg." },
+      { title: "Modes of Heat Transfer", content: "Conduction: heat transfer through a medium without bulk motion; rate = kA(T₁ − T₂)/L.\n• Convection: heat transfer by bulk movement of fluid.\n• Radiation: transfer by electromagnetic waves; Stefan–Boltzmann law E = σAT⁴.\n• Newton's law of cooling: rate of cooling ∝ (T − T_surroundings) for small temperature differences." }
+    ]
+  },
+  understand: [
+    { title: "Temperature Scales and Thermal Expansion", content: "Kelvin is the SI unit; T(K) = t(°C) + 273.15; t(°F) = (9/5)t(°C) + 32.\n• Linear expansion: ΔL = L α ΔT (α = coefficient of linear expansion).\n• Area expansion: ΔA = A β ΔT, with β ≈ 2α.\n• Volume expansion: ΔV = V γ ΔT, with γ ≈ 3α.\n• Anomalous expansion of water: water contracts from 0 °C to 4 °C, then expands — density is maximum at 4 °C." },
+    { title: "Specific Heat Capacity and Calorimetry", content: "Specific heat capacity s = Q/(m ΔT); unit J/(kg·K).\n• Calorimetry: heat lost by hot body = heat gained by cold body (in an insulated system).\n• Principle of mixtures: m₁s₁(T₁ − T) = m₂s₂(T − T₂).\n• Water has unusually high specific heat (4200 J/(kg·K)), which makes it a good coolant.\n• Molar specific heat at constant volume C_v and at constant pressure C_p; C_p − C_v = R." },
+    { title: "Change of State and Latent Heat", content: "Latent heat L = Q/m — heat needed per kg for a phase change at constant temperature.\n• Melting: solid → liquid; latent heat of fusion L_f.\n• Boiling: liquid → gas; latent heat of vaporisation L_v.\n• During phase change, temperature remains constant because the heat goes into breaking bonds.\n• Heating curve: sloped lines are temperature rises; flat plateaus are phase changes." },
+    { title: "Heat Transfer: Conduction and Convection", content: "Conduction: heat flows through a material without bulk motion. Rate H = kA(T₁ − T₂)/L; k = thermal conductivity (W/(m·K)).\n• Thermal resistance R = L/(kA); series/parallel combinations like electrical resistors.\n• Convection: transfer by bulk motion of fluid (natural or forced).\n• Sea breeze and land breeze are convection currents.\n• Metals conduct well (free electrons); wood, air are poor conductors (insulators)." },
+    { title: "Radiation and Newton's Law of Cooling", content: "Radiation: transfer of heat by electromagnetic waves, requiring no medium.\n• Stefan–Boltzmann law: E = σ A T⁴ (σ = 5.67 × 10⁻⁸ W/(m²·K⁴)).\n• Net radiation from a body: E_net = σ A (T⁴ − T_s⁴).\n• Wien's displacement law: λ_max T = constant.\n• Newton's law of cooling: dT/dt = −K(T − T_s) for small temperature difference; cooling rate is proportional to the excess temperature over surroundings." }
+  ],
+  examples: [
+    { title: "Example 1: Temperature conversion", steps: ["Convert 50 °C to kelvin and Fahrenheit.", "T(K) = 50 + 273.15 = 323.15 K.", "t(°F) = (9/5)(50) + 32 = 90 + 32 = 122 °F."], answer: "50 °C = 323.15 K = 122 °F.", why: "Use T(K) = t(°C) + 273.15 and t(°F) = (9/5)t(°C) + 32." },
+    { title: "Example 2: Heat required to raise temperature", steps: ["How much heat is needed to raise the temperature of 2 kg of water from 20 °C to 70 °C? (s = 4200 J/(kg·K))", "Q = m s ΔT = 2 × 4200 × (70 − 20)", "= 2 × 4200 × 50 = 420,000 J."], answer: "Q = 4.2 × 10⁵ J.", why: "Use Q = msΔT." },
+    { title: "Example 3: Thermal expansion of a rod", steps: ["A 2 m steel rod is heated from 20 °C to 120 °C. α = 1.2 × 10⁻⁵ /°C.", "ΔL = L α ΔT = 2 × 1.2 × 10⁻⁵ × 100", "= 2 × 1.2 × 10⁻³ = 2.4 × 10⁻³ m."], answer: "ΔL = 2.4 mm.", why: "Use ΔL = LαΔT." },
+    { title: "Example 4: Latent heat", steps: ["How much heat is needed to melt 0.5 kg of ice at 0 °C? (L_f = 3.34 × 10⁵ J/kg)", "Q = m L_f = 0.5 × 3.34 × 10⁵", "= 1.67 × 10⁵ J."], answer: "Q = 1.67 × 10⁵ J.", why: "Use Q = mL_f for melting at constant temperature." },
+    { title: "Example 5: Heat conduction through a rod", steps: ["A rod of length 1 m, area 0.01 m², k = 400 W/(m·K) has ends at 100 °C and 0 °C.", "H = kA(T₁ − T₂)/L = 400 × 0.01 × 100 / 1", "= 400 W."], answer: "Rate of heat flow = 400 W.", why: "Use H = kA(T₁ − T₂)/L." },
+    { title: "Example 6: Newton's law of cooling", steps: ["A body cools from 80 °C to 70 °C in 5 min when surroundings are at 20 °C. Find the approximate cooling constant if average temperature is 75 °C.", "Average excess = 75 − 20 = 55 °C; rate = (80 − 70)/5 = 2 °C/min.", "Newton's law: rate = K(T_avg − T_s) → 2 = K × 55 → K ≈ 0.036 /min."], answer: "K ≈ 0.036 per minute.", why: "Use dT/dt = K(T − T_s) with average temperature over the interval." }
+  ],
+  practice: [
+    { question: "The SI unit of temperature is:", options: ["°C", "K", "°F", "J"], answer: 1, diagnosis: ["Celsius is not the SI base unit.", "Correct! Kelvin (K) is the SI unit.", "Fahrenheit is not SI.", "Joule is energy."], improveHint: "The SI base unit of temperature is kelvin (K)." },
+    { question: "Specific heat capacity is defined as:", options: ["Q/m", "Q/ΔT", "Q/(mΔT)", "mΔT/Q"], answer: 2, diagnosis: ["That is latent heat.", "That is heat capacity, not specific heat.", "Correct! s = Q/(mΔT).", "That is the reciprocal."], improveHint: "s = Q/(m ΔT), unit J/(kg·K)." },
+    { question: "During melting, the temperature of a pure substance:", options: ["increases", "decreases", "remains constant", "becomes zero"], answer: 2, diagnosis: ["Heat goes into phase change, not temperature rise.", "Temperature does not drop.", "Correct! Temperature stays constant during phase change.", "Not zero."], improveHint: "At the melting point, heat supplied is latent heat — temperature constant." },
+    { question: "The SI unit of thermal conductivity is:", options: ["W/(m·K)", "W/m²", "J/(kg·K)", "W/K"], answer: 0, diagnosis: ["That is power per area, not k.", "That is specific heat unit.", "Wrong."], improveHint: "k has units W·m⁻¹·K⁻¹." },
+    { question: "Newton's law of cooling states that the rate of cooling is proportional to:", options: ["temperature of the body", "excess temperature over surroundings", "mass of the body", "specific heat"], answer: 1, diagnosis: ["Only the excess matters for small differences.", "Correct! Rate ∝ (T − T_surroundings).", "Mass affects total heat, not rate law.", "Specific heat affects total heat."], improveHint: "For small differences, dT/dt ∝ (T − T_s)." },
+    { question: "Water has maximum density at:", options: ["0 °C", "4 °C", "100 °C", "−4 °C"], answer: 1, diagnosis: ["At 0 °C, water is less dense (ice floats).", "Correct! Density of water is maximum at 4 °C.", "At 100 °C water is steam/boiling.", "Not a valid value."], improveHint: "Anomalous expansion: density of water is max at 4 °C." }
+  ],
+  revision: [
+    "T(K) = t(°C) + 273.15; t(°F) = (9/5)t(°C) + 32.",
+    "Thermal expansion: ΔL = LαΔT; ΔA = AβΔT; ΔV = VγΔT; β ≈ 2α, γ ≈ 3α.",
+    "Specific heat s = Q/(mΔT); calorimetry: heat lost = heat gained.",
+    "Latent heat L = Q/m; at phase change T is constant.",
+    "Conduction: H = kA(T₁ − T₂)/L; thermal resistance R = L/(kA).",
+    "Convection: heat transfer by bulk fluid motion.",
+    "Stefan–Boltzmann: E = σAT⁴; σ = 5.67×10⁻⁸ W/(m²·K⁴).",
+    "Newton's law of cooling: dT/dt ∝ (T − T_s); water density max at 4 °C."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch11-exam.js ===== */
+window.class11PhysicsCh11Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A system absorbs 800 J of heat and does 300 J of work. The change in internal energy is:", options: ["500 J", "1100 J", "−500 J", "300 J"], correct: 0, explanation: "ΔU = Q − W = 800 − 300 = 500 J." },
+    { question: "2 mol of an ideal gas expands isothermally at 300 K from V to 3V. The work done is (R = 8.314):", options: ["≈ 5476 J", "≈ 4988 J", "≈ 2738 J", "≈ 1825 J"], correct: 0, explanation: "W = nRT ln(3) = 2×8.314×300×1.0986 ≈ 5476 J." },
+    { question: "A Carnot engine operates between 400 K and 300 K. Its efficiency is:", options: ["25%", "33%", "75%", "100%"], correct: 0, explanation: "η = 1 − 300/400 = 0.25 = 25%." },
+    { question: "In an adiabatic expansion, the temperature of the gas:", options: ["increases", "decreases", "remains constant", "becomes zero"], correct: 1, explanation: "Adiabatic expansion: work is done at the cost of internal energy → temperature falls." },
+    { question: "For an ideal gas, C_p − C_v equals:", options: ["R", "2R", "R/2", "0"], correct: 0, explanation: "Mayer's relation: C_p − C_v = R." },
+    { question: "A refrigerator extracts 500 J from a cold reservoir and requires 100 J of work. Its coefficient of performance is:", options: ["4", "5", "0.2", "6"], correct: 1, explanation: "β = Q₂/W = 500/100 = 5." },
+    { question: "In a cyclic process, the area enclosed by the P–V curve represents:", options: ["heat rejected", "net work done", "internal energy", "entropy"], correct: 1, explanation: "The area inside the closed P–V loop equals the net work done in the cycle." },
+    { question: "Which thermodynamic process has ΔQ = ΔU?", options: ["isothermal", "isochoric", "isobaric", "adiabatic"], correct: 1, explanation: "Isochoric: W = 0 → ΔQ = ΔU." }
+  ],
+  assertionReason: [
+    { assertion: "No heat engine can have 100% efficiency.", reason: "Some heat must always be rejected to the sink according to the second law of thermodynamics.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Second law forbids complete conversion of heat into work; heat must be rejected to a sink." },
+    { assertion: "In an isothermal expansion of an ideal gas, ΔU = 0.", reason: "Internal energy of an ideal gas depends only on its temperature.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Isothermal means T constant; for an ideal gas U depends only on T, so ΔU = 0." },
+    { assertion: "Work done by a gas in a cyclic process is equal to the net heat absorbed.", reason: "Internal energy is a state function and returns to its initial value after a cycle.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For a cycle ΔU = 0, so by the first law Q = W." }
+  ],
+  shortAnswers: [
+    { question: "State the first law of thermodynamics.", answer: "The heat supplied to a system equals the increase in its internal energy plus the work done by the system: ΔQ = ΔU + ΔW." },
+    { question: "Define a state function and give two examples.", answer: "A state function is a quantity whose value depends only on the state of the system, not on how that state was reached. Examples: internal energy U, pressure P, volume V, temperature T." },
+    { question: "State the Kelvin–Planck statement of the second law of thermodynamics.", answer: "No cyclic process is possible whose sole result is the absorption of heat from a reservoir and the complete conversion of that heat into work (a 100% efficient heat engine is impossible)." }
+  ],
+  longAnswers: [
+    { question: "Derive the expression for the efficiency of a Carnot engine.", answer: "A Carnot engine operates reversibly between source temperature T₁ and sink temperature T₂ (T₁ > T₂).\nCycle: (1) Isothermal expansion at T₁: heat Q₁ absorbed, W₁ = nRT₁ ln(V₂/V₁). (2) Adiabatic expansion: temperature falls T₁ → T₂. (3) Isothermal compression at T₂: heat Q₂ rejected. (4) Adiabatic compression: temperature rises T₂ → T₁.\nFor the reversible cycle, Q₁/T₁ = Q₂/T₂ (Carnot relation).\nEfficiency η = W/Q₁ = (Q₁ − Q₂)/Q₁ = 1 − Q₂/Q₁ = 1 − T₂/T₁.", markingPoints: ["Describes 4 steps of Carnot cycle", "Uses Q₁/T₁ = Q₂/T₂", "Writes η = 1 − Q₂/Q₁", "Arrives at η = 1 − T₂/T₁"] },
+    { question: "Explain the working of a heat engine and define its efficiency.", answer: "A heat engine is a device that converts heat into work by operating between a hot reservoir (source) at temperature T₁ and a cold reservoir (sink) at T₂. It absorbs Q₁ from the source, does work W, and rejects Q₂ to the sink. By energy conservation: Q₁ = W + Q₂. Efficiency η = W/Q₁ = (Q₁ − Q₂)/Q₁ = 1 − Q₂/Q₁. For a Carnot engine, η = 1 − T₂/T₁. Efficiency is always < 1 because some heat must be rejected (second law).", markingPoints: ["Describes source, sink, working substance", "Q₁ = W + Q₂", "Defines η = W/Q₁", "Mentions η = 1 − T₂/T₁ for Carnot"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch11-exam2.js ===== */
+window.class11PhysicsCh11Exam2 = {
+  mcqs: [
+    { question: "In an adiabatic process, the relation between P and V for an ideal gas is:", options: ["PV = constant", "PVᵍ = constant", "PV² = constant", "P/V = constant"], correct: 1, explanation: "Adiabatic: PVᵍ = constant where γ = C_p/C_v." },
+    { question: "The work done in an isochoric process is:", options: ["nRT ln(V₂/V₁)", "PΔV", "zero", "nC_vΔT"], correct: 2, explanation: "Isochoric → ΔV = 0 → W = 0." },
+    { question: "A gas expands at constant pressure 2×10⁵ Pa from 0.01 m³ to 0.03 m³. Work done is:", options: ["2000 J", "4000 J", "8000 J", "1000 J"], correct: 1, explanation: "W = PΔV = 2×10⁵ × (0.03 − 0.01) = 2×10⁵ × 0.02 = 4000 J." },
+    { question: "If the temperature of the sink of a Carnot engine is 0 K, its efficiency would be:", options: ["0%", "50%", "100%", "depends on source"], correct: 2, explanation: "η = 1 − T₂/T₁ = 1 − 0/T₁ = 1 = 100% (ideal limit; absolute zero is unreachable)." },
+    { question: "For an ideal gas, the internal energy depends only on:", options: ["pressure", "volume", "temperature", "density"], correct: 2, explanation: "Internal energy of an ideal gas is a function of temperature only." },
+    { question: "Which of the following is NOT a state function?", options: ["pressure", "volume", "internal energy", "work"], correct: 3, explanation: "Work (and heat) are path functions, not state functions." },
+    { question: "A heat engine absorbs 1000 J from a source and rejects 600 J to a sink. The work done is:", options: ["1600 J", "400 J", "600 J", "1000 J"], correct: 1, explanation: "W = Q₁ − Q₂ = 1000 − 600 = 400 J." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch11-exam3.js ===== */
+window.class11PhysicsCh11Exam3 = {
+  assertionReason: [
+    { assertion: "Heat and work are path functions.", reason: "Their values depend on the path followed between the initial and final states.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Path functions depend on the path; heat and work depend on how the process is carried out, so the reason correctly explains the assertion." },
+    { assertion: "The internal energy of an ideal gas does not change during free expansion.", reason: "No heat is exchanged and no work is done in free expansion.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For free expansion into vacuum, Q = 0 and W = 0, so by the first law ΔU = 0." },
+    { assertion: "The efficiency of a Carnot engine is independent of the working substance.", reason: "η = 1 − T₂/T₁ depends only on source and sink temperatures.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Carnot's theorem gives η = 1 − T₂/T₁, which involves only temperatures." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch11-exam4.js ===== */
+window.class11PhysicsCh11Exam4 = {
+  shortAnswers: [
+    { question: "Define a thermodynamic process and name four types.", answer: "A thermodynamic process is a change in the state of a system. Types: isothermal (T constant), adiabatic (Q = 0), isobaric (P constant), isochoric (V constant)." },
+    { question: "State the second law of thermodynamics in terms of heat flow (Clausius statement).", answer: "It is impossible for heat to flow spontaneously from a colder body to a hotter body without the help of an external agency doing work." },
+    { question: "What is meant by reversible and irreversible processes?", answer: "A reversible process can be reversed exactly, returning both system and surroundings to their initial states (quasi-static, no dissipation). An irreversible process cannot be reversed completely; real processes are irreversible due to friction, heat loss, etc." }
+  ],
+  longAnswers: [
+    { question: "Explain the four processes of a Carnot cycle and calculate the work done in each.", answer: "A Carnot cycle consists of four reversible processes:\n(1) Isothermal expansion at T₁: gas absorbs Q₁ from source; W₁ = Q₁ = nRT₁ ln(V₂/V₁).\n(2) Adiabatic expansion: gas expands with Q = 0; temperature drops T₁ → T₂; W₂ = nR(T₁ − T₂)/(γ − 1).\n(3) Isothermal compression at T₂: gas rejects Q₂ to sink; W₃ = −nRT₂ ln(V₄/V₃).\n(4) Adiabatic compression: temperature rises T₂ → T₁; W₄ = −nR(T₁ − T₂)/(γ − 1).\nNet work W = W₁ + W₂ + W₃ + W₄ = Q₁ − Q₂. Efficiency η = W/Q₁ = 1 − T₂/T₁.", markingPoints: ["Describes each of the four steps", "Identifies isothermal and adiabatic pairs", "Shows net work = Q₁ − Q₂", "Derives η = 1 − T₂/T₁"] },
+    { question: "Using the first law of thermodynamics, derive the relation between C_p and C_v for an ideal gas.", answer: "Consider 1 mol of an ideal gas heated at constant volume: Q = C_v ΔT; W = 0 → ΔU = C_vΔT.\nNow heat 1 mol at constant pressure: Q = C_p ΔT; W = PΔV = RΔT (from PV = RT); ΔU is the same because internal energy depends only on T (same ΔT).\nBy first law: Q = ΔU + W → C_pΔT = C_vΔT + RΔT.\nDividing by ΔT: C_p − C_v = R. This is Mayer's relation.", markingPoints: ["Uses constant volume: ΔU = C_vΔT", "Uses constant pressure: Q = C_pΔT and W = RΔT", "Applies first law with same ΔU", "Derives C_p − C_v = R"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch11-mock.js ===== */
+window.class11PhysicsCh11Mock = {
+  title: "Mock Test — Thermodynamics",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The first law of thermodynamics is a statement of:", options: ["conservation of mass", "conservation of energy", "conservation of momentum", "conservation of charge"], correct: 1, explanation: "ΔQ = ΔU + ΔW is conservation of energy." },
+    { question: "In an isothermal process, the change in internal energy is:", options: ["positive", "negative", "zero", "equal to Q"], correct: 2, explanation: "Isothermal → T constant → ΔU = 0." },
+    { question: "In an adiabatic process, Q is:", options: ["maximum", "zero", "negative", "equal to W"], correct: 1, explanation: "Adiabatic means no heat exchange, Q = 0." },
+    { question: "The efficiency of a Carnot engine operating between 600 K and 300 K is:", options: ["50%", "25%", "75%", "100%"], correct: 0, explanation: "η = 1 − 300/600 = 0.5 = 50%." },
+    { question: "For a cyclic process, the net work done equals:", options: ["ΔU", "net heat absorbed", "zero", "ΔT"], correct: 1, explanation: "For a cycle ΔU = 0, so net Q = net W." },
+    { question: "Work done in an isochoric process is:", options: ["PΔV", "nRT ln(V₂/V₁)", "zero", "nRΔT"], correct: 2, explanation: "Constant volume → ΔV = 0 → W = 0." },
+    { question: "The second law of thermodynamics implies that:", options: ["heat can flow spontaneously from cold to hot", "no engine can be 100% efficient", "internal energy is zero", "entropy is always zero"], correct: 1, explanation: "Second law forbids a 100% efficient heat engine." },
+    { question: "For an isobaric process, the work done by a gas is:", options: ["zero", "PΔV", "nRT ln(V₂/V₁)", "ΔU"], correct: 1, explanation: "At constant pressure, W = PΔV." },
+    { question: "The relation between C_p and C_v for an ideal gas is:", options: ["C_p = C_v", "C_p − C_v = R", "C_p + C_v = R", "C_p × C_v = R"], correct: 1, explanation: "Mayer's relation: C_p − C_v = R." },
+    { question: "In an adiabatic process for an ideal gas, which of the following is constant?", options: ["PV", "PVᵍ", "P/V", "V/T"], correct: 1, explanation: "Adiabatic: PVᵍ = constant, where γ = C_p/C_v." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch11.js ===== */
+window.class11PhysicsCh11 = {
+  chapter: "Thermodynamics",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Thermodynamics, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The first law of thermodynamics is a statement of:", options: ["conservation of mass", "conservation of energy", "conservation of momentum", "conservation of charge"], correct: 1, explanation: "ΔQ = ΔU + ΔW is conservation of energy applied to heat processes." },
+      { question: "Internal energy is a:", options: ["path function", "state function", "vector", "unit of heat"], correct: 1, explanation: "Internal energy depends only on the state (P, V, T) of the system, not on the path." },
+      { question: "Work done by a gas in an isochoric process is:", options: ["maximum", "zero", "negative", "equal to ΔU"], correct: 1, explanation: "Isochoric = constant volume, so ΔV = 0 → W = PΔV = 0." },
+      { question: "The efficiency of a Carnot engine depends on:", options: ["the working substance", "the temperatures of source and sink", "the volume", "the pressure"], correct: 1, explanation: "η = 1 − T₂/T₁, where T₁ and T₂ are source and sink temperatures." },
+      { question: "The SI unit of heat is:", options: ["kelvin", "joule", "pascal", "watt"], correct: 1, explanation: "Heat is energy, so its SI unit is joule (J)." }
+    ],
+    refreshers: [
+      { title: "Heat, Work and Internal Energy", content: "Heat (Q) is energy transferred due to temperature difference; work (W) is energy transferred by force × displacement; internal energy (U) is the total energy of the system's molecules.\n• Q and W are path functions; U is a state function.\n• Sign convention: Q > 0 if heat enters the system; W > 0 if work is done by the system.\n• SI unit: joule (J)." },
+      { title: "First Law of Thermodynamics", content: "The change in internal energy of a system equals the heat added to it minus the work done by it: ΔQ = ΔU + ΔW.\n• Also written ΔU = Q − W.\n• For an isochoric process (ΔV = 0): W = 0 → ΔQ = ΔU.\n• For an adiabatic process (Q = 0): ΔU = −W.\n• First law is energy conservation for thermal systems." },
+      { title: "Thermodynamic Processes", content: "Isothermal: T constant → ΔU = 0 → Q = W. Work W = nRT ln(V₂/V₁).\n• Adiabatic: Q = 0 → ΔU = −W; PVᵍ = constant (γ = C_p/C_v).\n• Isobaric: P constant → W = PΔV = nRΔT; Q = nC_pΔT.\n• Isochoric: V constant → W = 0; Q = nC_vΔT.\n• Cyclic: ΔU = 0 over the cycle; net Q = net W." }
+    ]
+  },
+  understand: [
+    { title: "Thermodynamic Equilibrium and the Zeroth Law", content: "Thermodynamic equilibrium means no change in macroscopic properties (P, V, T) with time; thermal, mechanical, and chemical equilibria must hold.\n• Zeroth law: if system A is in thermal equilibrium with B, and B with C, then A is in equilibrium with C.\n• This law justifies the concept of temperature.\n• Two systems in thermal contact exchange heat until their temperatures become equal.\n• Zeroth law is the basis of thermometers." },
+    { title: "First Law of Thermodynamics", content: "First law: ΔQ = ΔU + ΔW, where Q is heat added, ΔU is change in internal energy, W is work done by the system.\n• It is the principle of conservation of energy.\n• For a cyclic process, ΔU = 0 → Q = W.\n• For an adiabatic process (Q = 0): ΔU = −W.\n• For an isothermal process (ΔU = 0): Q = W." },
+    { title: "Work in Thermodynamic Processes", content: "Work done by a gas: W = ∫ P dV.\n• Isothermal: W = nRT ln(V₂/V₁).\n• Isobaric: W = PΔV = nRΔT.\n• Isochoric: W = 0.\n• Adiabatic: W = (P₁V₁ − P₂V₂)/(γ − 1) = nR(T₁ − T₂)/(γ − 1).\n• Area under the P–V curve gives the magnitude of work done." },
+    { title: "Second Law, Heat Engines and Refrigerators", content: "Second law (Kelvin–Planck): no engine can convert all heat absorbed into work.\n• Clausius statement: heat cannot flow from cold to hot without external work.\n• Heat engine efficiency: η = W/Q₁ = 1 − Q₂/Q₁.\n• Refrigerator coefficient of performance: β = Q₂/W = Q₂/(Q₁ − Q₂).\n• No engine can be 100% efficient." },
+    { title: "Carnot Engine and Carnot Theorem", content: "Carnot engine: reversible cycle with four processes — isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression.\n• Efficiency depends only on source and sink temperatures: η = 1 − T₂/T₁ (T in kelvin).\n• Carnot theorem: no engine operating between the same two temperatures can be more efficient than a Carnot engine.\n• Carnot cycle is reversible; real engines are irreversible and less efficient.\n• η = 1 − T₂/T₁ → efficiency increases as T₁ rises or T₂ falls." }
+  ],
+  examples: [
+    { title: "Example 1: First law — find ΔU", steps: ["A system absorbs 500 J of heat and does 200 J of work. Find ΔU.", "ΔQ = ΔU + ΔW → ΔU = ΔQ − ΔW = 500 − 200."], answer: "ΔU = 300 J.", why: "Use ΔU = Q − W." },
+    { title: "Example 2: Isothermal work", steps: ["2 mol of an ideal gas expands isothermally at 300 K from V to 2V. R = 8.314 J/(mol·K).", "W = nRT ln(V₂/V₁) = 2 × 8.314 × 300 × ln 2", "≈ 4988.4 × 0.693 ≈ 3457 J."], answer: "W ≈ 3457 J.", why: "Use W = nRT ln(V₂/V₁) for isothermal expansion." },
+    { title: "Example 3: Isobaric work and heat", steps: ["1 mol of gas expands at constant pressure 10⁵ Pa by 0.002 m³. C_p = 29 J/(mol·K).", "W = PΔV = 10⁵ × 0.002 = 200 J.", "Q = nC_pΔT; ΔT = PΔV/(nR) = 200/(1×8.314) ≈ 24.06 K.", "Q ≈ 1 × 29 × 24.06 ≈ 698 J."], answer: "W = 200 J, Q ≈ 698 J.", why: "Use W = PΔV and Q = nC_pΔT with ΔT = PΔV/(nR)." },
+    { title: "Example 4: Adiabatic work", steps: ["0.5 mol of gas (γ = 1.4) cools from 300 K to 200 K in an adiabatic expansion.", "W = nR(T₁ − T₂)/(γ − 1) = 0.5 × 8.314 × 100 / 0.4", "= 415.7 / 0.4 ≈ 1039 J."], answer: "W ≈ 1039 J.", why: "Use W = nR(T₁ − T₂)/(γ − 1) for adiabatic expansion." },
+    { title: "Example 5: Heat engine efficiency", steps: ["A heat engine absorbs 600 J from the source and rejects 400 J to the sink.", "η = 1 − Q₂/Q₁ = 1 − 400/600 = 1/3.", "η = 33.3%; work = Q₁ − Q₂ = 200 J."], answer: "Efficiency = 33.3%, W = 200 J.", why: "Use η = 1 − Q₂/Q₁ and W = Q₁ − Q₂." },
+    { title: "Example 6: Carnot engine", steps: ["A Carnot engine operates between 500 K and 300 K.", "η = 1 − T₂/T₁ = 1 − 300/500 = 0.4 = 40%."], answer: "Efficiency = 40%.", why: "Use η = 1 − T₂/T₁ (T in kelvin)." }
+  ],
+  practice: [
+    { question: "The first law of thermodynamics is a statement of:", options: ["conservation of mass", "conservation of energy", "conservation of momentum", "conservation of charge"], answer: 1, diagnosis: ["Mass conservation is continuity, not the first law.", "Correct! ΔQ = ΔU + ΔW is energy conservation.", "Momentum conservation gives force laws.", "Charge conservation is unrelated."], improveHint: "First law = energy conservation: ΔQ = ΔU + ΔW." },
+    { question: "In an isochoric process, the work done by a gas is:", options: ["positive", "negative", "zero", "equal to ΔU"], answer: 2, diagnosis: ["Volume is constant, so no expansion work.", "Not negative.", "Correct! W = PΔV = 0 because ΔV = 0.", "W equals ΔU only for adiabatic."], improveHint: "Isochoric → constant volume → ΔV = 0 → W = 0." },
+    { question: "Internal energy is a:", options: ["path function", "state function", "vector quantity", "unit of work"], answer: 1, diagnosis: ["Internal energy does not depend on path.", "Correct! U depends only on the state (P, V, T).", "U is a scalar.", "U is a physical quantity, not a unit."], improveHint: "State function: depends only on initial and final states." },
+    { question: "The efficiency of a Carnot engine depends on:", options: ["the working substance", "the temperatures of source and sink", "the volume of the gas", "the pressure of the gas"], answer: 1, diagnosis: ["η is independent of the working substance.", "Correct! η = 1 − T₂/T₁.", "Volume does not enter the efficiency formula.", "Pressure does not enter the formula."], improveHint: "η = 1 − T₂/T₁ (only temperatures matter)." },
+    { question: "In an adiabatic process:", options: ["Q = 0", "ΔU = 0", "W = 0", "ΔT = 0"], answer: 0, diagnosis: ["Correct! Adiabatic means no heat exchange (Q = 0).", "ΔU = 0 is isothermal.", "W = 0 is isochoric.", "ΔT = 0 is isothermal."], improveHint: "Adiabatic: Q = 0, so ΔU = −W." },
+    { question: "For a cyclic process, the net change in internal energy is:", options: ["positive", "negative", "zero", "equal to W"], answer: 2, diagnosis: ["Internal energy returns to its initial value.", "Not negative.", "Correct! ΔU = 0 over a complete cycle.", "Net Q = net W, not ΔU."], improveHint: "Cyclic: initial state = final state → ΔU = 0." }
+  ],
+  revision: [
+    "Zeroth law: thermal equilibrium is transitive → defines temperature.",
+    "First law: ΔQ = ΔU + ΔW (energy conservation).",
+    "State functions: U, P, V, T; path functions: Q, W.",
+    "Isothermal: ΔU = 0, Q = W = nRT ln(V₂/V₁).",
+    "Adiabatic: Q = 0, ΔU = −W; PVᵍ = constant.",
+    "Isobaric: W = PΔV = nRΔT; Isochoric: W = 0.",
+    "Heat engine: η = 1 − Q₂/Q₁; Carnot: η = 1 − T₂/T₁.",
+    "Refrigerator: β = Q₂/W; second law forbids 100% efficiency."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch12-exam.js ===== */
+window.class11PhysicsCh12Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The rms speed of hydrogen molecules at 300 K (M = 2 g/mol) is approximately:", options: ["≈ 1934 m/s", "≈ 483 m/s", "≈ 300 m/s", "≈ 1000 m/s"], correct: 0, explanation: "v_rms = √(3RT/M) = √(3×8.314×300/0.002) ≈ 1934 m/s." },
+    { question: "The average kinetic energy of a gas molecule at 27 °C is (k = 1.38 × 10⁻²³):", options: ["6.21 × 10⁻²¹ J", "6.21 × 10⁻²³ J", "3.1 × 10⁻²¹ J", "1.38 × 10⁻²¹ J"], correct: 0, explanation: "T = 300 K; KE = (3/2)kT = 1.5×1.38×10⁻²³×300 ≈ 6.21×10⁻²¹ J." },
+    { question: "The number of molecules in 1 mole of a substance is:", options: ["6.022 × 10²³", "1.38 × 10⁻²³", "8.314", "22.4"], correct: 0, explanation: "Avogadro's number N_A = 6.022 × 10²³." },
+    { question: "For a polyatomic rigid gas molecule, the degrees of freedom are:", options: ["3", "5", "6", "2"], correct: 2, explanation: "Polyatomic rigid: 3 translational + 3 rotational = 6 DOF." },
+    { question: "The internal energy of 2 mol of a monatomic ideal gas at 300 K is:", options: ["≈ 7483 J", "≈ 12471 J", "≈ 4988 J", "≈ 2494 J"], correct: 0, explanation: "U = (3/2)nRT = 1.5×2×8.314×300 ≈ 7483 J." },
+    { question: "At constant temperature, if the volume of a fixed mass of ideal gas is halved, its pressure:", options: ["halves", "doubles", "remains same", "becomes zero"], correct: 1, explanation: "Boyle's law: PV = constant at constant T → halving V doubles P." },
+    { question: "The ratio of rms speeds of H₂ and O₂ at the same temperature is:", options: ["1:4", "4:1", "1:16", "16:1"], correct: 1, explanation: "v_rms ∝ 1/√M; M_H₂ = 2, M_O₂ = 32 → ratio = √(32/2) = 4:1." },
+    { question: "Which of the following is true about the kinetic theory of gases?", options: ["Molecules have finite size and attract each other", "Molecules are point masses with no intermolecular forces", "Molecules are at rest", "Collisions are inelastic"], correct: 1, explanation: "Ideal gas model: point masses, no intermolecular forces, elastic collisions." }
+  ],
+  assertionReason: [
+    { assertion: "The average kinetic energy of gas molecules is the same for all gases at the same temperature.", reason: "The average kinetic energy per molecule is (3/2)kT, independent of molecular mass.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "KE_avg depends only on T; lighter molecules move faster to have same KE." },
+    { assertion: "The rms speed of a gas increases with temperature.", reason: "v_rms = √(3RT/M) is proportional to √T.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "v_rms ∝ √T — higher T gives higher molecular speed." },
+    { assertion: "The internal energy of an ideal gas depends only on its temperature.", reason: "The kinetic energy of ideal gas molecules depends only on temperature.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For ideal gas, no intermolecular PE, so U = total KE = f(T) only." }
+  ],
+  shortAnswers: [
+    { question: "State the ideal gas equation and explain the symbols.", answer: "PV = nRT, where P = pressure, V = volume, n = number of moles, R = universal gas constant (8.314 J/(mol·K)), T = absolute temperature." },
+    { question: "Define rms speed and write its formula.", answer: "The rms speed is the square root of the mean of the squares of the speeds of gas molecules: v_rms = √(3kT/m) = √(3RT/M)." },
+    { question: "State the law of equipartition of energy.", answer: "In thermal equilibrium, each degree of freedom of a molecule contributes (1/2)kT to its average energy." }
+  ],
+  longAnswers: [
+    { question: "Derive the expression for the pressure exerted by an ideal gas on the basis of the kinetic theory of gases.", answer: "Consider a cubical box of side L containing N molecules, each of mass m. A molecule moving with velocity v_x along x collides elastically with the wall perpendicular to x and reverses its velocity. Change in momentum per collision = 2mv_x. Time between collisions with the same wall = 2L/v_x. Force on the wall per molecule = 2mv_x/(2L/v_x) = mv_x²/L. Summing over all N molecules: F = (m/L)Σv_x². Pressure P = F/L² = (m/L³)Σv_x² = (mN/L³)⟨v_x²⟩. By isotropy, ⟨v_x²⟩ = (1/3)⟨v²⟩ = (1/3)v_rms². Thus P = (1/3)(mN/V)v_rms² = (1/3)ρ v_rms².", markingPoints: ["Change in momentum per collision", "Time between collisions", "Force per molecule = mv_x²/L", "Uses isotropy ⟨v_x²⟩ = v_rms²/3", "Arrives at P = (1/3)(mN/V)v_rms²"] },
+    { question: "Explain the kinetic interpretation of temperature and derive KE_avg = (3/2)kT.", answer: "From kinetic theory: P = (1/3)(mN/V)v_rms². Also for an ideal gas: PV = NkT. Equating: (1/3)mN v_rms² = NkT → (1/3)m v_rms² = kT → (1/2)m v_rms² = (3/2)kT. The left side is the average translational kinetic energy per molecule. Hence KE_avg = (3/2)kT. This shows temperature is directly proportional to the average kinetic energy of the molecules — temperature is a measure of molecular motion.", markingPoints: ["Uses P = (1/3)(mN/V)v_rms²", "Uses PV = NkT", "Equates and simplifies", "Arrives at KE = (3/2)kT and explains meaning"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch12-exam2.js ===== */
+window.class11PhysicsCh12Exam2 = {
+  mcqs: [
+    { question: "If the temperature is doubled at constant volume, the pressure of an ideal gas:", options: ["halves", "doubles", "remains same", "quadruples"], correct: 1, explanation: "P/T = constant at constant V → doubling T doubles P." },
+    { question: "The ratio C_p/C_v for a monatomic ideal gas is:", options: ["1.4", "1.67", "1.33", "1.2"], correct: 1, explanation: "Monatomic: γ = 5/3 ≈ 1.67." },
+    { question: "At the same temperature, which gas has the highest rms speed?", options: ["O₂", "N₂", "H₂", "CO₂"], correct: 2, explanation: "v_rms ∝ 1/√M; H₂ has the smallest molar mass, so highest v_rms." },
+    { question: "The number of translational degrees of freedom of a diatomic molecule is:", options: ["2", "3", "5", "6"], correct: 1, explanation: "Translational DOF = 3 for any molecule; total for diatomic = 5." },
+    { question: "The average kinetic energy of 1 mole of an ideal gas at temperature T is:", options: ["(3/2)RT", "(3/2)kT", "RT", "kT"], correct: 0, explanation: "Total translational KE of 1 mole = (3/2)RT." },
+    { question: "Mean free path of gas molecules is inversely proportional to:", options: ["temperature", "pressure", "volume", "R"], correct: 1, explanation: "λ = kT/(√2πd²P) → λ ∝ 1/P at constant T." },
+    { question: "Which of the following is a correct statement about an ideal gas?", options: ["It obeys PV = nRT exactly at all conditions", "Its molecules have finite volume", "It has strong intermolecular forces", "Its internal energy depends on volume"], correct: 0, explanation: "An ideal gas obeys PV = nRT exactly; real gases deviate at high P and low T." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch12-exam3.js ===== */
+window.class11PhysicsCh12Exam3 = {
+  assertionReason: [
+    { assertion: "At the same temperature, hydrogen molecules move faster than oxygen molecules.", reason: "v_rms ∝ 1/√M and hydrogen has a smaller molar mass than oxygen.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Same T → same average KE; lighter H₂ molecules must move faster → v_rms ∝ 1/√M." },
+    { assertion: "The internal energy of an ideal gas does not depend on pressure or volume.", reason: "Ideal gas molecules have no intermolecular forces, so internal energy is purely kinetic and depends only on temperature.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "No intermolecular PE → U = total KE = function of T only." },
+    { assertion: "The specific heat of a gas at constant pressure is greater than at constant volume.", reason: "At constant pressure, some heat is used to do work of expansion in addition to raising temperature.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "C_p = C_v + R; the extra R accounts for expansion work." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch12-exam4.js ===== */
+window.class11PhysicsCh12Exam4 = {
+  shortAnswers: [
+    { question: "Define mean free path.", answer: "The mean free path is the average distance travelled by a gas molecule between two successive collisions. λ = 1/(√2πd²n), where d is molecular diameter and n is number density." },
+    { question: "What is meant by degrees of freedom? Give the number for a diatomic gas.", answer: "Degrees of freedom are the independent modes in which a molecule can store energy. For a rigid diatomic molecule at room temperature, f = 5 (3 translational + 2 rotational)." },
+    { question: "State Avogadro's law.", answer: "Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules." }
+  ],
+  longAnswers: [
+    { question: "Using the kinetic theory of gases, derive the expression for the rms speed of gas molecules and relate it to temperature.", answer: "From kinetic theory, P = (1/3)(mN/V)v_rms². For an ideal gas, PV = NkT. Equating: (1/3)(mN/V)v_rms² · V = NkT → (1/3)m v_rms² = kT → v_rms² = 3kT/m → v_rms = √(3kT/m). Using k = R/N_A and m = M/N_A (M = molar mass): v_rms = √(3RT/M). This shows v_rms is proportional to √T and inversely proportional to √M.", markingPoints: ["Uses P = (1/3)(mN/V)v_rms²", "Equates with PV = NkT", "Derives v_rms = √(3kT/m)", "Converts to √(3RT/M) and notes T and M dependence"] },
+    { question: "Explain the law of equipartition of energy and use it to find C_v, C_p and γ for a monatomic gas.", answer: "Law of equipartition: In thermal equilibrium, each degree of freedom of a molecule contributes (1/2)kT to the average energy per molecule.\nFor a monatomic gas, f = 3 (translational). Total energy per molecule = 3 × (1/2)kT = (3/2)kT. For 1 mole: U = (3/2)RT.\nC_v = dU/dT at constant V = (3/2)R.\nC_p = C_v + R = (5/2)R.\nγ = C_p/C_v = (5/2)/(3/2) = 5/3 ≈ 1.67.", markingPoints: ["States equipartition law", "Uses f = 3 for monatomic", "Finds C_v = 3R/2", "Finds C_p = 5R/2 and γ = 5/3"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch12-mock.js ===== */
+window.class11PhysicsCh12Mock = {
+  title: "Mock Test — Kinetic Theory",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The ideal gas equation is:", options: ["PV = nRT", "PV = RT", "PV² = nRT", "P/V = nRT"], correct: 0, explanation: "PV = nRT for n moles." },
+    { question: "Average KE per molecule of an ideal gas is:", options: ["kT", "(3/2)kT", "2kT", "(5/2)kT"], correct: 1, explanation: "KE_avg = (3/2)kT for a monatomic gas." },
+    { question: "v_rms of a gas is proportional to:", options: ["T", "√T", "T²", "1/T"], correct: 1, explanation: "v_rms ∝ √T." },
+    { question: "Degrees of freedom of a monatomic gas molecule:", options: ["1", "2", "3", "5"], correct: 2, explanation: "Monatomic: 3 translational DOF." },
+    { question: "γ for a diatomic ideal gas (rigid) is:", options: ["5/3", "7/5", "4/3", "1"], correct: 1, explanation: "Diatomic rigid: f=5 → γ = 7/5 = 1.4." },
+    { question: "R = N_A k; if N_A = 6.022 × 10²³ and k = 1.38 × 10⁻²³, R is approximately:", options: ["8.314 J/(mol·K)", "1.38 J/(mol·K)", "6.022 J/(mol·K)", "0.0821 J/(mol·K)"], correct: 0, explanation: "R = N_A k ≈ 8.314 J/(mol·K)." },
+    { question: "Internal energy of 1 mol of a monatomic ideal gas at temperature T is:", options: ["(3/2)RT", "(5/2)RT", "RT", "3RT"], correct: 0, explanation: "U = (3/2)nRT for n = 1 mol, f = 3." },
+    { question: "As temperature increases, the mean free path of a gas at constant pressure:", options: ["increases", "decreases", "remains constant", "becomes zero"], correct: 0, explanation: "λ ∝ T/P; at constant P, λ increases with T." },
+    { question: "C_p − C_v = R for an ideal gas is known as:", options: ["Boyle's law", "Charles's law", "Mayer's relation", "Avogadro's law"], correct: 2, explanation: "C_p − C_v = R is Mayer's relation." },
+    { question: "At absolute zero, the kinetic energy of gas molecules would be:", options: ["maximum", "zero", "infinite", "unchanged"], correct: 1, explanation: "At 0 K, KE ∝ T → 0 (classical picture)." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch12.js ===== */
+window.class11PhysicsCh12 = {
+  chapter: "Kinetic Theory",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Kinetic Theory, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The average kinetic energy of a gas molecule depends only on:", options: ["pressure", "volume", "temperature", "mass"], correct: 2, explanation: "Average KE per molecule = (3/2)kT — depends only on absolute temperature." },
+      { question: "The ideal gas equation is:", options: ["PV = nRT", "PV = RT", "P/V = nRT", "PV² = nRT"], correct: 0, explanation: "PV = nRT for n moles of an ideal gas." },
+      { question: "The SI unit of pressure is:", options: ["joule", "pascal", "kelvin", "mol"], correct: 1, explanation: "Pascal (Pa) = N/m² is the SI unit of pressure." },
+      { question: "The number of degrees of freedom of a monatomic gas molecule is:", options: ["1", "2", "3", "5"], correct: 2, explanation: "A monatomic molecule can translate in 3 independent directions → 3 degrees of freedom." },
+      { question: "The universal gas constant R has SI unit:", options: ["J/(mol·K)", "J/K", "Pa·m³", "N/(mol·K)"], correct: 0, explanation: "R = 8.314 J/(mol·K)." }
+    ],
+    refreshers: [
+      { title: "Ideal Gas Equation", content: "An ideal gas obeys PV = nRT, where n = number of moles, R = 8.314 J/(mol·K).\n• Also written PV = NkT, where N = number of molecules and k = 1.38 × 10⁻²³ J/K (Boltzmann constant).\n• R = N_A k, where N_A = 6.022 × 10²³ /mol (Avogadro's number).\n• At STP (273 K, 1 atm), 1 mole occupies 22.4 L." },
+      { title: "Kinetic Interpretation of Temperature", content: "Pressure of an ideal gas: P = (1/3)(mN/V) v_rms².\n• Average kinetic energy per molecule: (1/2)m v_rms² = (3/2)kT.\n• rms speed: v_rms = √(3kT/m) = √(3RT/M).\n• Temperature is a measure of the average kinetic energy of molecules.\n• At absolute zero (0 K), molecular motion would theoretically stop." },
+      { title: "Degrees of Freedom and Equipartition", content: "Degrees of freedom (f) are independent modes in which a molecule can store energy.\n• Monatomic: f = 3 (translation only).\n• Diatomic: f = 5 (3 translational + 2 rotational) at room temperature.\n• Polyatomic: f = 6 (3 translational + 3 rotational).\n• Law of equipartition: each degree of freedom contributes (1/2)kT to the average energy per molecule." }
+    ]
+  },
+  understand: [
+    { title: "Molecular Nature of Matter and Ideal Gas Equation", content: "Matter is made of molecules in continuous random motion.\n• Ideal gas equation: PV = nRT = NkT.\n• R = 8.314 J/(mol·K); k = 1.38 × 10⁻²³ J/K; N_A = 6.022 × 10²³ mol⁻¹.\n• Boyle's law (T constant): PV = constant.\n• Charles's law (P constant): V/T = constant.\n• Avogadro's law: equal volumes of gases at same T and P contain equal numbers of molecules." },
+    { title: "Pressure of an Ideal Gas and Kinetic Interpretation", content: "Kinetic theory derives pressure as P = (1/3)(mN/V) v_rms².\n• Average kinetic energy per molecule = (3/2)kT.\n• rms speed: v_rms = √(3kT/m) = √(3RT/M), where M is molar mass.\n• Average speed: v_avg = √(8kT/(πm)).\n• Most probable speed: v_mp = √(2kT/m).\n• Order: v_rms > v_avg > v_mp." },
+    { title: "Degrees of Freedom and Law of Equipartition", content: "Degrees of freedom (f) = independent modes of energy storage.\n• Monatomic: f = 3 → U = (3/2)nRT.\n• Diatomic (rigid): f = 5 → U = (5/2)nRT.\n• Polyatomic (rigid): f = 6 → U = 3nRT.\n• Equipartition theorem: in thermal equilibrium, each degree of freedom contributes ½kT per molecule.\n• Specific heats: C_v = (f/2)R, C_p = (f/2 + 1)R, γ = C_p/C_v = 1 + 2/f." },
+    { title: "Mean Free Path and Transport Phenomena", content: "Mean free path λ is the average distance a molecule travels between successive collisions.\n• λ = 1/(√2 π d² n), where d = molecular diameter, n = number density (N/V).\n• Also λ = kT/(√2 π d² P).\n• Mean free path increases as pressure decreases (important in vacuum systems).\n• Gas viscosity and diffusion arise from molecular collisions and transport of momentum/energy." },
+    { title: "Specific Heats of Gases and γ", content: "Molar specific heats: C_v = (f/2)R; C_p = C_v + R.\n• γ = C_p/C_v = 1 + 2/f.\n• Monatomic (f = 3): C_v = 3R/2, C_p = 5R/2, γ = 5/3 ≈ 1.67.\n• Diatomic (f = 5): C_v = 5R/2, C_p = 7R/2, γ = 7/5 = 1.4.\n• Polyatomic (f = 6): C_v = 3R, C_p = 4R, γ = 4/3 ≈ 1.33.\n• These values agree well with experiments for real gases at room temperature." }
+  ],
+  examples: [
+    { title: "Example 1: Ideal gas equation — find number of moles", steps: ["A gas occupies 22.4 L at 273 K and 1 atm (1.013 × 10⁵ Pa). Find n.", "PV = nRT → n = PV/RT = (1.013×10⁵ × 22.4×10⁻³)/(8.314 × 273)", "= 2269/2269.7 ≈ 1 mol."], answer: "n ≈ 1 mol.", why: "At STP, 1 mole of ideal gas occupies 22.4 L." },
+    { title: "Example 2: rms speed of gas molecules", steps: ["Find v_rms of oxygen molecules at 300 K. M(O₂) = 32 g/mol = 0.032 kg/mol.", "v_rms = √(3RT/M) = √(3 × 8.314 × 300 / 0.032)", "= √(7482.6/0.032) = √(233,831) ≈ 483.6 m/s."], answer: "v_rms ≈ 484 m/s.", why: "Use v_rms = √(3RT/M) with M in kg/mol." },
+    { title: "Example 3: Average kinetic energy per molecule", steps: ["Find the average KE of a gas molecule at 300 K (k = 1.38 × 10⁻²³ J/K).", "KE_avg = (3/2)kT = 1.5 × 1.38 × 10⁻²³ × 300"], answer: "KE_avg ≈ 6.21 × 10⁻²¹ J.", why: "Use KE_avg = (3/2)kT for a monatomic gas." },
+    { title: "Example 4: Degrees of freedom and γ", steps: ["For a monatomic gas, f = 3.", "C_v = (3/2)R, C_p = (5/2)R, γ = C_p/C_v = 5/3 ≈ 1.67."], answer: "γ = 5/3 ≈ 1.67.", why: "Use γ = 1 + 2/f." },
+    { title: "Example 5: Internal energy of an ideal gas", steps: ["Find the internal energy of 2 mol of a diatomic ideal gas at 300 K (R = 8.314).", "U = (f/2)nRT = (5/2) × 2 × 8.314 × 300", "= 5 × 8.314 × 300 = 12,471 J."], answer: "U ≈ 1.25 × 10⁴ J.", why: "For diatomic gas f = 5 → U = (5/2)nRT." },
+    { title: "Example 6: Pressure from kinetic theory", steps: ["A gas has number density n = 2 × 10²⁵ m⁻³ and rms speed 500 m/s. Mass of each molecule = 4.6 × 10⁻²⁶ kg.", "P = (1/3) n m v_rms² = (1/3) × 2×10²⁵ × 4.6×10⁻²⁶ × 250000", "= (1/3) × 2 × 4.6 × 10⁻¹ × 2.5×10⁵ = (1/3) × 2.3 × 10⁵ ≈ 7.67 × 10⁴ Pa."], answer: "P ≈ 7.67 × 10⁴ Pa.", why: "Use P = (1/3) nm v_rms² where n is number density." }
+  ],
+  practice: [
+    { question: "The ideal gas equation is:", options: ["PV = nRT", "PV = RT", "P/V = nRT", "PV² = nRT"], answer: 0, diagnosis: ["Correct! PV = nRT for n moles.", "That is only for 1 mole.", "Wrong form.", "Wrong power of V."], improveHint: "For n moles: PV = nRT." },
+    { question: "The average kinetic energy of a gas molecule depends only on:", options: ["pressure", "volume", "temperature", "mass"], answer: 2, diagnosis: ["Pressure depends on both T and density.", "Volume doesn't determine KE per molecule.", "Correct! KE_avg = (3/2)kT depends only on T.", "Mass affects speed, not average KE per molecule."], improveHint: "KE_avg = (3/2)kT — only temperature." },
+    { question: "The rms speed of gas molecules is proportional to:", options: ["T", "√T", "T²", "1/√T"], answer: 1, diagnosis: ["Not directly T.", "Correct! v_rms = √(3RT/M) ∝ √T.", "Wrong power.", "Inverse is wrong."], improveHint: "v_rms = √(3RT/M) → v_rms ∝ √T." },
+    { question: "Degrees of freedom of a diatomic gas molecule (rigid) at room temperature:", options: ["2", "3", "5", "6"], answer: 2, diagnosis: ["That is 2 (only rotational).", "3 is monatomic.", "Correct! Diatomic rigid molecule has 5 DOF (3 translational + 2 rotational).", "6 is polyatomic."], improveHint: "Diatomic rigid: 3 translational + 2 rotational = 5." },
+    { question: "For a monatomic ideal gas, the value of γ = C_p/C_v is:", options: ["1.4", "1.67", "1.33", "1.0"], answer: 1, diagnosis: ["1.4 is for diatomic.", "Correct! γ = 5/3 ≈ 1.67 for monatomic.", "1.33 is for polyatomic.", "1.0 is impossible."], improveHint: "γ = 1 + 2/f; monatomic f = 3 → 5/3 ≈ 1.67." },
+    { question: "Mean free path of gas molecules increases when:", options: ["pressure increases", "temperature increases", "number density increases", "molecular diameter increases"], answer: 1, diagnosis: ["Higher pressure → shorter mean free path.", "Correct! λ ∝ T/P; increasing T increases λ.", "Higher number density → shorter λ.", "Larger diameter → shorter λ."], improveHint: "λ = kT/(√2πd²P) → λ increases with T." }
+  ],
+  revision: [
+    "Ideal gas: PV = nRT = NkT; R = 8.314 J/(mol·K), k = 1.38×10⁻²³ J/K.",
+    "P = (1/3)(mN/V) v_rms²; v_rms = √(3kT/m) = √(3RT/M).",
+    "Average KE per molecule = (3/2)kT; temperature is a measure of average KE.",
+    "v_rms > v_avg > v_mp; v_avg = √(8kT/πm), v_mp = √(2kT/m).",
+    "Degrees of freedom: monatomic 3, diatomic 5, polyatomic 6 (rigid).",
+    "Equipartition: each DOF contributes ½kT per molecule.",
+    "C_v = (f/2)R; C_p = (f/2 + 1)R; γ = 1 + 2/f.",
+    "Mean free path λ = 1/(√2πd²n) = kT/(√2πd²P)."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch13-exam.js ===== */
+window.class11PhysicsCh13Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A body performs SHM with amplitude 10 cm and ω = 5 rad/s. Its maximum velocity is:", options: ["50 cm/s", "5 cm/s", "10 cm/s", "500 cm/s"], correct: 0, explanation: "v_max = Aω = 10×5 = 50 cm/s." },
+    { question: "The time period of a spring–mass system with m = 4 kg and k = 100 N/m is:", options: ["≈ 1.26 s", "≈ 0.63 s", "≈ 2.51 s", "≈ 0.4 s"], correct: 0, explanation: "T = 2π√(m/k) = 2π√(4/100) = 2π×0.2 ≈ 1.26 s." },
+    { question: "At what displacement in SHM is the kinetic energy equal to the potential energy?", options: ["x = 0", "x = A/2", "x = A/√2", "x = A"], correct: 2, explanation: "K = U when x = A/√2 (energy split equally)." },
+    { question: "A simple pendulum has length 0.25 m. Its time period on Earth (g = 9.8) is approximately:", options: ["1.0 s", "2.0 s", "0.5 s", "3.0 s"], correct: 0, explanation: "T = 2π√(L/g) = 2π√(0.25/9.8) ≈ 2π×0.16 ≈ 1.0 s." },
+    { question: "The acceleration of a body in SHM is maximum at:", options: ["mean position", "extreme position", "half amplitude", "none"], correct: 1, explanation: "a = −ω²x is maximum at x = ±A." },
+    { question: "If the amplitude of SHM is doubled, the total energy becomes:", options: ["2×", "4×", "8×", "same"], correct: 1, explanation: "E ∝ A²; doubling A multiplies energy by 4." },
+    { question: "A body in SHM has displacement x = 3 sin(4πt) cm. Its frequency is:", options: ["2 Hz", "4 Hz", "0.5 Hz", "π Hz"], correct: 0, explanation: "ω = 4π = 2πf → f = 2 Hz." },
+    { question: "Which of the following is an example of forced oscillation?", options: ["A pendulum swinging freely", "A child on a swing being pushed periodically", "A spring vibrating after being released", "A tuning fork vibrating"], correct: 1, explanation: "Periodic external push → forced oscillation." }
+  ],
+  assertionReason: [
+    { assertion: "The time period of a simple pendulum is independent of the mass of the bob.", reason: "The restoring force is proportional to the mass, and so is the inertia, so mass cancels in T = 2π√(L/g).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Both restoring force and inertia are proportional to m, so T does not depend on m." },
+    { assertion: "In SHM, the total energy remains constant.", reason: "Energy is continuously exchanged between kinetic and potential forms, with no dissipation.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For undamped SHM, K + U = constant; the reason explains it." },
+    { assertion: "The velocity of a particle in SHM is maximum at the mean position.", reason: "At the mean position, the entire energy is kinetic.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "At mean position U = 0, so all energy is kinetic → maximum speed." }
+  ],
+  shortAnswers: [
+    { question: "Define simple harmonic motion and write its differential equation.", answer: "SHM is oscillatory motion in which acceleration is proportional to displacement and directed towards the mean position. Differential equation: d²x/dt² + ω²x = 0." },
+    { question: "Write the expressions for velocity and acceleration in SHM.", answer: "For x = A sin(ωt): v = Aω cos(ωt) = ω√(A² − x²); a = −Aω² sin(ωt) = −ω²x." },
+    { question: "What is resonance? Give one example.", answer: "Resonance is the phenomenon in which the amplitude of a driven oscillator becomes maximum when the driving frequency equals the natural frequency of the system. Example: tuning a radio receiver to a station's frequency." }
+  ],
+  longAnswers: [
+    { question: "Derive the expression for the time period of a simple pendulum for small oscillations.", answer: "Consider a simple pendulum of length L with bob of mass m displaced by a small angle θ. The restoring force along the arc is F = −mg sin θ. For small θ, sin θ ≈ θ = x/L, where x is the arc displacement. Thus F ≈ −(mg/L)x. Comparing with F = −kx gives k = mg/L. The angular frequency is ω = √(k/m) = √(g/L). Hence T = 2π/ω = 2π√(L/g).", markingPoints: ["Restoring force F = −mg sin θ", "Small-angle approximation sin θ ≈ x/L", "Identifies k = mg/L", "Derives T = 2π√(L/g)"] },
+    { question: "Show that the total energy of a particle in SHM is constant and equals ½mω²A².", answer: "Displacement: x = A sin(ωt). Velocity: v = Aω cos(ωt).\nKinetic energy: K = ½mv² = ½mA²ω² cos²(ωt).\nPotential energy: U = ½kx² = ½mω²A² sin²(ωt) (since k = mω²).\nTotal energy: E = K + U = ½mω²A²[cos²(ωt) + sin²(ωt)] = ½mω²A² = constant.\nThus the total energy is constant and proportional to A².", markingPoints: ["Writes x and v", "Computes K and U", "Uses sin²+cos²=1", "Gets E = ½mω²A² constant"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch13-exam2.js ===== */
+window.class11PhysicsCh13Exam2 = {
+  mcqs: [
+    { question: "A body in SHM has time period 4 s. Its angular frequency is:", options: ["π/2 rad/s", "2π rad/s", "4π rad/s", "π/4 rad/s"], correct: 0, explanation: "ω = 2π/T = 2π/4 = π/2 rad/s." },
+    { question: "The displacement of a particle in SHM is x = 5 cos(2t) cm. Its amplitude is:", options: ["2 cm", "5 cm", "10 cm", "2.5 cm"], correct: 1, explanation: "Amplitude A = 5 cm (coefficient of cosine)." },
+    { question: "At displacement x = A/2 in SHM, the ratio of KE to total energy is:", options: ["1/4", "1/2", "3/4", "1"], correct: 2, explanation: "K/E = (A² − x²)/A² = (1 − 1/4) = 3/4." },
+    { question: "The time period of a spring–mass system on the Moon compared to Earth is:", options: ["same", "√6 times", "1/6 times", "6 times"], correct: 0, explanation: "T = 2π√(m/k) — independent of g, so same on the Moon." },
+    { question: "A particle executes SHM with amplitude A. Its speed at displacement x = A/√2 is:", options: ["Aω/2", "Aω/√2", "Aω", "0"], correct: 1, explanation: "v = ω√(A² − A²/2) = ω√(A²/2) = Aω/√2." },
+    { question: "In damped oscillations, the amplitude:", options: ["increases with time", "decreases exponentially with time", "remains constant", "oscillates between 0 and A"], correct: 1, explanation: "Damping causes exponential decay of amplitude with time." },
+    { question: "For a seconds pendulum on Earth, the length is approximately:", options: ["0.5 m", "1 m", "2 m", "0.25 m"], correct: 1, explanation: "T = 2 s → L = g(T/2π)² ≈ 9.8×(1/π²) ≈ 1 m." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch13-exam3.js ===== */
+window.class11PhysicsCh13Exam3 = {
+  assertionReason: [
+    { assertion: "In SHM, the acceleration is zero at the mean position.", reason: "Acceleration is proportional to displacement, which is zero at the mean position.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "a = −ω²x; at x = 0, a = 0, and the reason correctly explains it." },
+    { assertion: "The energy of a particle in SHM is proportional to the square of amplitude.", reason: "E = ½mω²A².", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Direct from the formula E = ½mω²A²." },
+    { assertion: "A spring–mass system has the same time period on Earth and the Moon.", reason: "The restoring force depends on k, not on g.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "T = 2π√(m/k), independent of g — the restoring force is spring-based, not gravity-based." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch13-exam4.js ===== */
+window.class11PhysicsCh13Exam4 = {
+  shortAnswers: [
+    { question: "Define time period and frequency of oscillation.", answer: "Time period T is the time taken for one complete oscillation. Frequency f = 1/T is the number of oscillations per second (unit Hz)." },
+    { question: "What is meant by damping? Give one example.", answer: "Damping is the gradual decrease in amplitude of an oscillator due to resistive forces (friction, air resistance), with energy lost as heat. Example: a swinging pendulum slowly comes to rest." },
+    { question: "Why does a pendulum clock run slow at the equator?", answer: "At the equator g is smaller than at the poles (because of Earth's rotation and shape). T = 2π√(L/g) → smaller g gives larger T, so the pendulum takes longer per swing and the clock runs slow." }
+  ],
+  longAnswers: [
+    { question: "Derive expressions for kinetic energy, potential energy and total energy of a particle in SHM.", answer: "For x = A sin(ωt), v = Aω cos(ωt), and k = mω².\nK = ½mv² = ½mω²A²cos²(ωt) = ½mω²(A² − x²).\nU = ½kx² = ½mω²x² = ½mω²A²sin²(ωt).\nTotal energy E = K + U = ½mω²A²(cos² + sin²) = ½mω²A² = constant.\nHence the energy oscillates between K and U, but the total stays constant and equals ½mω²A².", markingPoints: ["Writes x and v for SHM", "Derives K in terms of x or ωt", "Derives U = ½mω²x²", "Shows E = ½mω²A² = constant"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch13-mock.js ===== */
+window.class11PhysicsCh13Mock = {
+  title: "Mock Test — Oscillations",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "In SHM, acceleration is proportional to:", options: ["velocity", "displacement", "time", "frequency"], correct: 1, explanation: "a = −ω²x → acceleration ∝ displacement (opposite direction)." },
+    { question: "The SI unit of frequency is:", options: ["second", "hertz", "radian", "metre"], correct: 1, explanation: "Hertz (Hz) = 1/s." },
+    { question: "At the extreme position of SHM, velocity is:", options: ["maximum", "zero", "Aω", "half of maximum"], correct: 1, explanation: "At x = ±A, v = ω√(A² − A²) = 0." },
+    { question: "The time period of a simple pendulum depends on:", options: ["mass", "length", "amplitude", "material"], correct: 1, explanation: "T = 2π√(L/g) — depends on length and g." },
+    { question: "The total energy in SHM is proportional to:", options: ["A", "A²", "1/A", "√A"], correct: 1, explanation: "E = ½mω²A² ∝ A²." },
+    { question: "A spring of constant 100 N/m has a 1 kg mass attached. Its time period is approximately:", options: ["0.63 s", "1.0 s", "0.2 s", "2.0 s"], correct: 0, explanation: "T = 2π√(m/k) = 2π√(1/100) = 2π/10 ≈ 0.628 s." },
+    { question: "The relation between angular frequency and time period is:", options: ["ω = 2πT", "ω = 2π/T", "ω = T/2π", "ω = π/T"], correct: 1, explanation: "ω = 2π/T." },
+    { question: "At the mean position in SHM, the acceleration is:", options: ["maximum", "zero", "Aω²", "half maximum"], correct: 1, explanation: "a = −ω²x; at x = 0, a = 0." },
+    { question: "A pendulum has T = 2 s on Earth. On the Moon (g/6), its period becomes approximately:", options: ["2 s", "4.9 s", "0.8 s", "12 s"], correct: 1, explanation: "T ∝ 1/√g; g/6 → T × √6 ≈ 2×2.45 ≈ 4.9 s." },
+    { question: "Resonance occurs when the driving frequency:", options: ["is much less than natural frequency", "equals the natural frequency", "is much greater than natural frequency", "is zero"], correct: 1, explanation: "Amplitude is maximum when driving frequency = natural frequency." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch13.js ===== */
+window.class11PhysicsCh13 = {
+  chapter: "Oscillations",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Oscillations, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The SI unit of frequency is:", options: ["second", "hertz", "metre", "radian"], correct: 1, explanation: "Frequency is measured in hertz (Hz) = cycles per second." },
+      { question: "Simple harmonic motion is a motion in which:", options: ["acceleration is constant", "acceleration is proportional to displacement and directed towards mean position", "velocity is constant", "force is zero"], correct: 1, explanation: "In SHM, a = −ω²x: acceleration ∝ displacement, directed towards mean position." },
+      { question: "The time period of a simple pendulum depends on:", options: ["mass of the bob", "length of the pendulum", "amplitude", "material of the bob"], correct: 1, explanation: "T = 2π√(L/g) — depends only on length and g (for small oscillations)." },
+      { question: "The relation between angular frequency and frequency is:", options: ["ω = f", "ω = 2πf", "ω = f/2π", "ω = πf"], correct: 1, explanation: "ω = 2πf = 2π/T." },
+      { question: "At the extreme position of SHM, the velocity is:", options: ["maximum", "zero", "half maximum", "infinite"], correct: 1, explanation: "At extremes, the body momentarily stops — velocity is zero." }
+    ],
+    refreshers: [
+      { title: "Periodic and Oscillatory Motion", content: "Periodic motion repeats at regular intervals of time.\n• Oscillatory motion is a to-and-fro motion about a mean position.\n• Time period T: time for one complete oscillation.\n• Frequency f = 1/T (Hz).\n• Angular frequency ω = 2πf = 2π/T (rad/s)." },
+      { title: "Simple Harmonic Motion (SHM)", content: "SHM is oscillatory motion in which acceleration is proportional to displacement and directed towards the mean position: a = −ω²x.\n• Displacement: x = A sin(ωt + φ).\n• Velocity: v = ω√(A² − x²); maximum at mean (v_max = Aω).\n• Acceleration: a = −ω²x; maximum at extremes (a_max = Aω²).\n• Force: F = −kx, with k = mω²." },
+      { title: "Energy in SHM", content: "Kinetic energy: K = ½mω²(A² − x²).\n• Potential energy: U = ½mω²x².\n• Total energy: E = K + U = ½mω²A² (constant).\n• At mean: E is all kinetic; at extremes: E is all potential.\n• Energy is proportional to the square of amplitude." }
+    ]
+  },
+  understand: [
+    { title: "Simple Harmonic Motion and Its Equation", content: "SHM: a = −ω²x, where x is displacement from mean position and ω is angular frequency.\n• General solution: x = A sin(ωt + φ) or A cos(ωt + φ).\n• A = amplitude, φ = phase constant.\n• Velocity v = dx/dt = Aω cos(ωt + φ).\n• Acceleration a = dv/dt = −Aω² sin(ωt + φ) = −ω²x.\n• The motion repeats every T = 2π/ω." },
+    { title: "Velocity and Acceleration in SHM", content: "Displacement: x = A sin(ωt).\n• Velocity: v = ω√(A² − x²).\n• At mean (x = 0): v_max = Aω; at extreme (x = ±A): v = 0.\n• Acceleration: a = −ω²x.\n• At mean (x = 0): a = 0; at extreme (x = ±A): a_max = Aω².\n• v leads x by π/2; a is opposite to x (π out of phase)." },
+    { title: "Energy in SHM", content: "Kinetic energy: K = ½mv² = ½mω²(A² − x²).\n• Potential energy: U = ½kx² = ½mω²x².\n• Total energy: E = K + U = ½mω²A² = constant.\n• E ∝ A² — doubling amplitude quadruples energy.\n• Energy oscillates between kinetic and potential, but total stays constant.\n• At mean: K = max, U = 0; at extreme: K = 0, U = max." },
+    { title: "Spring–Mass System and Simple Pendulum", content: "Spring–mass: F = −kx → ω = √(k/m), T = 2π√(m/k).\n• Does not depend on amplitude or gravity.\n• Simple pendulum (small angle): restoring force ≈ −mgθ, θ = x/L → ω = √(g/L), T = 2π√(L/g).\n• T depends only on length and g, not on mass or amplitude (for small angles).\n• For a seconds pendulum, T = 2 s → L ≈ 1 m on Earth." },
+    { title: "Damped and Forced Oscillations; Resonance", content: "Damped oscillations: amplitude decreases with time due to resistive forces.\n• Equation: m d²x/dt² + b dx/dt + kx = 0.\n• Damping reduces amplitude exponentially; energy is lost as heat.\n• Forced oscillations: a periodic external force drives the system at frequency ω_d.\n• Resonance: amplitude is maximum when driving frequency equals natural frequency (ω_d = ω₀).\n• Example: soldiers breaking step on bridges; tuning a radio." }
+  ],
+  examples: [
+    { title: "Example 1: Equation of SHM", steps: ["A body performs SHM with amplitude 5 cm and period 2 s. Write x(t) starting from mean position.", "ω = 2π/T = 2π/2 = π rad/s.", "x(t) = A sin(ωt) = 0.05 sin(πt) m."], answer: "x(t) = 0.05 sin(πt) m.", why: "Use x = A sin(ωt) with ω = 2π/T." },
+    { title: "Example 2: Velocity at a given displacement", steps: ["A body in SHM has A = 10 cm, ω = 2 rad/s. Find velocity at x = 6 cm.", "v = ω√(A² − x²) = 2√(100 − 36) cm/s", "= 2√64 = 2×8 = 16 cm/s."], answer: "v = 16 cm/s.", why: "Use v = ω√(A² − x²)." },
+    { title: "Example 3: Time period of a spring–mass system", steps: ["A 2 kg mass is attached to a spring of k = 200 N/m. Find T.", "T = 2π√(m/k) = 2π√(2/200) = 2π√0.01", "= 2π × 0.1 ≈ 0.628 s."], answer: "T ≈ 0.63 s.", why: "Use T = 2π√(m/k)." },
+    { title: "Example 4: Time period of a simple pendulum", steps: ["Find T of a simple pendulum of length 1 m (g = 9.8 m/s²).", "T = 2π√(L/g) = 2π√(1/9.8) ≈ 2π × 0.319", "≈ 2.0 s."], answer: "T ≈ 2.0 s.", why: "Use T = 2π√(L/g); a 1 m pendulum is nearly a seconds pendulum." },
+    { title: "Example 5: Energy in SHM", steps: ["A 0.5 kg body performs SHM with A = 0.1 m, ω = 10 rad/s. Find total energy.", "E = ½mω²A² = ½ × 0.5 × 100 × 0.01", "= 0.25 J."], answer: "E = 0.25 J.", why: "Use E = ½mω²A²." },
+    { title: "Example 6: Maximum acceleration", steps: ["A body in SHM has A = 4 cm and T = 2 s. Find maximum acceleration.", "ω = 2π/T = π rad/s; a_max = Aω² = 0.04 × π²", "≈ 0.04 × 9.87 ≈ 0.395 m/s²."], answer: "a_max ≈ 0.395 m/s².", why: "Use a_max = Aω²." }
+  ],
+  practice: [
+    { question: "In SHM, the acceleration is:", options: ["constant", "proportional to displacement and directed towards mean position", "proportional to velocity", "zero"], answer: 1, diagnosis: ["In SHM acceleration changes with position.", "Correct! a = −ω²x — proportional to displacement and opposite in direction.", "That is damping.", "Only at the mean position."], improveHint: "SHM: a = −ω²x." },
+    { question: "The SI unit of frequency is:", options: ["second", "hertz", "radian", "metre"], answer: 1, diagnosis: ["Second is the unit of time.", "Correct! Hertz (Hz) = 1/s.", "Radian is angular measure.", "Metre is length."], improveHint: "Frequency = 1/T, unit Hz." },
+    { question: "At the extreme position in SHM, the velocity is:", options: ["maximum", "zero", "half maximum", "infinite"], answer: 1, diagnosis: ["Velocity is maximum at the mean position.", "Correct! At extremes the body momentarily stops.", "Not half.", "Not infinite."], improveHint: "v = ω√(A² − x²); at x = A, v = 0." },
+    { question: "The time period of a simple pendulum depends on:", options: ["mass of the bob", "length of the pendulum", "amplitude", "density of the bob"], answer: 1, diagnosis: ["T is independent of mass.", "Correct! T = 2π√(L/g).", "For small oscillations T is independent of amplitude.", "Density does not enter T."], improveHint: "T = 2π√(L/g)." },
+    { question: "The total energy in SHM is proportional to:", options: ["A", "A²", "1/A", "√A"], answer: 1, diagnosis: ["Not linear in A.", "Correct! E = ½mω²A² ∝ A².", "Inverse is wrong.", "Square root is wrong."], improveHint: "E = ½mω²A²." },
+    { question: "In a spring–mass system, the time period T is:", options: ["2π√(k/m)", "2π√(m/k)", "2π√(L/g)", "2π√(mg/k)"], answer: 1, diagnosis: ["Inverted ratio.", "Correct! T = 2π√(m/k).", "That is the pendulum formula.", "Wrong."], improveHint: "ω = √(k/m) → T = 2π√(m/k)." }
+  ],
+  revision: [
+    "SHM: a = −ω²x; x = A sin(ωt + φ).",
+    "ω = 2π/T = 2πf; T = 1/f.",
+    "v = ω√(A² − x²); v_max = Aω at mean, v = 0 at extremes.",
+    "a = −ω²x; a_max = Aω² at extremes, a = 0 at mean.",
+    "Energy: E = ½mω²A² = constant; K = ½mω²(A²−x²), U = ½mω²x².",
+    "Spring–mass: ω = √(k/m), T = 2π√(m/k).",
+    "Simple pendulum: ω = √(g/L), T = 2π√(L/g) for small angles.",
+    "Damping: amplitude decreases exponentially; resonance: ω_d = ω₀."
+  ]
+};
+
+
+/* ===== data/class11/physics-ch14-exam.js ===== */
+window.class11PhysicsCh14Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A wave of frequency 250 Hz travels with speed 350 m/s. Its wavelength is:", options: ["1.4 m", "0.7 m", "1.75 m", "2.8 m"], correct: 0, explanation: "λ = v/f = 350/250 = 1.4 m." },
+    { question: "The speed of sound in air is 340 m/s. A sound wave of frequency 170 Hz has wavelength:", options: ["2 m", "1 m", "0.5 m", "4 m"], correct: 0, explanation: "λ = v/f = 340/170 = 2 m." },
+    { question: "A string of length 1.5 m has fundamental frequency 100 Hz. Its wave speed is:", options: ["150 m/s", "300 m/s", "200 m/s", "75 m/s"], correct: 1, explanation: "v = 2Lf₁ = 2 × 1.5 × 100 = 300 m/s." },
+    { question: "Two tuning forks of frequencies 256 Hz and 262 Hz are sounded together. The beat frequency is:", options: ["2 Hz", "4 Hz", "6 Hz", "8 Hz"], correct: 2, explanation: "f_beat = 262 − 256 = 6 Hz." },
+    { question: "A source emits sound at 400 Hz and moves towards a stationary observer at 20 m/s. Speed of sound = 340 m/s. Apparent frequency is:", options: ["≈ 375 Hz", "≈ 425 Hz", "≈ 400 Hz", "≈ 380 Hz"], correct: 1, explanation: "f' = f·v/(v − v_s) = 400×340/320 = 425 Hz." },
+    { question: "For an open organ pipe of length L, the fundamental frequency is:", options: ["v/(4L)", "v/(2L)", "v/L", "2v/L"], correct: 1, explanation: "Open pipe: f₁ = v/(2L)." },
+    { question: "Which property of sound distinguishes a shrill note from a grave note?", options: ["loudness", "pitch (frequency)", "quality", "intensity"], correct: 1, explanation: "Pitch is determined by frequency — high frequency = shrill, low = grave." },
+    { question: "The principle of superposition states that:", options: ["waves always add up to zero", "the net displacement is the sum of individual displacements", "waves never interfere", "energy is not conserved"], correct: 1, explanation: "Superposition: resultant displacement = vector sum of individual displacements." }
+  ],
+  assertionReason: [
+    { assertion: "Sound travels faster in solids than in gases.", reason: "Solids have much larger elasticity (bulk/Young's modulus) and comparable or higher density, giving higher wave speed v = √(E/ρ).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "High elasticity of solids dominates, giving v = √(E/ρ) a large value in solids." },
+    { assertion: "Standing waves do not transport energy.", reason: "Energy is trapped in the nodes and antinodes and averages to zero net transfer.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The two travelling components carry equal and opposite energy flux, so net energy transfer is zero." },
+    { assertion: "The apparent frequency of a sound increases when the source moves towards the observer.", reason: "The wavelength in front of the source decreases as it moves, so more waves reach the observer per second.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Doppler effect: approaching source → wavelength compressed → higher frequency." }
+  ],
+  shortAnswers: [
+    { question: "Define wave speed and write the relation between speed, frequency and wavelength.", answer: "Wave speed is the distance travelled by a wave per unit time. v = fλ, where f is frequency and λ is wavelength." },
+    { question: "What are beats? Write the expression for beat frequency.", answer: "Beats are the periodic variation in intensity heard when two sound waves of slightly different frequencies superpose. Beat frequency = |f₁ − f₂|." },
+    { question: "State the Doppler effect.", answer: "The Doppler effect is the apparent change in the frequency of a wave due to relative motion between the source and the observer." }
+  ],
+  longAnswers: [
+    { question: "Derive the expression for the frequency of the normal modes of a stretched string fixed at both ends.", answer: "Consider a string of length L fixed at both ends. Standing waves form with nodes at both ends. The allowed wavelengths satisfy L = nλ/2 → λ = 2L/n, n = 1, 2, 3, …\nUsing v = fλ: f_n = v/λ = nv/(2L).\nFor n = 1 (fundamental): f₁ = v/(2L). Higher modes n = 2, 3, … are the overtones (all harmonics present for a string).", markingPoints: ["Nodes at both ends", "L = nλ/2", "Uses v = fλ", "Derives f_n = nv/(2L)"] },
+    { question: "Explain the Doppler effect for sound and derive the expression for apparent frequency when the source moves towards a stationary observer.", answer: "When a source of frequency f moves with speed v_s towards a stationary observer and the speed of sound is v, each successive wave crest is emitted from a position closer to the observer. The wavelength in front of the source is compressed: λ' = (v − v_s)/f.\nThe observer hears waves travelling at speed v, so the apparent frequency f' = v/λ' = f·v/(v − v_s).\nSince v − v_s < v, f' > f — the pitch is higher.", markingPoints: ["Explains compression of wavelength", "Writes λ' = (v−v_s)/f", "Uses f' = v/λ'", "Derives f' = fv/(v−v_s) and notes f' > f"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch14-exam2.js ===== */
+window.class11PhysicsCh14Exam2 = {
+  mcqs: [
+    { question: "A wave has period 0.02 s. Its frequency is:", options: ["20 Hz", "50 Hz", "0.02 Hz", "200 Hz"], correct: 1, explanation: "f = 1/T = 1/0.02 = 50 Hz." },
+    { question: "The speed of sound in air increases with:", options: ["pressure at constant T", "temperature", "frequency", "amplitude"], correct: 1, explanation: "v ∝ √T; speed increases with temperature." },
+    { question: "A wave travels 30 m in 0.1 s. Its speed is:", options: ["3 m/s", "30 m/s", "300 m/s", "0.003 m/s"], correct: 2, explanation: "v = distance/time = 30/0.1 = 300 m/s." },
+    { question: "An open organ pipe of length 0.5 m has fundamental frequency (v = 340 m/s):", options: ["170 Hz", "340 Hz", "85 Hz", "680 Hz"], correct: 1, explanation: "f₁ = v/(2L) = 340/(2×0.5) = 340 Hz." },
+    { question: "If the tension in a stretched string is quadrupled, the wave speed becomes:", options: ["2×", "4×", "half", "same"], correct: 0, explanation: "v = √(T/μ); quadrupling tension doubles v." },
+    { question: "The beat frequency of two waves of frequencies 440 Hz and 444 Hz is:", options: ["4 Hz", "2 Hz", "8 Hz", "444 Hz"], correct: 0, explanation: "f_beat = 444 − 440 = 4 Hz." },
+    { question: "Which of the following waves is transverse?", options: ["sound in air", "light", "sound in water", "compression in a spring"], correct: 1, explanation: "Light is an electromagnetic transverse wave; sound in fluids is longitudinal." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch14-exam3.js ===== */
+window.class11PhysicsCh14Exam3 = {
+  assertionReason: [
+    { assertion: "Beats are produced only when the frequencies of the two waves are close to each other.", reason: "When the frequencies differ greatly, the superposition gives rapid, irregular variations rather than audible beats.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Audible beats need a small frequency difference; large difference gives a rough sound." },
+    { assertion: "The speed of sound is independent of pressure at constant temperature.", reason: "At constant T, density is proportional to pressure, so P/ρ remains constant.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "v = √(γP/ρ); at constant T, P/ρ is constant, so v does not change with pressure." },
+    { assertion: "In a closed organ pipe, the fundamental frequency is v/(4L).", reason: "A node forms at the closed end and an antinode at the open end, so one quarter of the wavelength fits in length L.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Closed end = node, open end = antinode → L = λ/4 → f₁ = v/(4L)." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch14-exam4.js ===== */
+window.class11PhysicsCh14Exam4 = {
+  shortAnswers: [
+    { question: "Define wavelength and time period of a wave.", answer: "Wavelength λ is the distance between two consecutive crests (or compressions). Time period T is the time for one complete wave to pass a point; f = 1/T." },
+    { question: "What is the principle of superposition?", answer: "When two or more waves overlap, the net displacement at any point is the vector sum of the displacements due to individual waves." },
+    { question: "Write the formula for the speed of sound in an ideal gas and explain the symbols.", answer: "v = √(γRT/M), where γ = C_p/C_v, R = universal gas constant, T = absolute temperature, M = molar mass of the gas." }
+  ],
+  longAnswers: [
+    { question: "Explain the formation of standing waves in a stretched string fixed at both ends and derive the frequencies of its normal modes.", answer: "When a string fixed at both ends is plucked, incident and reflected waves superpose to form standing waves with nodes at the fixed ends.\nThe length L must satisfy L = nλ/2 → λ = 2L/n, n = 1, 2, 3, …\nSince v = fλ, the frequencies are f_n = nv/(2L).\nThe lowest frequency f₁ = v/(2L) is the fundamental; the next modes are the 2nd, 3rd harmonics, etc. All harmonics are present for a string fixed at both ends.", markingPoints: ["Standing waves from incident + reflected waves", "Nodes at fixed ends", "L = nλ/2", "f_n = nv/(2L); all harmonics present"] },
+    { question: "Explain beats. Derive an expression for the beat frequency when two sound waves of slightly different frequencies superpose.", answer: "When two sound waves of frequencies f₁ and f₂ (close to each other) travel in the same direction, they superpose. The resultant amplitude varies periodically with time — this is the phenomenon of beats.\nThe intensity is maximum when the waves are in phase and minimum when out of phase. The number of maxima heard per second is the beat frequency: f_beat = |f₁ − f₂|.\nBeats are used to tune musical instruments to a reference frequency.", markingPoints: ["Defines beats", "Superposition of two close frequencies", "Explains periodic intensity variation", "Gives f_beat = |f₁ − f₂|"] }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch14-mock.js ===== */
+window.class11PhysicsCh14Mock = {
+  title: "Mock Test — Waves",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Wave speed is related to frequency and wavelength by:", options: ["v = f/λ", "v = fλ", "v = λ/f", "v = f²λ"], correct: 1, explanation: "v = fλ." },
+    { question: "Sound waves in air are:", options: ["transverse", "longitudinal", "electromagnetic", "standing"], correct: 1, explanation: "Sound in air is longitudinal." },
+    { question: "The speed of sound in air at room temperature is about:", options: ["3 × 10⁸ m/s", "340 m/s", "1500 m/s", "30 m/s"], correct: 1, explanation: "v ≈ 340 m/s in air at room temperature." },
+    { question: "Beat frequency of two waves with frequencies 512 Hz and 516 Hz is:", options: ["2 Hz", "4 Hz", "8 Hz", "516 Hz"], correct: 1, explanation: "f_beat = |516 − 512| = 4 Hz." },
+    { question: "Fundamental frequency of a string of length 2 m with wave speed 100 m/s is:", options: ["25 Hz", "50 Hz", "100 Hz", "200 Hz"], correct: 0, explanation: "f₁ = v/(2L) = 100/(2×2) = 25 Hz." },
+    { question: "In a closed organ pipe, harmonics present are:", options: ["all", "only even", "only odd", "only multiples of 3"], correct: 2, explanation: "Closed pipe supports only odd harmonics." },
+    { question: "In a standing wave, the points of zero displacement are called:", options: ["antinodes", "nodes", "crests", "troughs"], correct: 1, explanation: "Nodes have zero displacement; antinodes have maximum." },
+    { question: "In the Doppler effect, if the source approaches a stationary observer, the apparent frequency:", options: ["decreases", "increases", "remains same", "becomes zero"], correct: 1, explanation: "Approaching source → higher apparent frequency." },
+    { question: "Speed of sound is maximum in:", options: ["air", "water", "steel", "vacuum"], correct: 2, explanation: "Sound travels fastest in solids like steel (high elasticity)." },
+    { question: "Two waves of the same frequency and amplitude travelling in opposite directions superpose to form:", options: ["beats", "standing waves", "Doppler shift", "echo"], correct: 1, explanation: "Opposite-direction identical waves form standing waves." }
+  ]
+};
+
+
+/* ===== data/class11/physics-ch14.js ===== */
+window.class11PhysicsCh14 = {
+  chapter: "Waves",
+  tagline: "Class 11 Physics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Waves, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Wave speed is related to frequency and wavelength by:", options: ["v = f/λ", "v = fλ", "v = λ/f", "v = f²λ"], correct: 1, explanation: "Wave speed v = frequency × wavelength = fλ." },
+      { question: "Sound waves in air are:", options: ["transverse waves", "longitudinal waves", "electromagnetic waves", "standing waves"], correct: 1, explanation: "Sound in air is a longitudinal wave (compressions and rarefactions)." },
+      { question: "The SI unit of frequency is:", options: ["second", "hertz", "metre", "watt"], correct: 1, explanation: "Hertz (Hz) is the unit of frequency." },
+      { question: "The phenomenon of beats occurs due to:", options: ["reflection", "superposition of two close frequencies", "refraction", "diffraction"], correct: 1, explanation: "Beats arise from interference of two waves of slightly different frequencies." },
+      { question: "The speed of sound in air at room temperature is approximately:", options: ["3 × 10⁸ m/s", "340 m/s", "1500 m/s", "30 m/s"], correct: 1, explanation: "Sound travels at ≈ 340 m/s in air at room temperature (light is 3×10⁸ m/s)." }
+    ],
+    refreshers: [
+      { title: "Wave Basics", content: "A wave is a disturbance that transfers energy without transferring matter.\n• Wave speed: v = fλ, where f = frequency (Hz), λ = wavelength (m).\n• Transverse waves: particles oscillate perpendicular to wave direction (e.g. light, waves on a string).\n• Longitudinal waves: particles oscillate along wave direction (e.g. sound in air).\n• Time period T = 1/f; angular frequency ω = 2πf = 2π/T." },
+      { title: "Speed of Sound and Its Factors", content: "Speed of sound in a medium depends on its elasticity and density: v = √(E/ρ).\n• In air: v ≈ 340 m/s at room temperature; increases with temperature.\n• In solids: faster than in liquids; in gases: slowest.\n• Speed of sound is independent of pressure (at constant T) and nearly independent of frequency.\n• In gases: v = √(γRT/M), where γ = C_p/C_v, M = molar mass." },
+      { title: "Superposition, Beats and Standing Waves", content: "Principle of superposition: when two or more waves overlap, the resultant displacement is the sum of their individual displacements.\n• Beats: two waves of close frequencies f₁ and f₂ produce beats with frequency f_beat = |f₁ − f₂|.\n• Standing waves form when two waves of the same frequency and amplitude travel in opposite directions.\n• Nodes: points of zero displacement; antinodes: points of maximum displacement.\n• For a string fixed at both ends: f_n = nv/(2L), n = 1, 2, 3, …" }
+    ]
+  },
+  understand: [
+    { title: "Wave Motion and Wave Speed", content: "A wave transfers energy through a medium without net movement of matter.\n• Wave speed v = fλ = ω/k, where k = 2π/λ is the wave number.\n• Transverse: oscillation ⊥ direction of propagation.\n• Longitudinal: oscillation ∥ direction of propagation.\n• Sound in air is longitudinal; waves on a string are transverse.\n• Time period T = 1/f; angular frequency ω = 2πf." },
+    { title: "Speed of Sound in Different Media", content: "For a solid: v = √(Y/ρ) (longitudinal waves).\n• In fluids: v = √(B/ρ), where B = bulk modulus.\n• In gases: v = √(γP/ρ) = √(γRT/M).\n• Speed increases with temperature: v ∝ √T.\n• Speed is independent of pressure at constant temperature.\n• Typical speeds: air ≈ 340 m/s, water ≈ 1500 m/s, steel ≈ 5000 m/s." },
+    { title: "Superposition Principle and Interference", content: "Principle of superposition: the resultant displacement at any point is the vector sum of the displacements due to individual waves.\n• Constructive interference: waves in phase → amplitude adds (max intensity).\n• Destructive interference: waves out of phase → amplitude subtracts (min intensity).\n• Beats: interference of two close frequencies — beat frequency = |f₁ − f₂|.\n• Beats are used for tuning musical instruments." },
+    { title: "Standing Waves and Harmonics", content: "Standing waves are formed by superposition of two identical waves travelling in opposite directions.\n• Nodes: points of zero amplitude; antinodes: points of maximum amplitude.\n• String fixed at both ends: f_n = nv/(2L), n = 1, 2, 3, …; fundamental f₁ = v/(2L).\n• Organ pipe open at both ends: f_n = nv/(2L), n = 1, 2, 3, …\n• Organ pipe closed at one end: f_n = (2n−1)v/(4L), only odd harmonics.\n• Standing waves carry no net energy." },
+    { title: "Doppler Effect", content: "The Doppler effect is the apparent change in frequency of a wave due to relative motion between source and observer.\n• Source moving towards observer: apparent frequency increases.\n• Source moving away: apparent frequency decreases.\n• General formula: f' = f (v ± v_o)/(v ∓ v_s), where v_o = observer speed, v_s = source speed.\n• Applications: radar speed guns, Doppler ultrasound, astronomy (redshift/blueshift)." }
+  ],
+  examples: [
+    { title: "Example 1: Wave speed from frequency and wavelength", steps: ["A wave has frequency 500 Hz and wavelength 0.68 m. Find its speed.", "v = fλ = 500 × 0.68"], answer: "v = 340 m/s.", why: "Use v = fλ." },
+    { title: "Example 2: Speed of sound using temperature", steps: ["Find the speed of sound in air at 27 °C. Take v₀ = 331 m/s at 0 °C.", "v_T = v₀√(T/273) = 331 × √(300/273)", "≈ 331 × 1.048 ≈ 347 m/s."], answer: "v ≈ 347 m/s.", why: "Use v ∝ √T; convert °C to kelvin." },
+    { title: "Example 3: Beat frequency", steps: ["Two tuning forks have frequencies 256 Hz and 260 Hz. Find the beat frequency.", "f_beat = |f₁ − f₂| = |260 − 256| = 4 Hz."], answer: "Beat frequency = 4 Hz.", why: "Beat frequency = difference of the two frequencies." },
+    { title: "Example 4: Fundamental frequency of a stretched string", steps: ["A string of length 1 m has wave speed 200 m/s. Find its fundamental frequency.", "f₁ = v/(2L) = 200/(2×1) = 100 Hz."], answer: "f₁ = 100 Hz.", why: "For a string fixed at both ends, f₁ = v/(2L)." },
+    { title: "Example 5: Standing wave harmonic", steps: ["For a string with fundamental frequency 100 Hz, what is the frequency of the 3rd harmonic?", "f₃ = 3 f₁ = 3 × 100 = 300 Hz."], answer: "f₃ = 300 Hz.", why: "f_n = n f₁; for the 3rd harmonic, n = 3." },
+    { title: "Example 6: Doppler effect — moving source", steps: ["A source of frequency 500 Hz approaches a stationary observer at 34 m/s. Speed of sound = 340 m/s.", "f' = f × v/(v − v_s) = 500 × 340/(340 − 34)", "= 500 × 340/306 ≈ 555.6 Hz."], answer: "f' ≈ 556 Hz.", why: "Use f' = f·v/(v − v_s) for an approaching source." }
+  ],
+  practice: [
+    { question: "The wave speed formula is:", options: ["v = f/λ", "v = fλ", "v = λ/f", "v = f²λ"], answer: 1, diagnosis: ["Inverted.", "Correct! v = fλ.", "Wrong.", "Wrong power."], improveHint: "Wave speed = frequency × wavelength." },
+    { question: "Sound waves in air are:", options: ["transverse", "longitudinal", "electromagnetic", "standing"], answer: 1, diagnosis: ["Sound in air cannot be transverse.", "Correct! Sound in air is longitudinal.", "Sound is not electromagnetic.", "Standing waves are a special pattern, not the basic nature."], improveHint: "Sound in air = longitudinal (compressions/rarefactions)." },
+    { question: "Beat frequency is given by:", options: ["f₁ + f₂", "|f₁ − f₂|", "f₁f₂", "√(f₁f₂)"], answer: 1, diagnosis: ["Sum is not beat frequency.", "Correct! f_beat = |f₁ − f₂|.", "Product is wrong.", "Geometric mean is wrong."], improveHint: "Beats = |f₁ − f₂|." },
+    { question: "The frequency of the fundamental mode of a stretched string of length L fixed at both ends is:", options: ["v/(2L)", "v/L", "v/(4L)", "2v/L"], answer: 0, diagnosis: ["Correct! f₁ = v/(2L).", "That's the first overtone.", "That's for a pipe closed at one end.", "Wrong."], improveHint: "Fundamental: half a wavelength fits in L → f₁ = v/(2L)." },
+    { question: "In a closed organ pipe, the harmonics present are:", options: ["all harmonics", "only even harmonics", "only odd harmonics", "only multiples of 3"], answer: 2, diagnosis: ["Closed pipes do not produce all harmonics.", "Even harmonics are absent.", "Correct! Only odd harmonics: f_n = (2n−1)v/(4L).", "Wrong."], improveHint: "Closed pipe: only odd harmonics." },
+    { question: "In the Doppler effect, if the source moves towards a stationary observer, the apparent frequency:", options: ["decreases", "increases", "remains same", "becomes zero"], answer: 1, diagnosis: ["Decrease happens when moving away.", "Correct! Approaching source → higher apparent frequency.", "It changes due to relative motion.", "Not zero."], improveHint: "Approaching source → wavelength compressed → higher frequency." }
+  ],
+  revision: [
+    "Wave speed v = fλ = ω/k; T = 1/f; ω = 2πf.",
+    "Transverse: oscillation ⊥ propagation; longitudinal: ∥ propagation.",
+    "Speed of sound: solid v = √(Y/ρ); fluid v = √(B/ρ); gas v = √(γRT/M).",
+    "v ∝ √T; speed of sound ≈ 340 m/s in air at room temperature.",
+    "Superposition: displacements add; constructive/destructive interference.",
+    "Beats: f_beat = |f₁ − f₂| (two close frequencies).",
+    "Standing waves: nodes and antinodes; string f_n = nv/(2L); open pipe f_n = nv/(2L); closed pipe f_n = (2n−1)v/(4L).",
+    "Doppler: f' = f(v ± v_o)/(v ∓ v_s); approaching source/observer → higher f'."
   ]
 };
 

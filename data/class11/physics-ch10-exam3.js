@@ -1,0 +1,7 @@
+window.class11PhysicsCh10Exam3 = {
+  assertionReason: [
+    { assertion: "Metals are good conductors of heat.", reason: "Metals have free electrons that carry heat rapidly.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Free electrons in metals increase thermal conductivity, making them good conductors." },
+    { assertion: "Water has an anomalous expansion between 0 °C and 4 °C.", reason: "The density of water decreases from 0 °C to 4 °C and then increases.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "The assertion is true, but the reason has the direction reversed: density actually increases from 0 °C to 4 °C, then decreases." },
+    { assertion: "The rate of heat flow through a composite slab is the same through each layer in steady state.", reason: "In steady state, temperature does not change with time at any point.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Steady state means no accumulation of heat, so the heat current is the same through each layer." }
+  ]
+};

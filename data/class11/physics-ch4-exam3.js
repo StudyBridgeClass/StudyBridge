@@ -1,0 +1,7 @@
+window.class11PhysicsCh4Exam3 = {
+  assertionReason: [
+    { assertion: "A body can have zero velocity but non-zero acceleration.", reason: "Acceleration is the rate of change of velocity, not the velocity itself.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "At the highest point of a vertical throw, v = 0 but a = g ≠ 0." },
+    { assertion: "Friction is a self-adjusting force.", reason: "Static friction adjusts its magnitude to balance the applied force up to a maximum limit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Static friction takes whatever value is needed to prevent motion, up to f_s,max." },
+    { assertion: "Inertia is directly proportional to mass.", reason: "A heavier body resists changes in its state of motion more strongly.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Mass is the measure of inertia; greater mass means greater inertia." }
+  ]
+};

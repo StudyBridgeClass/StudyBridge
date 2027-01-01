@@ -1,0 +1,27 @@
+window.class11PhysicsCh11Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A system absorbs 800 J of heat and does 300 J of work. The change in internal energy is:", options: ["500 J", "1100 J", "−500 J", "300 J"], correct: 0, explanation: "ΔU = Q − W = 800 − 300 = 500 J." },
+    { question: "2 mol of an ideal gas expands isothermally at 300 K from V to 3V. The work done is (R = 8.314):", options: ["≈ 5476 J", "≈ 4988 J", "≈ 2738 J", "≈ 1825 J"], correct: 0, explanation: "W = nRT ln(3) = 2×8.314×300×1.0986 ≈ 5476 J." },
+    { question: "A Carnot engine operates between 400 K and 300 K. Its efficiency is:", options: ["25%", "33%", "75%", "100%"], correct: 0, explanation: "η = 1 − 300/400 = 0.25 = 25%." },
+    { question: "In an adiabatic expansion, the temperature of the gas:", options: ["increases", "decreases", "remains constant", "becomes zero"], correct: 1, explanation: "Adiabatic expansion: work is done at the cost of internal energy → temperature falls." },
+    { question: "For an ideal gas, C_p − C_v equals:", options: ["R", "2R", "R/2", "0"], correct: 0, explanation: "Mayer's relation: C_p − C_v = R." },
+    { question: "A refrigerator extracts 500 J from a cold reservoir and requires 100 J of work. Its coefficient of performance is:", options: ["4", "5", "0.2", "6"], correct: 1, explanation: "β = Q₂/W = 500/100 = 5." },
+    { question: "In a cyclic process, the area enclosed by the P–V curve represents:", options: ["heat rejected", "net work done", "internal energy", "entropy"], correct: 1, explanation: "The area inside the closed P–V loop equals the net work done in the cycle." },
+    { question: "Which thermodynamic process has ΔQ = ΔU?", options: ["isothermal", "isochoric", "isobaric", "adiabatic"], correct: 1, explanation: "Isochoric: W = 0 → ΔQ = ΔU." }
+  ],
+  assertionReason: [
+    { assertion: "No heat engine can have 100% efficiency.", reason: "Some heat must always be rejected to the sink according to the second law of thermodynamics.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Second law forbids complete conversion of heat into work; heat must be rejected to a sink." },
+    { assertion: "In an isothermal expansion of an ideal gas, ΔU = 0.", reason: "Internal energy of an ideal gas depends only on its temperature.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Isothermal means T constant; for an ideal gas U depends only on T, so ΔU = 0." },
+    { assertion: "Work done by a gas in a cyclic process is equal to the net heat absorbed.", reason: "Internal energy is a state function and returns to its initial value after a cycle.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For a cycle ΔU = 0, so by the first law Q = W." }
+  ],
+  shortAnswers: [
+    { question: "State the first law of thermodynamics.", answer: "The heat supplied to a system equals the increase in its internal energy plus the work done by the system: ΔQ = ΔU + ΔW." },
+    { question: "Define a state function and give two examples.", answer: "A state function is a quantity whose value depends only on the state of the system, not on how that state was reached. Examples: internal energy U, pressure P, volume V, temperature T." },
+    { question: "State the Kelvin–Planck statement of the second law of thermodynamics.", answer: "No cyclic process is possible whose sole result is the absorption of heat from a reservoir and the complete conversion of that heat into work (a 100% efficient heat engine is impossible)." }
+  ],
+  longAnswers: [
+    { question: "Derive the expression for the efficiency of a Carnot engine.", answer: "A Carnot engine operates reversibly between source temperature T₁ and sink temperature T₂ (T₁ > T₂).\nCycle: (1) Isothermal expansion at T₁: heat Q₁ absorbed, W₁ = nRT₁ ln(V₂/V₁). (2) Adiabatic expansion: temperature falls T₁ → T₂. (3) Isothermal compression at T₂: heat Q₂ rejected. (4) Adiabatic compression: temperature rises T₂ → T₁.\nFor the reversible cycle, Q₁/T₁ = Q₂/T₂ (Carnot relation).\nEfficiency η = W/Q₁ = (Q₁ − Q₂)/Q₁ = 1 − Q₂/Q₁ = 1 − T₂/T₁.", markingPoints: ["Describes 4 steps of Carnot cycle", "Uses Q₁/T₁ = Q₂/T₂", "Writes η = 1 − Q₂/Q₁", "Arrives at η = 1 − T₂/T₁"] },
+    { question: "Explain the working of a heat engine and define its efficiency.", answer: "A heat engine is a device that converts heat into work by operating between a hot reservoir (source) at temperature T₁ and a cold reservoir (sink) at T₂. It absorbs Q₁ from the source, does work W, and rejects Q₂ to the sink. By energy conservation: Q₁ = W + Q₂. Efficiency η = W/Q₁ = (Q₁ − Q₂)/Q₁ = 1 − Q₂/Q₁. For a Carnot engine, η = 1 − T₂/T₁. Efficiency is always < 1 because some heat must be rejected (second law).", markingPoints: ["Describes source, sink, working substance", "Q₁ = W + Q₂", "Defines η = W/Q₁", "Mentions η = 1 − T₂/T₁ for Carnot"] }
+  ]
+};

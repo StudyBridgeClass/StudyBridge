@@ -1,0 +1,11 @@
+window.class11PhysicsCh11Exam4 = {
+  shortAnswers: [
+    { question: "Define a thermodynamic process and name four types.", answer: "A thermodynamic process is a change in the state of a system. Types: isothermal (T constant), adiabatic (Q = 0), isobaric (P constant), isochoric (V constant)." },
+    { question: "State the second law of thermodynamics in terms of heat flow (Clausius statement).", answer: "It is impossible for heat to flow spontaneously from a colder body to a hotter body without the help of an external agency doing work." },
+    { question: "What is meant by reversible and irreversible processes?", answer: "A reversible process can be reversed exactly, returning both system and surroundings to their initial states (quasi-static, no dissipation). An irreversible process cannot be reversed completely; real processes are irreversible due to friction, heat loss, etc." }
+  ],
+  longAnswers: [
+    { question: "Explain the four processes of a Carnot cycle and calculate the work done in each.", answer: "A Carnot cycle consists of four reversible processes:\n(1) Isothermal expansion at T₁: gas absorbs Q₁ from source; W₁ = Q₁ = nRT₁ ln(V₂/V₁).\n(2) Adiabatic expansion: gas expands with Q = 0; temperature drops T₁ → T₂; W₂ = nR(T₁ − T₂)/(γ − 1).\n(3) Isothermal compression at T₂: gas rejects Q₂ to sink; W₃ = −nRT₂ ln(V₄/V₃).\n(4) Adiabatic compression: temperature rises T₂ → T₁; W₄ = −nR(T₁ − T₂)/(γ − 1).\nNet work W = W₁ + W₂ + W₃ + W₄ = Q₁ − Q₂. Efficiency η = W/Q₁ = 1 − T₂/T₁.", markingPoints: ["Describes each of the four steps", "Identifies isothermal and adiabatic pairs", "Shows net work = Q₁ − Q₂", "Derives η = 1 − T₂/T₁"] },
+    { question: "Using the first law of thermodynamics, derive the relation between C_p and C_v for an ideal gas.", answer: "Consider 1 mol of an ideal gas heated at constant volume: Q = C_v ΔT; W = 0 → ΔU = C_vΔT.\nNow heat 1 mol at constant pressure: Q = C_p ΔT; W = PΔV = RΔT (from PV = RT); ΔU is the same because internal energy depends only on T (same ΔT).\nBy first law: Q = ΔU + W → C_pΔT = C_vΔT + RΔT.\nDividing by ΔT: C_p − C_v = R. This is Mayer's relation.", markingPoints: ["Uses constant volume: ΔU = C_vΔT", "Uses constant pressure: Q = C_pΔT and W = RΔT", "Applies first law with same ΔU", "Derives C_p − C_v = R"] }
+  ]
+};

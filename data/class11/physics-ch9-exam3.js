@@ -1,0 +1,7 @@
+window.class11PhysicsCh9Exam3 = {
+  assertionReason: [
+    { assertion: "The pressure at the bottom of a tank depends on the shape of the tank.", reason: "Pressure in a liquid depends only on depth and density.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 3, explanation: "The assertion is false — pressure depends only on depth, not shape — but the reason is true." },
+    { assertion: "A needle floats on water though it is denser than water.", reason: "Surface tension provides an upward force supporting the needle.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Surface tension acts like a stretched membrane and supports the needle." },
+    { assertion: "The speed of efflux from a small hole at depth h equals √(2gh).", reason: "This follows from Bernoulli's equation applied between the free surface and the hole.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Bernoulli's equation between the free surface (P = P₀, v ≈ 0) and the hole (P = P₀) gives v = √(2gh) — Torricelli's law." }
+  ]
+};

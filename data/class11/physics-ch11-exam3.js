@@ -1,0 +1,7 @@
+window.class11PhysicsCh11Exam3 = {
+  assertionReason: [
+    { assertion: "Heat and work are path functions.", reason: "Their values depend on the path followed between the initial and final states.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Path functions depend on the path; heat and work depend on how the process is carried out, so the reason correctly explains the assertion." },
+    { assertion: "The internal energy of an ideal gas does not change during free expansion.", reason: "No heat is exchanged and no work is done in free expansion.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "For free expansion into vacuum, Q = 0 and W = 0, so by the first law ΔU = 0." },
+    { assertion: "The efficiency of a Carnot engine is independent of the working substance.", reason: "η = 1 − T₂/T₁ depends only on source and sink temperatures.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Carnot's theorem gives η = 1 − T₂/T₁, which involves only temperatures." }
+  ]
+};

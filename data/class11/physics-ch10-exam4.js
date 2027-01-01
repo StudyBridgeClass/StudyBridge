@@ -1,0 +1,11 @@
+window.class11PhysicsCh10Exam4 = {
+  shortAnswers: [
+    { question: "State the principle of calorimetry.", answer: "In an insulated system, heat lost by the hotter body equals heat gained by the colder body: m₁s₁(T₁ − T) = m₂s₂(T − T₂), where T is the final temperature." },
+    { question: "Define coefficient of linear expansion.", answer: "The coefficient of linear expansion α is the fractional change in length per unit rise in temperature: α = (ΔL/L)/ΔT. Unit: per °C or per K." },
+    { question: "Why does a lake not freeze from the bottom up?", answer: "Water has maximum density at 4 °C. In winter, cooler water at the surface (below 4 °C) is less dense and stays at the top, freezing first and insulating the water below — so freezing happens at the surface." }
+  ],
+  longAnswers: [
+    { question: "Explain Newton's law of cooling and derive its differential form. Describe an experiment to verify it.", answer: "Newton's law of cooling: for small temperature differences, the rate of loss of heat from a body is proportional to the excess temperature over the surroundings: dQ/dt = k_s A (T − T_s).\nUsing dQ = ms dT: ms dT/dt = k_s A (T − T_s) → dT/dt = −K (T − T_s), where K = k_s A/(ms).\nExperiment: Heat a calorimeter with water to about 80 °C, note temperatures at equal intervals as it cools. Plot log(T − T_s) vs t; a straight line with slope −K verifies the law.", markingPoints: ["States law in words", "Writes rate ∝ (T − T_s)", "Derives dT/dt = −K(T − T_s)", "Describes experimental verification with graph"] },
+    { question: "Derive the expression for the rate of heat flow through a composite slab made of two materials in series.", answer: "Consider two slabs in series: slab 1 (thickness L₁, conductivity k₁), slab 2 (thickness L₂, conductivity k₂) between temperatures T₁ and T₂ with interface temperature T'. In steady state the heat current H is the same through both:\nH = k₁A(T₁ − T')/L₁ = k₂A(T' − T₂)/L₂.\nFrom these: T₁ − T' = H L₁/(k₁A), T' − T₂ = H L₂/(k₂A).\nAdding: T₁ − T₂ = H (L₁/k₁ + L₂/k₂)/A → H = A(T₁ − T₂)/(L₁/k₁ + L₂/k₂).\nThus the equivalent thermal resistance is R_eq = R₁ + R₂, where R = L/(kA).", markingPoints: ["Sets up two slabs with interface T'", "Same heat current in steady state", "Writes equations for each slab", "Adds to get H = AΔT/(R₁+R₂)"] }
+  ]
+};

@@ -1,0 +1,7 @@
+window.class11PhysicsCh12Exam3 = {
+  assertionReason: [
+    { assertion: "At the same temperature, hydrogen molecules move faster than oxygen molecules.", reason: "v_rms ∝ 1/√M and hydrogen has a smaller molar mass than oxygen.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Same T → same average KE; lighter H₂ molecules must move faster → v_rms ∝ 1/√M." },
+    { assertion: "The internal energy of an ideal gas does not depend on pressure or volume.", reason: "Ideal gas molecules have no intermolecular forces, so internal energy is purely kinetic and depends only on temperature.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "No intermolecular PE → U = total KE = function of T only." },
+    { assertion: "The specific heat of a gas at constant pressure is greater than at constant volume.", reason: "At constant pressure, some heat is used to do work of expansion in addition to raising temperature.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "C_p = C_v + R; the extra R accounts for expansion work." }
+  ]
+};

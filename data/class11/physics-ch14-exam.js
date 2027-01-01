@@ -1,0 +1,27 @@
+window.class11PhysicsCh14Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Physics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A wave of frequency 250 Hz travels with speed 350 m/s. Its wavelength is:", options: ["1.4 m", "0.7 m", "1.75 m", "2.8 m"], correct: 0, explanation: "λ = v/f = 350/250 = 1.4 m." },
+    { question: "The speed of sound in air is 340 m/s. A sound wave of frequency 170 Hz has wavelength:", options: ["2 m", "1 m", "0.5 m", "4 m"], correct: 0, explanation: "λ = v/f = 340/170 = 2 m." },
+    { question: "A string of length 1.5 m has fundamental frequency 100 Hz. Its wave speed is:", options: ["150 m/s", "300 m/s", "200 m/s", "75 m/s"], correct: 1, explanation: "v = 2Lf₁ = 2 × 1.5 × 100 = 300 m/s." },
+    { question: "Two tuning forks of frequencies 256 Hz and 262 Hz are sounded together. The beat frequency is:", options: ["2 Hz", "4 Hz", "6 Hz", "8 Hz"], correct: 2, explanation: "f_beat = 262 − 256 = 6 Hz." },
+    { question: "A source emits sound at 400 Hz and moves towards a stationary observer at 20 m/s. Speed of sound = 340 m/s. Apparent frequency is:", options: ["≈ 375 Hz", "≈ 425 Hz", "≈ 400 Hz", "≈ 380 Hz"], correct: 1, explanation: "f' = f·v/(v − v_s) = 400×340/320 = 425 Hz." },
+    { question: "For an open organ pipe of length L, the fundamental frequency is:", options: ["v/(4L)", "v/(2L)", "v/L", "2v/L"], correct: 1, explanation: "Open pipe: f₁ = v/(2L)." },
+    { question: "Which property of sound distinguishes a shrill note from a grave note?", options: ["loudness", "pitch (frequency)", "quality", "intensity"], correct: 1, explanation: "Pitch is determined by frequency — high frequency = shrill, low = grave." },
+    { question: "The principle of superposition states that:", options: ["waves always add up to zero", "the net displacement is the sum of individual displacements", "waves never interfere", "energy is not conserved"], correct: 1, explanation: "Superposition: resultant displacement = vector sum of individual displacements." }
+  ],
+  assertionReason: [
+    { assertion: "Sound travels faster in solids than in gases.", reason: "Solids have much larger elasticity (bulk/Young's modulus) and comparable or higher density, giving higher wave speed v = √(E/ρ).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "High elasticity of solids dominates, giving v = √(E/ρ) a large value in solids." },
+    { assertion: "Standing waves do not transport energy.", reason: "Energy is trapped in the nodes and antinodes and averages to zero net transfer.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The two travelling components carry equal and opposite energy flux, so net energy transfer is zero." },
+    { assertion: "The apparent frequency of a sound increases when the source moves towards the observer.", reason: "The wavelength in front of the source decreases as it moves, so more waves reach the observer per second.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Doppler effect: approaching source → wavelength compressed → higher frequency." }
+  ],
+  shortAnswers: [
+    { question: "Define wave speed and write the relation between speed, frequency and wavelength.", answer: "Wave speed is the distance travelled by a wave per unit time. v = fλ, where f is frequency and λ is wavelength." },
+    { question: "What are beats? Write the expression for beat frequency.", answer: "Beats are the periodic variation in intensity heard when two sound waves of slightly different frequencies superpose. Beat frequency = |f₁ − f₂|." },
+    { question: "State the Doppler effect.", answer: "The Doppler effect is the apparent change in the frequency of a wave due to relative motion between the source and the observer." }
+  ],
+  longAnswers: [
+    { question: "Derive the expression for the frequency of the normal modes of a stretched string fixed at both ends.", answer: "Consider a string of length L fixed at both ends. Standing waves form with nodes at both ends. The allowed wavelengths satisfy L = nλ/2 → λ = 2L/n, n = 1, 2, 3, …\nUsing v = fλ: f_n = v/λ = nv/(2L).\nFor n = 1 (fundamental): f₁ = v/(2L). Higher modes n = 2, 3, … are the overtones (all harmonics present for a string).", markingPoints: ["Nodes at both ends", "L = nλ/2", "Uses v = fλ", "Derives f_n = nv/(2L)"] },
+    { question: "Explain the Doppler effect for sound and derive the expression for apparent frequency when the source moves towards a stationary observer.", answer: "When a source of frequency f moves with speed v_s towards a stationary observer and the speed of sound is v, each successive wave crest is emitted from a position closer to the observer. The wavelength in front of the source is compressed: λ' = (v − v_s)/f.\nThe observer hears waves travelling at speed v, so the apparent frequency f' = v/λ' = f·v/(v − v_s).\nSince v − v_s < v, f' > f — the pitch is higher.", markingPoints: ["Explains compression of wavelength", "Writes λ' = (v−v_s)/f", "Uses f' = v/λ'", "Derives f' = fv/(v−v_s) and notes f' > f"] }
+  ]
+};

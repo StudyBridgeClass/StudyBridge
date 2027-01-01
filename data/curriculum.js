@@ -520,6 +520,72 @@ const curriculum = {
           ],
           tabs: ['learn','examples','visual','quiz','revision','mymistakes'] }
       ]
+    },
+    {
+      id: 'class-11',
+      name: 'Class 11',
+      emoji: '🎓',
+      available: true,
+      subjects: [
+        {
+          id: 'physics11',
+          name: 'Physics',
+          emoji: '⚛️',
+          available: true,
+          units: [
+            { id: 'class11-physics-ch1', name: 'Ch 1: Units and Measurements', dataFile: 'data/class11/physics-ch1.js', dataRef: 'class11PhysicsCh1', available: true },
+            { id: 'class11-physics-ch2', name: 'Ch 2: Motion in a Straight Line', dataFile: 'data/class11/physics-ch2.js', dataRef: 'class11PhysicsCh2', available: true },
+            { id: 'class11-physics-ch3', name: 'Ch 3: Motion in a Plane', dataFile: 'data/class11/physics-ch3.js', dataRef: 'class11PhysicsCh3', available: true },
+            { id: 'class11-physics-ch4', name: 'Ch 4: Laws of Motion', dataFile: 'data/class11/physics-ch4.js', dataRef: 'class11PhysicsCh4', available: true },
+            { id: 'class11-physics-ch5', name: 'Ch 5: Work, Energy and Power', dataFile: 'data/class11/physics-ch5.js', dataRef: 'class11PhysicsCh5', available: true },
+            { id: 'class11-physics-ch6', name: 'Ch 6: System of Particles and Rotational Motion', dataFile: 'data/class11/physics-ch6.js', dataRef: 'class11PhysicsCh6', available: true },
+            { id: 'class11-physics-ch7', name: 'Ch 7: Gravitation', dataFile: 'data/class11/physics-ch7.js', dataRef: 'class11PhysicsCh7', available: true },
+            { id: 'class11-physics-ch8', name: 'Ch 8: Mechanical Properties of Solids', dataFile: 'data/class11/physics-ch8.js', dataRef: 'class11PhysicsCh8', available: true },
+            { id: 'class11-physics-ch9', name: 'Ch 9: Mechanical Properties of Fluids', dataFile: 'data/class11/physics-ch9.js', dataRef: 'class11PhysicsCh9', available: true },
+            { id: 'class11-physics-ch10', name: 'Ch 10: Thermal Properties of Matter', dataFile: 'data/class11/physics-ch10.js', dataRef: 'class11PhysicsCh10', available: true },
+            { id: 'class11-physics-ch11', name: 'Ch 11: Thermodynamics', dataFile: 'data/class11/physics-ch11.js', dataRef: 'class11PhysicsCh11', available: true },
+            { id: 'class11-physics-ch12', name: 'Ch 12: Kinetic Theory', dataFile: 'data/class11/physics-ch12.js', dataRef: 'class11PhysicsCh12', available: true },
+            { id: 'class11-physics-ch13', name: 'Ch 13: Oscillations', dataFile: 'data/class11/physics-ch13.js', dataRef: 'class11PhysicsCh13', available: true },
+            { id: 'class11-physics-ch14', name: 'Ch 14: Waves', dataFile: 'data/class11/physics-ch14.js', dataRef: 'class11PhysicsCh14', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+        {
+          id: 'chemistry11',
+          name: 'Chemistry',
+          emoji: '🧪',
+          available: true,
+          units: [
+            { id: 'class11-chemistry-ch1', name: 'Ch 1: Some Basic Concepts of Chemistry', dataFile: 'data/class11/chemistry-ch1.js', dataRef: 'class11ChemistryCh1', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+        { id: 'maths11', name: 'Maths', emoji: '📐', available: false, units: [] },
+        { id: 'biology11', name: 'Biology', emoji: '🧬', available: false, units: [] },
+        { id: 'accountancy11', name: 'Accountancy', emoji: '💼', available: false, units: [] },
+        { id: 'business11', name: 'Business Studies', emoji: '📊', available: false, units: [] },
+        { id: 'economics11', name: 'Economics', emoji: '💹', available: false, units: [] },
+        { id: 'history11', name: 'History', emoji: '🏛️', available: false, units: [] },
+        { id: 'political11', name: 'Political Science', emoji: '🗳️', available: false, units: [] },
+        { id: 'geography11', name: 'Geography', emoji: '🌍', available: false, units: [] },
+        { id: 'psychology11', name: 'Psychology', emoji: '🧠', available: false, units: [] }
+      ]
     }
   ],
   getClass: function(id) { return this.classes.find(c => c.id === id); },
@@ -531,6 +597,21 @@ const curriculum = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = curriculum;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
