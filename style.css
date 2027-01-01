@@ -2775,3 +2775,141 @@ body.dark .tab-disclaimer { color: #8a8f98; }
   #ip-fm-body .mcq-option { font-size: 14px !important; }
   #ip-fm-timer { font-size: 0.95rem !important; }
 }
+
+/* ================================================================
+   BOARD PAPER THEME FIX (Light & Sepia)
+   Overrides hardcoded dark colors used by openBoardExamInPage()
+   ================================================================ */
+
+body.light .board-shell,
+body.sepia .board-shell {
+  color: var(--text-color) !important;
+}
+
+/* Sidebar */
+body.light .board-sidebar,
+body.sepia .board-sidebar {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+}
+body.light .board-sidebar .bx-sb-title,
+body.sepia .board-sidebar .bx-sb-title {
+  color: var(--text-color) !important;
+}
+body.light .bx-progress-bar,
+body.sepia .bx-progress-bar {
+  background: var(--border-color) !important;
+}
+body.light .bx-progress-fill,
+body.sepia .bx-progress-fill {
+  background: var(--accent-color) !important;
+}
+
+/* Section tabs */
+body.light .board-sec-tabs button,
+body.sepia .board-sec-tabs button {
+  background: var(--btn-secondary-bg) !important;
+  color: var(--btn-secondary-text) !important;
+  border-color: var(--border-color) !important;
+}
+body.light .board-sec-tabs button.active,
+body.sepia .board-sec-tabs button.active {
+  background: var(--accent-color) !important;
+  color: #fff !important;
+}
+
+/* Question cards */
+body.light .board-qcard,
+body.sepia .board-qcard,
+body.light .board-qcard *,
+body.sepia .board-qcard * {
+  color: var(--text-color) !important;
+}
+body.light .board-qcard,
+body.sepia .board-qcard {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Answer option buttons (MCQ) */
+body.light .board-qcard button[data-oi],
+body.sepia .board-qcard button[data-oi] {
+  background: var(--btn-secondary-bg) !important;
+  color: var(--btn-secondary-text) !important;
+  border-color: var(--border-color) !important;
+}
+body.light .board-qcard button[data-oi]:hover,
+body.sepia .board-qcard button[data-oi]:hover {
+  border-color: var(--accent-color) !important;
+}
+
+/* Selected / Correct / Wrong states */
+body.light .board-qcard button[data-oi][style*="#173a24"],
+body.sepia .board-qcard button[data-oi][style*="#173a24"] {
+  background: #e8f7ee !important;
+  border-color: var(--accent-color) !important;
+  color: #1a5e35 !important;
+}
+body.light .board-qcard button[data-oi][style*="#3a1717"],
+body.sepia .board-qcard button[data-oi][style*="#3a1717"] {
+  background: #fdecec !important;
+  border-color: #dc3545 !important;
+  color: #8a1111 !important;
+}
+
+/* Textarea (subjective answer) */
+body.light .board-qcard textarea,
+body.sepia .board-qcard textarea {
+  background: var(--input-bg) !important;
+  color: var(--input-text) !important;
+  border-color: var(--input-border) !important;
+}
+
+/* Show Model Answer button */
+body.light .board-qcard button[data-reveal],
+body.sepia .board-qcard button[data-reveal] {
+  background: var(--btn-secondary-bg) !important;
+  color: var(--btn-secondary-text) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Rubric box */
+body.light .board-rubric-box,
+body.sepia .board-rubric-box,
+body.light .board-qcard div[data-rubric],
+body.sepia .board-qcard div[data-rubric] {
+  background: var(--card-bg) !important;
+  color: var(--text-color) !important;
+  border-color: var(--accent-color) !important;
+}
+
+/* Self-evaluate marks row */
+body.light .board-qcard div[data-selfeval],
+body.sepia .board-qcard div[data-selfeval] {
+  color: var(--text-color) !important;
+}
+body.light .board-qcard div[data-selfeval] button,
+body.sepia .board-qcard div[data-selfeval] button {
+  background: var(--btn-secondary-bg) !important;
+  color: var(--btn-secondary-text) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Top header card (title, marks, timer) */
+body.light .board-header,
+body.sepia .board-header {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-color) !important;
+}
+
+/* General inputs/buttons in board area */
+body.light .board-shell button,
+body.sepia .board-shell button {
+  border-color: var(--border-color) !important;
+}
+body.light .board-shell button:not([style*="#4fd37a"]):not(.active),
+body.sepia .board-shell button:not([style*="#4fd37a"]):not(.active) {
+  color: var(--text-color) !important;
+}

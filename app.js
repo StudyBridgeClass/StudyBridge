@@ -409,7 +409,7 @@ document.addEventListener('DOMContentLoaded', () => {
       pageTitleEl.innerHTML = `
         <div class="dashboard-hero-row">
           <div class="dashboard-hero-quote">
-            <em>"Rishtedaar aur CCTV camera mein koi farak nahi hota—dono ko bas is baat ki tension hai ki 'Beta aage kya kar raha hai?'"</em>
+            <em>"No login. No fees. No fear — just practice. Learn from zero, master every chapter, and walk into your CBSE exam ready."</em>
           </div>
           <aside class="dashboard-hero-progress" aria-label="My progress placeholder">
             <h3>My Progress</h3>
@@ -531,7 +531,9 @@ document.addEventListener('DOMContentLoaded', () => {
       return acc;
     }, {});
     const st = {};
-    if (m.unit && m.subject && m.class) st.level = 'unit';
+    if (m.board) { st.level = 'board'; st.file = m.board; st.key = m.boardKey || ''; }
+    else if (m.mock) { st.level = 'mock'; st.file = m.mock; st.key = m.mockKey || ''; }
+    else if (m.unit && m.subject && m.class) st.level = 'unit';
     else if (m.subject && m.class) st.level = 'subject';
     else if (m.class) st.level = 'class';
     else st.level = 'home';
@@ -2399,9 +2401,14 @@ let class10PracticeAnswers = (() => { try { return JSON.parse(localStorage.getIt
       });
       const totalMarks = questions.reduce((s, q) => s + (Number(q.marks) || 1), 0);
       const durationMin = Number(paper.durationMinutes) || 180;
-      const stateKey = 'sb_board_' + key;
+      const stateKey = 'sb_board_v2_' + key;
       let state = {};
       try { state = JSON.parse(localStorage.getItem(stateKey) || '{}'); } catch {}
+      if (state && state.answers) {
+        Object.keys(state.answers).forEach(function(uid) {
+          if (state.answers[uid]) delete state.answers[uid].revealed;
+        });
+      }
       let timeLeft = typeof state.timeLeft === 'number' ? state.timeLeft : durationMin * 60;
       let paused = !!state.paused;
       let activeSec = 0;
@@ -2493,7 +2500,7 @@ let class10PracticeAnswers = (() => { try { return JSON.parse(localStorage.getIt
           } else {
             html += '<div class="board-subj"><textarea placeholder="Write your answer here...">' + esc(qState.text || '') + '</textarea>' +
               '<div style="margin-top:8px;"><button type="button" class="board-btn secondary ip-reveal">Show Model Answer & Rubric</button></div>' +
-              '<div class="board-rubric-box"></div><div class="board-selfeval"><span style="color:#a8b8ae;font-size:0.88rem;">Self-evaluate marks:</span></div></div>';
+              '<div class="board-rubric-box" style="display:none;"></div><div class="board-selfeval" style="display:none;"><span style="color:#a8b8ae;font-size:0.88rem;">Self-evaluate marks:</span></div></div>';
           }
           card.innerHTML = html;
           qEl.appendChild(card);
@@ -2512,6 +2519,8 @@ let class10PracticeAnswers = (() => { try { return JSON.parse(localStorage.getIt
             const revBtn = card.querySelector('.ip-reveal');
             const rBox = card.querySelector('.board-rubric-box');
             const se = card.querySelector('.board-selfeval');
+            rBox.style.display = 'none';
+            se.style.display = 'none';
             const rubricHtml = (q.modelAnswer ? '✅ Model Answer:\n' + q.modelAnswer : '') + (q.rubric ? '\n\n📋 Rubric:\n' + (Array.isArray(q.rubric) ? q.rubric.join('\n') : q.rubric) : '');
             ta.addEventListener('input', () => { state.answers = state.answers || {}; state.answers[q.uid] = state.answers[q.uid] || {}; state.answers[q.uid].text = ta.value; saveState(); renderSidebar(); });
             revBtn.onclick = () => { rBox.style.display = 'block'; rBox.textContent = rubricHtml; se.style.display = 'flex'; state.answers[q.uid] = Object.assign(state.answers[q.uid] || {}, { revealed: true }); saveState(); };
@@ -3673,9 +3682,14 @@ function renderClass10FullMock(container) {
       });
       const totalMarks = questions.reduce(function (s, q) { return s + (Number(q.marks) || 1); }, 0);
       const durationMin = Number(paper.durationMinutes) || 180;
-      const stateKey = 'sb_board_' + key;
+      const stateKey = 'sb_board_v2_' + key;
       let state = {};
       try { state = JSON.parse(localStorage.getItem(stateKey) || '{}'); } catch (e) {}
+      if (state && state.answers) {
+        Object.keys(state.answers).forEach(function(uid) {
+          if (state.answers[uid]) delete state.answers[uid].revealed;
+        });
+      }
       let timeLeft = typeof state.timeLeft === 'number' ? state.timeLeft : durationMin * 60;
       let paused = !!state.paused;
       let activeSec = 0;
@@ -3684,33 +3698,33 @@ function renderClass10FullMock(container) {
 
       content.innerHTML =
         '<div class="ip-board-layout" style="display:flex;gap:16px;align-items:flex-start;">' +
-          '<aside style="width:230px;flex:0 0 230px;position:sticky;top:12px;background:#141b17;border:1px solid #2b3a31;border-radius:12px;padding:12px;">' +
-            '<div style="font-size:0.82rem;text-transform:uppercase;color:#8ee6ae;margin:0 0 8px;font-weight:700;">Progress</div>' +
-            '<div style="height:8px;background:#23322a;border-radius:6px;overflow:hidden;margin-bottom:6px;"><div id="ip-fill" style="height:100%;background:#4fd37a;width:0%;"></div></div>' +
-            '<div id="ip-prog-text" style="font-size:0.82rem;color:#a8b8ae;">0 answered</div>' +
-            '<div style="font-size:0.82rem;text-transform:uppercase;color:#8ee6ae;margin:12px 0 8px;font-weight:700;">Sections</div><div id="ip-sections"></div>' +
-            '<div style="font-size:0.82rem;text-transform:uppercase;color:#8ee6ae;margin:12px 0 8px;font-weight:700;">Questions</div><div id="ip-qgrid" style="display:grid;grid-template-columns:repeat(5,1fr);gap:5px;"></div>' +
+          '<aside style="width:230px;flex:0 0 230px;position:sticky;top:12px;background:var(--card-bg);border:1px solid var(--border-color);border-radius:12px;padding:12px;">' +
+            '<div style="font-size:0.82rem;text-transform:uppercase;color:var(--accent-color);margin:0 0 8px;font-weight:700;">Progress</div>' +
+            '<div style="height:8px;background:var(--btn-secondary-bg);border-radius:6px;overflow:hidden;margin-bottom:6px;"><div id="ip-fill" style="height:100%;background:var(--accent-color);width:0%;"></div></div>' +
+            '<div id="ip-prog-text" style="font-size:0.82rem;color:var(--text-color);">0 answered</div>' +
+            '<div style="font-size:0.82rem;text-transform:uppercase;color:var(--accent-color);margin:12px 0 8px;font-weight:700;">Sections</div><div id="ip-sections"></div>' +
+            '<div style="font-size:0.82rem;text-transform:uppercase;color:var(--accent-color);margin:12px 0 8px;font-weight:700;">Questions</div><div id="ip-qgrid" style="display:grid;grid-template-columns:repeat(5,1fr);gap:5px;"></div>' +
           '</aside>' +
           '<div style="flex:1;min-width:0;">' +
-            '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:#181f1b;border:1px solid #2b3a31;border-radius:12px;padding:16px 20px;margin-bottom:16px;">' +
-              '<div><h1 style="font-size:1.25rem;font-weight:700;color:#4fd37a;margin:0;">' + escHtml(paper.title || key) + '</h1>' +
-              '<div style="color:#a8b8ae;font-size:0.9rem;">Total Marks: ' + totalMarks + ' • Time: ' + durationMin + ' min • Sections: ' + (paper.sections || []).length + '</div></div>' +
+            '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:var(--card-bg);border:1px solid var(--border-color);border-radius:12px;padding:16px 20px;margin-bottom:16px;">' +
+              '<div><h1 style="font-size:1.25rem;font-weight:700;color:var(--accent-color);margin:0;">' + escHtml(paper.title || key) + '</h1>' +
+              '<div style="color:var(--text-color);font-size:0.9rem;">Total Marks: ' + totalMarks + ' • Time: ' + durationMin + ' min • Sections: ' + (paper.sections || []).length + '</div></div>' +
               '<div style="display:flex;gap:8px;align-items:center;">' +
-                '<div id="ip-timer" style="font-family:monospace;font-size:1.2rem;font-weight:700;background:#101512;border:1px solid #4fd37a;color:#4fd37a;padding:6px 14px;border-radius:8px;">03:00:00</div>' +
-                '<button type="button" id="ip-pause" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Pause</button>' +
-                '<button type="button" id="ip-exit" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Back to Dashboard</button>' +
+                '<div id="ip-timer" style="font-family:monospace;font-size:1.2rem;font-weight:700;background:var(--input-bg);border:1px solid var(--accent-color);color:var(--accent-color);padding:6px 14px;border-radius:8px;">03:00:00</div>' +
+                '<button type="button" id="ip-pause" style="background:var(--btn-secondary-bg);color:var(--text-color);border:1px solid var(--border-color);border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Pause</button>' +
+                '<button type="button" id="ip-exit" style="background:var(--btn-secondary-bg);color:var(--text-color);border:1px solid var(--border-color);border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Back to Dashboard</button>' +
               '</div>' +
             '</div>' +
             '<div id="ip-tabs" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;"></div>' +
             '<div id="ip-questions"></div>' +
-            '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:22px;background:#181f1b;border:1px solid #2b3a31;border-radius:12px;padding:16px 20px;">' +
-              '<div id="ip-bottom-prog" style="color:#a8b8ae;font-size:0.9rem;">0 answered</div>' +
+            '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:22px;background:var(--card-bg);border:1px solid var(--border-color);border-radius:12px;padding:16px 20px;">' +
+              '<div id="ip-bottom-prog" style="color:var(--text-color);font-size:0.9rem;">0 answered</div>' +
               '<div style="display:flex;gap:8px;">' +
-                '<button type="button" id="ip-reset" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Reset</button>' +
-                '<button type="button" id="ip-submit" style="background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Submit Board Paper</button>' +
+                '<button type="button" id="ip-reset" style="background:var(--btn-secondary-bg);color:var(--text-color);border:1px solid var(--border-color);border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Reset</button>' +
+                '<button type="button" id="ip-submit" style="background:var(--accent-color);color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Submit Board Paper</button>' +
               '</div>' +
             '</div>' +
-            '<div id="ip-result" style="display:none;background:#141b17;border:1px solid #4fd37a;border-radius:12px;padding:22px;margin-top:20px;"></div>' +
+            '<div id="ip-result" style="display:none;background:var(--card-bg);border:1px solid var(--accent-color);border-radius:12px;padding:22px;margin-top:20px;"></div>' +
           '</div>' +
         '</div>';
 
@@ -3732,7 +3746,7 @@ function renderClass10FullMock(container) {
       });
       const tabsEl = document.getElementById('ip-tabs');
       tabsEl.innerHTML = tabs.map(function (t) {
-        return '<button type="button" data-sec="' + t.index + '" style="background:#1f2923;border:1px solid #2f4036;color:#cfe3d6;padding:8px 14px;border-radius:8px;cursor:pointer;font-size:0.9rem;">' + escHtml(t.label) + ' (' + t.marks + 'M)</button>';
+        return '<button type="button" data-sec="' + t.index + '" style="background:var(--btn-secondary-bg);border:1px solid var(--border-color);color:var(--text-color);padding:8px 14px;border-radius:8px;cursor:pointer;font-size:0.9rem;">' + escHtml(t.label) + ' (' + t.marks + 'M)</button>';
       }).join('');
 
       function renderSidebar() {
@@ -3749,8 +3763,8 @@ function renderClass10FullMock(container) {
             const a = (state.answers || {})[q.uid];
             return a && (a.selected !== undefined || typeof a.selfMarks === 'number' || (a.text && a.text.trim().length));
           }).length;
-          const act = t.index === activeSec ? 'background:#4fd37a;color:#0b130e;font-weight:700;' : 'background:#1b241f;color:#cfe3d6;';
-          return '<button type="button" data-sec="' + t.index + '" style="display:flex;justify-content:space-between;width:100%;border:1px solid #2d3e34;border-radius:8px;padding:8px 10px;cursor:pointer;font-size:0.86rem;margin-bottom:6px;' + act + '"><span>' + t.shortLabel + ' (' + done + '/' + qs.length + ')</span><span>' + t.marks + 'M</span></button>';
+          const act = t.index === activeSec ? 'background:var(--accent-color);color:#0b130e;font-weight:700;' : 'background:var(--btn-secondary-bg);color:var(--text-color);';
+          return '<button type="button" data-sec="' + t.index + '" style="display:flex;justify-content:space-between;width:100%;border:1px solid var(--border-color);border-radius:8px;padding:8px 10px;cursor:pointer;font-size:0.86rem;margin-bottom:6px;' + act + '"><span>' + t.shortLabel + ' (' + done + '/' + qs.length + ')</span><span>' + t.marks + 'M</span></button>';
         }).join('');
         document.querySelectorAll('#ip-sections button').forEach(function (b) {
           b.onclick = function () { activeSec = Number(b.dataset.sec); renderQuestions(); };
@@ -3758,7 +3772,7 @@ function renderClass10FullMock(container) {
         document.getElementById('ip-qgrid').innerHTML = questions.filter(function (q) { return q.secIndex === activeSec; }).map(function (q) {
           const a = (state.answers || {})[q.uid] || {};
           const done = (a.selected !== undefined) || (typeof a.selfMarks === 'number') || (a.text && a.text.trim().length);
-          return '<button type="button" data-uid="' + q.uid + '" style="background:' + (done ? '#1d472b' : '#1d2722') + ';border:1px solid #2e3f35;color:' + (done ? '#8ee6ae' : '#a8b8ae') + ';border-radius:6px;padding:5px 0;font-size:0.75rem;cursor:pointer;text-align:center;">' + q.uid.replace('_', '.') + '</button>';
+          return '<button type="button" data-uid="' + q.uid + '" style="background:' + (done ? 'var(--accent-color)' : 'var(--btn-secondary-bg)') + ';border:1px solid var(--border-color);color:' + (done ? '#ffffff' : 'var(--text-color)') + ';border-radius:6px;padding:5px 0;font-size:0.75rem;cursor:pointer;text-align:center;">' + q.uid.replace('_', '.') + '</button>';
         }).join('');
         document.querySelectorAll('#ip-qgrid button').forEach(function (b) {
           b.onclick = function () {
@@ -3776,27 +3790,27 @@ function renderClass10FullMock(container) {
           const isMCQ = Array.isArray(q.options) && q.options.length;
           const card = document.createElement('div');
           card.dataset.ipUid = q.uid;
-          card.style.cssText = 'background:#151b18;border:1px solid #2a3830;border-radius:12px;padding:18px;margin-bottom:16px;';
-          let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><span style="font-weight:700;color:#4fd37a;">Q ' + q.uid.replace('_', '.') + '</span><span style="background:#223128;color:#8ee6ae;border-radius:6px;padding:2px 8px;font-size:0.8rem;">' + (q.marks || 1) + ' Marks</span></div><div style="white-space:pre-line;font-size:1rem;line-height:1.55;margin-bottom:12px;color:#e8f1eb;">' + escHtml(q.question || '') + '</div>';
+          card.style.cssText = 'background:var(--card-bg);border:1px solid var(--border-color);border-radius:12px;padding:18px;margin-bottom:16px;';
+          let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><span style="font-weight:700;color:var(--accent-color);">Q ' + q.uid.replace('_', '.') + '</span><span style="background:var(--btn-secondary-bg);color:var(--accent-color);border-radius:6px;padding:2px 8px;font-size:0.8rem;">' + (q.marks || 1) + ' Marks</span></div><div style="white-space:pre-line;font-size:1rem;line-height:1.55;margin-bottom:12px;color:var(--text-color);">' + escHtml(q.question || '') + '</div>';
           if (isMCQ) {
             const correctIdx = Number(q.answer);
             const submitted = !!state.submitted;
             html += '<div style="display:grid;gap:8px;">' + q.options.map(function (o, oi) {
-              let st = 'text-align:left;background:#1b241f;border:1px solid #2d3e34;color:#d6e6dc;padding:10px 14px;border-radius:8px;cursor:pointer;font-size:0.95rem;';
+              let st = 'text-align:left;background:var(--btn-secondary-bg);border:1px solid var(--border-color);color:var(--text-color);padding:10px 14px;border-radius:8px;cursor:pointer;font-size:0.95rem;';
               if (submitted) {
-                if (oi === correctIdx) st = 'text-align:left;background:#173a24;border:1px solid #4fd37a;color:#8ee6ae;font-weight:600;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
+                if (oi === correctIdx) st = 'text-align:left;background:#173a24;border:1px solid var(--accent-color);color:var(--accent-color);font-weight:600;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
                 else if (oi === qState.selected) st = 'text-align:left;background:#3a1717;border:1px solid #ff5252;color:#ff9b9b;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
-                else st = 'text-align:left;background:#1b241f;border:1px solid #2d3e34;color:#d6e6dc;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
+                else st = 'text-align:left;background:var(--btn-secondary-bg);border:1px solid var(--border-color);color:var(--text-color);padding:10px 14px;border-radius:8px;font-size:0.95rem;';
               } else if (qState.selected === oi) {
-                st = 'text-align:left;background:#173a24;border:1px solid #4fd37a;color:#8ee6ae;font-weight:600;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
+                st = 'text-align:left;background:#173a24;border:1px solid var(--accent-color);color:var(--accent-color);font-weight:600;padding:10px 14px;border-radius:8px;font-size:0.95rem;';
               }
               return '<button type="button" data-oi="' + oi + '"' + (submitted ? ' disabled' : '') + ' style="' + st + '">' + String.fromCharCode(65 + oi) + '. ' + escHtml(o) + '</button>';
             }).join('') + '</div>';
           } else {
-            html += '<textarea placeholder="Write your answer here..." style="width:100%;min-height:90px;background:#101512;border:1px solid #2e3d34;color:#e8f1eb;border-radius:8px;padding:10px;font-family:inherit;font-size:0.95rem;box-sizing:border-box;">' + escHtml(qState.text || '') + '</textarea>' +
-              '<div style="margin-top:8px;"><button type="button" data-reveal="1" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;">Show Model Answer &amp; Rubric</button></div>' +
-              '<div data-rubric="1" style="display:none;margin-top:12px;background:#111813;border:1px dashed #4fd37a;border-radius:8px;padding:12px;color:#cfe3d6;font-size:0.92rem;white-space:pre-line;"></div>' +
-              '<div data-selfeval="1" style="display:none;margin-top:10px;flex-wrap:wrap;gap:6px;align-items:center;"><span style="color:#a8b8ae;font-size:0.88rem;">Self-evaluate marks:</span></div>';
+            html += '<textarea placeholder="Write your answer here..." style="width:100%;min-height:90px;background:var(--input-bg);border:1px solid var(--border-color);color:var(--text-color);border-radius:8px;padding:10px;font-family:inherit;font-size:0.95rem;box-sizing:border-box;">' + escHtml(qState.text || '') + '</textarea>' +
+              '<div style="margin-top:8px;"><button type="button" data-reveal="1" style="background:var(--btn-secondary-bg);color:var(--text-color);border:1px solid var(--border-color);border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;">Show Model Answer &amp; Rubric</button></div>' +
+              '<div data-rubric="1" style="display:none;margin-top:12px;background:var(--card-bg);border:1px dashed var(--accent-color);border-radius:8px;padding:12px;color:var(--text-color);font-size:0.92rem;white-space:pre-line;"></div>' +
+              '<div data-selfeval="1" style="display:none;margin-top:10px;flex-wrap:wrap;gap:6px;align-items:center;"><span style="color:var(--text-color);font-size:0.88rem;">Self-evaluate marks:</span></div>';
           }
           card.innerHTML = html;
           qEl.appendChild(card);
@@ -3816,6 +3830,8 @@ function renderClass10FullMock(container) {
             const revBtn = card.querySelector('button[data-reveal]');
             const rBox = card.querySelector('div[data-rubric]');
             const se = card.querySelector('div[data-selfeval]');
+            rBox.style.display = 'none';
+            se.style.display = 'none';
             const rubricHtml = (q.modelAnswer ? '✅ Model Answer:\n' + q.modelAnswer : '') + (q.rubric ? '\n\n📋 Marking Rubric:\n' + (Array.isArray(q.rubric) ? q.rubric.join('\n') : q.rubric) : '');
             ta.addEventListener('input', function () {
               state.answers = state.answers || {};
@@ -3823,7 +3839,7 @@ function renderClass10FullMock(container) {
               state.answers[q.uid].text = ta.value;
               saveState(); renderSidebar();
             });
-            if (qState.revealed) { rBox.style.display = 'block'; rBox.textContent = rubricHtml; se.style.display = 'flex'; }
+            // rubric hidden by default until user clicks Show Model Answer
             revBtn.onclick = function () {
               rBox.style.display = 'block'; rBox.textContent = rubricHtml; se.style.display = 'flex';
               state.answers[q.uid] = Object.assign(state.answers[q.uid] || {}, { revealed: true });
@@ -3835,11 +3851,11 @@ function renderClass10FullMock(container) {
               const b = document.createElement('button');
               b.type = 'button';
               b.textContent = m + '/' + maxM;
-              b.style.cssText = 'background:#23342a;border:1px solid #4fd37a;color:#8ee6ae;padding:5px 11px;border-radius:6px;cursor:pointer;font-size:0.85rem;';
-              if (qState.selfMarks === m) { b.style.background = '#4fd37a'; b.style.color = '#0b130e'; b.style.fontWeight = '700'; }
+              b.style.cssText = 'background:var(--btn-secondary-bg);border:1px solid var(--accent-color);color:var(--accent-color);padding:5px 11px;border-radius:6px;cursor:pointer;font-size:0.85rem;';
+              if (qState.selfMarks === m) { b.style.background = 'var(--accent-color)'; b.style.color = '#0b130e'; b.style.fontWeight = '700'; }
               b.onclick = function () {
-                se.querySelectorAll('button').forEach(function (x) { x.style.background = '#23342a'; x.style.color = '#8ee6ae'; x.style.fontWeight = 'normal'; });
-                b.style.background = '#4fd37a'; b.style.color = '#0b130e'; b.style.fontWeight = '700';
+                se.querySelectorAll('button').forEach(function (x) { x.style.background = 'var(--btn-secondary-bg)'; x.style.color = 'var(--accent-color)'; x.style.fontWeight = 'normal'; });
+                b.style.background = 'var(--accent-color)'; b.style.color = '#0b130e'; b.style.fontWeight = '700';
                 state.answers[q.uid] = Object.assign(state.answers[q.uid] || {}, { selfMarks: m, earned: m });
                 saveState(); renderSidebar();
               };
@@ -3848,8 +3864,8 @@ function renderClass10FullMock(container) {
           }
         });
         tabsEl.querySelectorAll('button').forEach(function (tb) {
-          tb.style.background = Number(tb.dataset.sec) === activeSec ? '#4fd37a' : '#1f2923';
-          tb.style.color = Number(tb.dataset.sec) === activeSec ? '#0b130e' : '#cfe3d6';
+          tb.style.background = Number(tb.dataset.sec) === activeSec ? 'var(--accent-color)' : 'var(--btn-secondary-bg)';
+          tb.style.color = Number(tb.dataset.sec) === activeSec ? '#0b130e' : 'var(--text-color)';
           tb.onclick = function () { activeSec = Number(tb.dataset.sec); renderQuestions(); };
         });
         renderSidebar();
@@ -3920,13 +3936,13 @@ function renderClass10FullMock(container) {
         const weak = secStats.slice().sort(function (a, b) {
           return (a.max ? a.earned / a.max : 0) - (b.max ? b.earned / b.max : 0);
         });
-        resEl.innerHTML = '<h2 style="margin:0 0 6px;color:#4fd37a;">Board Paper Result</h2><div style="font-size:2.2rem;font-weight:800;color:#4fd37a;margin:6px 0;">' + totalEarned + ' / ' + totalMarks + ' <span style="font-size:1rem;color:#a8b8ae;">(' + pct + '%)</span></div>' +
-          '<table style="width:100%;border-collapse:collapse;margin-top:12px;"><thead><tr><th style="border-bottom:1px solid #28362e;padding:8px 10px;text-align:left;color:#8ee6ae;">Section</th><th style="border-bottom:1px solid #28362e;padding:8px 10px;text-align:left;color:#8ee6ae;">Marks</th><th style="border-bottom:1px solid #28362e;padding:8px 10px;text-align:left;color:#8ee6ae;">Max</th></tr></thead><tbody>' + secStats.map(function (s) {
-            return '<tr><td style="border-bottom:1px solid #28362e;padding:8px 10px;">' + escHtml(s.name) + '</td><td style="border-bottom:1px solid #28362e;padding:8px 10px;">' + s.earned + '</td><td style="border-bottom:1px solid #28362e;padding:8px 10px;">' + s.max + '</td></tr>';
+        resEl.innerHTML = '<h2 style="margin:0 0 6px;color:var(--accent-color);">Board Paper Result</h2><div style="font-size:2.2rem;font-weight:800;color:var(--accent-color);margin:6px 0;">' + totalEarned + ' / ' + totalMarks + ' <span style="font-size:1rem;color:var(--text-color);">(' + pct + '%)</span></div>' +
+          '<table style="width:100%;border-collapse:collapse;margin-top:12px;"><thead><tr><th style="border-bottom:1px solid var(--border-color);padding:8px 10px;text-align:left;color:var(--accent-color);">Section</th><th style="border-bottom:1px solid var(--border-color);padding:8px 10px;text-align:left;color:var(--accent-color);">Marks</th><th style="border-bottom:1px solid var(--border-color);padding:8px 10px;text-align:left;color:var(--accent-color);">Max</th></tr></thead><tbody>' + secStats.map(function (s) {
+            return '<tr><td style="border-bottom:1px solid var(--border-color);padding:8px 10px;">' + escHtml(s.name) + '</td><td style="border-bottom:1px solid var(--border-color);padding:8px 10px;">' + s.earned + '</td><td style="border-bottom:1px solid var(--border-color);padding:8px 10px;">' + s.max + '</td></tr>';
           }).join('') + '</tbody></table>' +
           '<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">' +
-          '<button type="button" id="ip-save-report" style="background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Save to Board Report Card</button>' +
-          '<button type="button" id="ip-review-btn" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">🔍 Review Answers &amp; Weak Areas</button>' +
+          '<button type="button" id="ip-save-report" style="background:var(--accent-color);color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Save to Board Report Card</button>' +
+          '<button type="button" id="ip-review-btn" style="background:var(--btn-secondary-bg);color:var(--text-color);border:1px solid var(--border-color);border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">🔍 Review Answers &amp; Weak Areas</button>' +
           '</div>';
         resEl.scrollIntoView({ behavior: 'smooth' });
 
@@ -3935,13 +3951,13 @@ function renderClass10FullMock(container) {
           if (old) { old.remove(); return; }
           const box = document.createElement('div');
           box.id = 'ip-review-box';
-          box.style.cssText = 'margin-top:18px;background:#111813;border:1px solid #2b3a31;border-radius:12px;padding:16px;';
-          let html = '<h3 style="color:#4fd37a;margin:0 0 8px;">Weak Section Priority</h3><ul style="color:#cfe3d6;margin:0 0 16px;padding-left:20px;">';
+          box.style.cssText = 'margin-top:18px;background:var(--card-bg);border:1px solid var(--border-color);border-radius:12px;padding:16px;';
+          let html = '<h3 style="color:var(--accent-color);margin:0 0 8px;">Weak Section Priority</h3><ul style="color:var(--text-color);margin:0 0 16px;padding-left:20px;">';
           weak.forEach(function (s) {
             const pctSec = s.max ? ((s.earned / s.max) * 100).toFixed(0) : 0;
             html += '<li>' + escHtml(s.name) + ' — ' + s.earned + '/' + s.max + ' (' + pctSec + '%)</li>';
           });
-          html += '</ul><h3 style="color:#4fd37a;margin:0 0 8px;">Question-by-Question Review</h3>';
+          html += '</ul><h3 style="color:var(--accent-color);margin:0 0 8px;">Question-by-Question Review</h3>';
           questions.forEach(function (q) {
             const st = (state.answers || {})[q.uid] || {};
             const isMCQ = Array.isArray(q.options) && q.options.length;
@@ -3952,16 +3968,16 @@ function renderClass10FullMock(container) {
             } else if (!isMCQ && typeof st.selfMarks === 'number') {
               status = 'Self-evaluated: ' + st.selfMarks + '/' + (q.marks || 1);
             }
-            html += '<div style="border-top:1px solid #28362e;padding:12px 0;">' +
-              '<div style="font-weight:700;color:#4fd37a;">Q ' + q.uid.replace('_', '.') + ' [' + (q.marks || 1) + 'M] — ' + status + '</div>' +
-              '<div style="white-space:pre-line;margin:6px 0;color:#e8f1eb;">' + escHtml(q.question || '') + '</div>';
+            html += '<div style="border-top:1px solid var(--border-color);padding:12px 0;">' +
+              '<div style="font-weight:700;color:var(--accent-color);">Q ' + q.uid.replace('_', '.') + ' [' + (q.marks || 1) + 'M] — ' + status + '</div>' +
+              '<div style="white-space:pre-line;margin:6px 0;color:var(--text-color);">' + escHtml(q.question || '') + '</div>';
             if (isMCQ) {
-              html += '<div style="color:#cfe3d6;">Correct answer: <b>' + String.fromCharCode(65 + correctIdx) + '. ' + escHtml(q.options[correctIdx]) + '</b></div>';
-              if (q.explanation) html += '<div style="color:#a8b8ae;margin-top:4px;">Explanation: ' + escHtml(q.explanation) + '</div>';
+              html += '<div style="color:var(--text-color);">Correct answer: <b>' + String.fromCharCode(65 + correctIdx) + '. ' + escHtml(q.options[correctIdx]) + '</b></div>';
+              if (q.explanation) html += '<div style="color:var(--text-color);margin-top:4px;">Explanation: ' + escHtml(q.explanation) + '</div>';
             } else {
-              if (st.text && st.text.trim()) html += '<div style="color:#cfe3d6;margin-top:6px;"><b>Your answer:</b>\n' + escHtml(st.text) + '</div>';
-              if (q.modelAnswer) html += '<div style="white-space:pre-line;color:#cfe3d6;margin-top:6px;"><b>Model Answer:</b>\n' + escHtml(q.modelAnswer) + '</div>';
-              if (q.rubric) html += '<div style="white-space:pre-line;color:#a8b8ae;margin-top:4px;"><b>Rubric:</b>\n' + escHtml(Array.isArray(q.rubric) ? q.rubric.join('\n') : q.rubric) + '</div>';
+              if (st.text && st.text.trim()) html += '<div style="color:var(--text-color);margin-top:6px;"><b>Your answer:</b>\n' + escHtml(st.text) + '</div>';
+              if (q.modelAnswer) html += '<div style="white-space:pre-line;color:var(--text-color);margin-top:6px;"><b>Model Answer:</b>\n' + escHtml(q.modelAnswer) + '</div>';
+              if (q.rubric) html += '<div style="white-space:pre-line;color:var(--text-color);margin-top:4px;"><b>Rubric:</b>\n' + escHtml(Array.isArray(q.rubric) ? q.rubric.join('\n') : q.rubric) + '</div>';
             }
             html += '</div>';
           });
@@ -3997,11 +4013,11 @@ function renderClass10FullMock(container) {
         return;
       }
       content.innerHTML = '<div class="section-card" style="padding:20px;">' +
-        '<button type="button" id="ip-fm-back" style="margin-bottom:12px;background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Back to Dashboard</button>' +
+        '<button type="button" id="ip-fm-back" style="margin-bottom:12px;background:var(--btn-secondary-bg);color:var(--text-color);border:1px solid var(--border-color);border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Back to Dashboard</button>' +
         '<h2>' + escHtml(paper.title || key) + '</h2>' +
         '<p><em>' + escHtml(paper.disclaimer || '') + '</em></p>' +
         '<p><strong>Total Marks:</strong> ' + (paper.totalMarks || 80) + ' | <strong>Time:</strong> ' + (paper.durationMinutes || 180) + ' minutes</p>' +
-        '<button type="button" id="ip-fm-start" style="background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Start Paper</button>' +
+        '<button type="button" id="ip-fm-start" style="background:var(--accent-color);color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Start Paper</button>' +
         '<div id="ip-fm-timer" style="font-weight:bold;margin:10px 0;"></div><div id="ip-fm-body"></div></div>';
       document.getElementById('ip-fm-back').onclick = function () {
         if (typeof switchLevel === 'function') switchLevel('class', 'class10');
@@ -4032,13 +4048,13 @@ function renderClass10FullMock(container) {
                 return '<button type="button" class="mcq-option" data-oi="' + oi + '">' + escHtml(o) + '</button>';
               }).join('') + '</div><div class="fill-result"></div>';
             } else {
-              html += '<div style="margin-top:6px;"><button type="button" class="ip-fm-showans" style="background:#23322a;color:#cfe3d6;border:1px solid #3a5042;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;">Show Model Answer</button><div class="fill-result" style="white-space:pre-line;margin-top:6px;"></div></div>';
+              html += '<div style="margin-top:6px;"><button type="button" class="ip-fm-showans" style="background:var(--btn-secondary-bg);color:var(--text-color);border:1px solid var(--border-color);border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer;">Show Model Answer</button><div class="fill-result" style="white-space:pre-line;margin-top:6px;"></div></div>';
             }
             html += '</div>';
           });
           html += '</div>';
         });
-        html += '<button type="button" id="ip-fm-submit" style="background:#4fd37a;color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Submit Mock</button>';
+        html += '<button type="button" id="ip-fm-submit" style="background:var(--accent-color);color:#0b130e;border:none;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;">Submit Mock</button>';
         bodyEl.innerHTML = html;
         bodyEl.querySelectorAll('.mcq-option').forEach(function (b) {
           b.onclick = function () {
@@ -4081,3 +4097,4 @@ function renderClass10FullMock(container) {
 
   console.log('StudyBridge in-page runners READY:', typeof window.openBoardExamInPage, typeof window.openFullMockInPage);
 })();
+
