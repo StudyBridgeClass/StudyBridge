@@ -658,7 +658,12 @@ const curriculum = {
             { id: 'class11-accountancy-ch2', name: 'Ch 2: Theory Base of Accounting', dataFile: 'data/class11/accountancy-ch2.js', dataRef: 'class11AccountancyCh2', available: true },
             { id: 'class11-accountancy-ch3', name: 'Ch 3: Recording of Transactions — I', dataFile: 'data/class11/accountancy-ch3.js', dataRef: 'class11AccountancyCh3', available: true },
             { id: 'class11-accountancy-ch4', name: 'Ch 4: Recording of Transactions — II', dataFile: 'data/class11/accountancy-ch4.js', dataRef: 'class11AccountancyCh4', available: true },
-            { id: 'class11-accountancy-ch5', name: 'Ch 5: Bank Reconciliation Statement', dataFile: 'data/class11/accountancy-ch5.js', dataRef: 'class11AccountancyCh5', available: true }
+            { id: 'class11-accountancy-ch5', name: 'Ch 5: Bank Reconciliation Statement', dataFile: 'data/class11/accountancy-ch5.js', dataRef: 'class11AccountancyCh5', available: true },
+            { id: 'class11-accountancy-ch6', name: 'Ch 6: Trial Balance and Rectification of Errors', dataFile: 'data/class11/accountancy-ch6.js', dataRef: 'class11AccountancyCh6', available: true },
+            { id: 'class11-accountancy-ch7', name: 'Ch 7: Depreciation, Provisions and Reserves', dataFile: 'data/class11/accountancy-ch7.js', dataRef: 'class11AccountancyCh7', available: true },
+            { id: 'class11-accountancy-ch8', name: 'Ch 8: Bills of Exchange', dataFile: 'data/class11/accountancy-ch8.js', dataRef: 'class11AccountancyCh8', available: true },
+            { id: 'class11-accountancy-ch9', name: 'Ch 9: Financial Statements — I', dataFile: 'data/class11/accountancy-ch9.js', dataRef: 'class11AccountancyCh9', available: true },
+            { id: 'class11-accountancy-ch10', name: 'Ch 10: Financial Statements — II', dataFile: 'data/class11/accountancy-ch10.js', dataRef: 'class11AccountancyCh10', available: true }
           ],
           tabs: [
             { id: 'startfromzero', label: 'Start From Zero' },
@@ -670,9 +675,81 @@ const curriculum = {
             { id: 'mymistakes', label: 'My Mistakes' }
           ]
         },
-        { id: 'business11', name: 'Business Studies', emoji: '📊', available: false, units: [] },
-        { id: 'economics11', name: 'Economics', emoji: '💹', available: false, units: [] },
-        { id: 'history11', name: 'History', emoji: '🏛️', available: false, units: [] },
+                {
+          id: 'business11',
+          name: 'Business Studies',
+          emoji: '📊',
+          available: true,
+          units: [
+            { id: 'class11-business-ch1', name: 'Ch 1: Nature and Significance of Management', dataFile: 'data/class11/business-ch1.js', dataRef: 'class11BusinessCh1', available: true },
+            { id: 'class11-business-ch2', name: 'Ch 2: Principles of Management', dataFile: 'data/class11/business-ch2.js', dataRef: 'class11BusinessCh2', available: true },
+            { id: 'class11-business-ch3', name: 'Ch 3: Business Environment', dataFile: 'data/class11/business-ch3.js', dataRef: 'class11BusinessCh3', available: true },
+            { id: 'class11-business-ch4', name: 'Ch 4: Planning', dataFile: 'data/class11/business-ch4.js', dataRef: 'class11BusinessCh4', available: true },
+            { id: 'class11-business-ch5', name: 'Ch 5: Organising', dataFile: 'data/class11/business-ch5.js', dataRef: 'class11BusinessCh5', available: true },
+            { id: 'class11-business-ch6', name: 'Ch 6: Staffing', dataFile: 'data/class11/business-ch6.js', dataRef: 'class11BusinessCh6', available: true },
+            { id: 'class11-business-ch7', name: 'Ch 7: Directing', dataFile: 'data/class11/business-ch7.js', dataRef: 'class11BusinessCh7', available: true },
+            { id: 'class11-business-ch8', name: 'Ch 8: Controlling', dataFile: 'data/class11/business-ch8.js', dataRef: 'class11BusinessCh8', available: true },
+            { id: 'class11-business-ch9', name: 'Ch 9: Financial Management', dataFile: 'data/class11/business-ch9.js', dataRef: 'class11BusinessCh9', available: true },
+            { id: 'class11-business-ch10', name: 'Ch 10: Financial Markets', dataFile: 'data/class11/business-ch10.js', dataRef: 'class11BusinessCh10', available: true },
+            { id: 'class11-business-ch11', name: 'Ch 11: Marketing', dataFile: 'data/class11/business-ch11.js', dataRef: 'class11BusinessCh11', available: true },
+            { id: 'class11-business-ch12', name: 'Ch 12: Consumer Protection', dataFile: 'data/class11/business-ch12.js', dataRef: 'class11BusinessCh12', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+                {
+          id: 'economics11',
+          name: 'Economics',
+          emoji: '💹',
+          available: true,
+          units: [
+            { id: 'class11-economics-ch1', name: 'Ch 1: Introduction to Economics', dataFile: 'data/class11/economics-ch1.js', dataRef: 'class11EconomicsCh1', available: true },
+            { id: 'class11-economics-ch2', name: "Ch 2: Consumer's Equilibrium", dataFile: 'data/class11/economics-ch2.js', dataRef: 'class11EconomicsCh2', available: true },
+            { id: 'class11-economics-ch3', name: 'Ch 3: Demand', dataFile: 'data/class11/economics-ch3.js', dataRef: 'class11EconomicsCh3', available: true },
+            { id: 'class11-economics-ch4', name: 'Ch 4: Elasticity of Demand', dataFile: 'data/class11/economics-ch4.js', dataRef: 'class11EconomicsCh4', available: true },
+            { id: 'class11-economics-ch5', name: 'Ch 5: Production and Costs', dataFile: 'data/class11/economics-ch5.js', dataRef: 'class11EconomicsCh5', available: true },
+            { id: 'class11-economics-ch6', name: 'Ch 6: Forms of Market and Price Determination', dataFile: 'data/class11/economics-ch6.js', dataRef: 'class11EconomicsCh6', available: true },
+            { id: 'class11-economics-ch7', name: 'Ch 7: National Income Accounting', dataFile: 'data/class11/economics-ch7.js', dataRef: 'class11EconomicsCh7', available: true },
+            { id: 'class11-economics-ch8', name: 'Ch 8: Money and Banking', dataFile: 'data/class11/economics-ch8.js', dataRef: 'class11EconomicsCh8', available: true },
+            { id: 'class11-economics-ch9', name: 'Ch 9: Determination of Income and Employment', dataFile: 'data/class11/economics-ch9.js', dataRef: 'class11EconomicsCh9', available: true },
+            { id: 'class11-economics-ch10', name: 'Ch 10: Government Budget and the Economy', dataFile: 'data/class11/economics-ch10.js', dataRef: 'class11EconomicsCh10', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+        {
+          id: 'history11',
+          name: 'History',
+          emoji: '🏛️',
+          available: true,
+          units: [
+            { id: 'class11-history-ch1', name: 'Ch 1: From the Beginning of Time', dataFile: 'data/class11/history-ch1.js', dataRef: 'class11HistoryCh1', available: true },
+            { id: 'class11-history-ch2', name: 'Ch 2: An Empire Across Three Continents', dataFile: 'data/class11/history-ch2.js', dataRef: 'class11HistoryCh2', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
         { id: 'political11', name: 'Political Science', emoji: '🗳️', available: false, units: [] },
         { id: 'geography11', name: 'Geography', emoji: '🌍', available: false, units: [] },
         { id: 'psychology11', name: 'Psychology', emoji: '🧠', available: false, units: [] }
@@ -688,6 +765,37 @@ const curriculum = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = curriculum;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -59843,6 +59951,4125 @@ window.class11AccountancyCh5 = {
     "Overdraft: negative balance; reverse additions/subtractions.",
     "Errors in cash book/pass book cause differences.",
     "Importance: detect errors/frauds, ensure accuracy, verify balances."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch6-exam.js ===== */
+window.class11AccountancyCh6Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Trial balance is prepared to check:", options: ["Arithmetical accuracy", "Profit", "Financial position", "Cash balance"], correct: 0, explanation: "Trial balance checks arithmetical accuracy." },
+    { question: "Which error is NOT disclosed by trial balance?", options: ["Error of principle", "Casting error", "Wrong side posting", "Wrong totalling"], correct: 0, explanation: "Error of principle is not disclosed." },
+    { question: "Suspense Account is opened when:", options: ["Trial balance does not agree", "Trial balance agrees", "No errors exist", "Profit is calculated"], correct: 0, explanation: "Suspense Account when trial balance doesn't agree." },
+    { question: "Error of commission occurs when:", options: ["Wrong account of same class is used", "Transaction completely omitted", "Wrong principle applied", "Compensating error"], correct: 0, explanation: "Wrong account of same class is error of commission." },
+    { question: "Error of omission is:", options: ["Completely omitting a transaction", "Wrong totalling", "Wrong principle", "Compensating error"], correct: 0, explanation: "Omission = transaction not recorded." },
+    { question: "Which is an error of principle?", options: ["Capital expenditure treated as revenue", "Wrong totalling", "Wrong account of same class", "Transaction omitted"], correct: 0, explanation: "Capital vs revenue misclassification is error of principle." },
+    { question: "Compensating errors are:", options: ["Errors that cancel each other", "Errors of omission", "Errors of principle", "Errors of commission"], correct: 0, explanation: "Compensating errors cancel each other." },
+    { question: "One-sided errors are corrected through:", options: ["Suspense Account", "Journal entry", "Profit & Loss Account", "Balance Sheet"], correct: 0, explanation: "One-sided errors are corrected through Suspense Account." }
+  ],
+  assertionReason: [
+    { assertion: "Trial balance is prepared to check arithmetical accuracy.", reason: "Total of debit column should equal total of credit column.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equality of totals indicates arithmetical accuracy." },
+    { assertion: "Suspense Account is opened when trial balance does not agree.", reason: "The difference between debit and credit totals is placed in Suspense Account.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Difference is placed in Suspense Account." },
+    { assertion: "Error of principle is not disclosed by trial balance.", reason: "Trial balance only checks arithmetical accuracy, not the correctness of accounting principles.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Errors of principle do not affect arithmetical totals." }
+  ],
+  shortAnswers: [
+    { question: "What is a trial balance?", answer: "A statement of debit and credit balances of all ledger accounts, prepared to check arithmetical accuracy." },
+    { question: "What is a Suspense Account?", answer: "A temporary account opened when the trial balance does not agree; the difference is placed in it and later rectified." },
+    { question: "Define error of principle with an example.", answer: "Error of principle is a wrong application of accounting principles, e.g., treating capital expenditure as revenue expenditure." }
+  ],
+  longAnswers: [
+    { question: "Explain the types of errors not disclosed by trial balance.", answer: "Errors not disclosed by trial balance:\n1. Errors of complete omission: transaction omitted entirely.\n2. Errors of commission: wrong amount, wrong account (same class), wrong side.\n3. Errors of principle: wrong application of accounting principles.\n4. Compensating errors: errors that cancel each other.\n5. Errors of valuation: wrong valuation of stock, depreciation, etc.", markingPoints: ["Mentions complete omission", "Mentions commission errors", "Mentions errors of principle", "Mentions compensating errors"] },
+    { question: "Explain the rectification of one-sided and two-sided errors.", answer: "One-sided errors:\n• Affect only one account.\n• Corrected through Suspense Account if trial balance already prepared.\n• Before trial balance: corrected directly in the affected account.\nTwo-sided errors:\n• Affect two or more accounts.\n• Corrected by journal entry.\n• Example: wrong posting to a customer's account — rectified by debit/correct account and credit/wrong account.", markingPoints: ["Defines one-sided errors", "Mentions Suspense Account", "Defines two-sided errors", "Mentions journal entry rectification"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch6-exam2.js ===== */
+window.class11AccountancyCh6Exam2 = {
+  mcqs: [
+    { question: "Which error is NOT disclosed by trial balance?", options: ["Error of principle", "Casting error", "Wrong side posting", "Wrong totalling"], correct: 0, explanation: "Error of principle is not disclosed." },
+    { question: "Suspense Account is opened when:", options: ["Trial balance does not agree", "Trial balance agrees", "No errors exist", "Profit is calculated"], correct: 0, explanation: "Suspense Account when trial balance doesn't agree." },
+    { question: "Error of commission occurs when:", options: ["Wrong account of same class is used", "Transaction completely omitted", "Wrong principle applied", "Compensating error"], correct: 0, explanation: "Wrong account of same class is error of commission." },
+    { question: "Error of omission is:", options: ["Completely omitting a transaction", "Wrong totalling", "Wrong principle", "Compensating error"], correct: 0, explanation: "Omission = transaction not recorded." },
+    { question: "Which is an error of principle?", options: ["Capital expenditure treated as revenue", "Wrong totalling", "Wrong account of same class", "Transaction omitted"], correct: 0, explanation: "Capital vs revenue misclassification is error of principle." },
+    { question: "Compensating errors are:", options: ["Errors that cancel each other", "Errors of omission", "Errors of principle", "Errors of commission"], correct: 0, explanation: "Compensating errors cancel each other." },
+    { question: "One-sided errors are corrected through:", options: ["Suspense Account", "Journal entry", "Profit & Loss Account", "Balance Sheet"], correct: 0, explanation: "One-sided errors are corrected through Suspense Account." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch6-exam3.js ===== */
+window.class11AccountancyCh6Exam3 = {
+  assertionReason: [
+    { assertion: "Trial balance is prepared to check arithmetical accuracy.", reason: "Total of debit column should equal total of credit column.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equality of totals indicates arithmetical accuracy." },
+    { assertion: "Suspense Account is opened when trial balance does not agree.", reason: "The difference between debit and credit totals is placed in Suspense Account.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Difference is placed in Suspense Account." },
+    { assertion: "Error of principle is not disclosed by trial balance.", reason: "Trial balance only checks arithmetical accuracy, not the correctness of accounting principles.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Errors of principle do not affect arithmetical totals." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch6-exam4.js ===== */
+window.class11AccountancyCh6Exam4 = {
+  shortAnswers: [
+    { question: "What is a trial balance?", answer: "A statement of debit and credit balances of all ledger accounts, prepared to check arithmetical accuracy." },
+    { question: "What is a Suspense Account?", answer: "A temporary account opened when the trial balance does not agree; the difference is placed in it and later rectified." },
+    { question: "Define error of principle with an example.", answer: "Error of principle is a wrong application of accounting principles, e.g., treating capital expenditure as revenue expenditure." }
+  ],
+  longAnswers: [
+    { question: "Explain the types of errors not disclosed by trial balance.", answer: "Errors not disclosed by trial balance:\n1. Errors of complete omission: transaction omitted entirely.\n2. Errors of commission: wrong amount, wrong account (same class), wrong side.\n3. Errors of principle: wrong application of accounting principles.\n4. Compensating errors: errors that cancel each other.\n5. Errors of valuation: wrong valuation of stock, depreciation, etc.", markingPoints: ["Mentions complete omission", "Mentions commission errors", "Mentions errors of principle", "Mentions compensating errors"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch6-mock.js ===== */
+window.class11AccountancyCh6Mock = {
+  title: "Mock Test — Trial Balance and Rectification of Errors",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Trial balance is prepared to check:", options: ["Arithmetical accuracy", "Profit", "Financial position", "Cash balance"], correct: 0, explanation: "Trial balance checks arithmetical accuracy." },
+    { question: "Which error is NOT disclosed by trial balance?", options: ["Error of principle", "Casting error", "Wrong side posting", "Wrong totalling"], correct: 0, explanation: "Error of principle is not disclosed." },
+    { question: "Suspense Account is opened when:", options: ["Trial balance does not agree", "Trial balance agrees", "No errors exist", "Profit is calculated"], correct: 0, explanation: "Suspense Account when trial balance doesn't agree." },
+    { question: "Error of commission occurs when:", options: ["Wrong account of same class is used", "Transaction completely omitted", "Wrong principle applied", "Compensating error"], correct: 0, explanation: "Wrong account of same class is error of commission." },
+    { question: "Error of omission is:", options: ["Completely omitting a transaction", "Wrong totalling", "Wrong principle", "Compensating error"], correct: 0, explanation: "Omission = transaction not recorded." },
+    { question: "Which is an error of principle?", options: ["Capital expenditure treated as revenue", "Wrong totalling", "Wrong account of same class", "Transaction omitted"], correct: 0, explanation: "Capital vs revenue misclassification is error of principle." },
+    { question: "Compensating errors are:", options: ["Errors that cancel each other", "Errors of omission", "Errors of principle", "Errors of commission"], correct: 0, explanation: "Compensating errors cancel each other." },
+    { question: "One-sided errors are corrected through:", options: ["Suspense Account", "Journal entry", "Profit & Loss Account", "Balance Sheet"], correct: 0, explanation: "One-sided errors are corrected through Suspense Account." },
+    { question: "Two-sided errors are corrected by:", options: ["Journal entry", "Suspense Account", "Profit & Loss Account", "Balance Sheet"], correct: 0, explanation: "Two-sided errors are corrected by journal entry." },
+    { question: "Trial balance totals:", options: ["Debit = Credit", "Debit > Credit", "Debit < Credit", "No relation"], correct: 0, explanation: "Trial balance should have debit total = credit total." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch6.js ===== */
+window.class11AccountancyCh6 = {
+  chapter: "Trial Balance and Rectification of Errors",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Trial Balance and Rectification of Errors, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "A trial balance is prepared to check:", options: ["Profit", "Arithmetical accuracy", "Financial position", "Cash balance"], correct: 1, explanation: "A trial balance checks the arithmetical accuracy of ledger accounts." },
+      { question: "Which of these errors is NOT disclosed by a trial balance?", options: ["Casting error", "Error of principle", "Wrong side posting", "Wrong totalling"], correct: 1, explanation: "Error of principle is not disclosed by the trial balance." },
+      { question: "Suspense Account is opened when:", options: ["Trial balance agrees", "Trial balance does not agree", "No errors exist", "Profit is calculated"], correct: 1, explanation: "Suspense Account is opened when the trial balance does not agree." },
+      { question: "An error of commission occurs when:", options: ["A transaction is completely omitted", "Wrong amount is recorded", "Wrong account of the same class is used", "Wrong principle is applied"], correct: 2, explanation: "Error of commission: wrong account of the same class is used (e.g., wrong customer)." },
+      { question: "An error of omission is:", options: ["Completely omitting a transaction", "Wrong totalling", "Wrong principle", "Compensating error"], correct: 0, explanation: "Error of omission: a transaction is completely omitted from the books." }
+    ],
+    refreshers: [
+      { title: "Trial Balance: Meaning and Objectives", content: "Trial Balance is a statement of debit and credit balances of all ledger accounts.\n• Prepared to check arithmetical accuracy.\n• Total of debit column = total of credit column.\n• Prepared at the end of an accounting period.\n• Basis for preparing financial statements.\n• If totals agree, it does not guarantee absence of errors." },
+      { title: "Types of Errors", content: "Errors of omission:\n• Complete omission: transaction not recorded at all.\n• Partial omission: recorded in one account but not the other.\nErrors of commission:\n• Wrong amount, wrong account, wrong side.\nErrors of principle:\n• Wrong application of accounting principles (e.g., capital expenditure treated as revenue).\nCompensating errors:\n• Errors that cancel each other out." },
+      { title: "Suspense Account and Rectification", content: "Suspense Account:\n• Opened when trial balance does not agree.\n• Difference is placed in Suspense Account.\n• Rectified when errors are located.\nRectification of errors:\n• One-sided errors: corrected through Suspense Account.\n• Two-sided errors: corrected by journal entries.\n• Timing of rectification: before or after preparing trial balance." }
+    ]
+  },
+  understand: [
+    { title: "Trial Balance: Meaning and Objectives", content: "Trial Balance: a statement of debit and credit balances of all ledger accounts.\nObjectives:\n• Check arithmetical accuracy of ledger posting.\n• Basis for preparing Trading and Profit & Loss Account and Balance Sheet.\n• Helps locate errors.\n• Summarises ledger balances.\nPreparation: take balances from all ledger accounts; debit balances in debit column, credit balances in credit column." },
+    { title: "Errors Not Disclosed by Trial Balance", content: "1. Errors of complete omission: transaction not recorded at all.\n2. Errors of commission: wrong amount, wrong account (same class), wrong side.\n3. Errors of principle: wrong application of accounting principles (e.g., capital expenditure treated as revenue).\n4. Compensating errors: errors that cancel each other.\n5. Errors of valuation: wrong valuation of stock, depreciation, etc." },
+    { title: "Suspense Account", content: "Suspense Account:\n• Opened when the trial balance does not agree.\n• The difference between debit and credit totals is placed in Suspense Account.\n• It is a temporary account.\n• When errors are located and rectified, the Suspense Account is closed.\n• One-sided errors are corrected through Suspense Account." },
+    { title: "Rectification of Errors", content: "Errors are rectified:\n1. Before preparing trial balance:\n   • One-sided errors: corrected directly in the affected account.\n   • Two-sided errors: corrected by journal entry.\n2. After preparing trial balance but before final accounts:\n   • One-sided errors: corrected through Suspense Account.\n   • Two-sided errors: corrected by journal entry.\n3. After preparing final accounts:\n   • Errors affecting nominal accounts: corrected through Profit & Loss Adjustment Account.\n   • Errors affecting real/personal accounts: corrected through Balance Sheet." },
+    { title: "Types of Errors in Detail", content: "• Error of omission: complete (transaction omitted) or partial (one account omitted).\n• Error of commission: wrong amount, wrong account, wrong side, wrong totalling.\n• Error of principle: capital vs revenue misclassification.\n• Compensating errors: two or more errors cancel out.\n• Errors of duplication: transaction recorded twice.\n• Errors in posting: wrong posting from journal to ledger." }
+  ],
+  examples: [
+    { title: "Example 1: Trial balance agreement", steps: ["List ledger balances: Cash ₹50,000 Dr; Purchases ₹30,000 Dr; Sales ₹20,000 Cr; Capital ₹60,000 Cr.", "Total debit = 50,000 + 30,000 = ₹80,000.", "Total credit = 20,000 + 60,000 = ₹80,000."], answer: "Trial balance agrees (Dr = Cr = ₹80,000).", why: "Equality of debit and credit totals indicates arithmetical accuracy." },
+    { title: "Example 2: Identify error type", steps: ["A transaction of ₹5,000 is completely omitted from books. What type of error is this?", "Answer: Error of complete omission."], answer: "Error of complete omission.", why: "Complete omission means the transaction is not recorded at all." },
+    { title: "Example 3: Error of principle", steps: ["Purchase of machinery ₹50,000 is recorded as repairs expense. What type of error?", "Answer: Error of principle."], answer: "Error of principle.", why: "Capital expenditure treated as revenue expenditure is an error of principle." },
+    { title: "Example 4: Suspense Account", steps: ["Trial balance debit total ₹1,00,000; credit total ₹98,000. How is the difference treated?", "Suspense Account is debited with ₹2,000 (or credited depending on side)."], answer: "Difference of ₹2,000 is placed in Suspense Account.", why: "Suspense Account is opened when the trial balance does not agree." },
+    { title: "Example 5: Rectification before trial balance", steps: ["Goods sold to Ram ₹5,000 recorded in Shyam's account. Rectify.", "Wrong account (Shyam) credited; correct account (Ram) should be credited.", "Rectification: Debit Shyam ₹5,000; Credit Ram ₹5,000."], answer: "Debit Shyam; Credit Ram (₹5,000).", why: "Error of commission rectified by journal entry." },
+    { title: "Example 6: Rectification after trial balance", steps: ["Bank charges ₹200 not recorded in cash book. Rectify through Suspense Account.", "Debit Suspense Account ₹200; Credit Bank Account ₹200."], answer: "Debit Suspense; Credit Bank (₹200).", why: "One-sided error corrected through Suspense Account after trial balance." }
+  ],
+  practice: [
+    { question: "Trial balance is prepared to check:", options: ["Profit", "Arithmetical accuracy", "Financial position", "Cash balance"], answer: 1, diagnosis: ["Profit is in P&L.", "Correct! Trial balance checks arithmetical accuracy.", "Financial position is in balance sheet.", "Cash balance is in cash book."], improveHint: "Trial balance checks arithmetical accuracy." },
+    { question: "Which error is NOT disclosed by trial balance?", options: ["Casting error", "Error of principle", "Wrong side posting", "Wrong totalling"], answer: 1, diagnosis: ["Casting error affects totals.", "Correct! Error of principle is not disclosed.", "Wrong side posting affects totals.", "Wrong totalling affects totals."], improveHint: "Error of principle is not disclosed by trial balance." },
+    { question: "Suspense Account is opened when:", options: ["Trial balance agrees", "Trial balance does not agree", "No errors exist", "Profit is calculated"], answer: 1, diagnosis: ["No need if it agrees.", "Correct! Suspense Account is opened when trial balance does not agree.", "Errors exist when it doesn't agree.", "Profit calculation is separate."], improveHint: "Suspense Account when trial balance doesn't agree." },
+    { question: "Error of commission occurs when:", options: ["A transaction is completely omitted", "Wrong amount is recorded", "Wrong account of same class is used", "Wrong principle is applied"], answer: 2, diagnosis: ["That's complete omission.", "That's error of commission too (wrong amount).", "Correct! Wrong account of same class is error of commission.", "That's error of principle."], improveHint: "Wrong account of same class = error of commission." },
+    { question: "Error of omission is:", options: ["Completely omitting a transaction", "Wrong totalling", "Wrong principle", "Compensating error"], answer: 0, diagnosis: ["Correct! Complete omission.", "That's casting error.", "That's principle error.", "That's compensating error."], improveHint: "Omission = transaction not recorded." },
+    { question: "Which of the following is an error of principle?", options: ["Wrong totalling", "Capital expenditure treated as revenue", "Wrong account of same class", "Transaction omitted"], answer: 1, diagnosis: ["Casting error.", "Correct! Capital vs revenue misclassification.", "Error of commission.", "Error of omission."], improveHint: "Capital expenditure treated as revenue = error of principle." }
+  ],
+  revision: [
+    "Trial balance: statement of debit and credit balances; checks arithmetical accuracy.",
+    "Errors not disclosed: omission, commission, principle, compensating errors, valuation errors.",
+    "Suspense Account: opened when trial balance does not agree.",
+    "Error of omission: complete or partial.",
+    "Error of commission: wrong amount, wrong account, wrong side.",
+    "Error of principle: capital vs revenue misclassification.",
+    "Compensating errors: errors that cancel each other.",
+    "Rectification: before/after trial balance; one-sided (Suspense) vs two-sided (journal entry)."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch7-exam.js ===== */
+window.class11AccountancyCh7Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Depreciation is charged on:", options: ["Fixed assets", "Current assets", "Liability", "Capital"], correct: 0, explanation: "Depreciation is on fixed assets." },
+    { question: "Which method charges equal depreciation every year?", options: ["SLM", "WDV", "Sum of years", "Annuity"], correct: 0, explanation: "SLM charges equal depreciation." },
+    { question: "In WDV, depreciation is charged on:", options: ["Book value", "Original cost", "Market value", "Scrap value"], correct: 0, explanation: "WDV charges on book value." },
+    { question: "Provision for doubtful debts is a:", options: ["Provision", "Reserve", "Asset", "Income"], correct: 0, explanation: "Provision for doubtful debts is a provision." },
+    { question: "Which is a reserve?", options: ["General reserve", "Provision for tax", "Provision for doubtful debts", "Provision for repairs"], correct: 0, explanation: "General reserve is a reserve." },
+    { question: "Depreciation is charged to:", options: ["P&L Account", "Balance Sheet", "Trading Account", "Cash Book"], correct: 0, explanation: "Depreciation is charged to P&L." },
+    { question: "Which method is also called reducing balance method?", options: ["WDV", "SLM", "Annuity", "Units of production"], correct: 0, explanation: "WDV is also called reducing balance method." },
+    { question: "Provision is created for:", options: ["Known liabilities/expected losses", "Future investments", "Dividend", "Capital expenditure"], correct: 0, explanation: "Provision is created for known liabilities/expected losses." }
+  ],
+  assertionReason: [
+    { assertion: "Depreciation is charged to P&L Account.", reason: "Depreciation is an expense that reduces profit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Depreciation reduces profit and is charged to P&L." },
+    { assertion: "SLM charges equal depreciation every year.", reason: "Depreciation is calculated on original cost.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "SLM applies a fixed rate on original cost." },
+    { assertion: "Provision is a charge against profit.", reason: "Provision is created for known liabilities/expected losses.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Provisions are mandatory charges against profit." }
+  ],
+  shortAnswers: [
+    { question: "Define depreciation.", answer: "Depreciation is the gradual and permanent decrease in the value of a fixed asset due to use, time, obsolescence, or depletion." },
+    { question: "Name two methods of depreciation.", answer: "Straight Line Method (SLM) and Written Down Value (WDV) method." },
+    { question: "Differentiate between provision and reserve.", answer: "Provision: charge against profit for known liabilities; mandatory. Reserve: appropriation of profit for strengthening financial position; not mandatory." }
+  ],
+  longAnswers: [
+    { question: "Explain the causes of depreciation.", answer: "Causes of depreciation:\n1. Wear and tear due to use.\n2. Efflux of time (even if not used).\n3. Obsolescence (new technology, fashion changes).\n4. Accidents.\n5. Depletion (wasting assets like mines).\n6. Inadequacy (asset no longer sufficient for growing needs).", markingPoints: ["Mentions wear and tear", "Mentions time and obsolescence", "Mentions depletion", "Mentions accidents/inadequacy"] },
+    { question: "Compare SLM and WDV methods of depreciation.", answer: "SLM:\n• Depreciation = (Cost − Scrap)/Useful life.\n• Equal depreciation every year.\n• Asset value reduces linearly.\n• Simple to calculate.\nWDV:\n• Depreciation = Fixed % × Book value.\n• Higher in early years, lower later.\n• Asset value reduces exponentially.\n• Suitable for assets that lose value faster initially.", markingPoints: ["States SLM formula", "States WDV method", "Contrasts annual depreciation pattern", "Mentions suitability"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch7-exam2.js ===== */
+window.class11AccountancyCh7Exam2 = {
+  mcqs: [
+    { question: "Depreciation is charged to:", options: ["P&L Account", "Balance Sheet", "Trading Account", "Cash Book"], correct: 0, explanation: "Depreciation is charged to P&L." },
+    { question: "Causes of depreciation include:", options: ["Obsolescence", "Inflation", "Profit", "Reserves"], correct: 0, explanation: "Obsolescence is a functional cause." },
+    { question: "Which method is also called reducing balance method?", options: ["WDV", "SLM", "Annuity", "Units of production"], correct: 0, explanation: "WDV is also called reducing balance method." },
+    { question: "Provision is created for:", options: ["Known liabilities/expected losses", "Future investments", "Dividend", "Capital expenditure"], correct: 0, explanation: "Provision is created for known liabilities/expected losses." },
+    { question: "A provision is a:", options: ["Charge against profit", "Appropriation of profit", "Asset", "Reserve"], correct: 0, explanation: "Provision is a charge against profit." },
+    { question: "Which is a reserve?", options: ["General reserve", "Provision for tax", "Provision for doubtful debts", "Provision for repairs"], correct: 0, explanation: "General reserve is a reserve." },
+    { question: "Provision for doubtful debts is a:", options: ["Provision", "Reserve", "Asset", "Income"], correct: 0, explanation: "Provision for doubtful debts is a provision." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch7-exam3.js ===== */
+window.class11AccountancyCh7Exam3 = {
+  assertionReason: [
+    { assertion: "Depreciation is charged to P&L Account.", reason: "Depreciation is an expense that reduces profit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Depreciation reduces profit and is charged to P&L." },
+    { assertion: "SLM charges equal depreciation every year.", reason: "Depreciation is calculated on original cost.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "SLM applies a fixed rate on original cost." },
+    { assertion: "Provision is a charge against profit.", reason: "Provision is created for known liabilities/expected losses.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Provisions are mandatory charges against profit." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch7-exam4.js ===== */
+window.class11AccountancyCh7Exam4 = {
+  shortAnswers: [
+    { question: "Define depreciation.", answer: "Depreciation is the gradual and permanent decrease in the value of a fixed asset due to use, time, obsolescence, or depletion." },
+    { question: "Name two methods of depreciation.", answer: "Straight Line Method (SLM) and Written Down Value (WDV) method." },
+    { question: "Differentiate between provision and reserve.", answer: "Provision: charge against profit for known liabilities; mandatory. Reserve: appropriation of profit for strengthening financial position; not mandatory." }
+  ],
+  longAnswers: [
+    { question: "Explain the causes of depreciation.", answer: "Causes of depreciation:\n1. Wear and tear due to use.\n2. Efflux of time (even if not used).\n3. Obsolescence (new technology, fashion changes).\n4. Accidents.\n5. Depletion (wasting assets like mines).\n6. Inadequacy (asset no longer sufficient for growing needs).", markingPoints: ["Mentions wear and tear", "Mentions time and obsolescence", "Mentions depletion", "Mentions accidents/inadequacy"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch7-mock.js ===== */
+window.class11AccountancyCh7Mock = {
+  title: "Mock Test — Depreciation, Provisions and Reserves",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Depreciation is charged on:", options: ["Fixed assets", "Current assets", "Liability", "Capital"], correct: 0, explanation: "Depreciation is on fixed assets." },
+    { question: "Which method charges equal depreciation every year?", options: ["SLM", "WDV", "Sum of years", "Annuity"], correct: 0, explanation: "SLM charges equal depreciation." },
+    { question: "In WDV, depreciation is charged on:", options: ["Book value", "Original cost", "Market value", "Scrap value"], correct: 0, explanation: "WDV charges on book value." },
+    { question: "Provision for doubtful debts is a:", options: ["Provision", "Reserve", "Asset", "Income"], correct: 0, explanation: "Provision for doubtful debts is a provision." },
+    { question: "Which is a reserve?", options: ["General reserve", "Provision for tax", "Provision for doubtful debts", "Provision for repairs"], correct: 0, explanation: "General reserve is a reserve." },
+    { question: "Depreciation is charged to:", options: ["P&L Account", "Balance Sheet", "Trading Account", "Cash Book"], correct: 0, explanation: "Depreciation is charged to P&L." },
+    { question: "Causes of depreciation include:", options: ["Obsolescence", "Inflation", "Profit", "Reserves"], correct: 0, explanation: "Obsolescence is a functional cause." },
+    { question: "Which method is also called reducing balance method?", options: ["WDV", "SLM", "Annuity", "Units of production"], correct: 0, explanation: "WDV is also called reducing balance method." },
+    { question: "Provision is created for:", options: ["Known liabilities/expected losses", "Future investments", "Dividend", "Capital expenditure"], correct: 0, explanation: "Provision is created for known liabilities/expected losses." },
+    { question: "A provision is a:", options: ["Charge against profit", "Appropriation of profit", "Asset", "Reserve"], correct: 0, explanation: "Provision is a charge against profit." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch7.js ===== */
+window.class11AccountancyCh7 = {
+  chapter: "Depreciation, Provisions and Reserves",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Depreciation, Provisions and Reserves, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Depreciation is charged on:", options: ["Current assets", "Fixed assets", "Liability", "Capital"], correct: 1, explanation: "Depreciation is charged on fixed (tangible) assets." },
+      { question: "Which method charges equal depreciation every year?", options: ["Written down value method", "Straight line method", "Sum of years digits", "Annuity method"], correct: 1, explanation: "Straight line method (SLM) charges equal depreciation every year." },
+      { question: "In the written down value (WDV) method, depreciation is charged on:", options: ["Original cost", "Book value", "Market value", "Scrap value"], correct: 1, explanation: "WDV method charges depreciation on the book value (cost − accumulated depreciation)." },
+      { question: "Provision for doubtful debts is a:", options: ["Reserve", "Provision", "Asset", "Income"], correct: 1, explanation: "Provision for doubtful debts is a provision against expected losses." },
+      { question: "Which of the following is a reserve?", options: ["Provision for tax", "General reserve", "Provision for doubtful debts", "Provision for repairs"], correct: 1, explanation: "General reserve is a reserve (appropriation of profit)." }
+    ],
+    refreshers: [
+      { title: "Depreciation: Meaning and Causes", content: "Depreciation: gradual and permanent decrease in the value of a fixed asset due to use, time, obsolescence, or depletion.\nCauses:\n• Wear and tear due to use.\n• Efflux of time.\n• Obsolescence (new technology).\n• Accidents.\n• Depletion (wasting assets like mines).\nNeed: true profit, accurate balance sheet, replacement fund." },
+      { title: "Methods of Depreciation", content: "Methods:\n1. Straight Line Method (SLM/Fixed Installment): equal charge every year = (Cost − Scrap)/Useful life.\n2. Written Down Value (WDV/Reducing Balance): fixed % on book value; higher in early years.\n3. Units of Production: based on output.\n4. Sum of Years Digits: accelerated method.\n5. Annuity/Depreciation Fund: for replacement.\nChoice depends on nature of asset and tax considerations." },
+      { title: "Provisions vs Reserves", content: "Provision:\n• Charge against profit.\n• Created for known liabilities/expected losses (e.g., provision for doubtful debts, tax).\n• Mandatory.\n• Shown in P&L and deducted from asset/liability.\nReserve:\n• Appropriation of profit.\n• For strengthening financial position (e.g., general reserve).\n• Not mandatory.\n• Shown in Balance Sheet under capital and liabilities.\nTypes: general reserve, specific reserve, secret reserve." }
+    ]
+  },
+  understand: [
+    { title: "Depreciation: Meaning, Causes and Need", content: "Depreciation is the systematic allocation of the cost of a fixed asset over its useful life.\nCauses:\n• Physical: wear and tear, time, accidents.\n• Functional: obsolescence, inadequacy.\n• Depletion (wasting assets).\nNeed:\n• True profit determination.\n• Correct balance sheet.\n• Funds for replacement.\n• Legal compliance (Companies Act)." },
+    { title: "Methods of Depreciation", content: "1. Straight Line Method (SLM):\n   Depreciation = (Cost − Scrap value)/Useful life.\n   Equal charge every year; asset value reduces linearly.\n2. Written Down Value (WDV) Method:\n   Depreciation = Fixed % × Book value at beginning.\n   Higher depreciation in early years; never zero (unless rounded).\n3. Units of Production Method: based on actual output.\n4. Sum of Years Digits: accelerated.\n5. Annuity Method: considers interest on capital." },
+    { title: "Provisions and Reserves", content: "Provision:\n• Charge against profit.\n• For known liabilities/expected losses.\n• E.g., provision for doubtful debts, provision for tax, provision for repairs.\n• Mandatory and deducted before profit.\nReserve:\n• Appropriation of profit.\n• For strengthening financial position.\n• E.g., general reserve, capital reserve, secret reserve.\n• Not mandatory; shown in Balance Sheet." },
+    { title: "Difference between Provisions and Reserves", content: "Provision:\n• Charge against profit.\n• For known liability/expected loss.\n• Mandatory.\n• Cannot be used for dividend.\nReserve:\n• Appropriation of profit.\n• For future needs/strengthening financial position.\n• Not mandatory.\n• Can be used for dividend (if not specifically restricted)." },
+    { title: "Accounting Treatment", content: "Depreciation:\n• Debit Depreciation A/c; Credit Asset A/c (or Provision for Depreciation A/c).\n• Charged to P&L Account.\nProvisions:\n• Debit P&L Account; Credit Provision A/c.\nReserves:\n• Debit P&L Appropriation Account; Credit Reserve A/c.\nDisclosure:\n• Provisions: deducted from asset or shown as liability.\n• Reserves: shown under capital and liabilities." }
+  ],
+  examples: [
+    { title: "Example 1: SLM depreciation", steps: ["Machine cost ₹1,00,000; scrap ₹10,000; life 9 years. Find annual depreciation.", "Depreciation = (1,00,000 − 10,000)/9 = ₹10,000 per year."], answer: "₹10,000 per year.", why: "SLM = (Cost − Scrap)/Useful life." },
+    { title: "Example 2: WDV depreciation", steps: ["Machine cost ₹1,00,000; rate 10% WDV. Find depreciation for year 1 and year 2.", "Year 1: 10% of ₹1,00,000 = ₹10,000; book value = ₹90,000.", "Year 2: 10% of ₹90,000 = ₹9,000; book value = ₹81,000."], answer: "Year 1 ₹10,000; Year 2 ₹9,000.", why: "WDV applies rate to the book value each year." },
+    { title: "Example 3: Provision vs reserve", steps: ["Classify: provision for doubtful debts; general reserve.", "Provision for doubtful debts → provision.", "General reserve → reserve."], answer: "Provision for doubtful debts = provision; general reserve = reserve.", why: "Provisions are charges against profit; reserves are appropriations." },
+    { title: "Example 4: Accounting entry for depreciation", steps: ["Record depreciation ₹10,000.", "Depreciation A/c Dr. ₹10,000; To Machine A/c ₹10,000."], answer: "Depreciation A/c Dr.; To Machine A/c.", why: "Depreciation is debited and the asset account is credited." },
+    { title: "Example 5: Provision for doubtful debts", steps: ["Debtors ₹50,000; provision @ 5%. Find provision.", "Provision = 5% of ₹50,000 = ₹2,500.", "Entry: Profit & Loss A/c Dr. ₹2,500; To Provision for Doubtful Debts A/c ₹2,500."], answer: "Provision = ₹2,500.", why: "Provision is created against expected bad debts." },
+    { title: "Example 6: Reserve appropriation", steps: ["Profit ₹1,00,000; transfer ₹20,000 to general reserve. Show entry.", "Profit & Loss Appropriation A/c Dr. ₹20,000; To General Reserve A/c ₹20,000."], answer: "Debit P&L Appropriation; Credit General Reserve.", why: "Reserves are appropriations of profit." }
+  ],
+  practice: [
+    { question: "Depreciation is charged on:", options: ["Current assets", "Fixed assets", "Liability", "Capital"], answer: 1, diagnosis: ["Current assets are not depreciated.", "Correct! Depreciation is on fixed assets.", "Liabilities are not depreciated.", "Capital is not depreciated."], improveHint: "Depreciation applies to fixed assets." },
+    { question: "Which method charges equal depreciation every year?", options: ["WDV", "SLM", "Sum of years", "Annuity"], answer: 1, diagnosis: ["WDV charges higher in early years.", "Correct! SLM charges equal depreciation.", "Sum of years is accelerated.", "Annuity considers interest."], improveHint: "SLM = equal annual depreciation." },
+    { question: "In WDV method, depreciation is charged on:", options: ["Original cost", "Book value", "Market value", "Scrap value"], answer: 1, diagnosis: ["SLM uses original cost.", "Correct! WDV uses book value.", "Market value is not used.", "Scrap is residual value."], improveHint: "WDV charges on book value." },
+    { question: "Provision for doubtful debts is a:", options: ["Reserve", "Provision", "Asset", "Income"], answer: 1, diagnosis: ["Reserves are appropriations.", "Correct! Provision for doubtful debts is a provision.", "It is not an asset.", "It is not income."], improveHint: "Provision for doubtful debts = provision." },
+    { question: "Which is a reserve?", options: ["Provision for tax", "General reserve", "Provision for doubtful debts", "Provision for repairs"], answer: 1, diagnosis: ["Provision for tax is a provision.", "Correct! General reserve is a reserve.", "Provision for doubtful debts is a provision.", "Provision for repairs is a provision."], improveHint: "General reserve is a reserve." },
+    { question: "Depreciation is charged to:", options: ["P&L Account", "Balance Sheet", "Trading Account", "Cash Book"], answer: 0, diagnosis: ["Correct! Depreciation is charged to P&L.", "Balance sheet shows the asset value.", "Trading account is for direct expenses.", "Cash book is for cash."], improveHint: "Depreciation is a P&L expense." }
+  ],
+  revision: [
+    "Depreciation: allocation of cost over useful life; causes — wear and tear, time, obsolescence, depletion.",
+    "SLM: equal annual depreciation = (Cost − Scrap)/Life.",
+    "WDV: fixed % on book value; higher in early years.",
+    "Provision: charge against profit; e.g., provision for doubtful debts, tax.",
+    "Reserve: appropriation of profit; e.g., general reserve, capital reserve.",
+    "Provisions are mandatory; reserves are not.",
+    "Entry: Depreciation A/c Dr. to Asset A/c; Provision: P&L A/c Dr. to Provision A/c.",
+    "Reserves shown in Balance Sheet under capital and liabilities."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch8-exam.js ===== */
+window.class11AccountancyCh8Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Bill of exchange is drawn by:", options: ["Drawer", "Drawee", "Payee", "Bank"], correct: 0, explanation: "Drawer draws the bill." },
+    { question: "Promissory note is made by:", options: ["Maker", "Payee", "Drawer", "Drawee"], correct: 0, explanation: "Maker makes the promise." },
+    { question: "Demand bill is payable:", options: ["On demand", "After 30 days", "After 60 days", "After 90 days"], correct: 0, explanation: "Demand bill is payable on demand." },
+    { question: "Discounting of bill means:", options: ["Selling to bank before maturity", "Paying on maturity", "Renewing", "Retiring"], correct: 0, explanation: "Discounting = selling to bank before maturity." },
+    { question: "Dishonour of bill means:", options: ["Acceptor fails to pay", "Bill paid on time", "Bill discounted", "Bill retired"], correct: 0, explanation: "Dishonour = failure to pay on maturity." },
+    { question: "Party to a promissory note:", options: ["Maker", "Drawer", "Drawee", "Acceptor"], correct: 0, explanation: "Maker is a party to a promissory note." },
+    { question: "In drawer's books, a bill received is recorded as:", options: ["Bills Receivable A/c Dr.", "Bills Payable A/c Cr.", "Cash A/c Dr.", "Sales A/c Cr."], correct: 0, explanation: "Drawer debits Bills Receivable." },
+    { question: "In drawee's books, accepting a bill is recorded as:", options: ["Bills Payable A/c Cr.", "Bills Receivable A/c Dr.", "Cash A/c Dr.", "Purchases A/c Dr."], correct: 0, explanation: "Drawee credits Bills Payable." }
+  ],
+  assertionReason: [
+    { assertion: "Bill of exchange is drawn by the drawer.", reason: "The drawer is the creditor who orders the debtor to pay.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The creditor (drawer) draws the bill on the debtor." },
+    { assertion: "Discounting of a bill involves a loss (discount).", reason: "The bank charges a discount for paying the bill before maturity.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The bank deducts discount for early payment." },
+    { assertion: "Dishonour of a bill means the acceptor fails to pay on maturity.", reason: "The holder may then recover the amount along with noting charges.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Dishonour occurs when the acceptor fails to pay." }
+  ],
+  shortAnswers: [
+    { question: "Define a bill of exchange.", answer: "A bill of exchange is a written instrument containing an unconditional order, signed by the drawer, directing the drawee to pay a certain sum to the payee." },
+    { question: "Name the parties to a bill of exchange.", answer: "Drawer, drawee, payee." },
+    { question: "What is discounting of a bill?", answer: "Discounting is selling the bill to a bank before maturity at a discount." }
+  ],
+  longAnswers: [
+    { question: "Explain the accounting treatment of a bill of exchange in the books of the drawer and drawee.", answer: "In the books of the drawer:\n1. On receiving the bill: Bills Receivable A/c Dr.; To Debtor's A/c.\n2. On honour: Cash/Bank A/c Dr.; To Bills Receivable A/c.\n3. On discounting: Bank A/c Dr.; Discount A/c Dr.; To Bills Receivable A/c.\n4. On dishonour: Debtor's A/c Dr.; To Bills Receivable A/c; To Cash A/c (noting charges).\nIn the books of the drawee:\n1. On accepting: Creditor's A/c Dr.; To Bills Payable A/c.\n2. On honour: Bills Payable A/c Dr.; To Cash/Bank A/c.", markingPoints: ["Drawer debits Bills Receivable", "Drawer credits Bills Receivable on honour/discount", "Drawee credits Bills Payable on acceptance", "Drawee debits Bills Payable on honour"] },
+    { question: "Explain the difference between a bill of exchange and a promissory note.", answer: "Bill of Exchange:\n• An order to pay.\n• Drawn by the drawer (creditor).\n• Requires acceptance by the drawee.\n• Parties: drawer, drawee, payee.\nPromissory Note:\n• A promise to pay.\n• Made by the maker (debtor).\n• No acceptance required.\n• Parties: maker, payee.", markingPoints: ["Order vs promise", "Drawer vs maker", "Acceptance required vs not required", "Parties difference"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch8-exam2.js ===== */
+window.class11AccountancyCh8Exam2 = {
+  mcqs: [
+    { question: "In drawer's books, a bill received is recorded as:", options: ["Bills Receivable A/c Dr.", "Bills Payable A/c Cr.", "Cash A/c Dr.", "Sales A/c Cr."], correct: 0, explanation: "Drawer debits Bills Receivable." },
+    { question: "In drawee's books, accepting a bill is recorded as:", options: ["Bills Payable A/c Cr.", "Bills Receivable A/c Dr.", "Cash A/c Dr.", "Purchases A/c Dr."], correct: 0, explanation: "Drawee credits Bills Payable." },
+    { question: "Retirement of bill means:", options: ["Payment before maturity with rebate", "Payment on maturity", "Dishonour", "Discounting"], correct: 0, explanation: "Retirement = payment before maturity with rebate." },
+    { question: "Noting charges are paid by:", options: ["Holder of the bill", "Drawee", "Maker", "Payee"], correct: 0, explanation: "Noting charges are paid by the holder." },
+    { question: "Accommodation bill is drawn for:", options: ["Temporary financial help", "Trade transactions", "Tax payment", "Charity"], correct: 0, explanation: "Accommodation bill is drawn for temporary financial help." },
+    { question: "A bill payable on demand is called:", options: ["Demand bill", "Term bill", "Accommodation bill", "Trade bill"], correct: 0, explanation: "Demand bill is payable on demand." },
+    { question: "Promissory note is made by:", options: ["Maker", "Payee", "Drawer", "Drawee"], correct: 0, explanation: "Maker makes the promise." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch8-exam3.js ===== */
+window.class11AccountancyCh8Exam3 = {
+  assertionReason: [
+    { assertion: "Bill of exchange is drawn by the drawer.", reason: "The drawer is the creditor who orders the debtor to pay.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The creditor (drawer) draws the bill on the debtor." },
+    { assertion: "Discounting of a bill involves a loss (discount).", reason: "The bank charges a discount for paying the bill before maturity.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The bank deducts discount for early payment." },
+    { assertion: "Dishonour of a bill means the acceptor fails to pay on maturity.", reason: "The holder may then recover the amount along with noting charges.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Dishonour occurs when the acceptor fails to pay." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch8-exam4.js ===== */
+window.class11AccountancyCh8Exam4 = {
+  shortAnswers: [
+    { question: "Define a bill of exchange.", answer: "A bill of exchange is a written instrument containing an unconditional order, signed by the drawer, directing the drawee to pay a certain sum to the payee." },
+    { question: "Name the parties to a bill of exchange.", answer: "Drawer, drawee, payee." },
+    { question: "What is discounting of a bill?", answer: "Discounting is selling the bill to a bank before maturity at a discount." }
+  ],
+  longAnswers: [
+    { question: "Explain the accounting treatment of a bill of exchange in the books of the drawer and drawee.", answer: "In the books of the drawer:\n1. On receiving the bill: Bills Receivable A/c Dr.; To Debtor's A/c.\n2. On honour: Cash/Bank A/c Dr.; To Bills Receivable A/c.\n3. On discounting: Bank A/c Dr.; Discount A/c Dr.; To Bills Receivable A/c.\n4. On dishonour: Debtor's A/c Dr.; To Bills Receivable A/c; To Cash A/c (noting charges).\nIn the books of the drawee:\n1. On accepting: Creditor's A/c Dr.; To Bills Payable A/c.\n2. On honour: Bills Payable A/c Dr.; To Cash/Bank A/c.", markingPoints: ["Drawer debits Bills Receivable", "Drawer credits Bills Receivable on honour/discount", "Drawee credits Bills Payable on acceptance", "Drawee debits Bills Payable on honour"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch8-mock.js ===== */
+window.class11AccountancyCh8Mock = {
+  title: "Mock Test — Bills of Exchange",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Bill of exchange is drawn by:", options: ["Drawer", "Drawee", "Payee", "Bank"], correct: 0, explanation: "Drawer draws the bill." },
+    { question: "Promissory note is made by:", options: ["Maker", "Payee", "Drawer", "Drawee"], correct: 0, explanation: "Maker makes the promise." },
+    { question: "Demand bill is payable:", options: ["On demand", "After 30 days", "After 60 days", "After 90 days"], correct: 0, explanation: "Demand bill is payable on demand." },
+    { question: "Discounting of bill means:", options: ["Selling to bank before maturity", "Paying on maturity", "Renewing", "Retiring"], correct: 0, explanation: "Discounting = selling to bank before maturity." },
+    { question: "Dishonour of bill means:", options: ["Acceptor fails to pay", "Bill paid on time", "Bill discounted", "Bill retired"], correct: 0, explanation: "Dishonour = failure to pay on maturity." },
+    { question: "Party to a promissory note:", options: ["Maker", "Drawer", "Drawee", "Acceptor"], correct: 0, explanation: "Maker is a party to a promissory note." },
+    { question: "In drawer's books, a bill received is recorded as:", options: ["Bills Receivable A/c Dr.", "Bills Payable A/c Cr.", "Cash A/c Dr.", "Sales A/c Cr."], correct: 0, explanation: "Drawer debits Bills Receivable." },
+    { question: "In drawee's books, accepting a bill is recorded as:", options: ["Bills Payable A/c Cr.", "Bills Receivable A/c Dr.", "Cash A/c Dr.", "Purchases A/c Dr."], correct: 0, explanation: "Drawee credits Bills Payable." },
+    { question: "Retirement of bill means:", options: ["Payment before maturity with rebate", "Payment on maturity", "Dishonour", "Discounting"], correct: 0, explanation: "Retirement = payment before maturity with rebate." },
+    { question: "Noting charges are paid by:", options: ["Holder of the bill", "Drawee", "Maker", "Payee"], correct: 0, explanation: "Noting charges are paid by the holder (usually drawer)." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch8.js ===== */
+window.class11AccountancyCh8 = {
+  chapter: "Bills of Exchange",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Bills of Exchange, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "A bill of exchange is drawn by:", options: ["Drawer", "Drawee", "Payee", "Bank"], correct: 0, explanation: "The bill is drawn by the drawer (creditor) on the drawee (debtor)." },
+      { question: "A promissory note is made by:", options: ["Maker", "Payee", "Drawer", "Drawee"], correct: 0, explanation: "A promissory note is made by the maker (debtor) promising to pay." },
+      { question: "A bill payable on demand is called:", options: ["Term bill", "Demand bill", "Accommodation bill", "Trade bill"], correct: 1, explanation: "A demand bill is payable on demand (at sight)." },
+      { question: "Discounting of a bill means:", options: ["Paying the bill on maturity", "Selling the bill to a bank before maturity", "Renewing the bill", "Retiring the bill"], correct: 1, explanation: "Discounting means selling the bill to a bank at a discount before maturity." },
+      { question: "When the acceptor fails to pay on maturity, the bill is said to be:", options: ["Honoured", "Dishonoured", "Discounted", "Retired"], correct: 1, explanation: "Dishonour occurs when the acceptor fails to pay on maturity." }
+    ],
+    refreshers: [
+      { title: "Bills of Exchange and Promissory Notes", content: "Bill of Exchange: written order by drawer (creditor) directing drawee (debtor) to pay a sum on a specified date.\n• Parties: drawer, drawee, payee.\n• Types: trade bill, accommodation bill.\nPromissory Note: written promise by maker (debtor) to pay the payee.\n• Parties: maker, payee.\n• Both are negotiable instruments.\n• Terms: tenure, grace period (3 days), maturity date." },
+      { title: "Accounting Treatment", content: "In the books of drawer (creditor):\n• On receiving bill: Bills Receivable A/c Dr.; To Debtor's A/c.\n• On honour: Cash/Bank A/c Dr.; To Bills Receivable A/c.\n• On discounting: Bank A/c Dr.; Discount A/c Dr.; To Bills Receivable A/c.\nIn the books of drawee (debtor):\n• On accepting bill: Creditor's A/c Dr.; To Bills Payable A/c.\n• On honour: Bills Payable A/c Dr.; To Cash/Bank A/c." },
+      { title: "Discounting, Endorsement, Retirement and Dishonour", content: "• Discounting: drawer sells the bill to a bank before maturity at a discount (bank charges discounting charges).\n• Endorsement: transferring the bill to a creditor by signing on the back.\n• Retirement: payment before the due date, usually with a rebate.\n• Dishonour: acceptor fails to pay on maturity; noting charges may be incurred.\n• Renewal: a new bill is drawn for an extended period, often with interest." }
+    ]
+  },
+  understand: [
+    { title: "Bills of Exchange: Meaning and Parties", content: "Bill of Exchange: a written instrument containing an unconditional order, signed by the maker, directing a certain person to pay a certain sum of money to a certain person or to the bearer.\nParties:\n1. Drawer: the creditor who draws the bill.\n2. Drawee: the debtor who accepts the bill (acceptor).\n3. Payee: the person to whom payment is to be made (usually the drawer).\nFeatures: written, unconditional order, signed, fixed amount, fixed date, negotiable." },
+    { title: "Promissory Note", content: "Promissory Note: a written instrument containing an unconditional promise, signed by the maker, to pay a certain sum of money to a certain person.\nParties:\n1. Maker: the debtor who makes the promise.\n2. Payee: the person to whom the promise is made.\nFeatures: written, unconditional promise, signed, fixed amount, fixed date.\nDifference from bill: bill is an order, note is a promise; bill requires acceptance, note does not." },
+    { title: "Types of Bills", content: "• Trade bill: drawn for genuine trade transactions.\n• Accommodation bill: drawn for temporary financial help, not for trade.\n• Demand bill: payable at sight (on demand).\n• Term bill: payable after a fixed period (e.g., 30, 60, 90 days).\n• Inland bill: drawn and payable within India.\n• Foreign bill: drawn in one country and payable in another." },
+    { title: "Accounting Treatment in Books of Drawer", content: "1. On receiving the bill:\n   Bills Receivable A/c Dr.\n   To Debtor's A/c\n2. On honour at maturity:\n   Cash/Bank A/c Dr.\n   To Bills Receivable A/c\n3. On discounting with bank:\n   Bank A/c Dr.\n   Discount A/c Dr.\n   To Bills Receivable A/c\n4. On endorsement to creditor:\n   Creditor's A/c Dr.\n   To Bills Receivable A/c\n5. On dishonour:\n   Debtor's A/c Dr. (with noting charges)\n   To Bills Receivable A/c\n   To Cash A/c (noting charges)" },
+    { title: "Accounting Treatment in Books of Drawee", content: "1. On accepting the bill:\n   Creditor's A/c Dr.\n   To Bills Payable A/c\n2. On honour at maturity:\n   Bills Payable A/c Dr.\n   To Cash/Bank A/c\n3. On dishonour:\n   Bills Payable A/c Dr.\n   To Creditor's A/c\n   Plus noting charges: Creditor's A/c Dr.; To Cash A/c\n• Retirement: Bills Payable A/c Dr.; To Cash/Bank A/c; To Rebate A/c" }
+  ],
+  examples: [
+    { title: "Example 1: Parties to a bill", steps: ["A sells goods to B on credit and draws a bill on B. Identify the parties.", "Drawer: A (creditor)", "Drawee: B (debtor)", "Payee: A (usually)"], answer: "Drawer A, drawee B, payee A.", why: "Drawer is the creditor; drawee is the debtor; payee is usually the drawer." },
+    { title: "Example 2: Journal entry in drawer's books", steps: ["A draws a bill on B for ₹10,000. Record in A's books.", "Bills Receivable A/c Dr. ₹10,000; To B's A/c ₹10,000."], answer: "Bills Receivable A/c Dr.; To B's A/c.", why: "Drawer records the bill as Bills Receivable." },
+    { title: "Example 3: Journal entry in drawee's books", steps: ["B accepts the bill. Record in B's books.", "A's A/c Dr. ₹10,000; To Bills Payable A/c ₹10,000."], answer: "A's A/c Dr.; To Bills Payable A/c.", why: "Drawee records the bill as Bills Payable." },
+    { title: "Example 4: Discounting of bill", steps: ["A discounts the bill with a bank at 5% for 3 months. Calculate discount and entry.", "Discount = 10,000 × 5/100 × 3/12 = ₹125.", "Bank A/c Dr. ₹9,875; Discount A/c Dr. ₹125; To Bills Receivable A/c ₹10,000."], answer: "Discount = ₹125; Bank receives ₹9,875.", why: "Discount is deducted from the bill amount and charged to P&L." },
+    { title: "Example 5: Dishonour of bill", steps: ["B fails to pay the bill on maturity; noting charges ₹50 paid by A. Record in A's books.", "B's A/c Dr. ₹10,050; To Bills Receivable A/c ₹10,000; To Cash A/c ₹50."], answer: "B's A/c Dr. ₹10,050; To Bills Receivable ₹10,000; To Cash ₹50.", why: "On dishonour, the debtor is debited with the bill amount plus noting charges." },
+    { title: "Example 6: Retirement of bill", steps: ["B retires the bill of ₹10,000 before maturity with a rebate of ₹200. Record in B's books.", "Bills Payable A/c Dr. ₹10,000; To Cash A/c ₹9,800; To Rebate A/c ₹200."], answer: "Bills Payable A/c Dr. ₹10,000; To Cash ₹9,800; To Rebate ₹200.", why: "Retirement before maturity earns a rebate (discount)." }
+  ],
+  practice: [
+    { question: "A bill of exchange is drawn by:", options: ["Drawer", "Drawee", "Payee", "Bank"], answer: 0, diagnosis: ["Correct! Drawer draws the bill.", "Drawee accepts the bill.", "Payee receives payment.", "Bank may discount the bill."], improveHint: "Drawer = creditor who draws the bill." },
+    { question: "A promissory note is made by:", options: ["Maker", "Payee", "Drawer", "Drawee"], answer: 0, diagnosis: ["Correct! Maker makes the promise.", "Payee receives payment.", "Drawer draws a bill.", "Drawee accepts a bill."], improveHint: "Maker = debtor who promises to pay." },
+    { question: "A bill payable on demand is called:", options: ["Term bill", "Demand bill", "Accommodation bill", "Trade bill"], answer: 1, diagnosis: ["Term bill is payable after a period.", "Correct! Demand bill is payable on demand.", "Accommodation bill is for financial help.", "Trade bill is for trade transactions."], improveHint: "Demand bill = payable at sight." },
+    { question: "Discounting of a bill means:", options: ["Paying the bill on maturity", "Selling the bill to a bank before maturity", "Renewing the bill", "Retiring the bill"], answer: 1, diagnosis: ["That's honouring the bill.", "Correct! Discounting = selling to bank before maturity.", "That's renewal.", "That's retirement."], improveHint: "Discounting = selling the bill to a bank before maturity." },
+    { question: "When the acceptor fails to pay on maturity, the bill is said to be:", options: ["Honoured", "Dishonoured", "Discounted", "Retired"], answer: 1, diagnosis: ["Honoured means paid.", "Correct! Dishonour = failure to pay.", "Discounted means sold to bank.", "Retired means paid before maturity."], improveHint: "Dishonour = acceptor fails to pay." },
+    { question: "Which of the following is a party to a promissory note?", options: ["Drawer", "Maker", "Drawee", "Acceptor"], answer: 1, diagnosis: ["Drawer is for a bill.", "Correct! Maker is a party to a promissory note.", "Drawee is for a bill.", "Acceptor is for a bill."], improveHint: "Promissory note parties: maker and payee." }
+  ],
+  revision: [
+    "Bill of Exchange: order by drawer to drawee; parties — drawer, drawee, payee.",
+    "Promissory Note: promise by maker to payee; parties — maker, payee.",
+    "Types: trade bill, accommodation bill, demand bill, term bill, inland/foreign bill.",
+    "Drawer's books: Bills Receivable A/c Dr. on receiving bill.",
+    "Drawee's books: Bills Payable A/c Cr. on accepting bill.",
+    "Discounting: sell bill to bank before maturity at a discount.",
+    "Dishonour: acceptor fails to pay; noting charges added to debtor's account.",
+    "Retirement: payment before maturity with a rebate."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch9-exam.js ===== */
+window.class11AccountancyCh9Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Trading Account shows:", options: ["Gross profit", "Net profit", "Financial position", "Cash balance"], correct: 0, explanation: "Trading Account shows gross profit." },
+    { question: "P&L Account shows:", options: ["Net profit", "Gross profit", "Financial position", "Cash balance"], correct: 0, explanation: "P&L Account shows net profit." },
+    { question: "Balance Sheet shows:", options: ["Financial position", "Net profit", "Gross profit", "Cash flow"], correct: 0, explanation: "Balance Sheet shows financial position." },
+    { question: "Gross profit equals:", options: ["Sales − Cost of Goods Sold", "Sales − Expenses", "Revenue − Net Purchases", "Sales + Closing Stock"], correct: 0, explanation: "GP = Net Sales − COGS." },
+    { question: "Closing stock appears in:", options: ["Both Trading A/c and Balance Sheet", "Trading A/c only", "Balance Sheet only", "P&L only"], correct: 0, explanation: "Closing stock in Trading A/c (Cr.) and Balance Sheet (asset)." },
+    { question: "Outstanding expenses are shown as:", options: ["Liability", "Asset", "Income", "Capital"], correct: 0, explanation: "Outstanding expenses = liability." },
+    { question: "Prepaid expenses are shown as:", options: ["Asset", "Liability", "Income", "Capital"], correct: 0, explanation: "Prepaid expenses = asset." },
+    { question: "Depreciation is shown in:", options: ["P&L Account and deducted from asset", "Trading Account only", "Balance Sheet only", "Cash Book"], correct: 0, explanation: "Depreciation is charged to P&L and deducted from asset." }
+  ],
+  assertionReason: [
+    { assertion: "Trading Account shows gross profit.", reason: "It records direct expenses and net sales to calculate gross profit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Direct expenses and net sales give gross profit." },
+    { assertion: "Closing stock appears in both Trading Account and Balance Sheet.", reason: "It is deducted from cost of goods sold and is an asset.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Closing stock reduces COGS and is shown as an asset." },
+    { assertion: "Balance Sheet shows the financial position on a particular date.", reason: "It lists assets, liabilities, and capital at that date.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Assets and liabilities on a date show financial position." }
+  ],
+  shortAnswers: [
+    { question: "What is a Trading Account?", answer: "A Trading Account is prepared to calculate gross profit or gross loss from net sales and cost of goods sold." },
+    { question: "What is a Balance Sheet?", answer: "A Balance Sheet is a statement of assets, liabilities, and capital on a particular date, showing financial position." },
+    { question: "State the formula for net profit.", answer: "Net Profit = Gross Profit + Other Incomes − Indirect Expenses." }
+  ],
+  longAnswers: [
+    { question: "Explain the difference between Trading Account and Profit & Loss Account.", answer: "Trading Account:\n• Shows gross profit/loss.\n• Includes direct expenses (wages, carriage inwards, factory rent).\n• Debit: opening stock, net purchases, direct expenses.\n• Credit: net sales, closing stock.\nProfit & Loss Account:\n• Shows net profit/loss.\n• Includes indirect expenses (office, selling, financial).\n• Debit: gross profit (if credit), indirect expenses.\n• Credit: gross loss (if debit), other incomes.", markingPoints: ["Contrasts gross vs net profit", "Contrasts direct vs indirect expenses", "Lists debit and credit items", "Correct formulas"] },
+    { question: "Prepare a Trading Account from: Opening stock ₹40,000; Net purchases ₹2,00,000; Direct expenses ₹30,000; Net sales ₹3,50,000; Closing stock ₹50,000. Calculate gross profit.", answer: "Debit:\nOpening stock ₹40,000\nNet purchases ₹2,00,000\nDirect expenses ₹30,000\nTotal debit = ₹2,70,000.\nCredit:\nNet sales ₹3,50,000\nClosing stock ₹50,000\nTotal credit = ₹4,00,000.\nGross Profit = Credit − Debit = 4,00,000 − 2,70,000 = ₹1,30,000.", markingPoints: ["Lists debit items correctly", "Lists credit items correctly", "Calculates total debit and credit", "Gross profit = ₹1,30,000"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch9-exam2.js ===== */
+window.class11AccountancyCh9Exam2 = {
+  mcqs: [
+    { question: "Depreciation is shown in:", options: ["P&L Account and deducted from asset", "Trading Account only", "Balance Sheet only", "Cash Book"], correct: 0, explanation: "Depreciation is charged to P&L and deducted from asset." },
+    { question: "Net Profit =:", options: ["Gross Profit + Other Incomes − Indirect Expenses", "Gross Profit − Direct Expenses", "Sales − Purchases", "Assets − Liabilities"], correct: 0, explanation: "Net Profit formula." },
+    { question: "Cost of Goods Sold =:", options: ["Opening Stock + Net Purchases + Direct Expenses − Closing Stock", "Sales − Net Profit", "Purchases + Sales", "Closing Stock + Opening Stock"], correct: 0, explanation: "COGS formula." },
+    { question: "Outstanding expenses are shown as:", options: ["Liability", "Asset", "Income", "Capital"], correct: 0, explanation: "Outstanding expenses = liability." },
+    { question: "Prepaid expenses are shown as:", options: ["Asset", "Liability", "Income", "Capital"], correct: 0, explanation: "Prepaid expenses = asset." },
+    { question: "Balance Sheet shows:", options: ["Financial position", "Net profit", "Gross profit", "Cash flow"], correct: 0, explanation: "Balance Sheet shows financial position." },
+    { question: "Gross profit =:", options: ["Sales − Cost of Goods Sold", "Sales − Expenses", "Revenue − Net Purchases", "Sales + Closing Stock"], correct: 0, explanation: "GP = Net Sales − COGS." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch9-exam3.js ===== */
+window.class11AccountancyCh9Exam3 = {
+  assertionReason: [
+    { assertion: "Trading Account shows gross profit.", reason: "It records direct expenses and net sales to calculate gross profit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Direct expenses and net sales give gross profit." },
+    { assertion: "Closing stock appears in both Trading Account and Balance Sheet.", reason: "It is deducted from cost of goods sold and is an asset.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Closing stock reduces COGS and is shown as an asset." },
+    { assertion: "Balance Sheet shows the financial position on a particular date.", reason: "It lists assets, liabilities, and capital at that date.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Assets and liabilities on a date show financial position." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch9-exam4.js ===== */
+window.class11AccountancyCh9Exam4 = {
+  shortAnswers: [
+    { question: "What is a Trading Account?", answer: "A Trading Account is prepared to calculate gross profit or gross loss from net sales and cost of goods sold." },
+    { question: "What is a Balance Sheet?", answer: "A Balance Sheet is a statement of assets, liabilities, and capital on a particular date, showing financial position." },
+    { question: "State the formula for net profit.", answer: "Net Profit = Gross Profit + Other Incomes − Indirect Expenses." }
+  ],
+  longAnswers: [
+    { question: "Prepare a Trading Account from: Opening stock ₹40,000; Net purchases ₹2,00,000; Direct expenses ₹30,000; Net sales ₹3,50,000; Closing stock ₹50,000. Calculate gross profit.", answer: "Debit:\nOpening stock ₹40,000\nNet purchases ₹2,00,000\nDirect expenses ₹30,000\nTotal debit = ₹2,70,000.\nCredit:\nNet sales ₹3,50,000\nClosing stock ₹50,000\nTotal credit = ₹4,00,000.\nGross Profit = Credit − Debit = 4,00,000 − 2,70,000 = ₹1,30,000.", markingPoints: ["Lists debit items correctly", "Lists credit items correctly", "Calculates total debit and credit", "Gross profit = ₹1,30,000"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch9-mock.js ===== */
+window.class11AccountancyCh9Mock = {
+  title: "Mock Test — Financial Statements I",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Trading Account shows:", options: ["Gross profit", "Net profit", "Financial position", "Cash balance"], correct: 0, explanation: "Trading Account shows gross profit." },
+    { question: "P&L Account shows:", options: ["Net profit", "Gross profit", "Financial position", "Cash balance"], correct: 0, explanation: "P&L Account shows net profit." },
+    { question: "Balance Sheet shows:", options: ["Financial position", "Net profit", "Gross profit", "Cash flow"], correct: 0, explanation: "Balance Sheet shows financial position." },
+    { question: "Gross profit equals:", options: ["Sales − Cost of Goods Sold", "Sales − Expenses", "Revenue − Net Purchases", "Sales + Closing Stock"], correct: 0, explanation: "GP = Net Sales − COGS." },
+    { question: "Closing stock appears in:", options: ["Both Trading A/c and Balance Sheet", "Trading A/c only", "Balance Sheet only", "P&L only"], correct: 0, explanation: "Closing stock in Trading A/c (Cr.) and Balance Sheet (asset)." },
+    { question: "Outstanding expenses are shown as:", options: ["Liability", "Asset", "Income", "Capital"], correct: 0, explanation: "Outstanding expenses = liability." },
+    { question: "Prepaid expenses are shown as:", options: ["Asset", "Liability", "Income", "Capital"], correct: 0, explanation: "Prepaid expenses = asset." },
+    { question: "Depreciation is shown in:", options: ["P&L Account and deducted from asset", "Trading Account only", "Balance Sheet only", "Cash Book"], correct: 0, explanation: "Depreciation is charged to P&L and deducted from asset." },
+    { question: "Net Profit =:", options: ["Gross Profit + Other Incomes − Indirect Expenses", "Gross Profit − Direct Expenses", "Sales − Purchases", "Assets − Liabilities"], correct: 0, explanation: "Net Profit = GP + Other Incomes − Indirect Expenses." },
+    { question: "Cost of Goods Sold =:", options: ["Opening Stock + Net Purchases + Direct Expenses − Closing Stock", "Sales − Net Profit", "Purchases + Sales", "Closing Stock + Opening Stock"], correct: 0, explanation: "COGS formula." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch9.js ===== */
+window.class11AccountancyCh9 = {
+  chapter: "Financial Statements — I",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Financial Statements — I, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The Trading Account shows:", options: ["Net profit", "Gross profit", "Financial position", "Cash balance"], correct: 1, explanation: "The Trading Account shows gross profit or gross loss." },
+      { question: "The Profit & Loss Account shows:", options: ["Gross profit", "Net profit", "Financial position", "Cash balance"], correct: 1, explanation: "The Profit & Loss Account shows net profit or net loss." },
+      { question: "The Balance Sheet shows:", options: ["Net profit", "Gross profit", "Financial position", "Cash flow"], correct: 2, explanation: "The Balance Sheet shows the financial position (assets and liabilities) on a particular date." },
+      { question: "The formula for gross profit is:", options: ["Sales − Cost of Goods Sold", "Sales − Expenses", "Revenue − Net Purchases", "Sales + Closing Stock"], correct: 0, explanation: "Gross Profit = Net Sales − Cost of Goods Sold." },
+      { question: "Closing stock is shown in:", options: ["Trading Account only", "Balance Sheet only", "Both Trading Account and Balance Sheet", "Profit & Loss Account only"], correct: 2, explanation: "Closing stock appears on the credit side of the Trading Account and on the assets side of the Balance Sheet." }
+    ],
+    refreshers: [
+      { title: "Financial Statements Overview", content: "Financial statements include:\n• Trading Account: calculates gross profit/loss.\n• Profit & Loss Account: calculates net profit/loss.\n• Balance Sheet: shows financial position (assets = liabilities + capital).\nObjectives:\n• Determine profit/loss.\n• Determine financial position.\n• Provide information to users." },
+      { title: "Trading Account", content: "Debit side: Opening stock, Net purchases, Direct expenses (wages, carriage inwards, factory rent, power, etc.).\nCredit side: Net sales, Closing stock.\n• Gross Profit = Net Sales − Cost of Goods Sold.\n• Cost of Goods Sold = Opening Stock + Net Purchases + Direct Expenses − Closing Stock.\n• If debit > credit → gross loss." },
+      { title: "Profit & Loss Account", content: "Debit side: Gross profit (if credit side), Indirect expenses (office expenses, selling expenses, financial expenses, depreciation).\nCredit side: Gross loss (if debit side), Other incomes (interest received, commission received).\n• Net Profit = Gross Profit + Other Incomes − Indirect Expenses.\n• Net profit is transferred to Capital Account." }
+    ]
+  },
+  understand: [
+    { title: "Financial Statements: Meaning and Objectives", content: "Financial statements are the end products of accounting.\nComponents:\n• Trading Account: gross profit/loss.\n• Profit & Loss Account: net profit/loss.\n• Balance Sheet: financial position.\nObjectives:\n• Ascertain profit/loss.\n• Ascertain financial position.\n• Provide information to users (management, investors, creditors, etc.).\n• Basis for decision-making and tax assessment." },
+    { title: "Trading Account", content: "Debit side:\n• Opening stock.\n• Net purchases (purchases − purchase returns).\n• Direct expenses: wages, carriage inwards, freight, octroi, factory rent, power, coal, gas, etc.\nCredit side:\n• Net sales (sales − sales returns).\n• Closing stock.\nGross Profit = Net Sales − Cost of Goods Sold.\nCost of Goods Sold = Opening Stock + Net Purchases + Direct Expenses − Closing Stock." },
+    { title: "Profit & Loss Account", content: "Debit side:\n• Gross profit (if credit side).\n• Indirect expenses: office and administrative (salaries, rent, printing), selling and distribution (advertisement, carriage outwards), financial (interest on loan), depreciation, provision for doubtful debts.\nCredit side:\n• Gross loss (if debit side).\n• Other incomes: interest received, commission received, rent received.\nNet Profit = Gross Profit + Other Incomes − Indirect Expenses.\nNet profit is transferred to Capital Account." },
+    { title: "Balance Sheet", content: "Balance Sheet: statement of assets, liabilities, and capital on a particular date.\n• Assets: cash, stock, debtors, fixed assets, etc.\n• Liabilities: creditors, bank loan, bills payable.\n• Capital: owner's equity (adjusted with net profit and drawings).\nAccounting equation: Assets = Liabilities + Capital.\n• Prepared in vertical or horizontal format." },
+    { title: "Adjustments and Closing Entries", content: "Common adjustments:\n• Closing stock: credit Trading A/c, asset in Balance Sheet.\n• Outstanding expenses: add to expense, liability.\n• Prepaid expenses: deduct from expense, asset.\n• Accrued income: add to income, asset.\n• Unearned income: deduct from income, liability.\n• Depreciation: debit P&L, deduct from asset.\n• Provision for doubtful debts: debit P&L, deduct from debtors." }
+  ],
+  examples: [
+    { title: "Example 1: Calculate gross profit", steps: ["Net sales ₹5,00,000; opening stock ₹50,000; net purchases ₹3,00,000; direct expenses ₹20,000; closing stock ₹30,000.", "Cost of Goods Sold = 50,000 + 3,00,000 + 20,000 − 30,000 = ₹3,40,000.", "Gross Profit = 5,00,000 − 3,40,000 = ₹1,60,000."], answer: "Gross Profit = ₹1,60,000.", why: "Gross Profit = Net Sales − Cost of Goods Sold." },
+    { title: "Example 2: Calculate net profit", steps: ["Gross profit ₹1,60,000; indirect expenses ₹50,000; other incomes ₹10,000.", "Net Profit = 1,60,000 + 10,000 − 50,000 = ₹1,20,000."], answer: "Net Profit = ₹1,20,000.", why: "Net Profit = Gross Profit + Other Incomes − Indirect Expenses." },
+    { title: "Example 3: Closing stock treatment", steps: ["Closing stock ₹30,000. Show its treatment in financial statements.", "Credit side of Trading Account: ₹30,000.", "Assets side of Balance Sheet: ₹30,000."], answer: "Shown in Trading A/c (Cr.) and Balance Sheet (assets).", why: "Closing stock reduces cost of goods sold and is an asset." },
+    { title: "Example 4: Outstanding expenses", steps: ["Salary ₹10,000 paid; ₹2,000 outstanding. Treat in financial statements.", "Add ₹2,000 to salary → ₹12,000 in P&L.", "₹2,000 outstanding salary as liability in Balance Sheet."], answer: "Expense ₹12,000 in P&L; liability ₹2,000 in Balance Sheet.", why: "Outstanding expenses are added to the expense and shown as a liability." },
+    { title: "Example 5: Depreciation adjustment", steps: ["Machinery ₹1,00,000; depreciation @ 10%. Show treatment.", "Depreciation = ₹10,000; debit P&L.", "Deduct from machinery in Balance Sheet: ₹90,000."], answer: "P&L expense ₹10,000; asset ₹90,000.", why: "Depreciation is charged to P&L and deducted from the asset." },
+    { title: "Example 6: Balance Sheet from equation", steps: ["Assets ₹5,00,000; liabilities ₹2,00,000. Find capital.", "Capital = Assets − Liabilities = ₹3,00,000."], answer: "Capital = ₹3,00,000.", why: "Accounting equation: Assets = Liabilities + Capital." }
+  ],
+  practice: [
+    { question: "The Trading Account shows:", options: ["Net profit", "Gross profit", "Financial position", "Cash balance"], answer: 1, diagnosis: ["Net profit is in P&L.", "Correct! Trading Account shows gross profit.", "Financial position is in Balance Sheet.", "Cash balance is in cash book."], improveHint: "Trading Account = gross profit." },
+    { question: "The Profit & Loss Account shows:", options: ["Gross profit", "Net profit", "Financial position", "Cash balance"], answer: 1, diagnosis: ["Gross profit is in Trading Account.", "Correct! P&L shows net profit.", "Financial position is in Balance Sheet.", "Cash balance is in cash book."], improveHint: "P&L Account = net profit." },
+    { question: "The Balance Sheet shows:", options: ["Net profit", "Gross profit", "Financial position", "Cash flow"], answer: 2, diagnosis: ["Net profit is in P&L.", "Gross profit is in Trading Account.", "Correct! Balance Sheet shows financial position.", "Cash flow is a separate statement."], improveHint: "Balance Sheet = financial position." },
+    { question: "Gross profit equals:", options: ["Sales − Cost of Goods Sold", "Sales − Expenses", "Revenue − Net Purchases", "Sales + Closing Stock"], answer: 0, diagnosis: ["Correct! GP = Net Sales − COGS.", "That's net profit.", "Not correct.", "Wrong."], improveHint: "GP = Net Sales − COGS." },
+    { question: "Closing stock appears in:", options: ["Trading Account only", "Balance Sheet only", "Both Trading Account and Balance Sheet", "Profit & Loss Account only"], answer: 2, diagnosis: ["Also in Balance Sheet.", "Also in Trading Account.", "Correct! Both Trading Account (Cr.) and Balance Sheet (assets).", "Not in P&L."], improveHint: "Closing stock: Trading A/c Cr. + Balance Sheet asset." },
+    { question: "Outstanding expenses are shown as:", options: ["Asset", "Liability", "Income", "Capital"], answer: 1, diagnosis: ["Not asset.", "Correct! Outstanding expenses are a liability.", "Not income.", "Not capital."], improveHint: "Outstanding expenses = liability." }
+  ],
+  revision: [
+    "Financial statements: Trading Account (gross profit), P&L Account (net profit), Balance Sheet (financial position).",
+    "Gross Profit = Net Sales − Cost of Goods Sold.",
+    "Cost of Goods Sold = Opening Stock + Net Purchases + Direct Expenses − Closing Stock.",
+    "Net Profit = Gross Profit + Other Incomes − Indirect Expenses.",
+    "Closing stock: Trading A/c (Cr.) and Balance Sheet (asset).",
+    "Outstanding expenses: add to expense; show as liability.",
+    "Prepaid expenses: deduct from expense; show as asset.",
+    "Depreciation: P&L expense; deduct from asset."
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch10-exam.js ===== */
+window.class11AccountancyCh10Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Accountancy pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Adjustments follow:", options: ["Accrual basis", "Cash basis", "Single entry", "Tax basis"], correct: 0, explanation: "Adjustments follow accrual basis." },
+    { question: "Outstanding expenses are:", options: ["Added to expenses and shown as liability", "Deducted from expenses", "Ignored", "Shown as income"], correct: 0, explanation: "Outstanding expenses: added to expense, liability." },
+    { question: "Prepaid expenses are:", options: ["Deducted from expenses and shown as asset", "Added to expenses", "Ignored", "Shown as liability"], correct: 0, explanation: "Prepaid expenses: deducted from expense, asset." },
+    { question: "Depreciation is charged to:", options: ["P&L Account", "Trading Account", "Balance Sheet", "Cash Book"], correct: 0, explanation: "Depreciation is charged to P&L." },
+    { question: "Provision for doubtful debts is:", options: ["Deducted from debtors", "Added to debtors", "Shown as liability", "Ignored"], correct: 0, explanation: "Deducted from debtors." },
+    { question: "Capital expenditure is shown in:", options: ["Balance Sheet", "Trading Account", "P&L Account", "Cash Book"], correct: 0, explanation: "Capital expenditure is shown in Balance Sheet." },
+    { question: "Revenue expenditure is shown in:", options: ["Trading/P&L Account", "Balance Sheet", "Cash Book", "Only P&L"], correct: 0, explanation: "Revenue expenditure goes to Trading/P&L." },
+    { question: "Accrued income is:", options: ["Added to income and shown as asset", "Deducted from income", "Ignored", "Shown as liability"], correct: 0, explanation: "Accrued income: added to income, shown as asset." }
+  ],
+  assertionReason: [
+    { assertion: "Adjustments follow the accrual basis of accounting.", reason: "They record revenues and expenses when earned/incurred, not when cash is exchanged.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Accrual basis requires recording when earned/incurred." },
+    { assertion: "Outstanding expenses are shown as a liability.", reason: "They represent expenses incurred but not yet paid.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Unpaid expenses are a liability." },
+    { assertion: "Capital expenditure is shown in the Balance Sheet.", reason: "It creates or improves a fixed asset with long-term benefit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Capital expenditure creates assets, hence shown in Balance Sheet." }
+  ],
+  shortAnswers: [
+    { question: "What are adjusting entries?", answer: "Adjusting entries are passed at the end of the accounting period to comply with accrual and matching principles." },
+    { question: "Differentiate between capital and revenue expenditure with examples.", answer: "Capital expenditure: incurred to acquire/improve fixed assets (e.g., machinery purchase); shown in Balance Sheet. Revenue expenditure: for day-to-day operations (e.g., rent, salaries); shown in Trading/P&L." },
+    { question: "How is provision for doubtful debts treated in financial statements?", answer: "Debited to P&L Account and deducted from debtors in the Balance Sheet." }
+  ],
+  longAnswers: [
+    { question: "Explain the treatment of any five adjustments in financial statements.", answer: "1. Closing stock: credit Trading A/c; asset in Balance Sheet.\n2. Outstanding expenses: add to expense; liability.\n3. Prepaid expenses: deduct from expense; asset.\n4. Depreciation: debit P&L; deduct from asset.\n5. Provision for doubtful debts: debit P&L; deduct from debtors.", markingPoints: ["Lists five adjustments", "Correct double treatment of each", "Mentions P&L/Trading effect", "Mentions Balance Sheet effect"] },
+    { question: "From the following, prepare the Balance Sheet: Capital ₹5,00,000; Net Profit ₹1,00,000; Drawings ₹20,000; Creditors ₹1,50,000; Machinery ₹3,00,000; Debtors ₹1,00,000; Cash ₹1,70,000.", answer: "Capital = 5,00,000 + 1,00,000 − 20,000 = ₹5,80,000.\nLiabilities: Capital ₹5,80,000 + Creditors ₹1,50,000 = ₹7,30,000.\nAssets: Machinery ₹3,00,000 + Debtors ₹1,00,000 + Cash ₹1,70,000 = ₹5,70,000.\nNote: The given figures do not balance; the example is illustrative. In practice, the Balance Sheet must balance.", markingPoints: ["Adjusts capital with profit and drawings", "Lists liabilities", "Lists assets", "Checks balance"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch10-exam2.js ===== */
+window.class11AccountancyCh10Exam2 = {
+  mcqs: [
+    { question: "Capital expenditure is shown in:", options: ["Balance Sheet", "Trading Account", "P&L Account", "Cash Book"], correct: 0, explanation: "Capital expenditure goes to Balance Sheet." },
+    { question: "Revenue expenditure is shown in:", options: ["Trading/P&L Account", "Balance Sheet", "Cash Book", "Only P&L"], correct: 0, explanation: "Revenue expenditure goes to Trading/P&L." },
+    { question: "Accrued income is:", options: ["Added to income and shown as asset", "Deducted from income", "Ignored", "Shown as liability"], correct: 0, explanation: "Accrued income: added to income, shown as asset." },
+    { question: "Unearned income is:", options: ["Deducted from income and shown as liability", "Added to income", "Ignored", "Shown as asset"], correct: 0, explanation: "Unearned income: deducted from income, liability." },
+    { question: "Deferred revenue expenditure is:", options: ["Written off over several years", "Fully charged in one year", "Shown as capital expenditure", "Ignored"], correct: 0, explanation: "Deferred revenue expenditure is written off over several years." },
+    { question: "Outstanding expenses are:", options: ["Added to expenses and shown as liability", "Deducted from expenses", "Ignored", "Shown as income"], correct: 0, explanation: "Outstanding expenses: added to expense, liability." },
+    { question: "Prepaid expenses are:", options: ["Deducted from expenses and shown as asset", "Added to expenses", "Ignored", "Shown as liability"], correct: 0, explanation: "Prepaid expenses: deducted from expense, asset." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch10-exam3.js ===== */
+window.class11AccountancyCh10Exam3 = {
+  assertionReason: [
+    { assertion: "Adjustments follow the accrual basis of accounting.", reason: "They record revenues and expenses when earned/incurred, not when cash is exchanged.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Accrual basis requires recording when earned/incurred." },
+    { assertion: "Outstanding expenses are shown as a liability.", reason: "They represent expenses incurred but not yet paid.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Unpaid expenses are a liability." },
+    { assertion: "Capital expenditure is shown in the Balance Sheet.", reason: "It creates or improves a fixed asset with long-term benefit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Capital expenditure creates assets, hence shown in Balance Sheet." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch10-exam4.js ===== */
+window.class11AccountancyCh10Exam4 = {
+  shortAnswers: [
+    { question: "What are adjusting entries?", answer: "Adjusting entries are passed at the end of the accounting period to comply with accrual and matching principles." },
+    { question: "Differentiate between capital and revenue expenditure with examples.", answer: "Capital expenditure: incurred to acquire/improve fixed assets (e.g., machinery purchase); shown in Balance Sheet. Revenue expenditure: for day-to-day operations (e.g., rent, salaries); shown in Trading/P&L." },
+    { question: "How is provision for doubtful debts treated in financial statements?", answer: "Debited to P&L Account and deducted from debtors in the Balance Sheet." }
+  ],
+  longAnswers: [
+    { question: "Explain the treatment of any five adjustments in financial statements.", answer: "1. Closing stock: credit Trading A/c; asset in Balance Sheet.\n2. Outstanding expenses: add to expense; liability.\n3. Prepaid expenses: deduct from expense; asset.\n4. Depreciation: debit P&L; deduct from asset.\n5. Provision for doubtful debts: debit P&L; deduct from debtors.", markingPoints: ["Lists five adjustments", "Correct double treatment of each", "Mentions P&L/Trading effect", "Mentions Balance Sheet effect"] }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch10-mock.js ===== */
+window.class11AccountancyCh10Mock = {
+  title: "Mock Test — Financial Statements II",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Adjustments follow:", options: ["Accrual basis", "Cash basis", "Single entry", "Tax basis"], correct: 0, explanation: "Adjustments follow accrual basis." },
+    { question: "Outstanding expenses are:", options: ["Added to expenses and shown as liability", "Deducted from expenses", "Ignored", "Shown as income"], correct: 0, explanation: "Outstanding expenses: added to expense, liability." },
+    { question: "Prepaid expenses are:", options: ["Deducted from expenses and shown as asset", "Added to expenses", "Ignored", "Shown as liability"], correct: 0, explanation: "Prepaid expenses: deducted from expense, asset." },
+    { question: "Depreciation is charged to:", options: ["P&L Account", "Trading Account", "Balance Sheet", "Cash Book"], correct: 0, explanation: "Depreciation is charged to P&L." },
+    { question: "Provision for doubtful debts is:", options: ["Deducted from debtors", "Added to debtors", "Shown as liability", "Ignored"], correct: 0, explanation: "Deducted from debtors." },
+    { question: "Capital expenditure is shown in:", options: ["Balance Sheet", "Trading Account", "P&L Account", "Cash Book"], correct: 0, explanation: "Capital expenditure is shown in Balance Sheet." },
+    { question: "Revenue expenditure is shown in:", options: ["Trading/P&L Account", "Balance Sheet", "Cash Book", "Only P&L"], correct: 0, explanation: "Revenue expenditure goes to Trading/P&L." },
+    { question: "Accrued income is:", options: ["Added to income and shown as asset", "Deducted from income", "Ignored", "Shown as liability"], correct: 0, explanation: "Accrued income: added to income, shown as asset." },
+    { question: "Unearned income is:", options: ["Deducted from income and shown as liability", "Added to income", "Ignored", "Shown as asset"], correct: 0, explanation: "Unearned income: deducted from income, liability." },
+    { question: "Deferred revenue expenditure is:", options: ["Written off over several years", "Fully charged in one year", "Shown as capital expenditure", "Ignored"], correct: 0, explanation: "Deferred revenue expenditure is written off over several years." }
+  ]
+};
+
+
+/* ===== data/class11/accountancy-ch10.js ===== */
+window.class11AccountancyCh10 = {
+  chapter: "Financial Statements — II",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Financial Statements — II, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Adjustments are made in financial statements to follow the:", options: ["Cash basis", "Accrual basis", "Single-entry system", "Tax basis"], correct: 1, explanation: "Adjustments follow the accrual basis of accounting." },
+      { question: "Outstanding expenses are:", options: ["Added to expenses and shown as liability", "Deducted from expenses and shown as asset", "Ignored", "Shown as income"], correct: 0, explanation: "Outstanding expenses are added to expenses and shown as a liability." },
+      { question: "Prepaid expenses are:", options: ["Added to expenses", "Deducted from expenses and shown as asset", "Ignored", "Shown as liability"], correct: 1, explanation: "Prepaid expenses are deducted from expenses and shown as an asset." },
+      { question: "Depreciation is charged to:", options: ["Trading Account", "Profit & Loss Account", "Balance Sheet", "Cash Book"], answer: 1, explanation: "Depreciation is charged to Profit & Loss Account and deducted from the asset." },
+      { question: "Provision for doubtful debts is:", options: ["Added to debtors", "Deducted from debtors", "Shown as liability", "Ignored"], correct: 1, explanation: "Provision for doubtful debts is deducted from debtors in the Balance Sheet." }
+    ],
+    refreshers: [
+      { title: "Adjustments in Financial Statements", content: "Adjustments ensure financial statements follow the accrual basis and matching principle.\nCommon adjustments:\n• Closing stock: Trading A/c (Cr.) and Balance Sheet (asset).\n• Outstanding expenses: add to expense, liability.\n• Prepaid expenses: deduct from expense, asset.\n• Accrued income: add to income, asset.\n• Unearned income: deduct from income, liability.\n• Depreciation: P&L expense, deduct from asset.\n• Provision for doubtful debts: P&L expense, deduct from debtors." },
+      { title: "Capital and Revenue Items", content: "Capital expenditure: incurred to acquire or improve fixed assets (e.g., purchase of machinery).\n• Shown in Balance Sheet.\nRevenue expenditure: incurred for day-to-day operations (e.g., rent, salaries).\n• Shown in Trading/P&L Account.\nDeferred revenue expenditure: heavy revenue expenditure whose benefit lasts several years (e.g., advertisement).\n• Written off over several years." },
+      { title: "Preparation of Final Accounts", content: "Final accounts include:\n• Trading Account: gross profit/loss.\n• Profit & Loss Account: net profit/loss.\n• Balance Sheet: financial position.\nSteps:\n1. Prepare Trial Balance.\n2. Make adjustments.\n3. Prepare Trading A/c.\n4. Prepare P&L A/c.\n5. Prepare Balance Sheet.\n• Adjustments appear in two places: once in Trading/P&L and once in Balance Sheet." }
+    ]
+  },
+  understand: [
+    { title: "Adjusting Entries and Their Treatment", content: "Adjusting entries are passed at the end of the accounting period to comply with accrual and matching principles.\nCommon adjustments:\n1. Closing stock: Credit Trading A/c; show as asset.\n2. Outstanding expenses: Add to expense; show as liability.\n3. Prepaid expenses: Deduct from expense; show as asset.\n4. Accrued income: Add to income; show as asset.\n5. Unearned income: Deduct from income; show as liability.\n6. Depreciation: Debit P&L; deduct from asset.\n7. Provision for doubtful debts: Debit P&L; deduct from debtors.\n8. Interest on capital: Debit P&L; add to capital." },
+    { title: "Capital vs Revenue Expenditure", content: "Capital expenditure:\n• Incurred to acquire or improve fixed assets.\n• Benefit lasts more than one year.\n• Shown in Balance Sheet.\n• Examples: purchase of machinery, building, furniture.\nRevenue expenditure:\n• Incurred for day-to-day operations.\n• Benefit within one year.\n• Shown in Trading/P&L Account.\n• Examples: rent, salaries, repairs." },
+    { title: "Deferred Revenue Expenditure", content: "Deferred revenue expenditure: heavy revenue expenditure whose benefit extends over several years.\n• Example: large advertisement campaign.\n• Treated as an asset and written off over a period.\n• Shown partly in P&L and partly as asset in Balance Sheet.\n• Ensures matching of revenue and expenses." },
+    { title: "Preparation of Final Accounts", content: "Steps:\n1. Prepare Trial Balance from ledger.\n2. Make adjustments for accruals, prepayments, depreciation, provisions.\n3. Prepare Trading Account → Gross Profit.\n4. Prepare Profit & Loss Account → Net Profit.\n5. Prepare Balance Sheet → Assets = Liabilities + Capital.\n• Adjustments appear twice: once in Trading/P&L and once in Balance Sheet.\n• Net profit is added to capital; drawings are deducted." },
+    { title: "Treatment of Specific Adjustments", content: "• Closing stock: Trading A/c (Cr.) + Balance Sheet (asset).\n• Outstanding expenses: Add to expense; liability.\n• Prepaid expenses: Deduct from expense; asset.\n• Accrued income: Add to income; asset.\n• Unearned income: Deduct from income; liability.\n• Depreciation: P&L expense; deduct from asset.\n• Provision for doubtful debts: P&L expense; deduct from debtors.\n• Interest on capital: P&L expense; add to capital.\n• Interest on drawings: P&L income; deduct from capital." }
+  ],
+  examples: [
+    { title: "Example 1: Outstanding expenses adjustment", steps: ["Salary paid ₹20,000; outstanding ₹5,000. Show treatment.", "Add ₹5,000 to salary → ₹25,000 in P&L.", "₹5,000 outstanding salary as liability in Balance Sheet."], answer: "Expense ₹25,000; liability ₹5,000.", why: "Outstanding expenses are added to the expense and shown as a liability." },
+    { title: "Example 2: Prepaid expenses adjustment", steps: ["Insurance paid ₹12,000; prepaid ₹2,000. Show treatment.", "Deduct ₹2,000 from insurance → ₹10,000 in P&L.", "₹2,000 prepaid insurance as asset in Balance Sheet."], answer: "Expense ₹10,000; asset ₹2,000.", why: "Prepaid expenses are deducted from the expense and shown as an asset." },
+    { title: "Example 3: Depreciation adjustment", steps: ["Machinery ₹2,00,000; depreciation @ 10%. Show treatment.", "Depreciation = ₹20,000; debit P&L.", "Deduct from machinery in Balance Sheet → ₹1,80,000."], answer: "P&L expense ₹20,000; asset ₹1,80,000.", why: "Depreciation is charged to P&L and deducted from the asset." },
+    { title: "Example 4: Provision for doubtful debts", steps: ["Debtors ₹1,00,000; provision @ 5%. Show treatment.", "Provision = ₹5,000; debit P&L.", "Deduct from debtors in Balance Sheet → ₹95,000."], answer: "P&L expense ₹5,000; debtors ₹95,000.", why: "Provision is charged to P&L and deducted from debtors." },
+    { title: "Example 5: Accrued income", steps: ["Interest received ₹10,000; accrued ₹2,000. Show treatment.", "Add ₹2,000 to interest income → ₹12,000 in P&L.", "₹2,000 accrued interest as asset in Balance Sheet."], answer: "Income ₹12,000; asset ₹2,000.", why: "Accrued income is added to income and shown as an asset." },
+    { title: "Example 6: Capital vs revenue expenditure", steps: ["Classify: purchase of machinery ₹5,00,000; repair of machinery ₹5,000.", "Purchase of machinery → capital expenditure (Balance Sheet).", "Repair of machinery → revenue expenditure (P&L)."], answer: "Machinery purchase — capital; repair — revenue.", why: "Capital expenditure creates/improves an asset; revenue expenditure is for day-to-day operations." }
+  ],
+  practice: [
+    { question: "Adjustments are made to follow:", options: ["Cash basis", "Accrual basis", "Single entry", "Tax basis"], answer: 1, diagnosis: ["Cash basis ignores accruals.", "Correct! Adjustments follow accrual basis.", "Single entry is not a full system.", "Tax basis is different."], improveHint: "Adjustments follow accrual basis." },
+    { question: "Outstanding expenses are:", options: ["Added to expenses and shown as liability", "Deducted from expenses and shown as asset", "Ignored", "Shown as income"], answer: 0, diagnosis: ["Correct! Added to expense, liability.", "Opposite treatment.", "Not ignored.", "Not income."], improveHint: "Outstanding expenses: add to expense, show as liability." },
+    { question: "Prepaid expenses are:", options: ["Added to expenses", "Deducted from expenses and shown as asset", "Ignored", "Shown as liability"], answer: 1, diagnosis: ["Not added.", "Correct! Deduct from expense, show as asset.", "Not ignored.", "Not liability."], improveHint: "Prepaid expenses: deduct from expense, show as asset." },
+    { question: "Depreciation is charged to:", options: ["Trading Account", "Profit & Loss Account", "Balance Sheet", "Cash Book"], answer: 1, diagnosis: ["Not in Trading Account.", "Correct! Depreciation is charged to P&L.", "Deducted from asset in Balance Sheet.", "Not in Cash Book."], improveHint: "Depreciation is a P&L expense." },
+    { question: "Provision for doubtful debts is:", options: ["Added to debtors", "Deducted from debtors", "Shown as liability", "Ignored"], answer: 1, diagnosis: ["Not added.", "Correct! Deducted from debtors.", "Not a liability.", "Not ignored."], improveHint: "Provision for doubtful debts is deducted from debtors." },
+    { question: "Capital expenditure is shown in:", options: ["Trading Account", "P&L Account", "Balance Sheet", "Cash Book"], answer: 2, diagnosis: ["Not in Trading Account.", "Not in P&L.", "Correct! Capital expenditure is shown in Balance Sheet.", "Not in Cash Book."], improveHint: "Capital expenditure is in Balance Sheet." }
+  ],
+  revision: [
+    "Adjustments follow accrual basis and matching principle.",
+    "Outstanding expenses: add to expense; liability.",
+    "Prepaid expenses: deduct from expense; asset.",
+    "Accrued income: add to income; asset.",
+    "Unearned income: deduct from income; liability.",
+    "Depreciation: P&L expense; deduct from asset.",
+    "Provision for doubtful debts: P&L expense; deduct from debtors.",
+    "Capital expenditure → Balance Sheet; revenue expenditure → Trading/P&L."
+  ]
+};
+
+
+/* ===== data/class11/business-ch1-exam.js ===== */
+window.class11BusinessCh1Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Management is:", options: ["Getting things done through others", "Doing all work yourself", "Only planning", "Only controlling"], correct: 0, explanation: "Management is getting things done through people." },
+    { question: "Which is a function of management?", options: ["Planning", "Marketing", "Accounting", "Manufacturing"], correct: 0, explanation: "Planning is a core function." },
+    { question: "Management is:", options: ["Both science and art", "Only science", "Only art", "Neither"], correct: 0, explanation: "Management is both science and art." },
+    { question: "Levels of management:", options: ["Top, middle, lower", "High, medium, low", "Senior, junior, staff", "Board, CEO, worker"], correct: 0, explanation: "Levels: top, middle, lower." },
+    { question: "Coordination is:", options: ["The essence of management", "A separate function", "Only planning", "Only staffing"], correct: 0, explanation: "Coordination is the essence of management." },
+    { question: "Which is an organisational objective?", options: ["Profit", "Charity", "Employee welfare", "Environmental protection"], correct: 0, explanation: "Profit is an organisational objective." },
+    { question: "Efficiency means:", options: ["Doing things right", "Doing the right things", "Achieving goals", "Maximising sales"], correct: 0, explanation: "Efficiency = doing things right." },
+    { question: "Effectiveness means:", options: ["Doing the right things", "Doing things right", "Minimising cost", "Maximising output"], correct: 0, explanation: "Effectiveness = doing the right things." }
+  ],
+  assertionReason: [
+    { assertion: "Management is both a science and an art.", reason: "It has a systematic body of knowledge (science) and requires personal skill (art).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Systematic knowledge + personal skill = science + art." },
+    { assertion: "Coordination is the essence of management.", reason: "It integrates all functions and efforts towards common goals.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Coordination unifies all functions and efforts." },
+    { assertion: "Management has organisational, social, and personal objectives.", reason: "Organisations must satisfy owners, society, and employees.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Management must balance objectives for all stakeholders." }
+  ],
+  shortAnswers: [
+    { question: "Define management.", answer: "Management is the process of getting things done through people to achieve organisational goals efficiently and effectively." },
+    { question: "Name the five functions of management.", answer: "Planning, organising, staffing, directing, controlling." },
+    { question: "What are the three levels of management?", answer: "Top management, middle management, lower/supervisory management." }
+  ],
+  longAnswers: [
+    { question: "Explain the characteristics of management.", answer: "Characteristics of management:\n1. Goal-oriented: aims at achieving organisational goals.\n2. Universal: applies to all organisations.\n3. Continuous process: never-ending cycle.\n4. Intangible: cannot be seen but results are visible.\n5. Group activity: involves people working together.\n6. Dynamic: adapts to change.\n7. Multidimensional: manages work, people, operations.", markingPoints: ["Lists at least five characteristics", "Explains each briefly", "Mentions goal-oriented and universal", "Mentions group activity and dynamic"] },
+    { question: "Explain the importance of management.", answer: "Importance of management:\n1. Achieves goals efficiently.\n2. Increases efficiency and productivity.\n3. Creates a dynamic organisation.\n4. Helps in social and national development.\n5. Ensures coordination and teamwork.\n6. Provides stability and growth.", markingPoints: ["Mentions goal achievement", "Mentions efficiency", "Mentions dynamic organisation", "Mentions social development and coordination"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch1-exam2.js ===== */
+window.class11BusinessCh1Exam2 = {
+  mcqs: [
+    { question: "Management is:", options: ["Getting things done through others", "Doing all work yourself", "Only planning", "Only controlling"], correct: 0, explanation: "Management = getting things done through people." },
+    { question: "Which is a function of management?", options: ["Planning", "Marketing", "Accounting", "Manufacturing"], correct: 0, explanation: "Planning is a core function." },
+    { question: "Management is:", options: ["Both science and art", "Only science", "Only art", "Neither"], correct: 0, explanation: "Management is both science and art." },
+    { question: "Levels of management:", options: ["Top, middle, lower", "High, medium, low", "Senior, junior, staff", "Board, CEO, worker"], correct: 0, explanation: "Levels: top, middle, lower." },
+    { question: "Coordination is:", options: ["The essence of management", "A separate function", "Only planning", "Only staffing"], correct: 0, explanation: "Coordination is the essence of management." },
+    { question: "Which is an organisational objective?", options: ["Profit", "Charity", "Employee welfare", "Environmental protection"], correct: 0, explanation: "Profit is an organisational objective." },
+    { question: "Efficiency means:", options: ["Doing things right", "Doing the right things", "Achieving goals", "Maximising sales"], correct: 0, explanation: "Efficiency = doing things right." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch1-exam3.js ===== */
+window.class11BusinessCh1Exam3 = {
+  assertionReason: [
+    { assertion: "Management is both a science and an art.", reason: "It has a systematic body of knowledge and requires personal skill.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Systematic knowledge + personal skill." },
+    { assertion: "Coordination is the essence of management.", reason: "It integrates all functions and efforts towards common goals.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Coordination unifies all functions." },
+    { assertion: "Management has organisational, social, and personal objectives.", reason: "Organisations must satisfy owners, society, and employees.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Management must balance objectives for all stakeholders." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch1-exam4.js ===== */
+window.class11BusinessCh1Exam4 = {
+  shortAnswers: [
+    { question: "Define management.", answer: "Management is the process of getting things done through people to achieve organisational goals efficiently and effectively." },
+    { question: "Name the five functions of management.", answer: "Planning, organising, staffing, directing, controlling." },
+    { question: "What are the three levels of management?", answer: "Top management, middle management, lower/supervisory management." }
+  ],
+  longAnswers: [
+    { question: "Explain the characteristics of management.", answer: "Characteristics of management:\n1. Goal-oriented.\n2. Universal.\n3. Continuous process.\n4. Intangible.\n5. Group activity.\n6. Dynamic.\n7. Multidimensional.", markingPoints: ["Lists at least five characteristics", "Explains each briefly", "Mentions goal-oriented and universal", "Mentions group activity and dynamic"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch1-mock.js ===== */
+window.class11BusinessCh1Mock = {
+  title: "Mock Test — Nature and Significance of Management",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Management is:", options: ["Getting things done through others", "Doing all work yourself", "Only planning", "Only controlling"], correct: 0, explanation: "Management is getting things done through people." },
+    { question: "Which is a function of management?", options: ["Planning", "Marketing", "Accounting", "Manufacturing"], correct: 0, explanation: "Planning is a core function." },
+    { question: "Management is:", options: ["Both science and art", "Only science", "Only art", "Neither"], correct: 0, explanation: "Management is both science and art." },
+    { question: "Levels of management:", options: ["Top, middle, lower", "High, medium, low", "Senior, junior, staff", "Board, CEO, worker"], correct: 0, explanation: "Levels: top, middle, lower." },
+    { question: "Coordination is:", options: ["The essence of management", "A separate function", "Only planning", "Only staffing"], correct: 0, explanation: "Coordination is the essence of management." },
+    { question: "Which is an organisational objective?", options: ["Profit", "Charity", "Employee welfare", "Environmental protection"], correct: 0, explanation: "Profit is an organisational objective." },
+    { question: "Efficiency means:", options: ["Doing things right", "Doing the right things", "Achieving goals", "Maximising sales"], correct: 0, explanation: "Efficiency = doing things right." },
+    { question: "Effectiveness means:", options: ["Doing the right things", "Doing things right", "Minimising cost", "Maximising output"], correct: 0, explanation: "Effectiveness = doing the right things." },
+    { question: "Top management is responsible for:", options: ["Strategic decisions", "Day-to-day operations", "Supervising workers", "Recruiting staff"], correct: 0, explanation: "Top management makes strategic decisions." },
+    { question: "Management is:", options: ["An emerging profession", "A fully-fledged profession", "Not a profession", "A trade"], correct: 0, explanation: "Management is an emerging profession." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch1.js ===== */
+window.class11BusinessCh1 = {
+  chapter: "Nature and Significance of Management",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Nature and Significance of Management, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Management is defined as:", options: ["Getting things done through others", "Doing all work yourself", "Only planning", "Only controlling"], correct: 0, explanation: "Management is the process of getting things done through and with people." },
+      { question: "Which of the following is a function of management?", options: ["Planning", "Marketing", "Accounting", "Manufacturing"], correct: 0, explanation: "Planning is a core function of management." },
+      { question: "Management is:", options: ["Only a science", "Only an art", "Both science and art", "Neither"], correct: 2, explanation: "Management is both a science and an art, and also a profession." },
+      { question: "The three levels of management are:", options: ["Top, middle, lower", "High, medium, low", "Senior, junior, staff", "Board, CEO, worker"], correct: 0, explanation: "Management levels: top, middle, and lower (supervisory)." },
+      { question: "Coordination is:", options: ["A separate function", "The essence of management", "Only planning", "Only staffing"], correct: 1, explanation: "Coordination is the essence of management, integrating all functions." }
+    ],
+    refreshers: [
+      { title: "Meaning of Management", content: "Management is the process of planning, organising, staffing, directing, and controlling the efforts of people to achieve organisational goals efficiently and effectively.\n• It is goal-oriented, universal, continuous, intangible, and a group activity.\n• Efficiency: doing things right (minimising cost, maximising output).\n• Effectiveness: doing the right things (achieving goals).\n• Management is both a science and an art." },
+      { title: "Functions of Management", content: "Five core functions:\n1. Planning: deciding in advance what to do and how.\n2. Organising: arranging resources and tasks.\n3. Staffing: hiring and developing people.\n4. Directing: leading, motivating, and supervising.\n5. Controlling: monitoring performance and taking corrective action.\n• Coordination is the essence of management, integrating all functions." },
+      { title: "Levels and Objectives of Management", content: "Levels:\n• Top management: CEO, board — strategic decisions.\n• Middle management: department heads — implementing plans.\n• Lower/supervisory management: supervisors — day-to-day operations.\nObjectives:\n• Organisational: survival, profit, growth.\n• Social: welfare of society, environment.\n• Personal: individual goals of employees." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Definition of Management", content: "Management is the process of getting things done with the aim of achieving goals effectively and efficiently.\n• It involves planning, organising, staffing, directing, and controlling.\n• It is a goal-oriented, continuous, universal, intangible, and group activity.\n• Management is both a science (systematic body of knowledge) and an art (personal skill), and is emerging as a profession." },
+    { title: "Characteristics of Management", content: "• Goal-oriented: aims at achieving organisational goals.\n• Universal: applies to all organisations (profit or non-profit).\n• Continuous process: never-ending cycle of functions.\n• Intangible: cannot be seen or touched but its results are visible.\n• Group activity: involves people working together.\n• Dynamic: adapts to changing environment.\n• Multidimensional: manages work, people, and operations." },
+    { title: "Functions of Management", content: "1. Planning: setting objectives and deciding the course of action.\n2. Organising: arranging resources and tasks for goal achievement.\n3. Staffing: recruiting, selecting, training, and developing personnel.\n4. Directing: leading, motivating, communicating, and supervising.\n5. Controlling: monitoring performance against standards and correcting deviations.\n• Coordination integrates all functions and is the essence of management." },
+    { title: "Levels of Management", content: "• Top management: board of directors, CEO, managing director; makes strategic decisions, sets objectives.\n• Middle management: department heads, divisional managers; implements top-level plans, coordinates lower levels.\n• Lower/supervisory management: supervisors, foremen; day-to-day operations, directly manages workers.\n• The number of levels varies with organisational size." },
+    { title: "Objectives and Importance of Management", content: "Objectives:\n• Organisational: survival, profit, growth.\n• Social: welfare of society, environmental protection.\n• Personal: individual employee goals.\nImportance:\n• Achieves goals efficiently.\n• Increases efficiency.\n• Creates a dynamic organisation.\n• Helps in social and national development.\n• Ensures coordination and teamwork." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the function", steps: ["A manager sets targets for the year and decides how to achieve them. Which function is this?", "Answer: Planning."], answer: "Planning.", why: "Planning involves setting objectives and deciding the course of action." },
+    { title: "Example 2: Levels of management", steps: ["A CEO makes a long-term strategic decision. Which level of management?", "Answer: Top management."], answer: "Top management.", why: "Top management handles strategic decisions." },
+    { title: "Example 3: Efficiency vs effectiveness", steps: ["A factory produces 1000 units in 8 hours with minimal waste (efficient). It achieves its target of 1000 units (effective). Explain.", "Efficiency: doing things right (minimal resources).", "Effectiveness: doing the right things (achieving goals)."], answer: "Efficiency = minimal resources; effectiveness = goal achievement.", why: "Both are essential for good management." },
+    { title: "Example 4: Coordination", steps: ["Why is coordination called the essence of management?", "It integrates planning, organising, staffing, directing, and controlling."], answer: "Coordination is the essence of management because it brings all functions and people together.", why: "Coordination unifies efforts towards common goals." },
+    { title: "Example 5: Objective classification", steps: ["A company earns profit, donates to charity, and provides employee benefits. Classify objectives.", "Profit → organisational objective.", "Charity → social objective.", "Employee benefits → personal objective."], answer: "Organisational, social, personal objectives.", why: "Management has three types of objectives." },
+    { title: "Example 6: Management as a profession", steps: ["Is management a profession? Explain.", "It has a systematised body of knowledge, formal training, and a code of conduct — but entry is not restricted by law."], answer: "Management is an emerging profession, not a fully-fledged one.", why: "It has some professional features but not all." }
+  ],
+  practice: [
+    { question: "Management is defined as:", options: ["Getting things done through others", "Doing all work yourself", "Only planning", "Only controlling"], answer: 0, diagnosis: ["Correct! Management is getting things done through people.", "That's not management.", "Planning is one function.", "Controlling is one function."], improveHint: "Management = getting things done through people." },
+    { question: "Which is a function of management?", options: ["Planning", "Marketing", "Accounting", "Manufacturing"], answer: 0, diagnosis: ["Correct! Planning is a core function.", "Marketing is a business function.", "Accounting is a business function.", "Manufacturing is a business function."], improveHint: "Functions: planning, organising, staffing, directing, controlling." },
+    { question: "Management is:", options: ["Only a science", "Only an art", "Both science and art", "Neither"], answer: 2, diagnosis: ["It's also an art.", "It's also a science.", "Correct! Management is both a science and an art.", "It is both."], improveHint: "Management is both science and art." },
+    { question: "The three levels of management are:", options: ["Top, middle, lower", "High, medium, low", "Senior, junior, staff", "Board, CEO, worker"], answer: 0, diagnosis: ["Correct! Top, middle, lower.", "Not standard terminology.", "Not standard.", "Not complete."], improveHint: "Levels: top, middle, lower (supervisory)." },
+    { question: "Coordination is:", options: ["A separate function", "The essence of management", "Only planning", "Only staffing"], answer: 1, diagnosis: ["It integrates all functions.", "Correct! Coordination is the essence of management.", "Not only planning.", "Not only staffing."], improveHint: "Coordination is the essence of management." },
+    { question: "Which of the following is an organisational objective?", options: ["Profit", "Charity", "Employee welfare", "Environmental protection"], answer: 0, diagnosis: ["Correct! Profit is an organisational objective.", "Charity is a social objective.", "Employee welfare is a personal objective.", "Environmental protection is a social objective."], improveHint: "Organisational objectives: survival, profit, growth." }
+  ],
+  revision: [
+    "Management: getting things done through people to achieve goals efficiently and effectively.",
+    "Characteristics: goal-oriented, universal, continuous, intangible, group activity, dynamic, multidimensional.",
+    "Functions: planning, organising, staffing, directing, controlling.",
+    "Coordination is the essence of management.",
+    "Levels: top, middle, lower/supervisory.",
+    "Objectives: organisational (survival, profit, growth), social, personal.",
+    "Efficiency = doing things right; effectiveness = doing the right things.",
+    "Management is both a science and an art, and an emerging profession."
+  ]
+};
+
+
+/* ===== data/class11/business-ch2-exam.js ===== */
+window.class11BusinessCh2Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Principles of management are:", options: ["Flexible guidelines", "Rigid rules", "Laws", "Optional suggestions"], correct: 0, explanation: "They are flexible guidelines." },
+    { question: "Taylor's principles relate to:", options: ["Scientific management", "Human relations", "Marketing", "Finance"], correct: 0, explanation: "Taylor gave scientific management." },
+    { question: "Fayol's principles relate to:", options: ["Administrative management", "Scientific management", "Marketing", "Accounting"], correct: 0, explanation: "Fayol gave administrative management." },
+    { question: "Unity of command means:", options: ["One boss for one subordinate", "One head one plan", "Line of authority", "Team spirit"], correct: 0, explanation: "Unity of command: one superior per subordinate." },
+    { question: "Espirit de corps means:", options: ["Team spirit", "Division of work", "Centralisation", "Order"], correct: 0, explanation: "Espirit de corps = team spirit." },
+    { question: "Which is a technique of scientific management?", options: ["Time study", "Marketing", "Accounting", "Recruitment"], correct: 0, explanation: "Time study is a technique of scientific management." },
+    { question: "Which principle states 'one head one plan'?", options: ["Unity of direction", "Unity of command", "Scalar chain", "Equity"], correct: 0, explanation: "Unity of direction: one head and one plan." },
+    { question: "Scalar chain refers to:", options: ["Line of authority from top to bottom", "Team spirit", "Fair wages", "Division of work"], correct: 0, explanation: "Scalar chain is the line of authority." }
+  ],
+  assertionReason: [
+    { assertion: "Principles of management are flexible.", reason: "They can be modified according to the situation.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Flexibility allows modification based on situations." },
+    { assertion: "Unity of command avoids confusion.", reason: "Each subordinate receives orders from only one superior.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "One superior avoids conflicting instructions." },
+    { assertion: "Espirit de corps promotes teamwork.", reason: "It encourages unity and team spirit among employees.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Espirit de corps means team spirit." }
+  ],
+  shortAnswers: [
+    { question: "Define management principles.", answer: "Management principles are broad and general guidelines for decision-making and behaviour." },
+    { question: "Name any four principles of Fayol.", answer: "Division of work, unity of command, unity of direction, espirit de corps." },
+    { question: "What is unity of command?", answer: "Unity of command means each subordinate should receive orders from only one superior." }
+  ],
+  longAnswers: [
+    { question: "Explain Taylor's principles of scientific management.", answer: "Taylor's principles:\n1. Science, not rule of thumb: use systematic methods.\n2. Harmony, not discord: cooperation between management and workers.\n3. Cooperation, not individualism: team spirit.\n4. Development of each person: train workers to their fullest potential.", markingPoints: ["Lists all four principles", "Explains each briefly", "Mentions science not rule of thumb", "Mentions harmony and cooperation"] },
+    { question: "Explain any five principles of Fayol.", answer: "1. Division of work: specialisation increases efficiency.\n2. Unity of command: one superior per subordinate.\n3. Unity of direction: one head and one plan.\n4. Scalar chain: line of authority from top to bottom.\n5. Espirit de corps: team spirit.", markingPoints: ["Names five principles", "Explains each", "Mentions unity of command and direction", "Mentions scalar chain and espirit de corps"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch2-exam2.js ===== */
+window.class11BusinessCh2Exam2 = {
+  mcqs: [
+    { question: "Principles of management are:", options: ["Flexible guidelines", "Rigid rules", "Laws", "Optional suggestions"], correct: 0, explanation: "They are flexible guidelines." },
+    { question: "Taylor's principles relate to:", options: ["Scientific management", "Human relations", "Marketing", "Finance"], correct: 0, explanation: "Taylor gave scientific management." },
+    { question: "Fayol's principles relate to:", options: ["Administrative management", "Scientific management", "Marketing", "Accounting"], correct: 0, explanation: "Fayol gave administrative management." },
+    { question: "Unity of command means:", options: ["One boss for one subordinate", "One head one plan", "Line of authority", "Team spirit"], correct: 0, explanation: "Unity of command: one superior per subordinate." },
+    { question: "Espirit de corps means:", options: ["Team spirit", "Division of work", "Centralisation", "Order"], correct: 0, explanation: "Espirit de corps = team spirit." },
+    { question: "Which is a technique of scientific management?", options: ["Time study", "Marketing", "Accounting", "Recruitment"], correct: 0, explanation: "Time study is a technique of scientific management." },
+    { question: "Which principle states 'one head one plan'?", options: ["Unity of direction", "Unity of command", "Scalar chain", "Equity"], correct: 0, explanation: "Unity of direction: one head and one plan." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch2-exam3.js ===== */
+window.class11BusinessCh2Exam3 = {
+  assertionReason: [
+    { assertion: "Principles of management are flexible.", reason: "They can be modified according to the situation.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Flexibility allows modification based on situations." },
+    { assertion: "Unity of command avoids confusion.", reason: "Each subordinate receives orders from only one superior.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "One superior avoids conflicting instructions." },
+    { assertion: "Espirit de corps promotes teamwork.", reason: "It encourages unity and team spirit among employees.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Espirit de corps means team spirit." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch2-exam4.js ===== */
+window.class11BusinessCh2Exam4 = {
+  shortAnswers: [
+    { question: "Define management principles.", answer: "Management principles are broad and general guidelines for decision-making and behaviour." },
+    { question: "Name any four principles of Fayol.", answer: "Division of work, unity of command, unity of direction, espirit de corps." },
+    { question: "What is unity of command?", answer: "Unity of command means each subordinate should receive orders from only one superior." }
+  ],
+  longAnswers: [
+    { question: "Explain Taylor's principles of scientific management.", answer: "Taylor's principles:\n1. Science, not rule of thumb: use systematic methods.\n2. Harmony, not discord: cooperation between management and workers.\n3. Cooperation, not individualism: team spirit.\n4. Development of each person: train workers to their fullest potential.", markingPoints: ["Lists all four principles", "Explains each briefly", "Mentions science not rule of thumb", "Mentions harmony and cooperation"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch2-mock.js ===== */
+window.class11BusinessCh2Mock = {
+  title: "Mock Test — Principles of Management",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Principles of management are:", options: ["Flexible guidelines", "Rigid rules", "Laws", "Optional suggestions"], correct: 0, explanation: "They are flexible guidelines." },
+    { question: "Taylor's principles relate to:", options: ["Scientific management", "Human relations", "Marketing", "Finance"], correct: 0, explanation: "Taylor gave scientific management." },
+    { question: "Fayol's principles relate to:", options: ["Administrative management", "Scientific management", "Marketing", "Accounting"], correct: 0, explanation: "Fayol gave administrative management." },
+    { question: "Unity of command means:", options: ["One boss for one subordinate", "One head one plan", "Line of authority", "Team spirit"], correct: 0, explanation: "Unity of command: one superior per subordinate." },
+    { question: "Espirit de corps means:", options: ["Team spirit", "Division of work", "Centralisation", "Order"], correct: 0, explanation: "Espirit de corps = team spirit." },
+    { question: "Which is a technique of scientific management?", options: ["Time study", "Marketing", "Accounting", "Recruitment"], correct: 0, explanation: "Time study is a technique of scientific management." },
+    { question: "Which principle states 'one head one plan'?", options: ["Unity of direction", "Unity of command", "Scalar chain", "Equity"], correct: 0, explanation: "Unity of direction: one head and one plan." },
+    { question: "Scalar chain refers to:", options: ["Line of authority from top to bottom", "Team spirit", "Fair wages", "Division of work"], correct: 0, explanation: "Scalar chain is the line of authority." },
+    { question: "Differential piece wage system is a technique of:", options: ["Taylor", "Fayol", "Mayo", "Maslow"], correct: 0, explanation: "Differential piece wage system is Taylor's technique." },
+    { question: "Which principle suggests fair treatment of employees?", options: ["Equity", "Order", "Initiative", "Discipline"], correct: 0, explanation: "Equity means fairness to all employees." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch2.js ===== */
+window.class11BusinessCh2 = {
+  chapter: "Principles of Management",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Principles of Management, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Principles of management are:", options: ["Rigid rules", "Flexible guidelines", "Laws", "Optional suggestions"], correct: 1, explanation: "Principles of management are flexible guidelines, not rigid rules." },
+      { question: "Taylor's principles are related to:", options: ["Scientific management", "Human relations", "Marketing", "Finance"], correct: 0, explanation: "F.W. Taylor proposed scientific management principles." },
+      { question: "Fayol's principles are related to:", options: ["Administrative management", "Scientific management", "Marketing", "Accounting"], correct: 0, explanation: "Henri Fayol proposed administrative management principles." },
+      { question: "Which principle states 'one boss for one subordinate'?", options: ["Unity of command", "Unity of direction", "Scalar chain", "Espirit de corps"], correct: 0, explanation: "Unity of command: one subordinate should receive orders from only one superior." },
+      { question: "Espirit de corps means:", options: ["Team spirit", "Division of work", "Centralisation", "Order"], correct: 0, explanation: "Espirit de corps means team spirit and unity among employees." }
+    ],
+    refreshers: [
+      { title: "Meaning and Nature of Management Principles", content: "Management principles are broad guidelines for managerial decision-making and behaviour.\n• Derived from observation and experimentation.\n• Flexible, not rigid.\n• Universal in application.\n• Contingent on the situation.\n• They help managers in decision-making, coordination, and training." },
+      { title: "Taylor's Scientific Management", content: "F.W. Taylor (Father of Scientific Management) principles:\n1. Science, not rule of thumb.\n2. Harmony, not discord.\n3. Cooperation, not individualism.\n4. Development of each person to their greatest efficiency.\nTechniques:\n• Functional foremanship.\n• Standardisation and simplification of work.\n• Method study, motion study, time study, fatigue study.\n• Differential piece wage system." },
+      { title: "Fayol's Principles of Management", content: "Henri Fayol (Father of General Management) gave 14 principles:\n1. Division of work\n2. Authority and responsibility\n3. Discipline\n4. Unity of command\n5. Unity of direction\n6. Subordination of individual interest to general interest\n7. Remuneration of employees\n8. Centralisation and decentralisation\n9. Scalar chain\n10. Order\n11. Equity\n12. Stability of personnel\n13. Initiative\n14. Espirit de corps" }
+    ]
+  },
+  understand: [
+    { title: "Nature and Significance of Management Principles", content: "Management principles are broad and general guidelines for decision-making and behaviour.\nCharacteristics:\n• Universal applicability.\n• General guidelines.\n• Flexible.\n• Derived from observation and experimentation.\n• Contingent.\nSignificance:\n• Help managers make decisions.\n• Provide a basis for coordination.\n• Facilitate training.\n• Help in understanding and managing change." },
+    { title: "Taylor's Scientific Management", content: "F.W. Taylor's principles:\n1. Science, not rule of thumb: use systematic methods.\n2. Harmony, not discord: cooperation between management and workers.\n3. Cooperation, not individualism: team spirit.\n4. Development of each person: train and develop workers to their fullest potential.\nTechniques:\n• Functional foremanship (separation of planning and execution).\n• Standardisation and simplification of work.\n• Method study, motion study, time study, fatigue study.\n• Differential piece wage system." },
+    { title: "Fayol's 14 Principles", content: "1. Division of work — specialisation increases efficiency.\n2. Authority and responsibility — right to give orders and obligation to perform.\n3. Discipline — obedience to organisational rules.\n4. Unity of command — one superior per subordinate.\n5. Unity of direction — one head and one plan for a group.\n6. Subordination of individual interest — group interest above individual.\n7. Remuneration — fair pay.\n8. Centralisation and decentralisation — balance of authority.\n9. Scalar chain — line of authority from top to bottom.\n10. Order — right person in right place.\n11. Equity — fairness to all.\n12. Stability of personnel — job security.\n13. Initiative — encourage employees to take initiative.\n14. Espirit de corps — team spirit." },
+    { title: "Taylor vs Fayol", content: "Taylor:\n• Focus on factory/workshop level.\n• Bottom-up approach.\n• Scientific management.\n• Emphasis on efficiency and productivity.\nFayol:\n• Focus on general administration.\n• Top-down approach.\n• Administrative management.\n• Emphasis on principles of management.\nBoth aimed at improving organisational efficiency." },
+    { title: "Techniques of Scientific Management", content: "1. Functional foremanship: 8 specialists (4 planning, 4 production) supervise workers.\n2. Standardisation and simplification of work: set standards for materials, machines, methods.\n3. Method study: find the best way to do a job.\n4. Motion study: eliminate unnecessary motions.\n5. Time study: determine standard time for a task.\n6. Fatigue study: reduce fatigue and increase efficiency.\n7. Differential piece wage system: higher wages for more efficient workers." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the principle", steps: ["A subordinate receives orders from two managers, causing confusion. Which principle is violated?", "Answer: Unity of command."], answer: "Unity of command.", why: "Each subordinate should receive orders from only one superior." },
+    { title: "Example 2: Espirit de corps", steps: ["A manager encourages teamwork and unity among employees. Which principle is applied?", "Answer: Espirit de corps."], answer: "Espirit de corps.", why: "Espirit de corps means team spirit." },
+    { title: "Example 3: Taylor's technique", steps: ["A factory sets standard time for each task. Which technique is used?", "Answer: Time study."], answer: "Time study.", why: "Time study determines the standard time for a task." },
+    { title: "Example 4: Fayol's principle", steps: ["A company gives fair wages and treats all employees equally. Which principles are applied?", "Answer: Remuneration and Equity."], answer: "Remuneration and Equity.", why: "Fair pay and fairness to all are Fayol's principles." },
+    { title: "Example 5: Differential piece wage system", steps: ["An efficient worker produces more units and earns higher wages. Which technique is this?", "Answer: Differential piece wage system."], answer: "Differential piece wage system.", why: "Taylor's technique gives higher wages for higher output." },
+    { title: "Example 6: Scalar chain", steps: ["A message passes from the CEO down to the worker through each level. Which principle is this?", "Answer: Scalar chain."], answer: "Scalar chain.", why: "Scalar chain is the line of authority from top to bottom." }
+  ],
+  practice: [
+    { question: "Principles of management are:", options: ["Rigid rules", "Flexible guidelines", "Laws", "Optional suggestions"], answer: 1, diagnosis: ["Not rigid.", "Correct! They are flexible guidelines.", "Not laws.", "Not optional; they are guidelines."], improveHint: "Principles are flexible guidelines." },
+    { question: "Taylor's principles relate to:", options: ["Scientific management", "Human relations", "Marketing", "Finance"], answer: 0, diagnosis: ["Correct! Taylor gave scientific management.", "Human relations is Mayo.", "Marketing is different.", "Finance is different."], improveHint: "Taylor = scientific management." },
+    { question: "Fayol's principles relate to:", options: ["Administrative management", "Scientific management", "Marketing", "Accounting"], answer: 0, diagnosis: ["Correct! Fayol gave administrative management.", "Scientific management is Taylor.", "Marketing is different.", "Accounting is different."], improveHint: "Fayol = administrative management." },
+    { question: "Which principle states 'one boss for one subordinate'?", options: ["Unity of command", "Unity of direction", "Scalar chain", "Espirit de corps"], answer: 0, diagnosis: ["Correct! Unity of command.", "Unity of direction is one head one plan.", "Scalar chain is line of authority.", "Espirit de corps is team spirit."], improveHint: "Unity of command: one superior per subordinate." },
+    { question: "Espirit de corps means:", options: ["Team spirit", "Division of work", "Centralisation", "Order"], answer: 0, diagnosis: ["Correct! Team spirit.", "Division of work is specialisation.", "Centralisation is authority.", "Order is right person right place."], improveHint: "Espirit de corps = team spirit." },
+    { question: "Which technique is part of scientific management?", options: ["Time study", "Marketing", "Accounting", "Recruitment"], answer: 0, diagnosis: ["Correct! Time study is a technique of scientific management.", "Marketing is not.", "Accounting is not.", "Recruitment is part of staffing."], improveHint: "Time study is a technique of scientific management." }
+  ],
+  revision: [
+    "Management principles: broad guidelines, flexible, universal, derived from observation.",
+    "Taylor's principles: science not rule of thumb, harmony not discord, cooperation not individualism, development of each person.",
+    "Taylor's techniques: functional foremanship, standardisation, method/motion/time/fatigue study, differential piece wage.",
+    "Fayol's 14 principles include division of work, unity of command, unity of direction, scalar chain, equity, espirit de corps.",
+    "Unity of command: one superior per subordinate.",
+    "Espirit de corps: team spirit.",
+    "Taylor focused on workshop level; Fayol on general administration.",
+    "Both aimed at improving efficiency."
+  ]
+};
+
+
+/* ===== data/class11/business-ch3-exam.js ===== */
+window.class11BusinessCh3Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Business environment includes:", options: ["Both internal and external factors", "Only internal factors", "Only external factors", "Only economic factors"], correct: 0, explanation: "Both internal and external factors." },
+    { question: "Which is a dimension of business environment?", options: ["All of the above", "Economic environment", "Political environment", "Social environment"], correct: 0, explanation: "Economic, political, social, legal, technological are dimensions." },
+    { question: "Liberalisation means:", options: ["Removal of restrictions", "More government control", "Nationalisation", "Import bans"], correct: 0, explanation: "Removal of government restrictions." },
+    { question: "Privatisation means:", options: ["Transfer of ownership to private sector", "Government ownership", "Nationalisation", "Monopoly"], correct: 0, explanation: "Transfer to private sector." },
+    { question: "Globalisation means:", options: ["Integration of economies", "Restricting trade", "Nationalisation", "Isolation"], correct: 0, explanation: "Integration with world economy." },
+    { question: "Which is a feature of business environment?", options: ["Dynamic", "Static", "Rigid", "Fixed"], correct: 0, explanation: "Business environment is dynamic." },
+    { question: "LPG reforms were introduced in India in:", options: ["1991", "1947", "2000", "1980"], correct: 0, explanation: "LPG reforms were introduced in 1991." },
+    { question: "Which environment includes customs and traditions?", options: ["Social environment", "Economic environment", "Political environment", "Legal environment"], correct: 0, explanation: "Social environment includes customs and traditions." }
+  ],
+  assertionReason: [
+    { assertion: "Business environment is dynamic.", reason: "It changes continuously due to various factors.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Continuous changes make the environment dynamic." },
+    { assertion: "Understanding the business environment helps in identifying opportunities and threats.", reason: "It provides information about external factors affecting the business.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Awareness of external factors helps spot opportunities/threats." },
+    { assertion: "Liberalisation means removal of government restrictions.", reason: "It allows businesses greater freedom in decision-making.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Removal of restrictions gives businesses more freedom." }
+  ],
+  shortAnswers: [
+    { question: "Define business environment.", answer: "Business environment is the sum total of all individuals, institutions, and other forces outside the control of a business that may affect its performance." },
+    { question: "Name any three dimensions of business environment.", answer: "Economic environment, social environment, political environment." },
+    { question: "What is liberalisation?", answer: "Liberalisation is the removal of government restrictions and controls on business." }
+  ],
+  longAnswers: [
+    { question: "Explain the dimensions of business environment.", answer: "Dimensions of business environment:\n1. Economic environment: economic system, policies, interest rates, inflation.\n2. Social environment: customs, traditions, values, lifestyle.\n3. Political environment: government stability, policies, ideology.\n4. Legal environment: laws, regulations, court decisions.\n5. Technological environment: innovations, R&D, technology transfer.", markingPoints: ["Lists five dimensions", "Explains each briefly", "Mentions economic and social", "Mentions legal and technological"] },
+    { question: "Explain LPG reforms in India.", answer: "LPG reforms (1991):\n1. Liberalisation: removal of government restrictions on business.\n2. Privatisation: transfer of ownership from public to private sector.\n3. Globalisation: integration of the domestic economy with the world economy.\nThese reforms aimed at improving efficiency, competition, and growth.", markingPoints: ["Lists L, P, G", "Explains each briefly", "Mentions 1991", "Mentions aim: efficiency and growth"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch3-exam2.js ===== */
+window.class11BusinessCh3Exam2 = {
+  mcqs: [
+    { question: "Which environment includes laws and regulations?", options: ["Legal environment", "Social environment", "Economic environment", "Technological environment"], correct: 0, explanation: "Legal environment includes laws and regulations." },
+    { question: "Which environment includes innovations and R&D?", options: ["Technological environment", "Social environment", "Political environment", "Legal environment"], correct: 0, explanation: "Technological environment includes innovations and R&D." },
+    { question: "LPG reforms were introduced in India in:", options: ["1991", "1947", "2000", "1980"], correct: 0, explanation: "LPG reforms were introduced in 1991." },
+    { question: "Which environment includes customs and traditions?", options: ["Social environment", "Economic environment", "Political environment", "Legal environment"], correct: 0, explanation: "Social environment includes customs and traditions." },
+    { question: "Which is a feature of business environment?", options: ["Dynamic", "Static", "Rigid", "Fixed"], correct: 0, explanation: "Business environment is dynamic." },
+    { question: "Globalisation means:", options: ["Integration of economies", "Restricting trade", "Nationalisation", "Isolation"], correct: 0, explanation: "Integration with world economy." },
+    { question: "Privatisation means:", options: ["Transfer of ownership to private sector", "Government ownership", "Nationalisation", "Monopoly"], correct: 0, explanation: "Transfer to private sector." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch3-exam3.js ===== */
+window.class11BusinessCh3Exam3 = {
+  assertionReason: [
+    { assertion: "Business environment is dynamic.", reason: "It changes continuously due to various factors.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Continuous changes make the environment dynamic." },
+    { assertion: "Understanding the business environment helps in identifying opportunities and threats.", reason: "It provides information about external factors affecting the business.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Awareness of external factors helps spot opportunities/threats." },
+    { assertion: "Liberalisation means removal of government restrictions.", reason: "It allows businesses greater freedom in decision-making.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Removal of restrictions gives businesses more freedom." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch3-exam4.js ===== */
+window.class11BusinessCh3Exam4 = {
+  shortAnswers: [
+    { question: "Define business environment.", answer: "Business environment is the sum total of all individuals, institutions, and other forces outside the control of a business that may affect its performance." },
+    { question: "Name any three dimensions of business environment.", answer: "Economic environment, social environment, political environment." },
+    { question: "What is liberalisation?", answer: "Liberalisation is the removal of government restrictions and controls on business." }
+  ],
+  longAnswers: [
+    { question: "Explain the dimensions of business environment.", answer: "Dimensions of business environment:\n1. Economic environment: economic system, policies, interest rates, inflation.\n2. Social environment: customs, traditions, values, lifestyle.\n3. Political environment: government stability, policies, ideology.\n4. Legal environment: laws, regulations, court decisions.\n5. Technological environment: innovations, R&D, technology transfer.", markingPoints: ["Lists five dimensions", "Explains each briefly", "Mentions economic and social", "Mentions legal and technological"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch3-mock.js ===== */
+window.class11BusinessCh3Mock = {
+  title: "Mock Test — Business Environment",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Business environment includes:", options: ["Both internal and external factors", "Only internal factors", "Only external factors", "Only economic factors"], correct: 0, explanation: "Both internal and external factors." },
+    { question: "Which is a dimension of business environment?", options: ["All of the above", "Economic environment", "Political environment", "Social environment"], correct: 0, explanation: "Economic, political, social, legal, technological are dimensions." },
+    { question: "Liberalisation means:", options: ["Removal of restrictions", "More government control", "Nationalisation", "Import bans"], correct: 0, explanation: "Removal of government restrictions." },
+    { question: "Privatisation means:", options: ["Transfer of ownership to private sector", "Government ownership", "Nationalisation", "Monopoly"], correct: 0, explanation: "Transfer to private sector." },
+    { question: "Globalisation means:", options: ["Integration of economies", "Restricting trade", "Nationalisation", "Isolation"], correct: 0, explanation: "Integration with world economy." },
+    { question: "Which is a feature of business environment?", options: ["Dynamic", "Static", "Rigid", "Fixed"], correct: 0, explanation: "Business environment is dynamic." },
+    { question: "LPG reforms were introduced in India in:", options: ["1991", "1947", "2000", "1980"], correct: 0, explanation: "LPG reforms were introduced in 1991." },
+    { question: "Which environment includes customs and traditions?", options: ["Social environment", "Economic environment", "Political environment", "Legal environment"], correct: 0, explanation: "Social environment includes customs and traditions." },
+    { question: "Which environment includes laws and regulations?", options: ["Legal environment", "Social environment", "Economic environment", "Technological environment"], correct: 0, explanation: "Legal environment includes laws and regulations." },
+    { question: "Which environment includes innovations and R&D?", options: ["Technological environment", "Social environment", "Political environment", "Legal environment"], correct: 0, explanation: "Technological environment includes innovations and R&D." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch3.js ===== */
+window.class11BusinessCh3 = {
+  chapter: "Business Environment",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Business Environment, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Business environment includes:", options: ["Only internal factors", "Only external factors", "Both internal and external factors", "Only economic factors"], correct: 2, explanation: "Business environment includes both internal and external factors." },
+      { question: "Which of the following is a dimension of business environment?", options: ["Economic environment", "Political environment", "Social environment", "All of the above"], correct: 3, explanation: "Economic, political, social, legal, and technological environments are all dimensions." },
+      { question: "Liberalisation means:", options: ["More government control", "Removal of restrictions", "Nationalisation", "Import bans"], correct: 1, explanation: "Liberalisation means removing government restrictions on business." },
+      { question: "Privatisation means:", options: ["Government ownership", "Transfer of ownership to private sector", "Nationalisation", "Monopoly"], correct: 1, explanation: "Privatisation is the transfer of ownership from public to private sector." },
+      { question: "Globalisation means:", options: ["Restricting trade", "Integration of economies", "Nationalisation", "Isolation"], correct: 1, explanation: "Globalisation is the integration of the economy with the world economy." }
+    ],
+    refreshers: [
+      { title: "Meaning of Business Environment", content: "Business environment is the sum total of all individuals, institutions, and other forces that are outside the control of a business enterprise but may affect its performance.\n• It includes internal and external factors.\n• External factors: economic, social, political, legal, technological.\n• Features: dynamic, uncertain, complex, relative, dynamic." },
+      { title: "Dimensions of Business Environment", content: "1. Economic environment: economic system, policies, interest rates, inflation.\n2. Social environment: customs, traditions, values, lifestyle.\n3. Political environment: government stability, policies, ideology.\n4. Legal environment: laws, regulations, court decisions.\n5. Technological environment: innovations, R&D, technology transfer.\n• Each affects business decisions and performance." },
+      { title: "Liberalisation, Privatisation, Globalisation (LPG)", content: "Liberalisation: removal of government restrictions on business (industrial licensing, import controls).\n• Privatisation: transfer of ownership from public to private sector (disinvestment).\n• Globalisation: integration of the domestic economy with the world economy (trade, investment, technology).\n• LPG reforms were introduced in India in 1991." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Features of Business Environment", content: "Business environment is the sum total of all individuals, institutions, and other forces outside the control of a business that may affect its performance.\nFeatures:\n• Dynamic: changes continuously.\n• Uncertain: difficult to predict.\n• Complex: many interrelated factors.\n• Relative: different meanings in different contexts.\n• Includes both internal and external factors." },
+    { title: "Dimensions of Business Environment", content: "1. Economic environment: economic system, economic policies, interest rates, inflation, income levels.\n2. Social environment: customs, traditions, values, lifestyle, family structure.\n3. Political environment: government stability, political ideology, policies.\n4. Legal environment: laws, regulations, court decisions, statutory bodies.\n5. Technological environment: innovations, R&D, technology transfer, automation." },
+    { title: "Importance of Business Environment", content: "• Helps identify opportunities and threats.\n• Helps in planning and policy formulation.\n• Helps in coping with rapid changes.\n• Helps in improving performance.\n• Helps in understanding the market and customers.\n• Facilitates resource allocation." },
+    { title: "Liberalisation", content: "Liberalisation means removing government restrictions and controls on business.\n• Abolition of industrial licensing.\n• Reduction of import tariffs.\n• Removal of restrictions on foreign investment.\n• Encouragement of private sector participation.\n• Introduced in India in 1991 as part of economic reforms." },
+    { title: "Privatisation and Globalisation", content: "Privatisation:\n• Transfer of ownership and management of public sector enterprises to the private sector.\n• Disinvestment of government shareholding.\n• Improves efficiency and competition.\nGlobalisation:\n• Integration of the domestic economy with the world economy.\n• Free flow of goods, services, capital, and technology.\n• Multinational corporations (MNCs) play a major role." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the dimension", steps: ["A company changes its product design due to new technology. Which dimension is this?", "Answer: Technological environment."], answer: "Technological environment.", why: "Technological environment includes innovations and R&D." },
+    { title: "Example 2: Social environment", steps: ["A company launches organic food products due to increasing health awareness. Which dimension?", "Answer: Social environment."], answer: "Social environment.", why: "Health awareness is a social trend." },
+    { title: "Example 3: Liberalisation", steps: ["The government removes industrial licensing for a sector. Which reform is this?", "Answer: Liberalisation."], answer: "Liberalisation.", why: "Liberalisation removes government restrictions." },
+    { title: "Example 4: Privatisation", steps: ["The government sells its stake in a public sector company. Which reform is this?", "Answer: Privatisation."], answer: "Privatisation.", why: "Privatisation transfers ownership to the private sector." },
+    { title: "Example 5: Globalisation", steps: ["A company starts exporting its products to other countries. Which phenomenon is this?", "Answer: Globalisation."], answer: "Globalisation.", why: "Globalisation integrates the domestic economy with the world economy." },
+    { title: "Example 6: Importance of business environment", steps: ["Why is business environment important?", "It helps identify opportunities and threats, plan policies, and cope with changes."], answer: "It helps identify opportunities/threats and plan policies.", why: "Understanding the environment helps businesses survive and grow." }
+  ],
+  practice: [
+    { question: "Business environment includes:", options: ["Only internal factors", "Only external factors", "Both internal and external factors", "Only economic factors"], answer: 2, diagnosis: ["Also external.", "Also internal.", "Correct! Both internal and external.", "Also social, political, etc."], improveHint: "Business environment includes both internal and external factors." },
+    { question: "Which is a dimension of business environment?", options: ["Economic environment", "Political environment", "Social environment", "All of the above"], answer: 3, diagnosis: ["Also political.", "Also social.", "Also economic.", "Correct! All are dimensions."], improveHint: "Economic, political, social, legal, technological are all dimensions." },
+    { question: "Liberalisation means:", options: ["More government control", "Removal of restrictions", "Nationalisation", "Import bans"], answer: 1, diagnosis: ["Opposite.", "Correct! Liberalisation removes restrictions.", "Nationalisation is opposite.", "Import bans are opposite."], improveHint: "Liberalisation = removal of government restrictions." },
+    { question: "Privatisation means:", options: ["Government ownership", "Transfer of ownership to private sector", "Nationalisation", "Monopoly"], answer: 1, diagnosis: ["That's nationalisation.", "Correct! Transfer to private sector.", "Nationalisation is opposite.", "Monopoly is different."], improveHint: "Privatisation = transfer of ownership to private sector." },
+    { question: "Globalisation means:", options: ["Restricting trade", "Integration of economies", "Nationalisation", "Isolation"], answer: 1, diagnosis: ["Opposite.", "Correct! Integration of economies.", "Nationalisation is different.", "Isolation is opposite."], improveHint: "Globalisation = integration with the world economy." },
+    { question: "Which of the following is a feature of business environment?", options: ["Dynamic", "Static", "Rigid", "Fixed"], answer: 0, diagnosis: ["Correct! Business environment is dynamic.", "It is dynamic, not static.", "Not rigid.", "Not fixed."], improveHint: "Business environment is dynamic." }
+  ],
+  revision: [
+    "Business environment: external and internal factors affecting business.",
+    "Features: dynamic, uncertain, complex, relative.",
+    "Dimensions: economic, social, political, legal, technological.",
+    "Importance: identify opportunities/threats, planning, coping with change.",
+    "Liberalisation: removal of government restrictions.",
+    "Privatisation: transfer of ownership to private sector.",
+    "Globalisation: integration with world economy.",
+    "LPG reforms introduced in India in 1991."
+  ]
+};
+
+
+/* ===== data/class11/business-ch4-exam.js ===== */
+window.class11BusinessCh4Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Planning is:", options: ["Thinking in advance", "Doing work", "Controlling", "Organising"], correct: 0, explanation: "Planning is deciding in advance." },
+    { question: "First function of management:", options: ["Planning", "Organising", "Staffing", "Controlling"], correct: 0, explanation: "Planning is the first function." },
+    { question: "A plan is:", options: ["A specific action to achieve an objective", "A goal", "A policy", "A rule"], correct: 0, explanation: "A plan is a specific action programme." },
+    { question: "Planning is:", options: ["Pervasive", "Restricted to top management", "Only for production", "Not necessary"], correct: 0, explanation: "Planning is pervasive." },
+    { question: "Broad guideline for decision-making:", options: ["Policy", "Rule", "Procedure", "Method"], correct: 0, explanation: "Policy is a broad guideline." },
+    { question: "Limitation of planning:", options: ["Reduces creativity", "Provides direction", "Reduces uncertainty", "Facilitates control"], correct: 0, explanation: "Planning can reduce creativity." },
+    { question: "Strategy is a:", options: ["Long-term plan", "Short-term plan", "Rule", "Procedure"], correct: 0, explanation: "Strategy is a long-term plan." },
+    { question: "Procedure is:", options: ["A sequence of steps", "A broad guideline", "A specific statement", "A long-term plan"], correct: 0, explanation: "Procedure is a sequence of steps." }
+  ],
+  assertionReason: [
+    { assertion: "Planning is the first function of management.", reason: "It precedes all other functions like organising and staffing.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Planning sets the stage for other functions." },
+    { assertion: "Planning reduces uncertainty.", reason: "It involves anticipating future changes and preparing for them.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Anticipating future changes helps reduce uncertainty." },
+    { assertion: "Planning is pervasive.", reason: "It is done at all levels and in all departments.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "All levels and departments engage in planning." }
+  ],
+  shortAnswers: [
+    { question: "Define planning.", answer: "Planning is deciding in advance what to do, how to do it, when to do it, and who is to do it." },
+    { question: "Name the types of plans.", answer: "Single-use plans (programmes, budgets) and standing plans (policies, procedures, rules, methods, strategies)." },
+    { question: "What is a policy?", answer: "A policy is a broad guideline for decision-making." }
+  ],
+  longAnswers: [
+    { question: "Explain the planning process.", answer: "Planning process:\n1. Setting objectives: define clear goals.\n2. Developing premises: assumptions about the future.\n3. Identifying alternative courses of action.\n4. Evaluating alternatives.\n5. Selecting the best alternative.\n6. Implementing the plan.\n7. Follow-up action.", markingPoints: ["Lists all steps", "Explains each briefly", "Mentions setting objectives first", "Mentions follow-up"] },
+    { question: "Explain the importance of planning.", answer: "Importance of planning:\n1. Provides direction.\n2. Reduces uncertainty.\n3. Reduces overlapping and wasteful activities.\n4. Promotes innovation.\n5. Facilitates decision-making.\n6. Establishes standards for controlling.", markingPoints: ["Lists at least five points", "Explains each briefly", "Mentions direction and uncertainty", "Mentions standards for controlling"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch4-exam2.js ===== */
+window.class11BusinessCh4Exam2 = {
+  mcqs: [
+    { question: "Planning is:", options: ["Thinking in advance", "Doing work", "Controlling", "Organising"], correct: 0, explanation: "Planning is deciding in advance." },
+    { question: "First function of management:", options: ["Planning", "Organising", "Staffing", "Controlling"], correct: 0, explanation: "Planning is the first function." },
+    { question: "A plan is:", options: ["A specific action to achieve an objective", "A goal", "A policy", "A rule"], correct: 0, explanation: "A plan is a specific action programme." },
+    { question: "Planning is:", options: ["Pervasive", "Restricted to top management", "Only for production", "Not necessary"], correct: 0, explanation: "Planning is pervasive." },
+    { question: "Broad guideline for decision-making:", options: ["Policy", "Rule", "Procedure", "Method"], correct: 0, explanation: "Policy is a broad guideline." },
+    { question: "Limitation of planning:", options: ["Reduces creativity", "Provides direction", "Reduces uncertainty", "Facilitates control"], correct: 0, explanation: "Planning can reduce creativity." },
+    { question: "Strategy is a:", options: ["Long-term plan", "Short-term plan", "Rule", "Procedure"], correct: 0, explanation: "Strategy is a long-term plan." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch4-exam3.js ===== */
+window.class11BusinessCh4Exam3 = {
+  assertionReason: [
+    { assertion: "Planning is the first function of management.", reason: "It precedes all other functions like organising and staffing.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Planning sets the stage for other functions." },
+    { assertion: "Planning reduces uncertainty.", reason: "It involves anticipating future changes and preparing for them.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Anticipating future changes helps reduce uncertainty." },
+    { assertion: "Planning is pervasive.", reason: "It is done at all levels and in all departments.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "All levels and departments engage in planning." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch4-exam4.js ===== */
+window.class11BusinessCh4Exam4 = {
+  shortAnswers: [
+    { question: "Define planning.", answer: "Planning is deciding in advance what to do, how to do it, when to do it, and who is to do it." },
+    { question: "Name the types of plans.", answer: "Single-use plans (programmes, budgets) and standing plans (policies, procedures, rules, methods, strategies)." },
+    { question: "What is a policy?", answer: "A policy is a broad guideline for decision-making." }
+  ],
+  longAnswers: [
+    { question: "Explain the planning process.", answer: "Planning process:\n1. Setting objectives: define clear goals.\n2. Developing premises: assumptions about the future.\n3. Identifying alternative courses of action.\n4. Evaluating alternatives.\n5. Selecting the best alternative.\n6. Implementing the plan.\n7. Follow-up action.", markingPoints: ["Lists all steps", "Explains each briefly", "Mentions setting objectives first", "Mentions follow-up"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch4-mock.js ===== */
+window.class11BusinessCh4Mock = {
+  title: "Mock Test — Planning",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Planning is:", options: ["Thinking in advance", "Doing work", "Controlling", "Organising"], correct: 0, explanation: "Planning is deciding in advance." },
+    { question: "First function of management:", options: ["Planning", "Organising", "Staffing", "Controlling"], correct: 0, explanation: "Planning is the first function." },
+    { question: "A plan is:", options: ["A specific action to achieve an objective", "A goal", "A policy", "A rule"], correct: 0, explanation: "A plan is a specific action programme." },
+    { question: "Planning is:", options: ["Pervasive", "Restricted to top management", "Only for production", "Not necessary"], correct: 0, explanation: "Planning is pervasive." },
+    { question: "Broad guideline for decision-making:", options: ["Policy", "Rule", "Procedure", "Method"], correct: 0, explanation: "Policy is a broad guideline." },
+    { question: "Limitation of planning:", options: ["Reduces creativity", "Provides direction", "Reduces uncertainty", "Facilitates control"], correct: 0, explanation: "Planning can reduce creativity." },
+    { question: "Strategy is a:", options: ["Long-term plan", "Short-term plan", "Rule", "Procedure"], correct: 0, explanation: "Strategy is a long-term plan." },
+    { question: "Procedure is:", options: ["A sequence of steps", "A broad guideline", "A specific statement", "A long-term plan"], correct: 0, explanation: "Procedure is a sequence of steps." },
+    { question: "Rule is:", options: ["A specific statement of what must/must not be done", "A broad guideline", "A sequence of steps", "A long-term plan"], correct: 0, explanation: "Rule is a specific statement." },
+    { question: "Planning process starts with:", options: ["Setting objectives", "Implementation", "Evaluation", "Follow-up"], correct: 0, explanation: "Planning starts with setting objectives." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch4.js ===== */
+window.class11BusinessCh4 = {
+  chapter: "Planning",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Planning, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Planning is:", options: ["Thinking in advance", "Doing work", "Controlling", "Organising"], correct: 0, explanation: "Planning means deciding in advance what to do and how to do it." },
+      { question: "Which is the first function of management?", options: ["Planning", "Organising", "Staffing", "Controlling"], correct: 0, explanation: "Planning is the first and primary function of management." },
+      { question: "A plan is:", options: ["A specific action to achieve an objective", "A goal", "A policy", "A rule"], correct: 0, explanation: "A plan is a specific action programme to achieve objectives." },
+      { question: "Planning is:", options: ["Pervasive", "Restricted to top management", "Only for production", "Not necessary"], correct: 0, explanation: "Planning is pervasive — it is done at all levels and in all departments." },
+      { question: "Which type of plan is a broad guideline for decision-making?", options: ["Policy", "Rule", "Procedure", "Method"], correct: 0, explanation: "A policy is a broad guideline for decision-making." }
+    ],
+    refreshers: [
+      { title: "Meaning and Nature of Planning", content: "Planning is deciding in advance what to do, how to do it, when to do it, and who is to do it.\n• It is the first function of management.\n• It bridges the gap between where we are and where we want to go.\n• It is forward-looking, pervasive, continuous, and involves choice.\n• Planning is a mental exercise." },
+      { title: "Planning Process", content: "Steps in planning:\n1. Setting objectives.\n2. Developing premises (assumptions about the future).\n3. Identifying alternative courses of action.\n4. Evaluating alternative courses.\n5. Selecting the best alternative.\n6. Implementing the plan.\n7. Follow-up action." },
+      { title: "Types of Plans", content: "Single-use plans (one-time use):\n• Programmes: large-scale plans.\n• Budgets: financial plans.\nStanding plans (repeated use):\n• Policies: broad guidelines.\n• Procedures: step-by-step sequence.\n• Rules: specific statements of what must/must not be done.\n• Methods: standardised ways of doing tasks.\n• Strategies: long-term plans." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Features of Planning", content: "Planning is deciding in advance what to do and how to do it.\nFeatures:\n• First function of management.\n• Forward-looking.\n• Pervasive: applies to all levels and departments.\n• Continuous process.\n• Involves choice among alternatives.\n• Mental exercise.\n• Focuses on objectives." },
+    { title: "Importance of Planning", content: "• Provides direction.\n• Reduces uncertainty.\n• Reduces overlapping and wasteful activities.\n• Promotes innovation and creativity.\n• Facilitates decision-making.\n• Establishes standards for controlling.\n• Helps in coordination." },
+    { title: "Limitations of Planning", content: "• Planning may not work in a dynamic environment.\n• It reduces creativity (rigid plans).\n• Planning involves huge costs.\n• It is time-consuming.\n• Planning does not guarantee success.\n• It can lead to rigidity.\n• It may not be accurate in uncertain conditions." },
+    { title: "Planning Process", content: "1. Setting objectives: define clear goals.\n2. Developing premises: assumptions about the future.\n3. Identifying alternative courses of action.\n4. Evaluating alternatives: assess pros and cons.\n5. Selecting the best alternative.\n6. Implementing the plan.\n7. Follow-up action: monitor and adjust." },
+    { title: "Types of Plans", content: "Single-use plans:\n• Programmes: detailed statements of action.\n• Budgets: financial plans for a period.\nStanding plans:\n• Policies: broad guidelines for decisions.\n• Procedures: sequence of steps.\n• Rules: specific statements of what must be done.\n• Methods: standardised ways of performing tasks.\n• Strategies: long-term plans for goals." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the type of plan", steps: ["A company sets a guideline for handling customer complaints. Which type of plan?", "Answer: Policy."], answer: "Policy.", why: "A policy is a broad guideline for decision-making." },
+    { title: "Example 2: Planning process step", steps: ["A manager estimates future demand for products. Which step of planning is this?", "Answer: Developing premises."], answer: "Developing premises.", why: "Premises are assumptions about the future." },
+    { title: "Example 3: Rule vs procedure", steps: ["'No smoking in the office' — is this a rule or procedure?", "Answer: Rule."], answer: "Rule.", why: "A rule is a specific statement of what must or must not be done." },
+    { title: "Example 4: Importance of planning", steps: ["Why is planning important for controlling?", "Planning sets standards against which performance is measured."], answer: "Planning provides standards for controlling.", why: "Control compares actual performance with planned standards." },
+    { title: "Example 5: Limitation of planning", steps: ["Why is planning less effective in a dynamic environment?", "Environmental changes can make plans obsolete."], answer: "Dynamic environments make plans outdated.", why: "Uncertainty reduces the effectiveness of planning." },
+    { title: "Example 6: Strategy vs policy", steps: ["Differentiate strategy and policy.", "Strategy: long-term plan for achieving objectives.", "Policy: broad guideline for decision-making."], answer: "Strategy is a long-term plan; policy is a decision guideline.", why: "Strategies define goals; policies guide decisions." }
+  ],
+  practice: [
+    { question: "Planning is:", options: ["Thinking in advance", "Doing work", "Controlling", "Organising"], answer: 0, diagnosis: ["Correct! Planning is deciding in advance.", "That's implementation.", "Controlling is monitoring.", "Organising is arranging resources."], improveHint: "Planning = deciding in advance." },
+    { question: "Which is the first function of management?", options: ["Planning", "Organising", "Staffing", "Controlling"], answer: 0, diagnosis: ["Correct! Planning is the first function.", "Organising follows planning.", "Staffing follows organising.", "Controlling follows directing."], improveHint: "Planning is the first and primary function." },
+    { question: "A plan is:", options: ["A specific action to achieve an objective", "A goal", "A policy", "A rule"], answer: 0, diagnosis: ["Correct! A plan is a specific action programme.", "A goal is an objective.", "A policy is a guideline.", "A rule is a specific statement."], improveHint: "A plan is a specific action programme." },
+    { question: "Planning is:", options: ["Pervasive", "Restricted to top management", "Only for production", "Not necessary"], answer: 0, diagnosis: ["Correct! Planning is pervasive.", "It applies to all levels.", "It applies to all departments.", "It is necessary."], improveHint: "Planning is pervasive." },
+    { question: "Which type of plan is a broad guideline for decision-making?", options: ["Policy", "Rule", "Procedure", "Method"], answer: 0, diagnosis: ["Correct! Policy is a broad guideline.", "Rule is specific.", "Procedure is a sequence of steps.", "Method is a way of doing tasks."], improveHint: "Policy is a broad guideline for decisions." },
+    { question: "Which of the following is a limitation of planning?", options: ["Reduces creativity", "Provides direction", "Reduces uncertainty", "Facilitates control"], answer: 0, diagnosis: ["Correct! Rigid planning can reduce creativity.", "That's an importance.", "That's an importance.", "That's an importance."], improveHint: "Planning can reduce creativity." }
+  ],
+  revision: [
+    "Planning: deciding in advance what to do and how to do it.",
+    "Features: first function, forward-looking, pervasive, continuous, mental exercise.",
+    "Importance: direction, reduces uncertainty, coordination, standards for control.",
+    "Limitations: dynamic environment, rigidity, cost, time, no guarantee of success.",
+    "Planning process: objectives → premises → alternatives → evaluation → selection → implementation → follow-up.",
+    "Types: single-use plans (programmes, budgets) and standing plans (policies, procedures, rules, methods, strategies).",
+    "Policy: broad guideline; rule: specific statement; procedure: sequence of steps.",
+    "Strategy: long-term plan for achieving objectives."
+  ]
+};
+
+
+/* ===== data/class11/business-ch5-exam.js ===== */
+window.class11BusinessCh5Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Organising is the process of:", options: ["Arranging resources", "Controlling", "Planning", "Motivating"], correct: 0, explanation: "Organising arranges resources." },
+    { question: "Which is an organisational structure?", options: ["Functional structure", "Marketing structure", "Financial structure", "None"], correct: 0, explanation: "Functional structure is an organisational structure." },
+    { question: "Division of work means:", options: ["Specialisation", "Combining tasks", "Centralisation", "Delegation"], correct: 0, explanation: "Division of work leads to specialisation." },
+    { question: "Authority is:", options: ["Right to give orders", "Responsibility", "Accountability", "Delegation"], correct: 0, explanation: "Authority is the right to give orders." },
+    { question: "Delegation of authority means:", options: ["Transfer of authority to subordinates", "Retaining all authority", "Centralisation", "None"], correct: 0, explanation: "Delegation = transfer of authority." },
+    { question: "Advantage of decentralisation:", options: ["Faster decisions", "Uniformity", "Central control", "Burden on top management"], correct: 0, explanation: "Decentralisation enables faster decisions." },
+    { question: "Informal organisation arises from:", options: ["Social interactions", "Formal rules", "Management decisions", "Legal requirements"], correct: 0, explanation: "Informal organisation arises from social interactions." },
+    { question: "Which is not an element of delegation?", options: ["Authority", "Responsibility", "Accountability", "Centralisation"], correct: 3, explanation: "Centralisation is not an element of delegation." }
+  ],
+  assertionReason: [
+    { assertion: "Organising is the second function of management.", reason: "It follows planning and arranges resources to implement plans.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Organising follows planning and arranges resources." },
+    { assertion: "Delegation of authority is essential for effective management.", reason: "It reduces the workload of managers and develops subordinates.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Delegation reduces workload and develops subordinates." },
+    { assertion: "Accountability cannot be delegated.", reason: "The manager remains answerable for the tasks assigned to subordinates.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Accountability stays with the manager." }
+  ],
+  shortAnswers: [
+    { question: "Define organising.", answer: "Organising is the process of identifying and grouping activities, delegating authority, and establishing relationships for goal achievement." },
+    { question: "Name the types of organisational structures.", answer: "Functional structure and divisional structure." },
+    { question: "What is delegation of authority?", answer: "Delegation is the transfer of authority and responsibility to subordinates." }
+  ],
+  longAnswers: [
+    { question: "Explain the importance of organising.", answer: "Importance of organising:\n1. Specialisation.\n2. Clarity in working relationships.\n3. Optimum utilisation of resources.\n4. Adaptation to change.\n5. Effective administration.\n6. Development of personnel.\n7. Expansion and growth.", markingPoints: ["Lists at least five points", "Explains each briefly", "Mentions specialisation and clarity", "Mentions optimum utilisation and growth"] },
+    { question: "Differentiate between centralisation and decentralisation.", answer: "Centralisation:\n• Authority concentrated at top.\n• Uniform decisions.\n• Burden on top management.\nDecentralisation:\n• Authority dispersed to lower levels.\n• Faster decisions.\n• Develops managers.", markingPoints: ["Contrasts concentration vs dispersal", "Mentions decision speed", "Mentions development of managers", "Mentions burden on top management"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch5-exam2.js ===== */
+window.class11BusinessCh5Exam2 = {
+  mcqs: [
+    { question: "Organising is the process of:", options: ["Arranging resources", "Controlling", "Planning", "Motivating"], correct: 0, explanation: "Organising arranges resources." },
+    { question: "Which is an organisational structure?", options: ["Functional structure", "Marketing structure", "Financial structure", "None"], correct: 0, explanation: "Functional structure is an organisational structure." },
+    { question: "Division of work means:", options: ["Specialisation", "Combining tasks", "Centralisation", "Delegation"], correct: 0, explanation: "Division of work leads to specialisation." },
+    { question: "Authority is:", options: ["Right to give orders", "Responsibility", "Accountability", "Delegation"], correct: 0, explanation: "Authority is the right to give orders." },
+    { question: "Delegation of authority means:", options: ["Transfer of authority to subordinates", "Retaining all authority", "Centralisation", "None"], correct: 0, explanation: "Delegation = transfer of authority." },
+    { question: "Advantage of decentralisation:", options: ["Faster decisions", "Uniformity", "Central control", "Burden on top management"], correct: 0, explanation: "Decentralisation enables faster decisions." },
+    { question: "Informal organisation arises from:", options: ["Social interactions", "Formal rules", "Management decisions", "Legal requirements"], correct: 0, explanation: "Informal organisation arises from social interactions." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch5-exam3.js ===== */
+window.class11BusinessCh5Exam3 = {
+  assertionReason: [
+    { assertion: "Organising is the second function of management.", reason: "It follows planning and arranges resources to implement plans.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Organising follows planning and arranges resources." },
+    { assertion: "Delegation of authority is essential for effective management.", reason: "It reduces the workload of managers and develops subordinates.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Delegation reduces workload and develops subordinates." },
+    { assertion: "Accountability cannot be delegated.", reason: "The manager remains answerable for the tasks assigned to subordinates.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Accountability stays with the manager." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch5-exam4.js ===== */
+window.class11BusinessCh5Exam4 = {
+  shortAnswers: [
+    { question: "Define organising.", answer: "Organising is the process of identifying and grouping activities, delegating authority, and establishing relationships for goal achievement." },
+    { question: "Name the types of organisational structures.", answer: "Functional structure and divisional structure." },
+    { question: "What is delegation of authority?", answer: "Delegation is the transfer of authority and responsibility to subordinates." }
+  ],
+  longAnswers: [
+    { question: "Explain the importance of organising.", answer: "Importance of organising:\n1. Specialisation.\n2. Clarity in working relationships.\n3. Optimum utilisation of resources.\n4. Adaptation to change.\n5. Effective administration.\n6. Development of personnel.\n7. Expansion and growth.", markingPoints: ["Lists at least five points", "Explains each briefly", "Mentions specialisation and clarity", "Mentions optimum utilisation and growth"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch5-mock.js ===== */
+window.class11BusinessCh5Mock = {
+  title: "Mock Test — Organising",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Organising is the process of:", options: ["Arranging resources", "Controlling", "Planning", "Motivating"], correct: 0, explanation: "Organising arranges resources." },
+    { question: "Which is an organisational structure?", options: ["Functional structure", "Marketing structure", "Financial structure", "None"], correct: 0, explanation: "Functional structure is an organisational structure." },
+    { question: "Division of work means:", options: ["Specialisation", "Combining tasks", "Centralisation", "Delegation"], correct: 0, explanation: "Division of work leads to specialisation." },
+    { question: "Authority is:", options: ["Right to give orders", "Responsibility", "Accountability", "Delegation"], correct: 0, explanation: "Authority is the right to give orders." },
+    { question: "Delegation of authority means:", options: ["Transfer of authority to subordinates", "Retaining all authority", "Centralisation", "None"], correct: 0, explanation: "Delegation = transfer of authority." },
+    { question: "Advantage of decentralisation:", options: ["Faster decisions", "Uniformity", "Central control", "Burden on top management"], correct: 0, explanation: "Decentralisation enables faster decisions." },
+    { question: "Informal organisation arises from:", options: ["Social interactions", "Formal rules", "Management decisions", "Legal requirements"], correct: 0, explanation: "Informal organisation arises from social interactions." },
+    { question: "Which is not an element of delegation?", options: ["Authority", "Responsibility", "Accountability", "Centralisation"], correct: 3, explanation: "Centralisation is not an element of delegation." },
+    { question: "Divisional structure is based on:", options: ["Products or territories", "Functions", "Hierarchy", "Informal groups"], correct: 0, explanation: "Divisional structure is based on products or territories." },
+    { question: "Centralisation means:", options: ["Authority concentrated at top", "Authority dispersed", "Delegation", "Decentralisation"], correct: 0, explanation: "Centralisation = authority at top." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch5.js ===== */
+window.class11BusinessCh5 = {
+  chapter: "Organising",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Organising, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Organising is the process of:", options: ["Arranging resources", "Controlling", "Planning", "Motivating"], correct: 0, explanation: "Organising is arranging resources to achieve goals." },
+      { question: "Which of the following is an organisational structure?", options: ["Functional structure", "Marketing structure", "Financial structure", "None"], correct: 0, explanation: "Functional structure is an organisational structure." },
+      { question: "Division of work means:", options: ["Specialisation", "Combining tasks", "Centralisation", "Delegation"], correct: 0, explanation: "Division of work leads to specialisation." },
+      { question: "Authority is:", options: ["Right to give orders", "Responsibility", "Accountability", "Delegation"], correct: 0, explanation: "Authority is the right to give orders and get things done." },
+      { question: "Delegation of authority means:", options: ["Transfer of authority to subordinates", "Retaining all authority", "Centralisation", "None"], correct: 0, explanation: "Delegation transfers authority to subordinates." }
+    ],
+    refreshers: [
+      { title: "Meaning and Importance of Organising", content: "Organising is the process of identifying and grouping activities, defining authority and responsibility, and establishing relationships for goal achievement.\nImportance:\n• Specialisation.\n• Clarity in working relationships.\n• Optimum utilisation of resources.\n• Adaptation to change.\n• Effective administration.\n• Development of personnel.\n• Expansion and growth." },
+      { title: "Organisational Structure", content: "Types:\n1. Functional structure: departments based on functions (production, marketing, finance).\n2. Divisional structure: divisions based on products or territories.\n3. Formal organisation: deliberately designed structure.\n4. Informal organisation: arises from social interactions." },
+      { title: "Delegation and Decentralisation", content: "Delegation: transfer of authority and responsibility to subordinates.\n• Elements: authority, responsibility, accountability.\n• Authority: right to give orders.\n• Responsibility: obligation to perform.\n• Accountability: answerability for results.\nDecentralisation: dispersal of decision-making authority to lower levels.\n• Centralisation: concentration of authority at top." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Importance of Organising", content: "Organising is the process of identifying and grouping activities, assigning tasks, delegating authority, and establishing relationships.\nImportance:\n• Specialisation and division of work.\n• Clarity in working relationships.\n• Optimum utilisation of resources.\n• Adaptation to change.\n• Effective administration.\n• Development of personnel.\n• Expansion and growth." },
+    { title: "Organisational Structure: Functional vs Divisional", content: "Functional structure:\n• Departments based on functions (production, marketing, finance, HR).\n• Suitable for single-product organisations.\n• Advantages: specialisation, coordination within functions.\n• Disadvantages: departmental conflicts, slow decision-making.\nDivisional structure:\n• Divisions based on products or territories.\n• Suitable for multi-product organisations.\n• Advantages: product focus, accountability.\n• Disadvantages: duplication of resources." },
+    { title: "Formal and Informal Organisation", content: "Formal organisation:\n• Deliberately designed structure.\n• Defined authority and responsibility.\n• Focus on goals.\n• Advantages: clarity, stability, coordination.\nInformal organisation:\n• Arises from social interactions.\n• No fixed rules.\n• Advantages: fast communication, social support.\n• Disadvantages: rumours, conflicts." },
+    { title: "Delegation of Authority", content: "Delegation is the transfer of authority to subordinates.\nElements:\n1. Authority: right to give orders.\n2. Responsibility: obligation to perform.\n3. Accountability: answerability for results.\nImportance:\n• Reduces workload of managers.\n• Develops subordinates.\n• Improves efficiency.\n• Facilitates growth." },
+    { title: "Centralisation and Decentralisation", content: "Centralisation:\n• Authority concentrated at top levels.\n• Faster decisions for the whole organisation.\n• Advantages: uniformity, control.\n• Disadvantages: burden on top management.\nDecentralisation:\n• Authority dispersed to lower levels.\n• Advantages: faster decisions, development of managers, initiative.\n• Disadvantages: coordination challenges." }
+  ],
+  examples: [
+    { title: "Example 1: Identify structure", steps: ["A company divides departments into production, marketing, and finance. Which structure?", "Answer: Functional structure."], answer: "Functional structure.", why: "Departments are based on functions." },
+    { title: "Example 2: Divisional structure", steps: ["A company creates divisions for each product line. Which structure?", "Answer: Divisional structure."], answer: "Divisional structure.", why: "Divisions are based on products." },
+    { title: "Example 3: Delegation elements", steps: ["Name the three elements of delegation.", "Authority, responsibility, accountability."], answer: "Authority, responsibility, accountability.", why: "These are the three elements of delegation." },
+    { title: "Example 4: Centralisation", steps: ["All decisions are made by top management. Is this centralisation or decentralisation?", "Answer: Centralisation."], answer: "Centralisation.", why: "Authority is concentrated at the top." },
+    { title: "Example 5: Informal organisation", steps: ["Employees form a social group that shares information quickly. Is this formal or informal?", "Answer: Informal organisation."], answer: "Informal organisation.", why: "Informal organisation arises from social interactions." },
+    { title: "Example 6: Responsibility vs accountability", steps: ["Differentiate responsibility and accountability.", "Responsibility: obligation to perform a task.", "Accountability: answerability for the outcome."], answer: "Responsibility is the obligation; accountability is answerability.", why: "Responsibility can be delegated; accountability cannot." }
+  ],
+  practice: [
+    { question: "Organising is the process of:", options: ["Arranging resources", "Controlling", "Planning", "Motivating"], answer: 0, diagnosis: ["Correct! Organising arranges resources.", "Controlling is monitoring.", "Planning is deciding in advance.", "Motivating is directing."], improveHint: "Organising = arranging resources." },
+    { question: "Which is an organisational structure?", options: ["Functional structure", "Marketing structure", "Financial structure", "None"], answer: 0, diagnosis: ["Correct! Functional structure is an organisational structure.", "Marketing is a function.", "Finance is a function.", "Functional structure exists."], improveHint: "Functional structure is an organisational structure." },
+    { question: "Division of work means:", options: ["Specialisation", "Combining tasks", "Centralisation", "Delegation"], answer: 0, diagnosis: ["Correct! Division of work leads to specialisation.", "Opposite of division.", "Centralisation is about authority.", "Delegation is transfer of authority."], improveHint: "Division of work leads to specialisation." },
+    { question: "Authority is:", options: ["Right to give orders", "Responsibility", "Accountability", "Delegation"], answer: 0, diagnosis: ["Correct! Authority is the right to give orders.", "Responsibility is obligation.", "Accountability is answerability.", "Delegation is transfer."], improveHint: "Authority = right to give orders." },
+    { question: "Delegation of authority means:", options: ["Transfer of authority to subordinates", "Retaining all authority", "Centralisation", "None"], answer: 0, diagnosis: ["Correct! Transfer of authority to subordinates.", "That's centralisation.", "Delegation is opposite of centralisation.", "Delegation exists."], improveHint: "Delegation = transfer of authority." },
+    { question: "Which is an advantage of decentralisation?", options: ["Faster decisions", "Uniformity", "Central control", "Burden on top management"], answer: 0, diagnosis: ["Correct! Decentralisation enables faster decisions.", "Uniformity is a centralisation advantage.", "Central control is centralisation.", "Burden is a centralisation disadvantage."], improveHint: "Decentralisation → faster decisions." }
+  ],
+  revision: [
+    "Organising: identifying and grouping activities, delegating authority, establishing relationships.",
+    "Importance: specialisation, clarity, optimum utilisation, adaptation, effective administration.",
+    "Functional structure: departments by function; divisional structure: by product/territory.",
+    "Formal organisation: deliberately designed; informal organisation: arises from social interactions.",
+    "Delegation: authority, responsibility, accountability.",
+    "Centralisation: authority at top; decentralisation: authority dispersed.",
+    "Authority = right to give orders; responsibility = obligation; accountability = answerability.",
+    "Responsibility can be delegated; accountability cannot."
+  ]
+};
+
+
+/* ===== data/class11/business-ch6-exam.js ===== */
+window.class11BusinessCh6Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Staffing is:", options: ["Filling positions in the organisation", "Controlling", "Planning", "Marketing"], correct: 0, explanation: "Staffing fills positions." },
+    { question: "First step in staffing:", options: ["Estimating manpower requirements", "Recruitment", "Selection", "Training"], correct: 0, explanation: "Manpower estimation is first." },
+    { question: "Recruitment is:", options: ["Searching for prospective candidates", "Selecting candidates", "Training candidates", "Promoting candidates"], correct: 0, explanation: "Recruitment searches for candidates." },
+    { question: "Selection is:", options: ["Choosing the right candidate", "Searching for candidates", "Training", "Promotion"], correct: 0, explanation: "Selection chooses the right candidate." },
+    { question: "Training is:", options: ["Improving skills and knowledge", "Selecting candidates", "Recruiting candidates", "Promoting employees"], correct: 0, explanation: "Training improves skills and knowledge." },
+    { question: "Internal source of recruitment:", options: ["Promotion", "Advertisement", "Campus recruitment", "Consultants"], correct: 0, explanation: "Promotion is internal." },
+    { question: "External source of recruitment:", options: ["Advertisement", "Promotion", "Transfer", "Internal memo"], correct: 0, explanation: "Advertisement is external." },
+    { question: "Selection tests include:", options: ["Aptitude tests", "Promotion", "Transfer", "Retirement"], correct: 0, explanation: "Aptitude tests are part of selection tests." }
+  ],
+  assertionReason: [
+    { assertion: "Staffing is a continuous process.", reason: "Employees are recruited, trained, and developed continuously.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Staffing continues as employees are recruited and developed." },
+    { assertion: "Recruitment is a positive process.", reason: "It encourages prospective candidates to apply for jobs.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Recruitment attracts candidates, hence positive." },
+    { assertion: "Training is important for employees.", reason: "It improves skills, reduces errors, and increases job satisfaction.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Training improves performance and satisfaction." }
+  ],
+  shortAnswers: [
+    { question: "Define staffing.", answer: "Staffing is the process of filling positions in the organisation with competent people." },
+    { question: "Name the steps in the staffing process.", answer: "Manpower estimation, recruitment, selection, placement, training, appraisal, promotion, retirement." },
+    { question: "What is recruitment?", answer: "Recruitment is the process of searching for prospective candidates and encouraging them to apply." }
+  ],
+  longAnswers: [
+    { question: "Explain the staffing process.", answer: "Staffing process:\n1. Estimating manpower requirements.\n2. Recruitment.\n3. Selection.\n4. Placement and orientation.\n5. Training and development.\n6. Performance appraisal.\n7. Promotion, transfer, compensation.\n8. Retirement/retrenchment.", markingPoints: ["Lists all steps", "Explains each briefly", "Mentions manpower estimation first", "Mentions training and appraisal"] },
+    { question: "Differentiate between recruitment and selection.", answer: "Recruitment:\n• Positive process.\n• Searching for candidates.\n• Attracts applicants.\nSelection:\n• Negative process.\n• Choosing the right candidate.\n• Rejects unsuitable candidates.", markingPoints: ["Contrasts positive vs negative", "Searching vs choosing", "Attracts vs rejects", "Mentions process steps"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch6-exam2.js ===== */
+window.class11BusinessCh6Exam2 = {
+  mcqs: [
+    { question: "Staffing is:", options: ["Filling positions in the organisation", "Controlling", "Planning", "Marketing"], correct: 0, explanation: "Staffing fills positions." },
+    { question: "First step in staffing:", options: ["Estimating manpower requirements", "Recruitment", "Selection", "Training"], correct: 0, explanation: "Manpower estimation is first." },
+    { question: "Recruitment is:", options: ["Searching for prospective candidates", "Selecting candidates", "Training candidates", "Promoting candidates"], correct: 0, explanation: "Recruitment searches for candidates." },
+    { question: "Selection is:", options: ["Choosing the right candidate", "Searching for candidates", "Training", "Promotion"], correct: 0, explanation: "Selection chooses the right candidate." },
+    { question: "Training is:", options: ["Improving skills and knowledge", "Selecting candidates", "Recruiting candidates", "Promoting employees"], correct: 0, explanation: "Training improves skills and knowledge." },
+    { question: "Internal source of recruitment:", options: ["Promotion", "Advertisement", "Campus recruitment", "Consultants"], correct: 0, explanation: "Promotion is internal." },
+    { question: "External source of recruitment:", options: ["Advertisement", "Promotion", "Transfer", "Internal memo"], correct: 0, explanation: "Advertisement is external." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch6-exam3.js ===== */
+window.class11BusinessCh6Exam3 = {
+  assertionReason: [
+    { assertion: "Staffing is a continuous process.", reason: "Employees are recruited, trained, and developed continuously.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Staffing continues as employees are recruited and developed." },
+    { assertion: "Recruitment is a positive process.", reason: "It encourages prospective candidates to apply for jobs.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Recruitment attracts candidates, hence positive." },
+    { assertion: "Training is important for employees.", reason: "It improves skills, reduces errors, and increases job satisfaction.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Training improves performance and satisfaction." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch6-exam4.js ===== */
+window.class11BusinessCh6Exam4 = {
+  shortAnswers: [
+    { question: "Define staffing.", answer: "Staffing is the process of filling positions in the organisation with competent people." },
+    { question: "Name the steps in the staffing process.", answer: "Manpower estimation, recruitment, selection, placement, training, appraisal, promotion, retirement." },
+    { question: "What is recruitment?", answer: "Recruitment is the process of searching for prospective candidates and encouraging them to apply." }
+  ],
+  longAnswers: [
+    { question: "Explain the staffing process.", answer: "Staffing process:\n1. Estimating manpower requirements.\n2. Recruitment.\n3. Selection.\n4. Placement and orientation.\n5. Training and development.\n6. Performance appraisal.\n7. Promotion, transfer, compensation.\n8. Retirement/retrenchment.", markingPoints: ["Lists all steps", "Explains each briefly", "Mentions manpower estimation first", "Mentions training and appraisal"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch6-mock.js ===== */
+window.class11BusinessCh6Mock = {
+  title: "Mock Test — Staffing",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Staffing is:", options: ["Filling positions in the organisation", "Controlling", "Planning", "Marketing"], correct: 0, explanation: "Staffing fills positions." },
+    { question: "First step in staffing:", options: ["Estimating manpower requirements", "Recruitment", "Selection", "Training"], correct: 0, explanation: "Manpower estimation is first." },
+    { question: "Recruitment is:", options: ["Searching for prospective candidates", "Selecting candidates", "Training candidates", "Promoting candidates"], correct: 0, explanation: "Recruitment searches for candidates." },
+    { question: "Selection is:", options: ["Choosing the right candidate", "Searching for candidates", "Training", "Promotion"], correct: 0, explanation: "Selection chooses the right candidate." },
+    { question: "Training is:", options: ["Improving skills and knowledge", "Selecting candidates", "Recruiting candidates", "Promoting employees"], correct: 0, explanation: "Training improves skills and knowledge." },
+    { question: "Internal source of recruitment:", options: ["Promotion", "Advertisement", "Campus recruitment", "Consultants"], correct: 0, explanation: "Promotion is internal." },
+    { question: "External source of recruitment:", options: ["Advertisement", "Promotion", "Transfer", "Internal memo"], correct: 0, explanation: "Advertisement is external." },
+    { question: "Selection tests include:", options: ["Aptitude tests", "Promotion", "Transfer", "Retirement"], correct: 0, explanation: "Aptitude tests are part of selection tests." },
+    { question: "On-the-job training method:", options: ["Coaching", "Classroom lecture", "Case study", "Role play"], correct: 0, explanation: "Coaching is on-the-job training." },
+    { question: "Off-the-job training method:", options: ["Classroom lecture", "Coaching", "Job rotation", "Apprenticeship"], correct: 0, explanation: "Classroom lecture is off-the-job training." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch6.js ===== */
+window.class11BusinessCh6 = {
+  chapter: "Staffing",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Staffing, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Staffing is the process of:", options: ["Filling positions in the organisation", "Controlling", "Planning", "Marketing"], correct: 0, explanation: "Staffing is the process of filling positions with the right people." },
+      { question: "Which is the first step in the staffing process?", options: ["Estimating manpower requirements", "Recruitment", "Selection", "Training"], correct: 0, explanation: "Manpower estimation is the first step in staffing." },
+      { question: "Recruitment is:", options: ["Searching for prospective candidates", "Selecting candidates", "Training candidates", "Promoting candidates"], correct: 0, explanation: "Recruitment is searching for prospective candidates." },
+      { question: "Selection is:", options: ["Choosing the right candidate", "Searching for candidates", "Training", "Promotion"], correct: 0, explanation: "Selection is choosing the most suitable candidate." },
+      { question: "Training is:", options: ["Improving skills and knowledge", "Selecting candidates", "Recruiting candidates", "Promoting employees"], correct: 0, explanation: "Training improves employees' skills and knowledge." }
+    ],
+    refreshers: [
+      { title: "Meaning and Importance of Staffing", content: "Staffing is the process of filling positions in the organisation with competent people.\nImportance:\n• Better performance.\n• Job satisfaction.\n• Reduced turnover.\n• Building human capital.\n• Efficient utilisation of manpower." },
+      { title: "Staffing Process", content: "Steps:\n1. Estimating manpower requirements.\n2. Recruitment.\n3. Selection.\n4. Placement and orientation.\n5. Training and development.\n6. Performance appraisal.\n7. Promotion, transfer, compensation.\n8. Retirement/retrenchment." },
+      { title: "Recruitment vs Selection", content: "Recruitment: positive process — searching for candidates and encouraging them to apply.\nSources: internal (transfer, promotion) and external (advertisements, campus, consultants).\nSelection: negative process — rejecting unsuitable candidates.\nSteps: preliminary screening, selection tests, interviews, reference checks, medical examination, job offer, contract." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Importance of Staffing", content: "Staffing is the managerial function of filling positions in the organisational structure with competent people.\nImportance:\n• Better performance.\n• Job satisfaction.\n• Reduced turnover.\n• Building human capital.\n• Efficient utilisation of manpower.\n• Helps in coping with change." },
+    { title: "Staffing Process", content: "1. Estimating manpower requirements: determine the number and type of people needed.\n2. Recruitment: search for prospective candidates.\n3. Selection: choose the most suitable candidate.\n4. Placement and orientation: place the selected person in the right job and introduce them to the organisation.\n5. Training and development: improve skills and knowledge.\n6. Performance appraisal: evaluate performance.\n7. Promotion, transfer, compensation: career progression and rewards.\n8. Retirement/retrenchment: separations." },
+    { title: "Recruitment", content: "Recruitment is the process of searching for prospective employees and encouraging them to apply.\nSources:\n• Internal: transfer, promotion.\n• External: advertisements, campus recruitment, employment agencies, consultants, recommendations.\nPositive process: attracts candidates.\nRecruitment policy should be clear, fair, and consistent." },
+    { title: "Selection", content: "Selection is the process of choosing the most suitable candidate from among those recruited.\nSteps:\n1. Preliminary screening.\n2. Selection tests (aptitude, achievement, personality, intelligence).\n3. Employment interview.\n4. Reference checks.\n5. Medical examination.\n6. Job offer.\n7. Contract of employment.\nNegative process: rejects unsuitable candidates." },
+    { title: "Training and Development", content: "Training: improving skills for a specific job.\n• Methods: on-the-job (apprenticeship, coaching, job rotation) and off-the-job (classroom lectures, case study, role playing).\nDevelopment: overall growth of the employee.\nImportance:\n• Improves performance.\n• Reduces errors and accidents.\n• Increases job satisfaction and morale.\n• Prepares employees for higher responsibilities." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the staffing step", steps: ["A company searches for candidates through advertisements. Which step is this?", "Answer: Recruitment."], answer: "Recruitment.", why: "Recruitment is searching for prospective candidates." },
+    { title: "Example 2: Selection process", steps: ["Which step comes after the employment interview?", "Answer: Reference checks."], answer: "Reference checks.", why: "Reference checks follow the employment interview." },
+    { title: "Example 3: Training method", steps: ["A new employee learns by working under an experienced supervisor. Which method is this?", "Answer: On-the-job training (coaching)."], answer: "On-the-job training.", why: "Coaching is an on-the-job training method." },
+    { title: "Example 4: Internal vs external recruitment", steps: ["Promotion is an example of which source of recruitment?", "Answer: Internal source."], answer: "Internal source.", why: "Promotion is an internal source of recruitment." },
+    { title: "Example 5: Importance of staffing", steps: ["Why is staffing important?", "It ensures the right person in the right job, improving performance and job satisfaction."], answer: "Right person in the right job.", why: "Staffing ensures competent people fill positions." },
+    { title: "Example 6: Training vs development", steps: ["Differentiate training and development.", "Training: job-specific skills.", "Development: overall growth of the employee."], answer: "Training is job-specific; development is overall growth.", why: "Training focuses on current job; development on future roles." }
+  ],
+  practice: [
+    { question: "Staffing is the process of:", options: ["Filling positions in the organisation", "Controlling", "Planning", "Marketing"], answer: 0, diagnosis: ["Correct! Staffing fills positions.", "Controlling is monitoring.", "Planning is deciding in advance.", "Marketing is a business function."], improveHint: "Staffing = filling positions with competent people." },
+    { question: "First step in staffing process:", options: ["Estimating manpower requirements", "Recruitment", "Selection", "Training"], answer: 0, diagnosis: ["Correct! Manpower estimation is first.", "Recruitment is second.", "Selection is third.", "Training is later."], improveHint: "Staffing starts with estimating manpower requirements." },
+    { question: "Recruitment is:", options: ["Searching for prospective candidates", "Selecting candidates", "Training candidates", "Promoting candidates"], answer: 0, diagnosis: ["Correct! Recruitment searches for candidates.", "Selection chooses candidates.", "Training develops skills.", "Promotion is a career move."], improveHint: "Recruitment = searching for candidates." },
+    { question: "Selection is:", options: ["Choosing the right candidate", "Searching for candidates", "Training", "Promotion"], answer: 0, diagnosis: ["Correct! Selection chooses the right candidate.", "Recruitment searches.", "Training develops skills.", "Promotion is a career move."], improveHint: "Selection = choosing the right candidate." },
+    { question: "Training is:", options: ["Improving skills and knowledge", "Selecting candidates", "Recruiting candidates", "Promoting employees"], answer: 0, diagnosis: ["Correct! Training improves skills and knowledge.", "Selection chooses candidates.", "Recruitment searches for candidates.", "Promotion is a career move."], improveHint: "Training improves skills and knowledge." },
+    { question: "Which is an internal source of recruitment?", options: ["Promotion", "Advertisement", "Campus recruitment", "Consultants"], answer: 0, diagnosis: ["Correct! Promotion is internal.", "Advertisement is external.", "Campus recruitment is external.", "Consultants are external."], improveHint: "Promotion and transfer are internal sources." }
+  ],
+  revision: [
+    "Staffing: filling positions with competent people.",
+    "Importance: better performance, job satisfaction, reduced turnover, human capital.",
+    "Staffing process: manpower estimation → recruitment → selection → placement → training → appraisal → promotion → retirement.",
+    "Recruitment: positive process; internal (promotion, transfer) and external sources (ads, campus, consultants).",
+    "Selection: negative process; tests, interviews, reference checks, medical exam, job offer.",
+    "Training: job-specific skills; development: overall growth.",
+    "Training methods: on-the-job and off-the-job.",
+    "Training improves performance, reduces errors, increases morale."
+  ]
+};
+
+
+/* ===== data/class11/business-ch7-exam.js ===== */
+window.class11BusinessCh7Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Directing is:", options: ["Instructing, guiding, and supervising employees", "Planning", "Organising", "Controlling"], correct: 0, explanation: "Directing involves instructing and supervising." },
+    { question: "Element of directing:", options: ["Supervision", "Planning", "Organising", "Budgeting"], correct: 0, explanation: "Supervision is an element of directing." },
+    { question: "Motivation is:", options: ["Inspiring employees to work towards goals", "Controlling", "Planning", "Organising"], correct: 0, explanation: "Motivation inspires employees." },
+    { question: "Leadership is:", options: ["Influencing people to achieve goals", "Controlling", "Planning", "Staffing"], correct: 0, explanation: "Leadership influences people." },
+    { question: "Communication is:", options: ["Exchange of information", "Controlling", "Planning", "Organising"], correct: 0, explanation: "Communication is the exchange of information." },
+    { question: "Highest need in Maslow's hierarchy:", options: ["Self-actualisation", "Esteem", "Social", "Safety"], correct: 0, explanation: "Self-actualisation is the highest need." },
+    { question: "Democratic leadership means:", options: ["Leader consults employees", "Leader makes all decisions", "Leader gives full freedom", "Leader is absent"], correct: 0, explanation: "Democratic leaders consult employees." },
+    { question: "Autocratic leadership means:", options: ["Leader makes all decisions", "Leader consults employees", "Leader gives full freedom", "Leader delegates all"], correct: 0, explanation: "Autocratic leaders make all decisions." }
+  ],
+  assertionReason: [
+    { assertion: "Directing initiates action.", reason: "It instructs and guides employees to start working towards goals.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Directing instructs and guides employees to take action." },
+    { assertion: "Motivation is essential for performance.", reason: "Motivated employees work harder and more efficiently.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Motivated employees perform better." },
+    { assertion: "Communication is essential for directing.", reason: "It helps in conveying instructions and receiving feedback.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Communication conveys instructions and feedback." }
+  ],
+  shortAnswers: [
+    { question: "Define directing.", answer: "Directing is the function of instructing, guiding, and supervising employees to achieve organisational goals." },
+    { question: "Name the elements of directing.", answer: "Supervision, motivation, leadership, communication." },
+    { question: "What is motivation?", answer: "Motivation is the process of inspiring employees to work towards organisational goals." }
+  ],
+  longAnswers: [
+    { question: "Explain the elements of directing.", answer: "Elements of directing:\n1. Supervision: overseeing subordinates' work.\n2. Motivation: inspiring employees to work towards goals.\n3. Leadership: influencing people to achieve goals.\n4. Communication: exchange of information.", markingPoints: ["Lists all four elements", "Explains each briefly", "Mentions supervision and motivation", "Mentions leadership and communication"] },
+    { question: "Explain Maslow's hierarchy of needs.", answer: "Maslow's hierarchy of needs:\n1. Physiological needs: food, water, shelter.\n2. Safety needs: job security, protection.\n3. Social needs: belonging, friendship.\n4. Esteem needs: recognition, respect.\n5. Self-actualisation: achieving one's potential.", markingPoints: ["Lists all five levels", "Explains each briefly", "Mentions physiological at the bottom", "Mentions self-actualisation at the top"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch7-exam2.js ===== */
+window.class11BusinessCh7Exam2 = {
+  mcqs: [
+    { question: "Directing is:", options: ["Instructing, guiding, and supervising employees", "Planning", "Organising", "Controlling"], correct: 0, explanation: "Directing involves instructing and supervising." },
+    { question: "Element of directing:", options: ["Supervision", "Planning", "Organising", "Budgeting"], correct: 0, explanation: "Supervision is an element of directing." },
+    { question: "Motivation is:", options: ["Inspiring employees to work towards goals", "Controlling", "Planning", "Organising"], correct: 0, explanation: "Motivation inspires employees." },
+    { question: "Leadership is:", options: ["Influencing people to achieve goals", "Controlling", "Planning", "Staffing"], correct: 0, explanation: "Leadership influences people." },
+    { question: "Communication is:", options: ["Exchange of information", "Controlling", "Planning", "Organising"], correct: 0, explanation: "Communication is the exchange of information." },
+    { question: "Highest need in Maslow's hierarchy:", options: ["Self-actualisation", "Esteem", "Social", "Safety"], correct: 0, explanation: "Self-actualisation is the highest need." },
+    { question: "Democratic leadership means:", options: ["Leader consults employees", "Leader makes all decisions", "Leader gives full freedom", "Leader is absent"], correct: 0, explanation: "Democratic leaders consult employees." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch7-exam3.js ===== */
+window.class11BusinessCh7Exam3 = {
+  assertionReason: [
+    { assertion: "Directing initiates action.", reason: "It instructs and guides employees to start working towards goals.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Directing instructs and guides employees to take action." },
+    { assertion: "Motivation is essential for performance.", reason: "Motivated employees work harder and more efficiently.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Motivated employees perform better." },
+    { assertion: "Communication is essential for directing.", reason: "It helps in conveying instructions and receiving feedback.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Communication conveys instructions and feedback." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch7-exam4.js ===== */
+window.class11BusinessCh7Exam4 = {
+  shortAnswers: [
+    { question: "Define directing.", answer: "Directing is the function of instructing, guiding, and supervising employees to achieve organisational goals." },
+    { question: "Name the elements of directing.", answer: "Supervision, motivation, leadership, communication." },
+    { question: "What is motivation?", answer: "Motivation is the process of inspiring employees to work towards organisational goals." }
+  ],
+  longAnswers: [
+    { question: "Explain Maslow's hierarchy of needs.", answer: "Maslow's hierarchy of needs:\n1. Physiological needs: food, water, shelter.\n2. Safety needs: job security, protection.\n3. Social needs: belonging, friendship.\n4. Esteem needs: recognition, respect.\n5. Self-actualisation: achieving one's potential.", markingPoints: ["Lists all five levels", "Explains each briefly", "Mentions physiological at the bottom", "Mentions self-actualisation at the top"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch7-mock.js ===== */
+window.class11BusinessCh7Mock = {
+  title: "Mock Test — Directing",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Directing is:", options: ["Instructing, guiding, and supervising employees", "Planning", "Organising", "Controlling"], correct: 0, explanation: "Directing involves instructing and supervising." },
+    { question: "Element of directing:", options: ["Supervision", "Planning", "Organising", "Budgeting"], correct: 0, explanation: "Supervision is an element of directing." },
+    { question: "Motivation is:", options: ["Inspiring employees to work towards goals", "Controlling", "Planning", "Organising"], correct: 0, explanation: "Motivation inspires employees." },
+    { question: "Leadership is:", options: ["Influencing people to achieve goals", "Controlling", "Planning", "Staffing"], correct: 0, explanation: "Leadership influences people." },
+    { question: "Communication is:", options: ["Exchange of information", "Controlling", "Planning", "Organising"], correct: 0, explanation: "Communication is the exchange of information." },
+    { question: "Highest need in Maslow's hierarchy:", options: ["Self-actualisation", "Esteem", "Social", "Safety"], correct: 0, explanation: "Self-actualisation is the highest need." },
+    { question: "Democratic leadership means:", options: ["Leader consults employees", "Leader makes all decisions", "Leader gives full freedom", "Leader is absent"], correct: 0, explanation: "Democratic leaders consult employees." },
+    { question: "Autocratic leadership means:", options: ["Leader makes all decisions", "Leader consults employees", "Leader gives full freedom", "Leader delegates all"], correct: 0, explanation: "Autocratic leaders make all decisions." },
+    { question: "Laissez-faire leadership means:", options: ["Leader gives full freedom", "Leader makes all decisions", "Leader consults employees", "Leader controls everything"], correct: 0, explanation: "Laissez-faire leaders give full freedom." },
+    { question: "Communication process includes:", options: ["Sender, message, channel, receiver, feedback", "Only sender", "Only receiver", "No feedback"], correct: 0, explanation: "Communication includes sender, message, channel, receiver, feedback." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch7.js ===== */
+window.class11BusinessCh7 = {
+  chapter: "Directing",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Directing, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Directing is the function of:", options: ["Instructing, guiding, and supervising employees", "Planning", "Organising", "Controlling"], correct: 0, explanation: "Directing involves instructing, guiding, and supervising employees." },
+      { question: "Which of the following is an element of directing?", options: ["Supervision", "Planning", "Organising", "Budgeting"], correct: 0, explanation: "Supervision is an element of directing." },
+      { question: "Motivation is:", options: ["Inspiring employees to work towards goals", "Controlling", "Planning", "Organising"], correct: 0, explanation: "Motivation inspires employees to work towards organisational goals." },
+      { question: "Leadership is:", options: ["Influencing people to achieve goals", "Controlling", "Planning", "Staffing"], correct: 0, explanation: "Leadership is the ability to influence people to achieve goals." },
+      { question: "Communication is:", options: ["Exchange of information", "Controlling", "Planning", "Organising"], correct: 0, explanation: "Communication is the exchange of information between people." }
+    ],
+    refreshers: [
+      { title: "Meaning and Features of Directing", content: "Directing is the function of instructing, guiding, and supervising employees to achieve organisational goals.\nFeatures:\n• Initiates action.\n• Continuous process.\n• Pervasive.\n• Human-oriented.\n• Flows from top to bottom." },
+      { title: "Elements of Directing", content: "1. Supervision: overseeing subordinates' work.\n2. Motivation: inspiring employees to work towards goals.\n3. Leadership: influencing people to achieve goals.\n4. Communication: exchange of information.\nEach element is essential for effective directing." },
+      { title: "Motivation and Leadership", content: "Motivation: process of inspiring employees to work towards organisational goals.\n• Maslow's hierarchy of needs: physiological, safety, social, esteem, self-actualisation.\nLeadership: ability to influence people to achieve goals.\n• Styles: autocratic, democratic, laissez-faire.\n• Qualities: integrity, empathy, communication, decisiveness." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Features of Directing", content: "Directing is the managerial function of instructing, guiding, and supervising employees to achieve organisational goals.\nFeatures:\n• Initiates action.\n• Continuous process.\n• Pervasive: applies to all levels.\n• Human-oriented.\n• Flows from top to bottom.\n• Integrates individual and organisational goals." },
+    { title: "Elements of Directing", content: "1. Supervision: overseeing subordinates' work and ensuring tasks are performed correctly.\n2. Motivation: inspiring employees to work towards organisational goals.\n3. Leadership: influencing people to achieve goals.\n4. Communication: exchange of information between individuals and groups.\nAll four elements are interrelated." },
+    { title: "Motivation", content: "Motivation is the process of inspiring employees to work towards organisational goals.\nMaslow's hierarchy of needs:\n1. Physiological needs.\n2. Safety needs.\n3. Social needs.\n4. Esteem needs.\n5. Self-actualisation needs.\nFinancial incentives: pay, bonus, profit sharing.\nNon-financial incentives: recognition, job security, participation." },
+    { title: "Leadership", content: "Leadership is the ability to influence people to achieve organisational goals.\nStyles:\n1. Autocratic: leader makes all decisions.\n2. Democratic: leader consults employees.\n3. Laissez-faire: leader gives full freedom.\nQualities: integrity, empathy, communication, decisiveness, initiative.\nImportance: guides, motivates, and builds team spirit." },
+    { title: "Communication", content: "Communication is the exchange of information between individuals and groups.\nProcess: sender → message → encoding → channel → receiver → decoding → feedback.\nTypes:\n• Formal and informal.\n• Verbal and non-verbal.\n• Upward, downward, horizontal.\nBarriers: physical, semantic, psychological, organisational.\nImportance: coordination, decision-making, motivation." }
+  ],
+  examples: [
+    { title: "Example 1: Identify element of directing", steps: ["A manager oversees the work of subordinates. Which element is this?", "Answer: Supervision."], answer: "Supervision.", why: "Supervision involves overseeing subordinates' work." },
+    { title: "Example 2: Motivation", steps: ["An employee is inspired by a bonus to work harder. Which element is this?", "Answer: Motivation."], answer: "Motivation.", why: "Motivation inspires employees to work towards goals." },
+    { title: "Example 3: Leadership style", steps: ["A leader consults employees before making decisions. Which style is this?", "Answer: Democratic leadership."], answer: "Democratic leadership.", why: "Democratic leaders consult employees." },
+    { title: "Example 4: Communication", steps: ["A manager sends a message to employees and receives feedback. Which element is this?", "Answer: Communication."], answer: "Communication.", why: "Communication is the exchange of information." },
+    { title: "Example 5: Maslow's hierarchy", steps: ["Which need is at the top of Maslow's hierarchy?", "Answer: Self-actualisation."], answer: "Self-actualisation.", why: "Self-actualisation is the highest level in Maslow's hierarchy." },
+    { title: "Example 6: Importance of directing", steps: ["Why is directing important?", "It initiates action, guides employees, and ensures coordination."], answer: "Directing initiates action and guides employees.", why: "Directing is essential for achieving organisational goals." }
+  ],
+  practice: [
+    { question: "Directing is the function of:", options: ["Instructing, guiding, and supervising employees", "Planning", "Organising", "Controlling"], answer: 0, diagnosis: ["Correct! Directing involves instructing and supervising.", "Planning is deciding in advance.", "Organising is arranging resources.", "Controlling is monitoring."], improveHint: "Directing = instructing, guiding, supervising." },
+    { question: "Which is an element of directing?", options: ["Supervision", "Planning", "Organising", "Budgeting"], answer: 0, diagnosis: ["Correct! Supervision is an element of directing.", "Planning is a separate function.", "Organising is a separate function.", "Budgeting is part of planning."], improveHint: "Elements of directing: supervision, motivation, leadership, communication." },
+    { question: "Motivation is:", options: ["Inspiring employees to work towards goals", "Controlling", "Planning", "Organising"], answer: 0, diagnosis: ["Correct! Motivation inspires employees.", "Controlling is monitoring.", "Planning is deciding in advance.", "Organising is arranging resources."], improveHint: "Motivation = inspiring employees." },
+    { question: "Leadership is:", options: ["Influencing people to achieve goals", "Controlling", "Planning", "Staffing"], answer: 0, diagnosis: ["Correct! Leadership influences people.", "Controlling is monitoring.", "Planning is deciding in advance.", "Staffing is filling positions."], improveHint: "Leadership = influencing people." },
+    { question: "Communication is:", options: ["Exchange of information", "Controlling", "Planning", "Organising"], answer: 0, diagnosis: ["Correct! Communication is the exchange of information.", "Controlling is monitoring.", "Planning is deciding in advance.", "Organising is arranging resources."], improveHint: "Communication = exchange of information." },
+    { question: "Which is the highest need in Maslow's hierarchy?", options: ["Self-actualisation", "Esteem", "Social", "Safety"], answer: 0, diagnosis: ["Correct! Self-actualisation is the highest need.", "Esteem is below self-actualisation.", "Social is below esteem.", "Safety is below social."], improveHint: "Self-actualisation is the top need." }
+  ],
+  revision: [
+    "Directing: instructing, guiding, supervising employees to achieve goals.",
+    "Features: initiates action, continuous, pervasive, human-oriented.",
+    "Elements: supervision, motivation, leadership, communication.",
+    "Motivation: inspiring employees; Maslow's hierarchy — physiological, safety, social, esteem, self-actualisation.",
+    "Leadership: influencing people; styles — autocratic, democratic, laissez-faire.",
+    "Communication: exchange of information; formal/informal, verbal/non-verbal.",
+    "Importance: initiates action, guides employees, ensures coordination.",
+    "Maslow's hierarchy: self-actualisation at the top."
+  ]
+};
+
+
+/* ===== data/class11/business-ch8-exam.js ===== */
+window.class11BusinessCh8Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Controlling is:", options: ["Monitoring performance against standards", "Planning", "Organising", "Staffing"], correct: 0, explanation: "Controlling monitors performance." },
+    { question: "First step in controlling:", options: ["Setting performance standards", "Measuring performance", "Comparing performance", "Taking corrective action"], correct: 0, explanation: "Setting standards is first." },
+    { question: "Controlling is:", options: ["Both forward-looking and backward-looking", "Only backward-looking", "Only forward-looking", "Neither"], correct: 0, explanation: "Both forward- and backward-looking." },
+    { question: "Limitation of controlling:", options: ["Difficulty in setting quantitative standards", "Provides direction", "Facilitates coordination", "Improves performance"], correct: 0, explanation: "Difficulty in setting standards is a limitation." },
+    { question: "Management by Exception means:", options: ["Focusing on significant deviations", "Ignoring all deviations", "Controlling everything", "No control"], correct: 0, explanation: "Focuses on significant deviations." },
+    { question: "Controlling helps in:", options: ["Achieving goals", "Ignoring deviations", "Avoiding planning", "Reducing coordination"], correct: 0, explanation: "Controlling helps achieve goals." },
+    { question: "Controlling is a:", options: ["Continuous process", "One-time process", "Static process", "Random process"], correct: 0, explanation: "Controlling is a continuous process." },
+    { question: "Controlling is pervasive, meaning:", options: ["Applies to all levels", "Applies only to top management", "Applies only to production", "Applies to none"], correct: 0, explanation: "Pervasive means applies to all levels." }
+  ],
+  assertionReason: [
+    { assertion: "Controlling is both forward-looking and backward-looking.", reason: "It reviews past performance and plans for future improvements.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Reviews past and plans future, so both." },
+    { assertion: "Controlling is the essence of management.", reason: "It integrates all functions and ensures goals are achieved.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "It integrates all functions." },
+    { assertion: "Management by Exception saves time and effort.", reason: "It focuses only on significant deviations.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Focusing on significant deviations saves time." }
+  ],
+  shortAnswers: [
+    { question: "Define controlling.", answer: "Controlling is the process of monitoring performance, comparing it with standards, and taking corrective action." },
+    { question: "Name the steps in the controlling process.", answer: "Setting standards, measuring performance, comparing performance, analysing deviations, taking corrective action." },
+    { question: "What is Management by Exception?", answer: "Management by Exception is a technique of control that focuses on significant deviations from standards." }
+  ],
+  longAnswers: [
+    { question: "Explain the controlling process.", answer: "Controlling process:\n1. Setting performance standards.\n2. Measuring actual performance.\n3. Comparing actual performance with standards.\n4. Analysing deviations.\n5. Taking corrective action.", markingPoints: ["Lists all five steps", "Explains each briefly", "Mentions setting standards first", "Mentions corrective action last"] },
+    { question: "Explain the importance of controlling.", answer: "Importance of controlling:\n1. Helps in achieving goals.\n2. Improves performance.\n3. Facilitates coordination.\n4. Ensures discipline.\n5. Helps in decision-making.\n6. Provides feedback for planning.", markingPoints: ["Lists at least five points", "Explains each briefly", "Mentions goal achievement", "Mentions feedback for planning"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch8-exam2.js ===== */
+window.class11BusinessCh8Exam2 = {
+  mcqs: [
+    { question: "Controlling is:", options: ["Monitoring performance against standards", "Planning", "Organising", "Staffing"], correct: 0, explanation: "Controlling monitors performance." },
+    { question: "First step in controlling:", options: ["Setting performance standards", "Measuring performance", "Comparing performance", "Taking corrective action"], correct: 0, explanation: "Setting standards is first." },
+    { question: "Controlling is:", options: ["Both forward-looking and backward-looking", "Only backward-looking", "Only forward-looking", "Neither"], correct: 0, explanation: "Both forward- and backward-looking." },
+    { question: "Limitation of controlling:", options: ["Difficulty in setting quantitative standards", "Provides direction", "Facilitates coordination", "Improves performance"], correct: 0, explanation: "Difficulty in setting standards is a limitation." },
+    { question: "Management by Exception means:", options: ["Focusing on significant deviations", "Ignoring all deviations", "Controlling everything", "No control"], correct: 0, explanation: "Focuses on significant deviations." },
+    { question: "Controlling helps in:", options: ["Achieving goals", "Ignoring deviations", "Avoiding planning", "Reducing coordination"], correct: 0, explanation: "Controlling helps achieve goals." },
+    { question: "Controlling is a:", options: ["Continuous process", "One-time process", "Static process", "Random process"], correct: 0, explanation: "Controlling is a continuous process." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch8-exam3.js ===== */
+window.class11BusinessCh8Exam3 = {
+  assertionReason: [
+    { assertion: "Controlling is both forward-looking and backward-looking.", reason: "It reviews past performance and plans for future improvements.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Reviews past and plans future, so both." },
+    { assertion: "Controlling is the essence of management.", reason: "It integrates all functions and ensures goals are achieved.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "It integrates all functions." },
+    { assertion: "Management by Exception saves time and effort.", reason: "It focuses only on significant deviations.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Focusing on significant deviations saves time." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch8-exam4.js ===== */
+window.class11BusinessCh8Exam4 = {
+  shortAnswers: [
+    { question: "Define controlling.", answer: "Controlling is the process of monitoring performance, comparing it with standards, and taking corrective action." },
+    { question: "Name the steps in the controlling process.", answer: "Setting standards, measuring performance, comparing performance, analysing deviations, taking corrective action." },
+    { question: "What is Management by Exception?", answer: "Management by Exception is a technique of control that focuses on significant deviations from standards." }
+  ],
+  longAnswers: [
+    { question: "Explain the importance of controlling.", answer: "Importance of controlling:\n1. Helps in achieving goals.\n2. Improves performance.\n3. Facilitates coordination.\n4. Ensures discipline.\n5. Helps in decision-making.\n6. Provides feedback for planning.", markingPoints: ["Lists at least five points", "Explains each briefly", "Mentions goal achievement", "Mentions feedback for planning"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch8-mock.js ===== */
+window.class11BusinessCh8Mock = {
+  title: "Mock Test — Controlling",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Controlling is:", options: ["Monitoring performance against standards", "Planning", "Organising", "Staffing"], correct: 0, explanation: "Controlling monitors performance." },
+    { question: "First step in controlling:", options: ["Setting performance standards", "Measuring performance", "Comparing performance", "Taking corrective action"], correct: 0, explanation: "Setting standards is first." },
+    { question: "Controlling is:", options: ["Both forward-looking and backward-looking", "Only backward-looking", "Only forward-looking", "Neither"], correct: 0, explanation: "Both forward- and backward-looking." },
+    { question: "Limitation of controlling:", options: ["Difficulty in setting quantitative standards", "Provides direction", "Facilitates coordination", "Improves performance"], correct: 0, explanation: "Difficulty in setting standards is a limitation." },
+    { question: "Management by Exception means:", options: ["Focusing on significant deviations", "Ignoring all deviations", "Controlling everything", "No control"], correct: 0, explanation: "Focuses on significant deviations." },
+    { question: "Controlling helps in:", options: ["Achieving goals", "Ignoring deviations", "Avoiding planning", "Reducing coordination"], correct: 0, explanation: "Controlling helps achieve goals." },
+    { question: "Controlling is a:", options: ["Continuous process", "One-time process", "Static process", "Random process"], correct: 0, explanation: "Controlling is a continuous process." },
+    { question: "Controlling is pervasive, meaning:", options: ["Applies to all levels", "Applies only to top management", "Applies only to production", "Applies to none"], correct: 0, explanation: "Pervasive means applies to all levels." },
+    { question: "Which is an importance of controlling?", options: ["Facilitates coordination", "Difficulty in setting standards", "Resistance from employees", "Costly affair"], correct: 0, explanation: "Facilitates coordination is an importance." },
+    { question: "Controlling provides feedback for:", options: ["Planning", "Staffing", "Organising", "None"], correct: 0, explanation: "Controlling provides feedback for planning." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch8.js ===== */
+window.class11BusinessCh8 = {
+  chapter: "Controlling",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Controlling, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Controlling is:", options: ["Monitoring performance against standards", "Planning", "Organising", "Staffing"], correct: 0, explanation: "Controlling involves monitoring performance against standards and taking corrective action." },
+      { question: "Which is the first step in the controlling process?", options: ["Setting performance standards", "Measuring performance", "Comparing performance", "Taking corrective action"], correct: 0, explanation: "Setting performance standards is the first step in controlling." },
+      { question: "Controlling is:", options: ["Both forward-looking and backward-looking", "Only backward-looking", "Only forward-looking", "Neither"], correct: 0, explanation: "Controlling is both forward-looking and backward-looking." },
+      { question: "Which of the following is a limitation of controlling?", options: ["Difficulty in setting quantitative standards", "Provides direction", "Facilitates coordination", "Improves performance"], correct: 0, explanation: "Difficulty in setting quantitative standards is a limitation of controlling." },
+      { question: "Management by Exception means:", options: ["Focusing on significant deviations", "Ignoring all deviations", "Controlling everything", "No control"], correct: 0, explanation: "Management by Exception focuses on significant deviations." }
+    ],
+    refreshers: [
+      { title: "Meaning and Features of Controlling", content: "Controlling is the process of monitoring performance, comparing it with standards, and taking corrective action.\nFeatures:\n• Goal-oriented.\n• Continuous process.\n• Pervasive.\n• Both forward-looking and backward-looking.\n• Essence of management." },
+      { title: "Controlling Process", content: "Steps:\n1. Setting performance standards.\n2. Measuring actual performance.\n3. Comparing actual performance with standards.\n4. Analysing deviations.\n5. Taking corrective action.\nEach step is essential for effective control." },
+      { title: "Importance and Limitations of Controlling", content: "Importance:\n• Helps in achieving goals.\n• Improves performance.\n• Facilitates coordination.\n• Ensures discipline.\n• Helps in decision-making.\nLimitations:\n• Difficulty in setting quantitative standards.\n• Little control over external factors.\n• Resistance from employees.\n• Costly affair." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Features of Controlling", content: "Controlling is the process of monitoring performance, comparing it with standards, and taking corrective action.\nFeatures:\n• Goal-oriented.\n• Continuous process.\n• Pervasive: applies to all levels.\n• Both forward-looking and backward-looking.\n• Essence of management: integrates all functions.\n• Dynamic." },
+    { title: "Controlling Process", content: "1. Setting performance standards: define benchmarks.\n2. Measuring actual performance: collect data.\n3. Comparing actual performance with standards: identify deviations.\n4. Analysing deviations: determine causes.\n5. Taking corrective action: correct deviations.\nEach step is essential." },
+    { title: "Importance of Controlling", content: "• Helps in achieving goals.\n• Improves performance.\n• Facilitates coordination.\n• Ensures discipline.\n• Helps in decision-making.\n• Provides feedback for planning.\n• Ensures efficient use of resources." },
+    { title: "Limitations of Controlling", content: "• Difficulty in setting quantitative standards.\n• Little control over external factors.\n• Resistance from employees.\n• Costly affair.\n• Difficulty in measuring human behaviour.\n• Rigidity in plans." },
+    { title: "Management by Exception", content: "Management by Exception (MBE) is a technique of control that focuses on significant deviations from standards.\n• Only major deviations are brought to management's attention.\n• Saves time and effort.\n• Focuses on critical areas.\n• Helps in effective control." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the step", steps: ["A manager sets a target of 100 units per day. Which step of controlling is this?", "Answer: Setting performance standards."], answer: "Setting performance standards.", why: "Setting standards is the first step in controlling." },
+    { title: "Example 2: Comparing performance", steps: ["Actual production is 80 units against a target of 100 units. Which step is this?", "Answer: Comparing actual performance with standards."], answer: "Comparing performance with standards.", why: "Comparing identifies deviations." },
+    { title: "Example 3: Corrective action", steps: ["A manager trains workers to improve production after a shortfall. Which step is this?", "Answer: Taking corrective action."], answer: "Taking corrective action.", why: "Corrective action fixes deviations." },
+    { title: "Example 4: Management by Exception", steps: ["A manager focuses only on significant deviations. Which technique is this?", "Answer: Management by Exception."], answer: "Management by Exception.", why: "MBE focuses on significant deviations." },
+    { title: "Example 5: Importance of controlling", steps: ["Why is controlling important?", "It helps achieve goals, improves performance, and facilitates coordination."], answer: "Achieves goals and improves performance.", why: "Controlling ensures goals are met." },
+    { title: "Example 6: Limitation of controlling", steps: ["Why is controlling difficult in a dynamic environment?", "External factors are beyond the control of management."], answer: "External factors are uncontrollable.", why: "Little control over external factors is a limitation." }
+  ],
+  practice: [
+    { question: "Controlling is:", options: ["Monitoring performance against standards", "Planning", "Organising", "Staffing"], answer: 0, diagnosis: ["Correct! Controlling monitors performance.", "Planning is deciding in advance.", "Organising is arranging resources.", "Staffing is filling positions."], improveHint: "Controlling = monitoring performance against standards." },
+    { question: "First step in controlling:", options: ["Setting performance standards", "Measuring performance", "Comparing performance", "Taking corrective action"], answer: 0, diagnosis: ["Correct! Setting standards is first.", "Measuring is second.", "Comparing is third.", "Corrective action is last."], improveHint: "Controlling starts with setting standards." },
+    { question: "Controlling is:", options: ["Both forward-looking and backward-looking", "Only backward-looking", "Only forward-looking", "Neither"], answer: 0, diagnosis: ["Correct! It is both forward- and backward-looking.", "It is also forward-looking.", "It is also backward-looking.", "It is both."], improveHint: "Controlling is both forward- and backward-looking." },
+    { question: "Limitation of controlling:", options: ["Difficulty in setting quantitative standards", "Provides direction", "Facilitates coordination", "Improves performance"], answer: 0, diagnosis: ["Correct! Difficulty in setting standards is a limitation.", "That's an importance.", "That's an importance.", "That's an importance."], improveHint: "Difficulty in setting standards is a limitation." },
+    { question: "Management by Exception means:", options: ["Focusing on significant deviations", "Ignoring all deviations", "Controlling everything", "No control"], answer: 0, diagnosis: ["Correct! Focuses on significant deviations.", "It does not ignore deviations.", "It does not control everything.", "It is a control technique."], improveHint: "MBE focuses on significant deviations." },
+    { question: "Controlling helps in:", options: ["Achieving goals", "Ignoring deviations", "Avoiding planning", "Reducing coordination"], answer: 0, diagnosis: ["Correct! Controlling helps achieve goals.", "It identifies deviations.", "Planning is essential.", "Controlling facilitates coordination."], improveHint: "Controlling helps achieve organisational goals." }
+  ],
+  revision: [
+    "Controlling: monitoring performance, comparing with standards, taking corrective action.",
+    "Features: goal-oriented, continuous, pervasive, forward- and backward-looking.",
+    "Controlling process: setting standards → measuring → comparing → analysing → corrective action.",
+    "Importance: achieving goals, improving performance, coordination, discipline, feedback.",
+    "Limitations: difficulty in setting standards, external factors, employee resistance, cost.",
+    "Management by Exception: focus on significant deviations.",
+    "Controlling is both forward- and backward-looking.",
+    "Controlling ensures efficient use of resources."
+  ]
+};
+
+
+/* ===== data/class11/business-ch9-exam.js ===== */
+window.class11BusinessCh9Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Financial management deals with:", options: ["Procurement and effective utilisation of funds", "Marketing", "Production", "Staffing"], correct: 0, explanation: "Deals with funds." },
+    { question: "Primary objective:", options: ["Wealth maximisation", "Sales maximisation", "Profit maximisation", "Cost minimisation"], correct: 0, explanation: "Wealth maximisation is primary." },
+    { question: "Financial decision:", options: ["Investment decision", "Marketing decision", "Production decision", "Staffing decision"], correct: 0, explanation: "Investment decision is financial." },
+    { question: "Working capital:", options: ["Current assets minus current liabilities", "Fixed assets minus current liabilities", "Total assets minus total liabilities", "Current assets plus current liabilities"], correct: 0, explanation: "WC = CA − CL." },
+    { question: "Long-term finance:", options: ["Equity shares", "Trade credit", "Bank overdraft", "Commercial paper"], correct: 0, explanation: "Equity shares are long-term." },
+    { question: "Capital structure is mix of:", options: ["Debt and equity", "Assets and liabilities", "Income and expenses", "Cash and bank"], correct: 0, explanation: "Capital structure = debt + equity." },
+    { question: "Dividend decision involves:", options: ["Distribution of profits", "Buying assets", "Raising funds", "Hiring staff"], correct: 0, explanation: "Dividend decision involves profit distribution." },
+    { question: "Financial planning involves:", options: ["Estimating capital requirements", "Marketing", "Production", "Staffing"], correct: 0, explanation: "Financial planning estimates capital requirements." }
+  ],
+  assertionReason: [
+    { assertion: "Wealth maximisation is the primary objective of financial management.", reason: "It focuses on increasing the market value of the firm's shares.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Wealth maximisation increases share value." },
+    { assertion: "Working capital is required for day-to-day operations.", reason: "It finances current assets like inventory and debtors.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Working capital funds current assets." },
+    { assertion: "Capital structure is the mix of debt and equity.", reason: "It determines the firm's financial risk and cost of capital.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Debt-equity mix affects risk and cost." }
+  ],
+  shortAnswers: [
+    { question: "Define financial management.", answer: "Financial management is the process of planning, organising, directing, and controlling the financial activities of an organisation." },
+    { question: "Name the three financial decisions.", answer: "Investment decision, financing decision, dividend decision." },
+    { question: "What is working capital?", answer: "Working capital is the capital required for day-to-day operations, calculated as current assets minus current liabilities." }
+  ],
+  longAnswers: [
+    { question: "Explain the objectives of financial management.", answer: "Objectives of financial management:\n1. Wealth maximisation: increase market value of shares.\n2. Profit maximisation: increase profits.\n3. Maintaining liquidity.\n4. Proper utilisation of funds.\n5. Ensuring financial discipline.", markingPoints: ["Mentions wealth maximisation", "Mentions profit maximisation", "Mentions liquidity", "Mentions proper utilisation and discipline"] },
+    { question: "Explain the factors affecting working capital.", answer: "Factors affecting working capital:\n1. Nature of business.\n2. Scale of operations.\n3. Business cycle.\n4. Seasonal factors.\n5. Credit allowed.\n6. Credit availed.\n7. Operating cycle.", markingPoints: ["Lists at least five factors", "Explains each briefly", "Mentions nature of business and scale", "Mentions business cycle and credit"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch9-exam2.js ===== */
+window.class11BusinessCh9Exam2 = {
+  mcqs: [
+    { question: "Which is a factor affecting capital structure?", options: ["Tax rate", "Weather", "Location", "Colour"], correct: 0, explanation: "Tax rate affects capital structure." },
+    { question: "Working capital is required for:", options: ["Day-to-day operations", "Long-term investments", "Buying fixed assets", "Repaying long-term loans"], correct: 0, explanation: "Working capital is for day-to-day operations." },
+    { question: "Financial management deals with:", options: ["Procurement and effective utilisation of funds", "Marketing", "Production", "Staffing"], correct: 0, explanation: "Deals with funds." },
+    { question: "Primary objective:", options: ["Wealth maximisation", "Sales maximisation", "Profit maximisation", "Cost minimisation"], correct: 0, explanation: "Wealth maximisation is primary." },
+    { question: "Financial decision:", options: ["Investment decision", "Marketing decision", "Production decision", "Staffing decision"], correct: 0, explanation: "Investment decision is financial." },
+    { question: "Working capital:", options: ["Current assets minus current liabilities", "Fixed assets minus current liabilities", "Total assets minus total liabilities", "Current assets plus current liabilities"], correct: 0, explanation: "WC = CA − CL." },
+    { question: "Long-term finance:", options: ["Equity shares", "Trade credit", "Bank overdraft", "Commercial paper"], correct: 0, explanation: "Equity shares are long-term." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch9-exam3.js ===== */
+window.class11BusinessCh9Exam3 = {
+  assertionReason: [
+    { assertion: "Wealth maximisation is the primary objective of financial management.", reason: "It focuses on increasing the market value of the firm's shares.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Wealth maximisation increases share value." },
+    { assertion: "Working capital is required for day-to-day operations.", reason: "It finances current assets like inventory and debtors.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Working capital funds current assets." },
+    { assertion: "Capital structure is the mix of debt and equity.", reason: "It determines the firm's financial risk and cost of capital.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Debt-equity mix affects risk and cost." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch9-exam4.js ===== */
+window.class11BusinessCh9Exam4 = {
+  shortAnswers: [
+    { question: "Define financial management.", answer: "Financial management is the process of planning, organising, directing, and controlling the financial activities of an organisation." },
+    { question: "Name the three financial decisions.", answer: "Investment decision, financing decision, dividend decision." },
+    { question: "What is working capital?", answer: "Working capital is the capital required for day-to-day operations, calculated as current assets minus current liabilities." }
+  ],
+  longAnswers: [
+    { question: "Explain the objectives of financial management.", answer: "Objectives of financial management:\n1. Wealth maximisation: increase market value of shares.\n2. Profit maximisation: increase profits.\n3. Maintaining liquidity.\n4. Proper utilisation of funds.\n5. Ensuring financial discipline.", markingPoints: ["Mentions wealth maximisation", "Mentions profit maximisation", "Mentions liquidity", "Mentions proper utilisation and discipline"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch9-mock.js ===== */
+window.class11BusinessCh9Mock = {
+  title: "Mock Test — Financial Management",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Financial management deals with:", options: ["Procurement and effective utilisation of funds", "Marketing", "Production", "Staffing"], correct: 0, explanation: "Deals with funds." },
+    { question: "Primary objective:", options: ["Wealth maximisation", "Sales maximisation", "Profit maximisation", "Cost minimisation"], correct: 0, explanation: "Wealth maximisation is primary." },
+    { question: "Financial decision:", options: ["Investment decision", "Marketing decision", "Production decision", "Staffing decision"], correct: 0, explanation: "Investment decision is financial." },
+    { question: "Working capital:", options: ["Current assets minus current liabilities", "Fixed assets minus current liabilities", "Total assets minus total liabilities", "Current assets plus current liabilities"], correct: 0, explanation: "WC = CA − CL." },
+    { question: "Long-term finance:", options: ["Equity shares", "Trade credit", "Bank overdraft", "Commercial paper"], correct: 0, explanation: "Equity shares are long-term." },
+    { question: "Capital structure is mix of:", options: ["Debt and equity", "Assets and liabilities", "Income and expenses", "Cash and bank"], correct: 0, explanation: "Capital structure = debt + equity." },
+    { question: "Dividend decision involves:", options: ["Distribution of profits", "Buying assets", "Raising funds", "Hiring staff"], correct: 0, explanation: "Dividend decision involves profit distribution." },
+    { question: "Financial planning involves:", options: ["Estimating capital requirements", "Marketing", "Production", "Staffing"], correct: 0, explanation: "Financial planning estimates capital requirements." },
+    { question: "Which is a factor affecting capital structure?", options: ["Tax rate", "Weather", "Location", "Colour"], correct: 0, explanation: "Tax rate affects capital structure." },
+    { question: "Working capital is required for:", options: ["Day-to-day operations", "Long-term investments", "Buying fixed assets", "Repaying long-term loans"], correct: 0, explanation: "Working capital is for day-to-day operations." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch9.js ===== */
+window.class11BusinessCh9 = {
+  chapter: "Financial Management",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Financial Management, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Financial management deals with:", options: ["Procurement and effective utilisation of funds", "Marketing", "Production", "Staffing"], correct: 0, explanation: "Financial management deals with procurement and effective utilisation of funds." },
+      { question: "The primary objective of financial management is:", options: ["Wealth maximisation", "Sales maximisation", "Profit maximisation", "Cost minimisation"], correct: 0, explanation: "Wealth maximisation is the primary objective of financial management." },
+      { question: "Which is a financial decision?", options: ["Investment decision", "Marketing decision", "Production decision", "Staffing decision"], correct: 0, explanation: "Investment decision is a financial decision." },
+      { question: "Working capital is:", options: ["Current assets minus current liabilities", "Fixed assets minus current liabilities", "Total assets minus total liabilities", "Current assets plus current liabilities"], correct: 0, explanation: "Working capital = current assets − current liabilities." },
+      { question: "Which is a source of long-term finance?", options: ["Equity shares", "Trade credit", "Bank overdraft", "Commercial paper"], correct: 0, explanation: "Equity shares are a source of long-term finance." }
+    ],
+    refreshers: [
+      { title: "Meaning and Objectives of Financial Management", content: "Financial management is concerned with the procurement and effective utilisation of funds.\nObjectives:\n• Wealth maximisation (primary objective).\n• Profit maximisation.\n• Maintaining liquidity.\n• Proper utilisation of funds.\n• Ensuring financial discipline." },
+      { title: "Financial Decisions", content: "1. Investment decision: selecting assets (long-term and short-term).\n2. Financing decision: choosing sources of funds (debt vs equity).\n3. Dividend decision: deciding how much profit to distribute.\nEach decision affects the financial health of the organisation." },
+      { title: "Financial Planning and Capital Structure", content: "Financial planning: estimating capital requirements and determining sources of funds.\nCapital structure: mix of debt and equity.\n• Debt: borrowed funds, fixed interest.\n• Equity: owner's funds, dividends.\nOptimal capital structure minimises cost of capital and maximises value." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Objectives of Financial Management", content: "Financial management is the process of planning, organising, directing, and controlling the financial activities of an organisation.\nObjectives:\n• Wealth maximisation: increase the market value of shares.\n• Profit maximisation: increase profits.\n• Liquidity: maintain sufficient cash.\n• Proper utilisation of funds.\n• Financial discipline." },
+    { title: "Financial Decisions", content: "1. Investment decision: deciding which assets to invest in (long-term: machinery, buildings; short-term: inventory, debtors).\n2. Financing decision: deciding the mix of debt and equity.\n3. Dividend decision: deciding how much profit to distribute as dividends vs retain.\nEach decision impacts the firm's risk, return, and value." },
+    { title: "Financial Planning", content: "Financial planning is the process of estimating capital requirements and determining the sources of funds.\nImportance:\n• Ensures adequate funds.\n• Avoids excess or shortage of funds.\n• Helps in coordination.\n• Facilitates growth.\n• Provides a framework for financial decisions." },
+    { title: "Capital Structure", content: "Capital structure is the mix of debt and equity used to finance the firm's assets.\nFactors affecting capital structure:\n• Cash flow position.\n• Interest coverage ratio.\n• Return on investment.\n• Tax rate.\n• Flexibility.\n• Control.\n• Regulatory framework.\n• Stock market conditions." },
+    { title: "Working Capital", content: "Working capital is the capital required for day-to-day operations.\nFormula: Working Capital = Current Assets − Current Liabilities.\nFactors affecting working capital:\n• Nature of business.\n• Scale of operations.\n• Business cycle.\n• Seasonal factors.\n• Credit allowed.\n• Credit availed.\n• Operating cycle." }
+  ],
+  examples: [
+    { title: "Example 1: Identify financial decision", steps: ["A company decides to issue equity shares to raise funds. Which financial decision is this?", "Answer: Financing decision."], answer: "Financing decision.", why: "Financing decision involves choosing sources of funds." },
+    { title: "Example 2: Working capital calculation", steps: ["Current assets ₹5,00,000; current liabilities ₹2,00,000. Find working capital.", "Working capital = 5,00,000 − 2,00,000 = ₹3,00,000."], answer: "₹3,00,000.", why: "Working capital = current assets − current liabilities." },
+    { title: "Example 3: Dividend decision", steps: ["A company decides to distribute 40% of profits as dividends. Which decision is this?", "Answer: Dividend decision."], answer: "Dividend decision.", why: "Dividend decision involves distribution of profits." },
+    { title: "Example 4: Long-term vs short-term finance", steps: ["Classify: equity shares, trade credit.", "Equity shares → long-term finance.", "Trade credit → short-term finance."], answer: "Equity shares — long-term; trade credit — short-term.", why: "Equity is permanent capital; trade credit is short-term." },
+    { title: "Example 5: Objective of financial management", steps: ["What is the primary objective of financial management?", "Wealth maximisation."], answer: "Wealth maximisation.", why: "Wealth maximisation is the primary objective." },
+    { title: "Example 6: Capital structure factor", steps: ["Why does tax rate affect capital structure?", "Interest on debt is tax-deductible, making debt cheaper."], answer: "Debt interest is tax-deductible.", why: "Tax savings make debt attractive." }
+  ],
+  practice: [
+    { question: "Financial management deals with:", options: ["Procurement and effective utilisation of funds", "Marketing", "Production", "Staffing"], answer: 0, diagnosis: ["Correct! Financial management deals with funds.", "Marketing is different.", "Production is different.", "Staffing is different."], improveHint: "Financial management = procurement and utilisation of funds." },
+    { question: "Primary objective of financial management:", options: ["Wealth maximisation", "Sales maximisation", "Profit maximisation", "Cost minimisation"], answer: 0, diagnosis: ["Correct! Wealth maximisation is primary.", "Sales maximisation is a marketing goal.", "Profit maximisation is secondary.", "Cost minimisation is a part."], improveHint: "Wealth maximisation is the primary objective." },
+    { question: "Which is a financial decision?", options: ["Investment decision", "Marketing decision", "Production decision", "Staffing decision"], answer: 0, diagnosis: ["Correct! Investment decision is a financial decision.", "Marketing is different.", "Production is different.", "Staffing is different."], improveHint: "Financial decisions: investment, financing, dividend." },
+    { question: "Working capital is:", options: ["Current assets minus current liabilities", "Fixed assets minus current liabilities", "Total assets minus total liabilities", "Current assets plus current liabilities"], answer: 0, diagnosis: ["Correct! WC = CA − CL.", "Not correct.", "Not correct.", "Not correct."], improveHint: "Working capital = current assets − current liabilities." },
+    { question: "Source of long-term finance:", options: ["Equity shares", "Trade credit", "Bank overdraft", "Commercial paper"], answer: 0, diagnosis: ["Correct! Equity shares are long-term.", "Trade credit is short-term.", "Bank overdraft is short-term.", "Commercial paper is short-term."], improveHint: "Equity shares are long-term finance." },
+    { question: "Capital structure is the mix of:", options: ["Debt and equity", "Assets and liabilities", "Income and expenses", "Cash and bank"], answer: 0, diagnosis: ["Correct! Capital structure is debt + equity.", "Not correct.", "Not correct.", "Not correct."], improveHint: "Capital structure = debt + equity." }
+  ],
+  revision: [
+    "Financial management: procurement and effective utilisation of funds.",
+    "Objectives: wealth maximisation (primary), profit maximisation, liquidity.",
+    "Financial decisions: investment, financing, dividend.",
+    "Financial planning: estimating capital requirements and sources.",
+    "Capital structure: mix of debt and equity.",
+    "Working capital = current assets − current liabilities.",
+    "Factors affecting working capital: nature of business, scale, cycle, credit.",
+    "Sources: long-term (equity, debentures), short-term (trade credit, overdraft)."
+  ]
+};
+
+
+/* ===== data/class11/business-ch10-exam.js ===== */
+window.class11BusinessCh10Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Financial markets deal with:", options: ["Creation and exchange of financial assets", "Goods and services", "Labor", "Raw materials"], correct: 0, explanation: "Financial markets deal with financial assets." },
+    { question: "Money market deals in:", options: ["Short-term funds", "Long-term funds", "Equity shares", "Debentures"], correct: 0, explanation: "Money market deals in short-term funds." },
+    { question: "Capital market deals in:", options: ["Long-term funds", "Short-term funds", "Daily cash", "Foreign exchange"], correct: 0, explanation: "Capital market deals in long-term funds." },
+    { question: "Primary market is also called:", options: ["New issue market", "Secondary market", "Stock exchange", "Money market"], correct: 0, explanation: "Primary market = new issue market." },
+    { question: "Secondary market is also called:", options: ["Stock exchange", "New issue market", "Money market", "Primary market"], correct: 0, explanation: "Secondary market = stock exchange." },
+    { question: "Money market instrument:", options: ["Treasury bills", "Equity shares", "Debentures", "Preference shares"], correct: 0, explanation: "Treasury bills are money market instruments." },
+    { question: "Capital market instrument:", options: ["Equity shares", "Treasury bills", "Commercial paper", "Call money"], correct: 0, explanation: "Equity shares are capital market instruments." },
+    { question: "Primary market method:", options: ["Private placement", "Stock exchange", "Call money", "Treasury bills"], correct: 0, explanation: "Private placement is a primary market method." }
+  ],
+  assertionReason: [
+    { assertion: "Money market deals in short-term funds.", reason: "Its instruments have maturity up to one year.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Maturity up to one year makes it short-term." },
+    { assertion: "Primary market is also called the new issue market.", reason: "Securities are issued for the first time in this market.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "First-time issuance gives it the name." },
+    { assertion: "Secondary market provides liquidity.", reason: "Existing securities can be bought and sold on the stock exchange.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Trading of existing securities provides liquidity." }
+  ],
+  shortAnswers: [
+    { question: "Define financial market.", answer: "Financial market is a market for the creation and exchange of financial assets." },
+    { question: "Differentiate between money market and capital market.", answer: "Money market deals in short-term funds (up to one year); capital market deals in long-term funds (more than one year)." },
+    { question: "What is the primary market?", answer: "Primary market is the new issue market where securities are issued for the first time." }
+  ],
+  longAnswers: [
+    { question: "Explain the functions of financial markets.", answer: "Functions of financial markets:\n1. Mobilisation of savings.\n2. Channelising savings into productive investments.\n3. Facilitating price discovery.\n4. Providing liquidity.\n5. Reducing transaction costs.", markingPoints: ["Lists at least four functions", "Explains each briefly", "Mentions mobilisation of savings", "Mentions liquidity and price discovery"] },
+    { question: "Explain the methods of floatation in the primary market.", answer: "Methods of floatation:\n1. Offer through prospectus: company invites public to subscribe.\n2. Offer for sale: company sells to intermediaries who sell to public.\n3. Private placement: securities sold to select investors.\n4. Rights issue: existing shareholders offered new shares.\n5. e-IPO: electronic initial public offer.", markingPoints: ["Lists all five methods", "Explains each briefly", "Mentions prospectus and offer for sale", "Mentions private placement, rights issue, e-IPO"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch10-exam2.js ===== */
+window.class11BusinessCh10Exam2 = {
+  mcqs: [
+    { question: "Stock exchange term 'bull' means:", options: ["Investor expecting prices to rise", "Investor expecting prices to fall", "New investor", "Broker"], correct: 0, explanation: "Bull expects prices to rise." },
+    { question: "Stock exchange term 'bear' means:", options: ["Investor expecting prices to fall", "Investor expecting prices to rise", "New investor", "Broker"], correct: 0, explanation: "Bear expects prices to fall." },
+    { question: "Financial markets deal with:", options: ["Creation and exchange of financial assets", "Goods and services", "Labor", "Raw materials"], correct: 0, explanation: "Financial markets deal with financial assets." },
+    { question: "Money market deals in:", options: ["Short-term funds", "Long-term funds", "Equity shares", "Debentures"], correct: 0, explanation: "Money market deals in short-term funds." },
+    { question: "Capital market deals in:", options: ["Long-term funds", "Short-term funds", "Daily cash", "Foreign exchange"], correct: 0, explanation: "Capital market deals in long-term funds." },
+    { question: "Primary market is also called:", options: ["New issue market", "Secondary market", "Stock exchange", "Money market"], correct: 0, explanation: "Primary market = new issue market." },
+    { question: "Secondary market is also called:", options: ["Stock exchange", "New issue market", "Money market", "Primary market"], correct: 0, explanation: "Secondary market = stock exchange." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch10-exam3.js ===== */
+window.class11BusinessCh10Exam3 = {
+  assertionReason: [
+    { assertion: "Money market deals in short-term funds.", reason: "Its instruments have maturity up to one year.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Maturity up to one year makes it short-term." },
+    { assertion: "Primary market is also called the new issue market.", reason: "Securities are issued for the first time in this market.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "First-time issuance gives it the name." },
+    { assertion: "Secondary market provides liquidity.", reason: "Existing securities can be bought and sold on the stock exchange.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Trading of existing securities provides liquidity." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch10-exam4.js ===== */
+window.class11BusinessCh10Exam4 = {
+  shortAnswers: [
+    { question: "Define financial market.", answer: "Financial market is a market for the creation and exchange of financial assets." },
+    { question: "Differentiate between money market and capital market.", answer: "Money market deals in short-term funds (up to one year); capital market deals in long-term funds (more than one year)." },
+    { question: "What is the primary market?", answer: "Primary market is the new issue market where securities are issued for the first time." }
+  ],
+  longAnswers: [
+    { question: "Explain the functions of financial markets.", answer: "Functions of financial markets:\n1. Mobilisation of savings.\n2. Channelising savings into productive investments.\n3. Facilitating price discovery.\n4. Providing liquidity.\n5. Reducing transaction costs.", markingPoints: ["Lists at least four functions", "Explains each briefly", "Mentions mobilisation of savings", "Mentions liquidity and price discovery"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch10-mock.js ===== */
+window.class11BusinessCh10Mock = {
+  title: "Mock Test — Financial Markets",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Financial markets deal with:", options: ["Creation and exchange of financial assets", "Goods and services", "Labor", "Raw materials"], correct: 0, explanation: "Financial markets deal with financial assets." },
+    { question: "Money market deals in:", options: ["Short-term funds", "Long-term funds", "Equity shares", "Debentures"], correct: 0, explanation: "Money market deals in short-term funds." },
+    { question: "Capital market deals in:", options: ["Long-term funds", "Short-term funds", "Daily cash", "Foreign exchange"], correct: 0, explanation: "Capital market deals in long-term funds." },
+    { question: "Primary market is also called:", options: ["New issue market", "Secondary market", "Stock exchange", "Money market"], correct: 0, explanation: "Primary market = new issue market." },
+    { question: "Secondary market is also called:", options: ["Stock exchange", "New issue market", "Money market", "Primary market"], correct: 0, explanation: "Secondary market = stock exchange." },
+    { question: "Money market instrument:", options: ["Treasury bills", "Equity shares", "Debentures", "Preference shares"], correct: 0, explanation: "Treasury bills are money market instruments." },
+    { question: "Capital market instrument:", options: ["Equity shares", "Treasury bills", "Commercial paper", "Call money"], correct: 0, explanation: "Equity shares are capital market instruments." },
+    { question: "Primary market method:", options: ["Private placement", "Stock exchange", "Call money", "Treasury bills"], correct: 0, explanation: "Private placement is a primary market method." },
+    { question: "Stock exchange term 'bull' means:", options: ["Investor expecting prices to rise", "Investor expecting prices to fall", "New investor", "Broker"], correct: 0, explanation: "Bull expects prices to rise." },
+    { question: "Stock exchange term 'bear' means:", options: ["Investor expecting prices to fall", "Investor expecting prices to rise", "New investor", "Broker"], correct: 0, explanation: "Bear expects prices to fall." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch10.js ===== */
+window.class11BusinessCh10 = {
+  chapter: "Financial Markets",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Financial Markets, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Financial markets are markets for:", options: ["Creation and exchange of financial assets", "Goods and services", "Labor", "Raw materials"], correct: 0, explanation: "Financial markets deal with the creation and exchange of financial assets." },
+      { question: "The money market deals in:", options: ["Short-term funds", "Long-term funds", "Equity shares", "Debentures"], correct: 0, explanation: "Money market deals in short-term funds (up to one year)." },
+      { question: "The capital market deals in:", options: ["Long-term funds", "Short-term funds", "Daily cash", "Foreign exchange"], correct: 0, explanation: "Capital market deals in long-term funds (more than one year)." },
+      { question: "Primary market is also called:", options: ["New issue market", "Secondary market", "Stock exchange", "Money market"], correct: 0, explanation: "Primary market is the new issue market where securities are issued for the first time." },
+      { question: "Secondary market is also called:", options: ["Stock exchange", "New issue market", "Money market", "Primary market"], correct: 0, explanation: "Secondary market is the stock exchange where existing securities are traded." }
+    ],
+    refreshers: [
+      { title: "Financial Markets: Meaning and Types", content: "Financial markets are markets for the creation and exchange of financial assets.\nTypes:\n1. Money market: short-term funds (up to one year).\n   • Instruments: treasury bills, commercial paper, certificate of deposit, call money.\n2. Capital market: long-term funds (more than one year).\n   • Primary market (new issue market).\n   • Secondary market (stock exchange)." },
+      { title: "Primary Market", content: "Primary market: market for new issues of securities.\nMethods of floatation:\n• Offer through prospectus.\n• Offer for sale.\n• Private placement.\n• Rights issue.\n• Electronic initial public offer (e-IPO).\n• Securities are issued for the first time." },
+      { title: "Secondary Market", content: "Secondary market: stock exchange where existing securities are bought and sold.\nFunctions:\n• Provides liquidity.\n• Price discovery.\n• Safety of transactions.\n• Spreads equity cult.\n• Provides scope for speculation.\n• Helps in economic growth." }
+    ]
+  },
+  understand: [
+    { title: "Financial Markets: Meaning and Types", content: "Financial markets are markets for the creation and exchange of financial assets.\nFunctions:\n• Mobilisation of savings.\n• Channelising savings into productive investments.\n• Facilitating price discovery.\n• Providing liquidity.\n• Reducing transaction costs.\nTypes: money market (short-term) and capital market (long-term)." },
+    { title: "Money Market", content: "Money market deals in short-term funds (up to one year).\nInstruments:\n• Treasury bills: short-term government securities.\n• Commercial paper: unsecured promissory notes by large firms.\n• Certificate of deposit: issued by banks.\n• Call money: short-term interbank borrowing.\n• Commercial bill: bill of exchange.\nFeatures: short maturity, high liquidity, low risk." },
+    { title: "Capital Market", content: "Capital market deals in long-term funds (more than one year).\nSegments:\n1. Primary market (new issue market): securities issued for the first time.\n2. Secondary market (stock exchange): existing securities traded.\nInstruments: equity shares, preference shares, debentures, bonds.\nFunctions: mobilisation of savings, capital formation, liquidity, price discovery." },
+    { title: "Primary Market: Methods of Floatation", content: "Methods:\n1. Offer through prospectus: company invites public to subscribe.\n2. Offer for sale: company sells securities to intermediaries who sell to public.\n3. Private placement: securities sold to select investors.\n4. Rights issue: existing shareholders offered new shares.\n5. e-IPO: electronic initial public offer.\nSecurities are issued for the first time." },
+    { title: "Secondary Market: Stock Exchange", content: "Stock exchange is the secondary market where existing securities are bought and sold.\nFunctions:\n• Provides liquidity.\n• Price discovery.\n• Safety of transactions.\n• Spreads equity cult.\n• Provides scope for speculation.\n• Helps in economic growth.\nTerms: broker, jobber, bull, bear, stag, listing." }
+  ],
+  examples: [
+    { title: "Example 1: Identify market type", steps: ["A company issues new shares to the public for the first time. Which market is this?", "Answer: Primary market."], answer: "Primary market.", why: "Primary market deals with new issues." },
+    { title: "Example 2: Money market instrument", steps: ["Which instrument is used for short-term borrowing by the government?", "Answer: Treasury bills."], answer: "Treasury bills.", why: "Treasury bills are short-term government securities." },
+    { title: "Example 3: Secondary market", steps: ["Existing shares are traded on a stock exchange. Which market is this?", "Answer: Secondary market."], answer: "Secondary market.", why: "Secondary market deals with existing securities." },
+    { title: "Example 4: Methods of floatation", steps: ["A company sells securities to a select group of investors. Which method is this?", "Answer: Private placement."], answer: "Private placement.", why: "Private placement involves selling to select investors." },
+    { title: "Example 5: Stock exchange term", steps: ["What is a 'bull' in the stock market?", "Answer: An investor who expects prices to rise."], answer: "Bull.", why: "A bull expects prices to rise." },
+    { title: "Example 6: Financial market function", steps: ["Why are financial markets important?", "They mobilise savings and channel them into productive investments."], answer: "Mobilisation of savings.", why: "Financial markets channel savings into investments." }
+  ],
+  practice: [
+    { question: "Financial markets deal with:", options: ["Creation and exchange of financial assets", "Goods and services", "Labor", "Raw materials"], answer: 0, diagnosis: ["Correct! Financial markets deal with financial assets.", "Goods markets deal with goods.", "Labor markets deal with labor.", "Raw material markets deal with materials."], improveHint: "Financial markets = financial assets." },
+    { question: "Money market deals in:", options: ["Short-term funds", "Long-term funds", "Equity shares", "Debentures"], answer: 0, diagnosis: ["Correct! Money market deals in short-term funds.", "Capital market deals in long-term funds.", "Equity shares are long-term.", "Debentures are long-term."], improveHint: "Money market = short-term funds." },
+    { question: "Capital market deals in:", options: ["Long-term funds", "Short-term funds", "Daily cash", "Foreign exchange"], answer: 0, diagnosis: ["Correct! Capital market deals in long-term funds.", "Money market deals in short-term funds.", "Daily cash is money market.", "Foreign exchange is a different market."], improveHint: "Capital market = long-term funds." },
+    { question: "Primary market is also called:", options: ["New issue market", "Secondary market", "Stock exchange", "Money market"], answer: 0, diagnosis: ["Correct! Primary market = new issue market.", "Secondary market is stock exchange.", "Stock exchange is secondary market.", "Money market is short-term."], improveHint: "Primary market = new issue market." },
+    { question: "Secondary market is also called:", options: ["Stock exchange", "New issue market", "Money market", "Primary market"], answer: 0, diagnosis: ["Correct! Secondary market = stock exchange.", "New issue market is primary market.", "Money market is short-term.", "Primary market is new issue."], improveHint: "Secondary market = stock exchange." },
+    { question: "Which is a money market instrument?", options: ["Treasury bills", "Equity shares", "Debentures", "Preference shares"], answer: 0, diagnosis: ["Correct! Treasury bills are money market instruments.", "Equity shares are capital market.", "Debentures are capital market.", "Preference shares are capital market."], improveHint: "Treasury bills are money market instruments." }
+  ],
+  revision: [
+    "Financial markets: creation and exchange of financial assets.",
+    "Money market: short-term funds (up to 1 year); instruments — T-bills, commercial paper, CD, call money.",
+    "Capital market: long-term funds; primary (new issue) and secondary (stock exchange).",
+    "Primary market methods: prospectus, offer for sale, private placement, rights issue, e-IPO.",
+    "Secondary market: stock exchange; provides liquidity, price discovery, safety.",
+    "Stock exchange terms: broker, jobber, bull, bear, stag, listing.",
+    "Functions: mobilisation of savings, capital formation, liquidity, price discovery.",
+    "Primary market = new issues; secondary market = existing securities."
+  ]
+};
+
+
+/* ===== data/class11/business-ch11-exam.js ===== */
+window.class11BusinessCh11Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Marketing is:", options: ["Identifying and satisfying customer needs", "Selling goods", "Advertising", "Distribution"], correct: 0, explanation: "Marketing identifies and satisfies customer needs." },
+    { question: "Marketing mix consists of:", options: ["Product, price, place, promotion", "Product, profit, people, promotion", "Price, place, people, profit", "Product, price, plan, promotion"], correct: 0, explanation: "4 Ps: product, price, place, promotion." },
+    { question: "Market segmentation means:", options: ["Dividing the market into groups", "Selling to one customer", "Advertising", "Pricing"], correct: 0, explanation: "Dividing the market into groups." },
+    { question: "Branding is:", options: ["Giving a name to a product", "Advertising", "Pricing", "Distribution"], correct: 0, explanation: "Branding gives a name/symbol." },
+    { question: "Promotion mix element:", options: ["Advertising", "Product", "Price", "Place"], correct: 0, explanation: "Advertising is a promotion element." },
+    { question: "Marketing focuses on:", options: ["Customer needs", "Immediate sales", "Production", "Distribution"], correct: 0, explanation: "Marketing focuses on customer needs." },
+    { question: "Channels of distribution:", options: ["Direct and indirect", "Only direct", "Only indirect", "None"], correct: 0, explanation: "Direct and indirect channels exist." },
+    { question: "Trademark is:", options: ["Legal protection for brand", "Brand name", "Brand mark", "Packaging"], correct: 0, explanation: "Trademark is legal protection for a brand." }
+  ],
+  assertionReason: [
+    { assertion: "Marketing is broader than selling.", reason: "Marketing starts before production and continues after sale.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Marketing encompasses selling and more." },
+    { assertion: "Marketing mix consists of the 4 Ps.", reason: "Product, price, place, and promotion are essential for marketing success.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The 4 Ps form the marketing mix." },
+    { assertion: "Branding helps in product differentiation.", reason: "A brand name distinguishes the product from competitors.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Brand names differentiate products." }
+  ],
+  shortAnswers: [
+    { question: "Define marketing.", answer: "Marketing is the social process by which individuals and groups obtain what they need and want through creating, offering, and exchanging products of value." },
+    { question: "Name the 4 Ps of marketing mix.", answer: "Product, price, place, promotion." },
+    { question: "What is branding?", answer: "Branding is giving a name, sign, or symbol to a product to distinguish it from competitors." }
+  ],
+  longAnswers: [
+    { question: "Explain the functions of marketing.", answer: "Functions of marketing:\n1. Gathering market information.\n2. Marketing planning.\n3. Product design and development.\n4. Standardisation and grading.\n5. Packaging and labelling.\n6. Branding.\n7. Pricing.\n8. Promotion.\n9. Physical distribution.\n10. Transportation and storage.", markingPoints: ["Lists at least six functions", "Explains each briefly", "Mentions product design and branding", "Mentions pricing and promotion"] },
+    { question: "Explain the marketing mix.", answer: "Marketing mix is the combination of 4 Ps:\n1. Product: goods/services offered; quality, features, brand, packaging.\n2. Price: amount charged; factors — cost, demand, competition.\n3. Place: distribution channels; direct and indirect.\n4. Promotion: advertising, personal selling, sales promotion, public relations.", markingPoints: ["Lists all 4 Ps", "Explains each briefly", "Mentions product and price factors", "Mentions place and promotion"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch11-exam2.js ===== */
+window.class11BusinessCh11Exam2 = {
+  mcqs: [
+    { question: "Pricing factor:", options: ["Cost of product", "Weather", "Location", "Colour"], correct: 0, explanation: "Cost is a pricing factor." },
+    { question: "Personal selling is a part of:", options: ["Promotion", "Product", "Price", "Place"], correct: 0, explanation: "Personal selling is part of promotion." },
+    { question: "Marketing is:", options: ["Identifying and satisfying customer needs", "Selling goods", "Advertising", "Distribution"], correct: 0, explanation: "Marketing identifies and satisfies customer needs." },
+    { question: "Marketing mix consists of:", options: ["Product, price, place, promotion", "Product, profit, people, promotion", "Price, place, people, profit", "Product, price, plan, promotion"], correct: 0, explanation: "4 Ps: product, price, place, promotion." },
+    { question: "Market segmentation means:", options: ["Dividing the market into groups", "Selling to one customer", "Advertising", "Pricing"], correct: 0, explanation: "Dividing the market into groups." },
+    { question: "Branding is:", options: ["Giving a name to a product", "Advertising", "Pricing", "Distribution"], correct: 0, explanation: "Branding gives a name/symbol." },
+    { question: "Promotion mix element:", options: ["Advertising", "Product", "Price", "Place"], correct: 0, explanation: "Advertising is a promotion element." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch11-exam3.js ===== */
+window.class11BusinessCh11Exam3 = {
+  assertionReason: [
+    { assertion: "Marketing is broader than selling.", reason: "Marketing starts before production and continues after sale.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Marketing encompasses selling and more." },
+    { assertion: "Marketing mix consists of the 4 Ps.", reason: "Product, price, place, and promotion are essential for marketing success.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The 4 Ps form the marketing mix." },
+    { assertion: "Branding helps in product differentiation.", reason: "A brand name distinguishes the product from competitors.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Brand names differentiate products." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch11-exam4.js ===== */
+window.class11BusinessCh11Exam4 = {
+  shortAnswers: [
+    { question: "Define marketing.", answer: "Marketing is the social process by which individuals and groups obtain what they need and want through creating, offering, and exchanging products of value." },
+    { question: "Name the 4 Ps of marketing mix.", answer: "Product, price, place, promotion." },
+    { question: "What is branding?", answer: "Branding is giving a name, sign, or symbol to a product to distinguish it from competitors." }
+  ],
+  longAnswers: [
+    { question: "Explain the functions of marketing.", answer: "Functions of marketing:\n1. Gathering market information.\n2. Marketing planning.\n3. Product design and development.\n4. Standardisation and grading.\n5. Packaging and labelling.\n6. Branding.\n7. Pricing.\n8. Promotion.\n9. Physical distribution.\n10. Transportation and storage.", markingPoints: ["Lists at least six functions", "Explains each briefly", "Mentions product design and branding", "Mentions pricing and promotion"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch11-mock.js ===== */
+window.class11BusinessCh11Mock = {
+  title: "Mock Test — Marketing",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Marketing is:", options: ["Identifying and satisfying customer needs", "Selling goods", "Advertising", "Distribution"], correct: 0, explanation: "Marketing identifies and satisfies customer needs." },
+    { question: "Marketing mix consists of:", options: ["Product, price, place, promotion", "Product, profit, people, promotion", "Price, place, people, profit", "Product, price, plan, promotion"], correct: 0, explanation: "4 Ps: product, price, place, promotion." },
+    { question: "Market segmentation means:", options: ["Dividing the market into groups", "Selling to one customer", "Advertising", "Pricing"], correct: 0, explanation: "Dividing the market into groups." },
+    { question: "Branding is:", options: ["Giving a name to a product", "Advertising", "Pricing", "Distribution"], correct: 0, explanation: "Branding gives a name/symbol." },
+    { question: "Promotion mix element:", options: ["Advertising", "Product", "Price", "Place"], correct: 0, explanation: "Advertising is a promotion element." },
+    { question: "Marketing focuses on:", options: ["Customer needs", "Immediate sales", "Production", "Distribution"], correct: 0, explanation: "Marketing focuses on customer needs." },
+    { question: "Channels of distribution:", options: ["Direct and indirect", "Only direct", "Only indirect", "None"], correct: 0, explanation: "Direct and indirect channels exist." },
+    { question: "Trademark is:", options: ["Legal protection for brand", "Brand name", "Brand mark", "Packaging"], correct: 0, explanation: "Trademark is legal protection for a brand." },
+    { question: "Pricing factor:", options: ["Cost of product", "Weather", "Location", "Colour"], correct: 0, explanation: "Cost is a pricing factor." },
+    { question: "Personal selling is a part of:", options: ["Promotion", "Product", "Price", "Place"], correct: 0, explanation: "Personal selling is part of promotion." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch11.js ===== */
+window.class11BusinessCh11 = {
+  chapter: "Marketing",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Marketing, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Marketing is:", options: ["Identifying and satisfying customer needs", "Selling goods", "Advertising", "Distribution"], correct: 0, explanation: "Marketing is the process of identifying and satisfying customer needs." },
+      { question: "Marketing mix consists of:", options: ["Product, price, place, promotion", "Product, profit, people, promotion", "Price, place, people, profit", "Product, price, plan, promotion"], correct: 0, explanation: "The 4 Ps of marketing mix: product, price, place, promotion." },
+      { question: "Market segmentation means:", options: ["Dividing the market into groups", "Selling to one customer", "Advertising", "Pricing"], correct: 0, explanation: "Market segmentation is dividing the market into distinct groups of buyers." },
+      { question: "Branding is:", options: ["Giving a name to a product", "Advertising", "Pricing", "Distribution"], correct: 0, explanation: "Branding involves giving a name, sign, or symbol to a product." },
+      { question: "Which is a promotion mix element?", options: ["Advertising", "Product", "Price", "Place"], correct: 0, explanation: "Advertising is an element of the promotion mix." }
+    ],
+    refreshers: [
+      { title: "Meaning and Functions of Marketing", content: "Marketing is the process of identifying and satisfying customer needs profitably.\nFunctions:\n• Gathering market information.\n• Marketing planning.\n• Product designing and development.\n• Standardisation and grading.\n• Packaging and labelling.\n• Branding.\n• Pricing.\n• Promotion.\n• Physical distribution.\n• Transportation.\n• Storage and warehousing." },
+      { title: "Marketing Mix", content: "The 4 Ps of marketing mix:\n1. Product: goods/services offered.\n2. Price: amount charged.\n3. Place: distribution channels.\n4. Promotion: informing and persuading customers.\nEach element must be coordinated to satisfy customer needs." },
+      { title: "Marketing vs Selling", content: "Marketing:\n• Broader concept.\n• Focus on customer needs.\n• Starts before production and continues after sale.\n• Aims at satisfaction and repeat purchases.\nSelling:\n• Narrower concept.\n• Focus on transferring products.\n• Starts after production.\n• Aims at immediate sales." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Functions of Marketing", content: "Marketing is the social process by which individuals and groups obtain what they need and want through creating, offering, and exchanging products of value.\nFunctions:\n• Gathering market information.\n• Marketing planning.\n• Product design and development.\n• Standardisation and grading.\n• Packaging and labelling.\n• Branding.\n• Pricing.\n• Promotion.\n• Physical distribution.\n• Transportation and storage." },
+    { title: "Marketing Mix", content: "Marketing mix is the combination of product, price, place, and promotion used to satisfy customer needs.\nProduct: quality, features, brand, packaging.\nPrice: pricing objectives, factors affecting price.\nPlace: channels of distribution (direct, indirect).\nPromotion: advertising, personal selling, sales promotion, public relations." },
+    { title: "Product and Branding", content: "Product: anything of value offered to a market.\n• Product mix: range of products.\n• Branding: giving a name, sign, or symbol to a product.\n• Brand name: verbal part.\n• Brand mark: symbol/design.\n• Trademark: legal protection for brand.\n• Packaging: protecting and promoting the product.\n• Labelling: information on the product." },
+    { title: "Pricing", content: "Price is the amount charged for a product or service.\nFactors affecting pricing:\n• Cost of product.\n• Utility and demand.\n• Extent of competition.\n• Government and legal regulations.\n• Marketing methods used.\nPricing objectives: profit maximisation, market share, survival." },
+    { title: "Physical Distribution and Promotion", content: "Physical distribution: movement of goods from producer to consumer.\nChannels:\n• Direct: producer → consumer.\n• Indirect: producer → wholesaler → retailer → consumer.\nPromotion mix:\n• Advertising.\n• Personal selling.\n• Sales promotion.\n• Public relations.\nEach aims to inform and persuade customers." }
+  ],
+  examples: [
+    { title: "Example 1: Identify marketing mix element", steps: ["A company decides to sell its products through retailers. Which marketing mix element is this?", "Answer: Place (distribution)."], answer: "Place.", why: "Place refers to distribution channels." },
+    { title: "Example 2: Branding", steps: ["A company gives its product a name and symbol. Which function of marketing is this?", "Answer: Branding."], answer: "Branding.", why: "Branding involves giving a name and symbol." },
+    { title: "Example 3: Market segmentation", steps: ["A company divides its market into age groups. What is this called?", "Answer: Market segmentation."], answer: "Market segmentation.", why: "Market segmentation divides the market into groups." },
+    { title: "Example 4: Promotion mix", steps: ["A company uses advertising and personal selling to promote its product. Which marketing mix element is this?", "Answer: Promotion."], answer: "Promotion.", why: "Promotion includes advertising and personal selling." },
+    { title: "Example 5: Marketing vs selling", steps: ["Differentiate marketing and selling.", "Marketing focuses on customer needs; selling focuses on transferring products."], answer: "Marketing is broader; selling is narrower.", why: "Marketing starts before production; selling starts after." },
+    { title: "Example 6: Channels of distribution", steps: ["Producer → wholesaler → retailer → consumer is which channel?", "Answer: Indirect channel (two-level)."], answer: "Indirect channel.", why: "It involves intermediaries." }
+  ],
+  practice: [
+    { question: "Marketing is:", options: ["Identifying and satisfying customer needs", "Selling goods", "Advertising", "Distribution"], answer: 0, diagnosis: ["Correct! Marketing identifies and satisfies needs.", "Selling is one part.", "Advertising is one part.", "Distribution is one part."], improveHint: "Marketing = identifying and satisfying customer needs." },
+    { question: "Marketing mix consists of:", options: ["Product, price, place, promotion", "Product, profit, people, promotion", "Price, place, people, profit", "Product, price, plan, promotion"], answer: 0, diagnosis: ["Correct! The 4 Ps.", "Profit is not a P.", "People is not part of 4 Ps.", "Plan is not a P."], improveHint: "4 Ps: product, price, place, promotion." },
+    { question: "Market segmentation means:", options: ["Dividing the market into groups", "Selling to one customer", "Advertising", "Pricing"], answer: 0, diagnosis: ["Correct! Dividing the market into groups.", "Selling to one customer is not segmentation.", "Advertising is promotion.", "Pricing is price."], improveHint: "Market segmentation = dividing the market." },
+    { question: "Branding is:", options: ["Giving a name to a product", "Advertising", "Pricing", "Distribution"], answer: 0, diagnosis: ["Correct! Branding gives a name/symbol.", "Advertising is promotion.", "Pricing is price.", "Distribution is place."], improveHint: "Branding = giving a name/symbol to a product." },
+    { question: "Which is a promotion mix element?", options: ["Advertising", "Product", "Price", "Place"], answer: 0, diagnosis: ["Correct! Advertising is a promotion element.", "Product is a marketing mix element.", "Price is a marketing mix element.", "Place is a marketing mix element."], improveHint: "Promotion mix includes advertising, personal selling, sales promotion, PR." },
+    { question: "Marketing focuses on:", options: ["Customer needs", "Immediate sales", "Production", "Distribution"], answer: 0, diagnosis: ["Correct! Marketing focuses on customer needs.", "Selling focuses on immediate sales.", "Production is a separate function.", "Distribution is part of marketing."], improveHint: "Marketing focuses on customer needs." }
+  ],
+  revision: [
+    "Marketing: identifying and satisfying customer needs.",
+    "Functions: market information, planning, product design, packaging, branding, pricing, promotion, distribution.",
+    "Marketing mix: product, price, place, promotion (4 Ps).",
+    "Branding: name, sign, symbol; trademark: legal protection.",
+    "Pricing factors: cost, demand, competition, government regulations.",
+    "Channels of distribution: direct and indirect.",
+    "Promotion mix: advertising, personal selling, sales promotion, public relations.",
+    "Marketing is broader than selling."
+  ]
+};
+
+
+/* ===== data/class11/business-ch12-exam.js ===== */
+window.class11BusinessCh12Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Business Studies pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Consumer protection means:", options: ["Safeguarding consumer interests", "Increasing sales", "Reducing costs", "Improving production"], correct: 0, explanation: "Safeguarding consumer interests." },
+    { question: "Consumer right:", options: ["Right to safety", "Right to profit", "Right to cheap goods", "Right to free goods"], correct: 0, explanation: "Right to safety is a consumer right." },
+    { question: "Consumer Protection Act enacted in:", options: ["1986", "1991", "2000", "1947"], correct: 0, explanation: "Enacted in 1986." },
+    { question: "Consumer responsibility:", options: ["Being aware of rights", "Ignoring quality", "Buying without checking", "Not complaining"], correct: 0, explanation: "Being aware of rights is a responsibility." },
+    { question: "District Consumer Forum limit:", options: ["₹20 lakh", "₹1 crore", "₹10 lakh", "₹50 lakh"], correct: 0, explanation: "District Forum: up to ₹20 lakh." },
+    { question: "Right to seek compensation:", options: ["Right to seek redressal", "Right to safety", "Right to choose", "Right to be heard"], correct: 0, explanation: "Right to seek redressal allows compensation." },
+    { question: "Right to be informed means:", options: ["Information about quality, price, etc.", "Right to choose", "Right to safety", "Right to be heard"], correct: 0, explanation: "Right to be informed provides product information." },
+    { question: "State Consumer Commission limit:", options: ["₹20 lakh to ₹1 crore", "Up to ₹20 lakh", "Above ₹1 crore", "Up to ₹10 lakh"], correct: 0, explanation: "State Commission: ₹20 lakh to ₹1 crore." }
+  ],
+  assertionReason: [
+    { assertion: "Consumer protection is important for consumers.", reason: "It protects them from unfair trade practices and ensures quality.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Protection from unfair practices is the reason." },
+    { assertion: "The Consumer Protection Act provides a three-tier redressal machinery.", reason: "It includes District Forum, State Commission, and National Commission.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Three-tier machinery is provided by the Act." },
+    { assertion: "Consumers have a right to be heard.", reason: "Their complaints and concerns must be considered by businesses.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Right to be heard ensures complaints are considered." }
+  ],
+  shortAnswers: [
+    { question: "Define consumer protection.", answer: "Consumer protection refers to protecting consumers from unfair trade practices, adulteration, and exploitation." },
+    { question: "Name any four consumer rights.", answer: "Right to safety, right to be informed, right to choose, right to seek redressal." },
+    { question: "What is the Consumer Protection Act?", answer: "The Consumer Protection Act, 1986 (amended 2019) provides for consumer rights and a three-tier redressal machinery." }
+  ],
+  longAnswers: [
+    { question: "Explain the consumer rights.", answer: "Consumer rights:\n1. Right to safety.\n2. Right to be informed.\n3. Right to choose.\n4. Right to be heard.\n5. Right to seek redressal.\n6. Right to consumer education.", markingPoints: ["Lists all six rights", "Explains each briefly", "Mentions safety and information", "Mentions redressal and education"] },
+    { question: "Explain the three-tier redressal machinery under the Consumer Protection Act.", answer: "Three-tier redressal machinery:\n1. District Consumer Forum: claims up to ₹20 lakh.\n2. State Consumer Commission: claims ₹20 lakh to ₹1 crore.\n3. National Consumer Commission: claims above ₹1 crore.", markingPoints: ["Lists all three tiers", "Mentions District Forum limit", "Mentions State Commission limit", "Mentions National Commission limit"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch12-exam2.js ===== */
+window.class11BusinessCh12Exam2 = {
+  mcqs: [
+    { question: "National Consumer Commission limit:", options: ["Above ₹1 crore", "Up to ₹20 lakh", "₹20 lakh to ₹1 crore", "Up to ₹50 lakh"], correct: 0, explanation: "National Commission: above ₹1 crore." },
+    { question: "Consumer education is:", options: ["A consumer right", "A consumer responsibility only", "A business goal", "Not important"], correct: 0, explanation: "Right to consumer education is a consumer right." },
+    { question: "Consumer protection means:", options: ["Safeguarding consumer interests", "Increasing sales", "Reducing costs", "Improving production"], correct: 0, explanation: "Safeguarding consumer interests." },
+    { question: "Consumer right:", options: ["Right to safety", "Right to profit", "Right to cheap goods", "Right to free goods"], correct: 0, explanation: "Right to safety is a consumer right." },
+    { question: "Consumer Protection Act enacted in:", options: ["1986", "1991", "2000", "1947"], correct: 0, explanation: "Enacted in 1986." },
+    { question: "Consumer responsibility:", options: ["Being aware of rights", "Ignoring quality", "Buying without checking", "Not complaining"], correct: 0, explanation: "Being aware of rights is a responsibility." },
+    { question: "District Consumer Forum limit:", options: ["₹20 lakh", "₹1 crore", "₹10 lakh", "₹50 lakh"], correct: 0, explanation: "District Forum: up to ₹20 lakh." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch12-exam3.js ===== */
+window.class11BusinessCh12Exam3 = {
+  assertionReason: [
+    { assertion: "Consumer protection is important for consumers.", reason: "It protects them from unfair trade practices and ensures quality.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Protection from unfair practices is the reason." },
+    { assertion: "The Consumer Protection Act provides a three-tier redressal machinery.", reason: "It includes District Forum, State Commission, and National Commission.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Three-tier machinery is provided by the Act." },
+    { assertion: "Consumers have a right to be heard.", reason: "Their complaints and concerns must be considered by businesses.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Right to be heard ensures complaints are considered." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch12-exam4.js ===== */
+window.class11BusinessCh12Exam4 = {
+  shortAnswers: [
+    { question: "Define consumer protection.", answer: "Consumer protection refers to protecting consumers from unfair trade practices, adulteration, and exploitation." },
+    { question: "Name any four consumer rights.", answer: "Right to safety, right to be informed, right to choose, right to seek redressal." },
+    { question: "What is the Consumer Protection Act?", answer: "The Consumer Protection Act, 1986 (amended 2019) provides for consumer rights and a three-tier redressal machinery." }
+  ],
+  longAnswers: [
+    { question: "Explain the consumer rights.", answer: "Consumer rights:\n1. Right to safety.\n2. Right to be informed.\n3. Right to choose.\n4. Right to be heard.\n5. Right to seek redressal.\n6. Right to consumer education.", markingPoints: ["Lists all six rights", "Explains each briefly", "Mentions safety and information", "Mentions redressal and education"] }
+  ]
+};
+
+
+/* ===== data/class11/business-ch12-mock.js ===== */
+window.class11BusinessCh12Mock = {
+  title: "Mock Test — Consumer Protection",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Consumer protection means:", options: ["Safeguarding consumer interests", "Increasing sales", "Reducing costs", "Improving production"], correct: 0, explanation: "Safeguarding consumer interests." },
+    { question: "Consumer right:", options: ["Right to safety", "Right to profit", "Right to cheap goods", "Right to free goods"], correct: 0, explanation: "Right to safety is a consumer right." },
+    { question: "Consumer Protection Act enacted in:", options: ["1986", "1991", "2000", "1947"], correct: 0, explanation: "Enacted in 1986." },
+    { question: "Consumer responsibility:", options: ["Being aware of rights", "Ignoring quality", "Buying without checking", "Not complaining"], correct: 0, explanation: "Being aware of rights is a responsibility." },
+    { question: "District Consumer Forum limit:", options: ["₹20 lakh", "₹1 crore", "₹10 lakh", "₹50 lakh"], correct: 0, explanation: "District Forum: up to ₹20 lakh." },
+    { question: "Right to seek compensation:", options: ["Right to seek redressal", "Right to safety", "Right to choose", "Right to be heard"], correct: 0, explanation: "Right to seek redressal allows compensation." },
+    { question: "Right to be informed means:", options: ["Information about quality, price, etc.", "Right to choose", "Right to safety", "Right to be heard"], correct: 0, explanation: "Right to be informed provides product information." },
+    { question: "State Consumer Commission limit:", options: ["₹20 lakh to ₹1 crore", "Up to ₹20 lakh", "Above ₹1 crore", "Up to ₹10 lakh"], correct: 0, explanation: "State Commission: ₹20 lakh to ₹1 crore." },
+    { question: "National Consumer Commission limit:", options: ["Above ₹1 crore", "Up to ₹20 lakh", "₹20 lakh to ₹1 crore", "Up to ₹50 lakh"], correct: 0, explanation: "National Commission: above ₹1 crore." },
+    { question: "Consumer education is:", options: ["A consumer right", "A consumer responsibility only", "A business goal", "Not important"], correct: 0, explanation: "Right to consumer education is a consumer right." }
+  ]
+};
+
+
+/* ===== data/class11/business-ch12.js ===== */
+window.class11BusinessCh12 = {
+  chapter: "Consumer Protection",
+  tagline: "Class 11 Business Studies — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Consumer Protection, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Consumer protection means:", options: ["Safeguarding consumer interests", "Increasing sales", "Reducing costs", "Improving production"], correct: 0, explanation: "Consumer protection means safeguarding the interests of consumers." },
+      { question: "Which is a consumer right?", options: ["Right to safety", "Right to profit", "Right to cheap goods", "Right to free goods"], correct: 0, explanation: "Right to safety is a consumer right." },
+      { question: "The Consumer Protection Act in India was enacted in:", options: ["1986", "1991", "2000", "1947"], correct: 0, explanation: "The Consumer Protection Act was enacted in 1986." },
+      { question: "Which is a consumer responsibility?", options: ["Being aware of rights", "Ignoring quality", "Buying without checking", "Not complaining"], correct: 0, explanation: "Being aware of rights is a consumer responsibility." },
+      { question: "District Consumer Forum deals with claims up to:", options: ["₹20 lakh", "₹1 crore", "₹10 lakh", "₹50 lakh"], correct: 0, explanation: "District Consumer Forum deals with claims up to ₹20 lakh (as per the 2019 Act)." }
+    ],
+    refreshers: [
+      { title: "Meaning and Importance of Consumer Protection", content: "Consumer protection refers to protecting consumers from unfair trade practices, adulteration, and exploitation.\nImportance:\n• Protects consumer interests.\n• Ensures quality and safety.\n• Promotes fair competition.\n• Builds consumer confidence.\n• Ensures redressal of grievances." },
+      { title: "Consumer Rights and Responsibilities", content: "Consumer rights:\n1. Right to safety.\n2. Right to be informed.\n3. Right to choose.\n4. Right to be heard.\n5. Right to seek redressal.\n6. Right to consumer education.\nConsumer responsibilities:\n• Be aware of rights.\n• Check quality and labels.\n• Keep receipts.\n• Complain against unfair practices." },
+      { title: "Consumer Protection Act and Redressal Agencies", content: "Consumer Protection Act, 1986 (amended 2019):\n• Three-tier redressal machinery:\n  – District Consumer Forum: claims up to ₹20 lakh.\n  – State Consumer Commission: claims ₹20 lakh to ₹1 crore.\n  – National Consumer Commission: claims above ₹1 crore.\n• Provides for consumer rights and redressal." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Importance of Consumer Protection", content: "Consumer protection refers to protecting consumers from unfair trade practices, adulteration, and exploitation.\nImportance:\n• Protects consumer interests.\n• Ensures quality and safety.\n• Promotes fair competition.\n• Builds consumer confidence.\n• Ensures redressal of grievances.\n• Ensures consumer education." },
+    { title: "Consumer Rights", content: "1. Right to safety: protection against hazardous goods.\n2. Right to be informed: information about quality, price, etc.\n3. Right to choose: access to a variety of products at competitive prices.\n4. Right to be heard: consumer's interests considered.\n5. Right to seek redressal: compensation for unfair practices.\n6. Right to consumer education: knowledge about rights." },
+    { title: "Consumer Responsibilities", content: "• Be aware of rights.\n• Check quality, quantity, and price.\n• Read labels and instructions.\n• Keep receipts and warranties.\n• Complain against unfair practices.\n• Use products safely.\n• Respect the environment." },
+    { title: "Consumer Protection Act, 1986", content: "The Consumer Protection Act, 1986 (amended 2019) provides for consumer rights and redressal.\nThree-tier redressal machinery:\n1. District Consumer Forum: claims up to ₹20 lakh.\n2. State Consumer Commission: claims ₹20 lakh to ₹1 crore.\n3. National Consumer Commission: claims above ₹1 crore.\nCovers goods and services; provides compensation for unfair practices." },
+    { title: "Consumer Awareness and Redressal Agencies", content: "Consumer awareness: educating consumers about their rights and responsibilities.\nRedressal agencies:\n• District Forum.\n• State Commission.\n• National Commission.\nOther mechanisms:\n• Consumer courts.\n• NGOs and consumer associations.\n• Legal aid." }
+  ],
+  examples: [
+    { title: "Example 1: Identify consumer right", steps: ["A consumer is protected against hazardous goods. Which right is this?", "Answer: Right to safety."], answer: "Right to safety.", why: "Right to safety protects against hazardous goods." },
+    { title: "Example 2: Consumer responsibility", steps: ["A consumer checks the quality and label before buying. Which responsibility is this?", "Answer: Checking quality and labels."], answer: "Checking quality and labels.", why: "Consumers should check quality and labels." },
+    { title: "Example 3: Redressal agency", steps: ["A consumer has a claim of ₹15 lakh. Which redressal agency should be approached?", "Answer: District Consumer Forum."], answer: "District Consumer Forum.", why: "District Forum handles claims up to ₹20 lakh." },
+    { title: "Example 4: Consumer Protection Act", steps: ["When was the Consumer Protection Act enacted in India?", "Answer: 1986."], answer: "1986.", why: "The Consumer Protection Act was enacted in 1986." },
+    { title: "Example 5: Right to be heard", steps: ["A consumer complains about a defective product and is heard. Which right is this?", "Answer: Right to be heard."], answer: "Right to be heard.", why: "Right to be heard ensures consumer complaints are considered." },
+    { title: "Example 6: Importance of consumer protection", steps: ["Why is consumer protection important?", "It protects consumer interests and ensures quality and safety."], answer: "Protects consumer interests.", why: "Consumer protection safeguards consumer interests." }
+  ],
+  practice: [
+    { question: "Consumer protection means:", options: ["Safeguarding consumer interests", "Increasing sales", "Reducing costs", "Improving production"], answer: 0, diagnosis: ["Correct! Consumer protection safeguards consumer interests.", "Increasing sales is a marketing goal.", "Reducing costs is a business goal.", "Improving production is a business goal."], improveHint: "Consumer protection = safeguarding consumer interests." },
+    { question: "Which is a consumer right?", options: ["Right to safety", "Right to profit", "Right to cheap goods", "Right to free goods"], answer: 0, diagnosis: ["Correct! Right to safety is a consumer right.", "Profit is a business right.", "Cheap goods is not a right.", "Free goods is not a right."], improveHint: "Consumer rights: safety, information, choice, heard, redressal, education." },
+    { question: "Consumer Protection Act was enacted in:", options: ["1986", "1991", "2000", "1947"], answer: 0, diagnosis: ["Correct! The Consumer Protection Act was enacted in 1986.", "1991 was economic reforms.", "2000 is not correct.", "1947 was independence."], improveHint: "Consumer Protection Act was enacted in 1986." },
+    { question: "Which is a consumer responsibility?", options: ["Being aware of rights", "Ignoring quality", "Buying without checking", "Not complaining"], answer: 0, diagnosis: ["Correct! Being aware of rights is a consumer responsibility.", "Ignoring quality is not a responsibility.", "Buying without checking is not a responsibility.", "Not complaining is not a responsibility."], improveHint: "Consumers should be aware of their rights." },
+    { question: "District Consumer Forum deals with claims up to:", options: ["₹20 lakh", "₹1 crore", "₹10 lakh", "₹50 lakh"], answer: 0, diagnosis: ["Correct! District Forum deals with claims up to ₹20 lakh.", "₹1 crore is State Commission.", "₹10 lakh is less than the limit.", "₹50 lakh is not the limit."], improveHint: "District Forum: claims up to ₹20 lakh." },
+    { question: "Which right allows a consumer to seek compensation?", options: ["Right to seek redressal", "Right to safety", "Right to choose", "Right to be heard"], answer: 0, diagnosis: ["Correct! Right to seek redressal allows compensation.", "Right to safety protects against hazards.", "Right to choose allows variety.", "Right to be heard allows complaints to be heard."], improveHint: "Right to seek redressal = compensation for unfair practices." }
+  ],
+  revision: [
+    "Consumer protection: safeguarding consumer interests.",
+    "Importance: protection, quality, fair competition, confidence, redressal.",
+    "Consumer rights: safety, be informed, choose, be heard, seek redressal, education.",
+    "Consumer responsibilities: awareness, check quality, read labels, keep receipts, complain.",
+    "Consumer Protection Act enacted in 1986 (amended 2019).",
+    "Redressal agencies: District Forum (up to ₹20 lakh), State Commission (₹20 lakh–₹1 crore), National Commission (above ₹1 crore).",
+    "Right to seek redressal allows compensation.",
+    "Consumer protection ensures quality and safety."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch1-exam.js ===== */
+window.class11EconomicsCh1Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Economics is the study of:", options: ["How society uses scarce resources", "Only money", "Only markets", "Only government budgets"], correct: 0, explanation: "Economics studies how society manages scarce resources." },
+    { question: "The central problem of economics is:", options: ["Scarcity of resources", "Excess of resources", "No wants", "No production"], correct: 0, explanation: "Scarcity of resources is the central problem." },
+    { question: "Which is a factor of production?", options: ["Land", "Money", "Price", "Demand"], correct: 0, explanation: "Land is a factor of production; money is not." },
+    { question: "Microeconomics studies:", options: ["Individual economic units", "Whole economy", "Aggregate demand", "National income"], correct: 0, explanation: "Micro studies individual units." },
+    { question: "Macroeconomics studies:", options: ["Whole economy", "Individual firms", "Individual households", "Single markets"], correct: 0, explanation: "Macro studies economy-wide aggregates." },
+    { question: "India is an example of:", options: ["Mixed economy", "Market economy", "Centrally planned economy", "Traditional economy"], correct: 0, explanation: "India is a mixed economy." },
+    { question: "Positive economics deals with:", options: ["What is", "What ought to be", "Value judgments", "Opinions"], correct: 0, explanation: "Positive economics describes facts ('what is')." },
+    { question: "Normative economics deals with:", options: ["What ought to be", "What is", "Facts", "Data"], correct: 0, explanation: "Normative economics deals with value judgments ('what ought to be')." }
+  ],
+  assertionReason: [
+    { assertion: "Scarcity is the central problem of economics.", reason: "Resources are limited while wants are unlimited.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Limited resources vs unlimited wants creates scarcity." },
+    { assertion: "Microeconomics studies individual units.", reason: "It analyses consumer behaviour, firm behaviour, and price determination in individual markets.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Micro focuses on individual units and markets." },
+    { assertion: "India is a mixed economy.", reason: "It has both private and public sectors.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Both sectors coexist in India." }
+  ],
+  shortAnswers: [
+    { question: "Define economics.", answer: "Economics is the social science that studies how society allocates scarce resources to satisfy unlimited wants." },
+    { question: "Name the three central problems of an economy.", answer: "What to produce, how to produce, for whom to produce." },
+    { question: "Differentiate between microeconomics and macroeconomics.", answer: "Microeconomics studies individual units; macroeconomics studies economy-wide aggregates." }
+  ],
+  longAnswers: [
+    { question: "Explain the central problems of an economy.", answer: "Central problems of an economy:\n1. What to produce? — choice of goods/services and quantities.\n2. How to produce? — choice of technique (labour-intensive vs capital-intensive).\n3. For whom to produce? — distribution of output among factors of production.\nThese arise due to scarcity of resources.", markingPoints: ["Lists all three problems", "Explains each briefly", "Mentions scarcity as the cause", "Mentions distribution"] },
+    { question: "Explain the factors of production and their rewards.", answer: "Factors of production:\n1. Land: natural resources; reward = rent.\n2. Labour: human effort; reward = wages.\n3. Capital: man-made resources; reward = interest.\n4. Entrepreneurship: organising and risk-taking; reward = profit.", markingPoints: ["Lists all four factors", "Mentions reward for each", "Mentions money is not a factor", "Mentions capital as man-made"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch1-exam2.js ===== */
+window.class11EconomicsCh1Exam2 = {
+  mcqs: [
+    { question: "The reward for land is:", options: ["Rent", "Wages", "Interest", "Profit"], correct: 0, explanation: "Rent is the reward for land." },
+    { question: "The reward for capital is:", options: ["Interest", "Rent", "Wages", "Profit"], correct: 0, explanation: "Interest is the reward for capital." },
+    { question: "Economics is the study of:", options: ["How society uses scarce resources", "Only money", "Only markets", "Only government budgets"], correct: 0, explanation: "Economics studies how society manages scarce resources." },
+    { question: "The central problem of economics is:", options: ["Scarcity of resources", "Excess of resources", "No wants", "No production"], correct: 0, explanation: "Scarcity of resources is the central problem." },
+    { question: "Which is a factor of production?", options: ["Land", "Money", "Price", "Demand"], correct: 0, explanation: "Land is a factor of production; money is not." },
+    { question: "Microeconomics studies:", options: ["Individual economic units", "Whole economy", "Aggregate demand", "National income"], correct: 0, explanation: "Micro studies individual units." },
+    { question: "Macroeconomics studies:", options: ["Whole economy", "Individual firms", "Individual households", "Single markets"], correct: 0, explanation: "Macro studies economy-wide aggregates." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch1-exam3.js ===== */
+window.class11EconomicsCh1Exam3 = {
+  assertionReason: [
+    { assertion: "Scarcity is the central problem of economics.", reason: "Resources are limited while wants are unlimited.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Limited resources vs unlimited wants creates scarcity." },
+    { assertion: "Microeconomics studies individual units.", reason: "It analyses consumer behaviour, firm behaviour, and price determination in individual markets.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Micro focuses on individual units and markets." },
+    { assertion: "India is a mixed economy.", reason: "It has both private and public sectors.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Both sectors coexist in India." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch1-exam4.js ===== */
+window.class11EconomicsCh1Exam4 = {
+  shortAnswers: [
+    { question: "Define economics.", answer: "Economics is the social science that studies how society allocates scarce resources to satisfy unlimited wants." },
+    { question: "Name the three central problems of an economy.", answer: "What to produce, how to produce, for whom to produce." },
+    { question: "Differentiate between microeconomics and macroeconomics.", answer: "Microeconomics studies individual units; macroeconomics studies economy-wide aggregates." }
+  ],
+  longAnswers: [
+    { question: "Explain the central problems of an economy.", answer: "Central problems of an economy:\n1. What to produce? — choice of goods/services and quantities.\n2. How to produce? — choice of technique (labour-intensive vs capital-intensive).\n3. For whom to produce? — distribution of output among factors of production.\nThese arise due to scarcity of resources.", markingPoints: ["Lists all three problems", "Explains each briefly", "Mentions scarcity as the cause", "Mentions distribution"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch1-mock.js ===== */
+window.class11EconomicsCh1Mock = {
+  title: "Mock Test — Introduction to Economics",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Economics is the study of:", options: ["How society uses scarce resources", "Only money", "Only markets", "Only government budgets"], correct: 0, explanation: "Economics studies how society manages scarce resources." },
+    { question: "The central problem of economics is:", options: ["Scarcity of resources", "Excess of resources", "No wants", "No production"], correct: 0, explanation: "Scarcity of resources is the central problem." },
+    { question: "Which is a factor of production?", options: ["Land", "Money", "Price", "Demand"], correct: 0, explanation: "Land is a factor of production; money is not." },
+    { question: "Microeconomics studies:", options: ["Individual economic units", "Whole economy", "Aggregate demand", "National income"], correct: 0, explanation: "Micro studies individual units." },
+    { question: "Macroeconomics studies:", options: ["Whole economy", "Individual firms", "Individual households", "Single markets"], correct: 0, explanation: "Macro studies economy-wide aggregates." },
+    { question: "India is an example of:", options: ["Mixed economy", "Market economy", "Centrally planned economy", "Traditional economy"], correct: 0, explanation: "India is a mixed economy." },
+    { question: "Positive economics deals with:", options: ["What is", "What ought to be", "Value judgments", "Opinions"], correct: 0, explanation: "Positive economics describes facts ('what is')." },
+    { question: "Normative economics deals with:", options: ["What ought to be", "What is", "Facts", "Data"], correct: 0, explanation: "Normative economics deals with value judgments ('what ought to be')." },
+    { question: "The reward for land is:", options: ["Rent", "Wages", "Interest", "Profit"], correct: 0, explanation: "Rent is the reward for land." },
+    { question: "The reward for capital is:", options: ["Interest", "Rent", "Wages", "Profit"], correct: 0, explanation: "Interest is the reward for capital." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch1.js ===== */
+window.class11EconomicsCh1 = {
+  chapter: "Introduction to Economics",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Introduction to Economics, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Economics is the study of:", options: ["How society uses scarce resources to produce goods and services", "Only money and banking", "Only markets", "Only government budgets"], correct: 0, explanation: "Economics studies how society manages scarce resources to satisfy unlimited wants." },
+      { question: "The central problem of economics is:", options: ["Scarcity of resources", "Excess of resources", "No wants", "No production"], correct: 0, explanation: "Scarcity of resources relative to unlimited wants is the central problem." },
+      { question: "Which is a factor of production?", options: ["Land", "Money", "Price", "Demand"], correct: 0, explanation: "Land is a factor of production; money is not." },
+      { question: "Microeconomics studies:", options: ["Individual economic units", "Whole economy", "Aggregate demand", "National income"], correct: 0, explanation: "Microeconomics studies individual units like households and firms." },
+      { question: "Macroeconomics studies:", options: ["Whole economy", "Individual firms", "Individual households", "Single markets"], correct: 0, explanation: "Macroeconomics studies economy-wide aggregates." }
+    ],
+    refreshers: [
+      { title: "Meaning and Nature of Economics", content: "Economics is the social science that studies how individuals, businesses, governments, and societies allocate scarce resources to satisfy unlimited wants.\n• It deals with production, distribution, and consumption of goods and services.\n• It is a social science — studies human behaviour.\n• Positive economics: what is.\n• Normative economics: what ought to be." },
+      { title: "The Central Problems of an Economy", content: "Scarcity of resources creates three central problems:\n1. What to produce? (goods and services, and in what quantities)\n2. How to produce? (choice of technology — labour-intensive vs capital-intensive)\n3. For whom to produce? (distribution of output among people)\nAdditionally: efficient use of resources and growth." },
+      { title: "Branches of Economics: Micro and Macro", content: "Microeconomics:\n• Studies individual economic units — consumers, firms, markets.\n• Topics: demand, supply, consumer behaviour, production, costs, market structures.\nMacroeconomics:\n• Studies the economy as a whole.\n• Topics: national income, inflation, unemployment, money and banking, government budgets, international trade." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Scope of Economics", content: "Economics is the study of how people and societies choose to allocate scarce resources to satisfy unlimited wants.\nScope:\n• Microeconomics: individual units (consumers, firms, markets).\n• Macroeconomics: economy-wide aggregates (national income, inflation, unemployment).\n• Positive economics: describes facts ('what is').\n• Normative economics: value judgments ('what ought to be').\nEconomics is both a science and an art." },
+    { title: "Central Problems of an Economy", content: "Every economy faces scarcity of resources → central problems:\n1. What to produce? — choice of goods/services and quantities (consumer goods vs capital goods).\n2. How to produce? — choice of technique (labour-intensive vs capital-intensive).\n3. For whom to produce? — distribution of output among factors of production.\nAlso: efficient utilisation of resources and growth.\nThese problems exist in all economies (market, planned, mixed)." },
+    { title: "Factors of Production", content: "Four factors of production:\n1. Land: natural resources; reward = rent.\n2. Labour: human effort; reward = wages.\n3. Capital: man-made resources used in production; reward = interest.\n4. Entrepreneurship: organising and risk-taking; reward = profit.\n• Each factor has a price (rent, wages, interest, profit).\n• Money is not a factor of production — it is a medium of exchange." },
+    { title: "Microeconomics and Macroeconomics", content: "Microeconomics:\n• Studies individual economic units.\n• Topics: demand, supply, consumer behaviour, production, costs, market structures.\nMacroeconomics:\n• Studies the economy as a whole.\n• Topics: national income, inflation, unemployment, money and banking, government budgets, international trade.\nBoth are interdependent and together form economics." },
+    { title: "Economy and Its Types", content: "An economy is a system that produces and distributes goods and services.\nTypes:\n1. Market economy: decisions by private individuals/firms; price mechanism.\n2. Centrally planned economy: decisions by government.\n3. Mixed economy: both private and public sectors (e.g., India).\nIndia is a mixed economy with a significant public sector and a large private sector." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the central problem", steps: ["A society must decide how many consumer goods and capital goods to produce. Which central problem is this?", "Answer: What to produce?"], answer: "What to produce?", why: "Choosing what goods and services to produce is the 'what to produce' problem." },
+    { title: "Example 2: Factors of production", steps: ["Classify: factory building, worker, farmer's land, entrepreneur.", "Factory building → capital.", "Worker → labour.", "Farmer's land → land.", "Entrepreneur → entrepreneurship."], answer: "Capital, labour, land, entrepreneurship.", why: "These are the four factors of production." },
+    { title: "Example 3: Micro vs macro", steps: ["Classify: study of price of tea, national income of India.", "Price of tea → microeconomics.", "National income → macroeconomics."], answer: "Price of tea — micro; national income — macro.", why: "Micro studies individual units; macro studies aggregates." },
+    { title: "Example 4: Positive vs normative", steps: ["Classify: 'Inflation is 6%' and 'Government should reduce inflation'.", "'Inflation is 6%' → positive economics.", "'Government should reduce inflation' → normative economics."], answer: "Positive / normative.", why: "Positive describes facts; normative gives value judgments." },
+    { title: "Example 5: Economising resources", steps: ["Why must every economy economise resources?", "Because resources are scarce relative to unlimited wants."], answer: "Scarcity of resources.", why: "Scarcity forces economies to choose." },
+    { title: "Example 6: Types of economy", steps: ["India follows which type of economy?", "Answer: Mixed economy."], answer: "Mixed economy.", why: "India has both private and public sectors." }
+  ],
+  practice: [
+    { question: "Economics is the study of:", options: ["How society uses scarce resources", "Only money", "Only markets", "Only government budgets"], answer: 0, diagnosis: ["Correct! Economics studies allocation of scarce resources.", "Money is a part of economics.", "Markets are a part of economics.", "Budgets are a part of economics."], improveHint: "Economics studies how society manages scarce resources." },
+    { question: "The central problem of economics is:", options: ["Scarcity of resources", "Excess of resources", "No wants", "No production"], answer: 0, diagnosis: ["Correct! Scarcity is the central problem.", "Excess is not the problem.", "Wants are unlimited.", "Production exists."], improveHint: "Scarcity of resources is the central problem." },
+    { question: "Which is a factor of production?", options: ["Land", "Money", "Price", "Demand"], answer: 0, diagnosis: ["Correct! Land is a factor of production.", "Money is not a factor.", "Price is not a factor.", "Demand is not a factor."], improveHint: "Factors: land, labour, capital, entrepreneurship." },
+    { question: "Microeconomics studies:", options: ["Individual economic units", "Whole economy", "Aggregate demand", "National income"], answer: 0, diagnosis: ["Correct! Micro studies individual units.", "Whole economy is macro.", "Aggregate demand is macro.", "National income is macro."], improveHint: "Microeconomics studies individual units." },
+    { question: "Macroeconomics studies:", options: ["Whole economy", "Individual firms", "Individual households", "Single markets"], answer: 0, diagnosis: ["Correct! Macro studies the whole economy.", "Individual firms are micro.", "Households are micro.", "Single markets are micro."], improveHint: "Macroeconomics studies economy-wide aggregates." },
+    { question: "India is an example of:", options: ["Mixed economy", "Market economy", "Centrally planned economy", "Traditional economy"], answer: 0, diagnosis: ["Correct! India is a mixed economy.", "Not purely market.", "Not centrally planned.", "Not traditional."], improveHint: "India has both private and public sectors — mixed economy." }
+  ],
+  revision: [
+    "Economics: study of how society allocates scarce resources to satisfy unlimited wants.",
+    "Central problems: what to produce, how to produce, for whom to produce.",
+    "Factors of production: land (rent), labour (wages), capital (interest), entrepreneurship (profit).",
+    "Microeconomics: individual units; Macroeconomics: economy-wide aggregates.",
+    "Positive economics: what is; Normative economics: what ought to be.",
+    "Types of economy: market, centrally planned, mixed (India).",
+    "Scarcity is the root of all economic problems.",
+    "Money is not a factor of production."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch2-exam.js ===== */
+window.class11EconomicsCh2Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Utility is:", options: ["Satisfaction from consuming a good", "Price of a good", "Cost of production", "Quantity of goods"], correct: 0, explanation: "Utility is satisfaction." },
+    { question: "TU is:", options: ["Total satisfaction from all units", "Satisfaction from one unit", "Price of a good", "Cost of a good"], correct: 0, explanation: "TU is total satisfaction." },
+    { question: "MU is:", options: ["Additional satisfaction from one more unit", "Total satisfaction", "Average satisfaction", "Price of a good"], correct: 0, explanation: "MU is additional satisfaction." },
+    { question: "Law of DMU states:", options: ["MU decreases as consumption increases", "MU increases", "MU constant", "MU zero"], correct: 0, explanation: "MU decreases as consumption increases." },
+    { question: "Consumer equilibrium occurs when:", options: ["MU = P", "TU = 0", "MU is maximum", "P = 0"], correct: 0, explanation: "Equilibrium when MU = P." },
+    { question: "When MU = 0, TU is:", options: ["Maximum", "Minimum", "Zero", "Negative"], correct: 0, explanation: "TU is maximum when MU = 0." },
+    { question: "MU = TUₙ − TUₙ₋₁ is the formula for:", options: ["Marginal utility", "Total utility", "Average utility", "Price"], correct: 0, explanation: "MU = change in TU." },
+    { question: "AU is:", options: ["TU / number of units", "TU × units", "MU × units", "TU − MU"], correct: 0, explanation: "AU = TU / number of units." }
+  ],
+  assertionReason: [
+    { assertion: "Law of diminishing marginal utility states that MU decreases as consumption increases.", reason: "As more units are consumed, the additional satisfaction from each unit decreases.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "DMU states MU decreases as consumption increases." },
+    { assertion: "Consumer equilibrium occurs when MU = Price.", reason: "At this point, the consumer gets maximum satisfaction from spending on the good.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "MU = P gives maximum satisfaction." },
+    { assertion: "TU is maximum when MU = 0.", reason: "As long as MU is positive, TU increases; when MU is zero, TU stops increasing.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "TU reaches maximum when MU becomes zero." }
+  ],
+  shortAnswers: [
+    { question: "Define utility.", answer: "Utility is the satisfaction derived from consuming a good or service." },
+    { question: "State the law of diminishing marginal utility.", answer: "As a consumer consumes more units of a good, the marginal utility derived from each additional unit decreases." },
+    { question: "State the condition for consumer's equilibrium in case of one good.", answer: "MU = Price, with MU falling as consumption increases." }
+  ],
+  longAnswers: [
+    { question: "Explain the relationship between total utility and marginal utility.", answer: "Relationship between TU and MU:\n1. When MU is positive, TU increases.\n2. When MU = 0, TU is maximum.\n3. When MU is negative, TU decreases.\n4. TU is the sum of marginal utilities.\n5. MU = TUₙ − TUₙ₋₁.", markingPoints: ["Mentions TU increases when MU positive", "TU maximum when MU = 0", "TU decreases when MU negative", "MU = change in TU"] },
+    { question: "Explain consumer's equilibrium in case of multiple goods.", answer: "For multiple goods, equilibrium occurs when:\nMU₁/P₁ = MU₂/P₂ = … = MUₙ/Pₙ.\nConditions:\n1. MU/P equal across all goods.\n2. MU falls as consumption increases.\nThis ensures maximum satisfaction from a given income.", markingPoints: ["States MU/P equality", "Mentions MU falling", "Mentions maximum satisfaction", "Mentions multiple goods"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch2-exam2.js ===== */
+window.class11EconomicsCh2Exam2 = {
+  mcqs: [
+    { question: "Indifference curves are:", options: ["Downward sloping", "Upward sloping", "Horizontal", "Vertical"], correct: 0, explanation: "Indifference curves slope downward." },
+    { question: "Multiple goods equilibrium requires:", options: ["MU₁/P₁ = MU₂/P₂", "MU₁ = MU₂", "P₁ = P₂", "TU₁ = TU₂"], correct: 0, explanation: "MU/P equal across goods." },
+    { question: "Utility is:", options: ["Satisfaction from consuming a good", "Price of a good", "Cost of production", "Quantity of goods"], correct: 0, explanation: "Utility is satisfaction." },
+    { question: "TU is:", options: ["Total satisfaction from all units", "Satisfaction from one unit", "Price of a good", "Cost of a good"], correct: 0, explanation: "TU is total satisfaction." },
+    { question: "MU is:", options: ["Additional satisfaction from one more unit", "Total satisfaction", "Average satisfaction", "Price of a good"], correct: 0, explanation: "MU is additional satisfaction." },
+    { question: "Law of DMU states:", options: ["MU decreases as consumption increases", "MU increases", "MU constant", "MU zero"], correct: 0, explanation: "MU decreases as consumption increases." },
+    { question: "Consumer equilibrium occurs when:", options: ["MU = P", "TU = 0", "MU is maximum", "P = 0"], correct: 0, explanation: "Equilibrium when MU = P." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch2-exam3.js ===== */
+window.class11EconomicsCh2Exam3 = {
+  assertionReason: [
+    { assertion: "Law of diminishing marginal utility states that MU decreases as consumption increases.", reason: "As more units are consumed, the additional satisfaction from each unit decreases.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "DMU states MU decreases as consumption increases." },
+    { assertion: "Consumer equilibrium occurs when MU = Price.", reason: "At this point, the consumer gets maximum satisfaction from spending on the good.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "MU = P gives maximum satisfaction." },
+    { assertion: "TU is maximum when MU = 0.", reason: "As long as MU is positive, TU increases; when MU is zero, TU stops increasing.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "TU reaches maximum when MU becomes zero." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch2-exam4.js ===== */
+window.class11EconomicsCh2Exam4 = {
+  shortAnswers: [
+    { question: "Define utility.", answer: "Utility is the satisfaction derived from consuming a good or service." },
+    { question: "State the law of diminishing marginal utility.", answer: "As a consumer consumes more units of a good, the marginal utility derived from each additional unit decreases." },
+    { question: "State the condition for consumer's equilibrium in case of one good.", answer: "MU = Price, with MU falling as consumption increases." }
+  ],
+  longAnswers: [
+    { question: "Explain the relationship between total utility and marginal utility.", answer: "Relationship between TU and MU:\n1. When MU is positive, TU increases.\n2. When MU = 0, TU is maximum.\n3. When MU is negative, TU decreases.\n4. TU is the sum of marginal utilities.\n5. MU = TUₙ − TUₙ₋₁.", markingPoints: ["Mentions TU increases when MU positive", "TU maximum when MU = 0", "TU decreases when MU negative", "MU = change in TU"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch2-mock.js ===== */
+window.class11EconomicsCh2Mock = {
+  title: "Mock Test — Consumer's Equilibrium",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Utility is:", options: ["Satisfaction from consuming a good", "Price of a good", "Cost of production", "Quantity of goods"], correct: 0, explanation: "Utility is satisfaction." },
+    { question: "TU is:", options: ["Total satisfaction from all units", "Satisfaction from one unit", "Price of a good", "Cost of a good"], correct: 0, explanation: "TU is total satisfaction." },
+    { question: "MU is:", options: ["Additional satisfaction from one more unit", "Total satisfaction", "Average satisfaction", "Price of a good"], correct: 0, explanation: "MU is additional satisfaction." },
+    { question: "Law of DMU states:", options: ["MU decreases as consumption increases", "MU increases", "MU constant", "MU zero"], correct: 0, explanation: "MU decreases as consumption increases." },
+    { question: "Consumer equilibrium occurs when:", options: ["MU = P", "TU = 0", "MU is maximum", "P = 0"], correct: 0, explanation: "Equilibrium when MU = P." },
+    { question: "When MU = 0, TU is:", options: ["Maximum", "Minimum", "Zero", "Negative"], correct: 0, explanation: "TU is maximum when MU = 0." },
+    { question: "MU = TUₙ − TUₙ₋₁ is the formula for:", options: ["Marginal utility", "Total utility", "Average utility", "Price"], correct: 0, explanation: "MU = change in TU." },
+    { question: "AU is:", options: ["TU / number of units", "TU × units", "MU × units", "TU − MU"], correct: 0, explanation: "AU = TU / number of units." },
+    { question: "Indifference curves are:", options: ["Downward sloping", "Upward sloping", "Horizontal", "Vertical"], correct: 0, explanation: "Indifference curves slope downward." },
+    { question: "Multiple goods equilibrium requires:", options: ["MU₁/P₁ = MU₂/P₂", "MU₁ = MU₂", "P₁ = P₂", "TU₁ = TU₂"], correct: 0, explanation: "MU/P equal across goods." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch2.js ===== */
+window.class11EconomicsCh2 = {
+  chapter: "Consumer's Equilibrium",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Consumer's Equilibrium, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Utility means:", options: ["Satisfaction derived from consuming a good", "Price of a good", "Cost of production", "Quantity of goods"], correct: 0, explanation: "Utility is the satisfaction derived from consuming a good or service." },
+      { question: "Total utility is:", options: ["Total satisfaction from all units consumed", "Satisfaction from one unit", "Price of a good", "Cost of a good"], correct: 0, explanation: "Total utility is the total satisfaction from consuming all units of a good." },
+      { question: "Marginal utility is:", options: ["Additional satisfaction from one more unit", "Total satisfaction", "Average satisfaction", "Price of a good"], correct: 0, explanation: "Marginal utility is the additional satisfaction from consuming one more unit." },
+      { question: "Law of diminishing marginal utility states that:", options: ["MU decreases as more units are consumed", "MU increases with more units", "MU remains constant", "MU is zero"], correct: 0, explanation: "MU decreases as consumption increases." },
+      { question: "Consumer's equilibrium occurs when:", options: ["Marginal utility equals price", "Total utility is zero", "Marginal utility is maximum", "Price is zero"], correct: 0, explanation: "Equilibrium occurs when marginal utility equals price." }
+    ],
+    refreshers: [
+      { title: "Utility: Meaning and Types", content: "Utility is the satisfaction derived from consuming a good or service.\nTypes:\n• Total Utility (TU): total satisfaction from all units consumed.\n• Marginal Utility (MU): additional satisfaction from one more unit.\n• Average Utility (AU): TU / number of units.\nRelationship: MU = TUₙ − TUₙ₋₁.\n• TU increases as MU is positive, is maximum when MU = 0, and decreases when MU is negative." },
+      { title: "Law of Diminishing Marginal Utility", content: "The Law of Diminishing Marginal Utility states that as a consumer consumes more units of a good, the marginal utility derived from each additional unit decreases.\nAssumptions:\n• Rational consumer.\n• Homogeneous units.\n• Continuous consumption.\n• No change in tastes and preferences.\nExceptions: money, hobbies, rare collections." },
+      { title: "Consumer's Equilibrium", content: "Consumer's equilibrium is the situation where a consumer gets maximum satisfaction from spending a given income.\nConditions:\n1. Marginal Utility = Price (MU = P).\n2. MU falls as consumption increases.\nIn case of multiple goods: MU₁/P₁ = MU₂/P₂ = … = MUₙ/Pₙ.\n• MU > P: consumer buys more.\n• MU < P: consumer buys less." }
+    ]
+  },
+  understand: [
+    { title: "Utility: Meaning and Types", content: "Utility is the satisfaction derived from consuming a good or service.\n• Total Utility (TU): total satisfaction from all units consumed.\n• Marginal Utility (MU): additional satisfaction from one more unit.\n• Average Utility (AU): TU / number of units.\nRelationship between TU and MU:\n• TU increases while MU is positive.\n• TU is maximum when MU = 0.\n• TU decreases when MU is negative." },
+    { title: "Law of Diminishing Marginal Utility", content: "The Law of Diminishing Marginal Utility states that as a consumer consumes more and more units of a good, the marginal utility from each successive unit decreases.\nAssumptions:\n• Rational consumer.\n• Homogeneous units.\n• Continuous consumption.\n• No change in tastes and preferences.\nExceptions:\n• Money.\n• Hobbies.\n• Rare collections." },
+    { title: "Consumer's Equilibrium (One Good)", content: "Consumer's equilibrium is the situation where a consumer gets maximum satisfaction from spending a given income.\nConditions for one good:\n1. MU = Price (MU = P).\n2. MU must be falling.\nIf MU > P: consumer buys more.\nIf MU < P: consumer buys less.\nEquilibrium occurs when MU = P." },
+    { title: "Consumer's Equilibrium (Multiple Goods)", content: "For multiple goods, equilibrium occurs when marginal utility per rupee spent is equal across all goods:\nMU₁/P₁ = MU₂/P₂ = … = MUₙ/Pₙ.\nConditions:\n1. MU/P equal across all goods.\n2. MU falls as consumption increases.\nThis ensures maximum satisfaction from the given income." },
+    { title: "Indifference Curve Analysis", content: "Indifference curve: a curve showing combinations of two goods that give the consumer the same level of satisfaction.\nProperties:\n• Slopes downward to the right.\n• Convex to the origin.\n• Indifference curves never intersect.\n• Higher curves represent higher satisfaction.\n• Budget line: combinations of two goods a consumer can afford.\nEquilibrium occurs at the tangency point of the budget line and an indifference curve." }
+  ],
+  examples: [
+    { title: "Example 1: Calculate MU from TU", steps: ["TU for 1st unit = 20, TU for 2nd unit = 35. Find MU of 2nd unit.", "MU = TU₂ − TU₁ = 35 − 20 = 15."], answer: "MU = 15.", why: "MU is the change in TU from consuming one more unit." },
+    { title: "Example 2: Apply law of diminishing MU", steps: ["TU increases at a decreasing rate as more units are consumed. What does this indicate?", "MU is decreasing."], answer: "MU is decreasing.", why: "The law of diminishing marginal utility states that MU decreases as consumption increases." },
+    { title: "Example 3: Consumer equilibrium", steps: ["A consumer's MU of a good is 15 and price is 10. Is the consumer in equilibrium?", "MU (15) > P (10) → consumer should buy more."], answer: "No, MU > P; consumer should buy more.", why: "Equilibrium requires MU = P." },
+    { title: "Example 4: Multiple goods equilibrium", steps: ["MU₁/P₁ = 4 and MU₂/P₂ = 6. What should the consumer do?", "Shift consumption from good 2 to good 1 until MU₁/P₁ = MU₂/P₂."], answer: "Shift consumption to good 1.", why: "Equilibrium requires MU/P equal for all goods." },
+    { title: "Example 5: TU and MU relationship", steps: ["When MU = 0, what happens to TU?", "TU is maximum."], answer: "TU is maximum.", why: "TU is maximum when MU = 0." },
+    { title: "Example 6: Indifference curve property", steps: ["Why do indifference curves slope downward?", "To maintain the same satisfaction, more of one good requires less of the other."], answer: "Downward slope reflects trade-off.", why: "IC slopes downward because of the trade-off between two goods." }
+  ],
+  practice: [
+    { question: "Utility means:", options: ["Satisfaction derived from consuming a good", "Price of a good", "Cost of production", "Quantity of goods"], answer: 0, diagnosis: ["Correct! Utility is satisfaction.", "Price is different.", "Cost is different.", "Quantity is different."], improveHint: "Utility = satisfaction derived from consumption." },
+    { question: "Total utility is:", options: ["Total satisfaction from all units consumed", "Satisfaction from one unit", "Price of a good", "Cost of a good"], answer: 0, diagnosis: ["Correct! TU is total satisfaction from all units.", "That's MU.", "That's price.", "That's cost."], improveHint: "TU = total satisfaction from all units." },
+    { question: "Marginal utility is:", options: ["Additional satisfaction from one more unit", "Total satisfaction", "Average satisfaction", "Price of a good"], answer: 0, diagnosis: ["Correct! MU is additional satisfaction.", "That's TU.", "That's AU.", "That's price."], improveHint: "MU = additional satisfaction from one more unit." },
+    { question: "Law of diminishing marginal utility states that:", options: ["MU decreases as more units are consumed", "MU increases with more units", "MU remains constant", "MU is zero"], answer: 0, diagnosis: ["Correct! MU decreases as consumption increases.", "Opposite.", "Not constant.", "MU is not always zero."], improveHint: "MU decreases as consumption increases." },
+    { question: "Consumer's equilibrium occurs when:", options: ["Marginal utility equals price", "Total utility is zero", "Marginal utility is maximum", "Price is zero"], answer: 0, diagnosis: ["Correct! Equilibrium when MU = P.", "TU is not zero at equilibrium.", "MU is falling at equilibrium.", "Price is not zero."], improveHint: "Equilibrium: MU = P." },
+    { question: "When MU = 0, TU is:", options: ["Maximum", "Minimum", "Zero", "Negative"], answer: 0, diagnosis: ["Correct! TU is maximum when MU = 0.", "TU is not minimum.", "TU is not zero.", "TU is not negative."], improveHint: "TU is maximum when MU = 0." }
+  ],
+  revision: [
+    "Utility: satisfaction from consuming a good.",
+    "TU = total satisfaction; MU = additional satisfaction; AU = TU/number of units.",
+    "MU = TUₙ − TUₙ₋₁.",
+    "Law of DMU: MU decreases as consumption increases.",
+    "TU increases while MU is positive; TU is maximum when MU = 0; TU decreases when MU is negative.",
+    "Consumer equilibrium (one good): MU = P, with MU falling.",
+    "Consumer equilibrium (multiple goods): MU₁/P₁ = MU₂/P₂ = …",
+    "Indifference curves: downward sloping, convex, non-intersecting."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch3-exam.js ===== */
+window.class11EconomicsCh3Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Demand means:", options: ["Quantity desired at a given price", "Quantity available in the market", "Quantity produced by firms", "Quantity stored in warehouses"], correct: 0, explanation: "Demand is quantity desired at a given price." },
+    { question: "Law of demand states:", options: ["Price and quantity demanded are inversely related", "Price and quantity demanded are directly related", "Price and demand are unrelated", "Price and supply are inversely related"], correct: 0, explanation: "Inverse relationship between price and quantity demanded." },
+    { question: "Demand curve slopes:", options: ["Downward from left to right", "Upward from left to right", "Vertically", "Horizontally"], correct: 0, explanation: "Demand curve slopes downward." },
+    { question: "Movement along demand curve is caused by:", options: ["Change in price of the good", "Change in income", "Change in tastes", "Change in population"], correct: 0, explanation: "Price change causes movement along the curve." },
+    { question: "Rightward shift in demand curve is caused by:", options: ["Increase in income", "Increase in price", "Decrease in income", "Decrease in demand"], correct: 0, explanation: "Income increase shifts demand right." },
+    { question: "Exception to the law of demand:", options: ["Giffen goods", "Normal goods", "Substitute goods", "Complementary goods"], correct: 0, explanation: "Giffen goods are an exception." },
+    { question: "When price of tea increases, demand for coffee:", options: ["Increases", "Decreases", "Remains constant", "Becomes zero"], correct: 0, explanation: "Tea and coffee are substitutes; demand for coffee increases." },
+    { question: "When price of cars increases, demand for petrol:", options: ["Decreases", "Increases", "Remains constant", "Becomes zero"], correct: 0, explanation: "Cars and petrol are complements; demand for petrol decreases." }
+  ],
+  assertionReason: [
+    { assertion: "Law of demand states that price and quantity demanded are inversely related.", reason: "When price falls, consumers buy more; when price rises, they buy less.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Inverse relationship is explained by the price change effect." },
+    { assertion: "Movement along the demand curve is caused by a change in price.", reason: "Price change leads to extension or contraction of demand.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Price change causes movement along the curve." },
+    { assertion: "Giffen goods are an exception to the law of demand.", reason: "For Giffen goods, demand increases when price increases.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Giffen goods show a positive price-demand relationship." }
+  ],
+  shortAnswers: [
+    { question: "Define demand.", answer: "Demand is the quantity of a good a consumer is willing and able to buy at a given price during a given period." },
+    { question: "State the law of demand.", answer: "Other things remaining constant, quantity demanded of a good increases when its price falls and decreases when its price rises." },
+    { question: "Differentiate between movement along the demand curve and shift of the demand curve.", answer: "Movement along the curve is due to a change in the price of the good; shift of the curve is due to non-price factors like income, tastes, etc." }
+  ],
+  longAnswers: [
+    { question: "Explain the law of demand with assumptions and exceptions.", answer: "Law of Demand: Other things remaining constant, price and quantity demanded are inversely related.\nAssumptions:\n• Income unchanged.\n• Tastes unchanged.\n• Prices of related goods unchanged.\n• Population unchanged.\nExceptions:\n• Giffen goods.\n• Status symbols.\n• Essential goods.\n• Expectations of future price changes.", markingPoints: ["States law", "Mentions inverse relationship", "Lists assumptions", "Lists exceptions"] },
+    { question: "Explain the determinants of demand.", answer: "Determinants of demand:\n1. Price of the good: movement along curve.\n2. Income: shift.\n3. Tastes and preferences: shift.\n4. Price of related goods: substitutes and complements.\n5. Population: shift.\n6. Expectations: shift.", markingPoints: ["Lists at least five determinants", "Explains each briefly", "Mentions price as movement", "Mentions income, tastes, related goods"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch3-exam2.js ===== */
+window.class11EconomicsCh3Exam2 = {
+  mcqs: [
+    { question: "Demand schedule is:", options: ["Table of quantity demanded at different prices", "Graph of demand", "Table of supply", "Graph of supply"], correct: 0, explanation: "Demand schedule is a table." },
+    { question: "Increase in demand is shown by:", options: ["Rightward shift of demand curve", "Leftward shift of demand curve", "Movement along the curve", "Upward movement"], correct: 0, explanation: "Increase in demand = rightward shift." },
+    { question: "Demand means:", options: ["Quantity desired at a given price", "Quantity available in the market", "Quantity produced by firms", "Quantity stored in warehouses"], correct: 0, explanation: "Demand is quantity desired at a given price." },
+    { question: "Law of demand states:", options: ["Price and quantity demanded are inversely related", "Price and quantity demanded are directly related", "Price and demand are unrelated", "Price and supply are inversely related"], correct: 0, explanation: "Inverse relationship between price and quantity demanded." },
+    { question: "Demand curve slopes:", options: ["Downward from left to right", "Upward from left to right", "Vertically", "Horizontally"], correct: 0, explanation: "Demand curve slopes downward." },
+    { question: "Movement along demand curve is caused by:", options: ["Change in price of the good", "Change in income", "Change in tastes", "Change in population"], correct: 0, explanation: "Price change causes movement along the curve." },
+    { question: "Rightward shift in demand curve is caused by:", options: ["Increase in income", "Increase in price", "Decrease in income", "Decrease in demand"], correct: 0, explanation: "Income increase shifts demand right." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch3-exam3.js ===== */
+window.class11EconomicsCh3Exam3 = {
+  assertionReason: [
+    { assertion: "Law of demand states that price and quantity demanded are inversely related.", reason: "When price falls, consumers buy more; when price rises, they buy less.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Inverse relationship is explained by the price change effect." },
+    { assertion: "Movement along the demand curve is caused by a change in price.", reason: "Price change leads to extension or contraction of demand.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Price change causes movement along the curve." },
+    { assertion: "Giffen goods are an exception to the law of demand.", reason: "For Giffen goods, demand increases when price increases.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Giffen goods show a positive price-demand relationship." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch3-exam4.js ===== */
+window.class11EconomicsCh3Exam4 = {
+  shortAnswers: [
+    { question: "Define demand.", answer: "Demand is the quantity of a good a consumer is willing and able to buy at a given price during a given period." },
+    { question: "State the law of demand.", answer: "Other things remaining constant, quantity demanded of a good increases when its price falls and decreases when its price rises." },
+    { question: "Differentiate between movement along the demand curve and shift of the demand curve.", answer: "Movement along the curve is due to a change in the price of the good; shift of the curve is due to non-price factors like income, tastes, etc." }
+  ],
+  longAnswers: [
+    { question: "Explain the law of demand with assumptions and exceptions.", answer: "Law of Demand: Other things remaining constant, price and quantity demanded are inversely related.\nAssumptions:\n• Income unchanged.\n• Tastes unchanged.\n• Prices of related goods unchanged.\n• Population unchanged.\nExceptions:\n• Giffen goods.\n• Status symbols.\n• Essential goods.\n• Expectations of future price changes.", markingPoints: ["States law", "Mentions inverse relationship", "Lists assumptions", "Lists exceptions"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch3-mock.js ===== */
+window.class11EconomicsCh3Mock = {
+  title: "Mock Test — Demand",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Demand means:", options: ["Quantity desired at a given price", "Quantity available in the market", "Quantity produced by firms", "Quantity stored in warehouses"], correct: 0, explanation: "Demand is quantity desired at a given price." },
+    { question: "Law of demand states:", options: ["Price and quantity demanded are inversely related", "Price and quantity demanded are directly related", "Price and demand are unrelated", "Price and supply are inversely related"], correct: 0, explanation: "Inverse relationship between price and quantity demanded." },
+    { question: "Demand curve slopes:", options: ["Downward from left to right", "Upward from left to right", "Vertically", "Horizontally"], correct: 0, explanation: "Demand curve slopes downward." },
+    { question: "Movement along demand curve is caused by:", options: ["Change in price of the good", "Change in income", "Change in tastes", "Change in population"], correct: 0, explanation: "Price change causes movement along the curve." },
+    { question: "Rightward shift in demand curve is caused by:", options: ["Increase in income", "Increase in price", "Decrease in income", "Decrease in demand"], correct: 0, explanation: "Income increase shifts demand right." },
+    { question: "Exception to the law of demand:", options: ["Giffen goods", "Normal goods", "Substitute goods", "Complementary goods"], correct: 0, explanation: "Giffen goods are an exception." },
+    { question: "When price of tea increases, demand for coffee:", options: ["Increases", "Decreases", "Remains constant", "Becomes zero"], correct: 0, explanation: "Tea and coffee are substitutes; demand for coffee increases." },
+    { question: "When price of cars increases, demand for petrol:", options: ["Decreases", "Increases", "Remains constant", "Becomes zero"], correct: 0, explanation: "Cars and petrol are complements; demand for petrol decreases." },
+    { question: "Demand schedule is:", options: ["Table of quantity demanded at different prices", "Graph of demand", "Table of supply", "Graph of supply"], correct: 0, explanation: "Demand schedule is a table." },
+    { question: "Increase in demand is shown by:", options: ["Rightward shift of demand curve", "Leftward shift of demand curve", "Movement along the curve", "Upward movement"], correct: 0, explanation: "Increase in demand = rightward shift." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch3.js ===== */
+window.class11EconomicsCh3 = {
+  chapter: "Demand",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Demand, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Demand for a good means:", options: ["Quantity desired at a given price", "Quantity available in the market", "Quantity produced by firms", "Quantity stored in warehouses"], correct: 0, explanation: "Demand is the quantity of a good a consumer is willing and able to buy at a given price during a given period." },
+      { question: "Law of demand states that, other things remaining constant:", options: ["Price and quantity demanded are inversely related", "Price and quantity demanded are directly related", "Price and demand are unrelated", "Price and supply are inversely related"], correct: 0, explanation: "Law of demand: price ↑ → quantity demanded ↓ (inverse relationship)." },
+      { question: "The demand curve slopes:", options: ["Downward from left to right", "Upward from left to right", "Vertically", "Horizontally"], correct: 0, explanation: "The demand curve slopes downward due to the inverse relationship between price and quantity demanded." },
+      { question: "A movement along the demand curve is caused by:", options: ["Change in price of the good", "Change in income", "Change in tastes", "Change in population"], correct: 0, explanation: "A movement along the demand curve is caused by a change in the price of the good itself." },
+      { question: "A rightward shift in demand curve is caused by:", options: ["Increase in income", "Increase in price", "Decrease in income", "Decrease in demand"], correct: 0, explanation: "An increase in income (normal good) shifts the demand curve to the right." }
+    ],
+    refreshers: [
+      { title: "Meaning of Demand", content: "Demand is the quantity of a good or service that a consumer is willing and able to buy at a given price during a given period.\n• Demand = desire + ability to pay + willingness to spend.\n• Desire without money is not demand.\n• Individual demand: demand by a single consumer.\n• Market demand: total demand by all consumers." },
+      { title: "Law of Demand and Demand Curve", content: "Law of Demand: Other things remaining constant, quantity demanded of a good increases when its price falls and decreases when its price rises (inverse relationship).\n• Demand curve slopes downward from left to right.\n• Reasons: income effect, substitution effect, new buyers, multiple uses.\n• Exceptions: Giffen goods, status symbols, essential goods, expectations." },
+      { title: "Determinants of Demand and Shifts", content: "Determinants of demand:\n• Price of the good (movement along curve).\n• Income of consumer (shift).\n• Tastes and preferences (shift).\n• Price of related goods (substitutes/complements) (shift).\n• Population (shift).\n• Expectations about future prices (shift).\nMovement along the curve: due to price change.\nShift of the curve: due to non-price factors." }
+    ]
+  },
+  understand: [
+    { title: "Meaning of Demand", content: "Demand is the quantity of a good a consumer is willing and able to buy at a given price during a given period.\nElements:\n• Desire for the good.\n• Ability to pay (income).\n• Willingness to spend.\nDemand is different from desire — desire without purchasing power is not demand.\nIndividual demand vs market demand." },
+    { title: "Law of Demand", content: "Law of Demand: Other things remaining constant, there is an inverse relationship between the price of a good and its quantity demanded.\nPrice ↑ → Quantity demanded ↓\nPrice ↓ → Quantity demanded ↑\nAssumptions:\n• Income unchanged.\n• Tastes unchanged.\n• Prices of related goods unchanged.\n• Population unchanged." },
+    { title: "Demand Curve and Schedule", content: "Demand schedule: a table showing quantity demanded at different prices.\nDemand curve: graphical representation — downward sloping.\n• Reasons for downward slope: income effect, substitution effect, new buyers, multiple uses.\n• Movement along the curve: caused by price change (extension/contraction of demand).\n• Shift of curve: caused by non-price factors (increase/decrease in demand)." },
+    { title: "Determinants of Demand", content: "Factors affecting demand:\n1. Price of the good: movement along the curve.\n2. Income of consumer: shift (normal good: income ↑ → demand ↑).\n3. Tastes and preferences: shift.\n4. Price of related goods: substitutes (tea/coffee) and complements (car/petrol).\n5. Population: shift.\n6. Expectations about future prices: shift.\n7. Distribution of income: shift." },
+    { title: "Exceptions to the Law of Demand", content: "Exceptions:\n1. Giffen goods: inferior goods where demand increases with price (e.g., bread in poor families).\n2. Status symbols: demand increases with price (e.g., diamonds, luxury cars).\n3. Essential goods: demand remains constant regardless of price (e.g., salt, medicine).\n4. Expectations: if buyers expect higher future prices, demand may increase even at higher current prices.\n5. Natural disasters/habits: panic buying." }
+  ],
+  examples: [
+    { title: "Example 1: Law of demand", steps: ["The price of apples falls from ₹100 to ₹80 per kg and quantity demanded increases from 10 kg to 15 kg. Does this follow the law of demand?", "Yes — price ↓ → quantity demanded ↑."], answer: "Yes, this follows the law of demand.", why: "Inverse relationship between price and quantity demanded." },
+    { title: "Example 2: Movement vs shift", steps: ["The price of tea increases and quantity demanded of tea decreases. Is this a movement or shift?", "Price change → movement along the demand curve (contraction of demand)."], answer: "Movement along the demand curve.", why: "Price change causes movement along the curve." },
+    { title: "Example 3: Shift in demand", steps: ["Consumer income increases and demand for cars increases. Is this a movement or shift?", "Income change → shift of demand curve to the right."], answer: "Rightward shift of the demand curve.", why: "Non-price factors cause a shift." },
+    { title: "Example 4: Substitute goods", steps: ["If the price of coffee increases, what happens to the demand for tea?", "Demand for tea increases (tea is a substitute for coffee)."], answer: "Demand for tea increases.", why: "Substitutes: price of one increases → demand for the other increases." },
+    { title: "Example 5: Complementary goods", steps: ["If the price of cars increases, what happens to the demand for petrol?", "Demand for petrol decreases (complementary good)."], answer: "Demand for petrol decreases.", why: "Complements are used together; demand moves in opposite direction to the price of the complement." },
+    { title: "Example 6: Demand schedule", steps: ["Price: ₹10, ₹8, ₹6; Quantity demanded: 100, 120, 140. Construct a demand curve.", "Plot the schedule; the curve slopes downward."], answer: "Downward-sloping demand curve.", why: "As price falls, quantity demanded rises." }
+  ],
+  practice: [
+    { question: "Demand means:", options: ["Quantity desired at a given price", "Quantity available in the market", "Quantity produced by firms", "Quantity stored in warehouses"], answer: 0, diagnosis: ["Correct! Demand is quantity desired at a given price.", "That's supply.", "That's production.", "That's inventory."], improveHint: "Demand = quantity willing and able to buy at a price." },
+    { question: "Law of demand states:", options: ["Price and quantity demanded are inversely related", "Price and quantity demanded are directly related", "Price and demand are unrelated", "Price and supply are inversely related"], answer: 0, diagnosis: ["Correct! Inverse relationship.", "Direct relationship is for supply.", "They are related.", "Supply has its own law."], improveHint: "Law of demand: inverse relationship between price and quantity demanded." },
+    { question: "The demand curve slopes:", options: ["Downward from left to right", "Upward from left to right", "Vertically", "Horizontally"], answer: 0, diagnosis: ["Correct! Downward slope.", "Upward is supply curve.", "Vertical is perfectly inelastic.", "Horizontal is perfectly elastic."], improveHint: "Demand curve slopes downward." },
+    { question: "Movement along the demand curve is caused by:", options: ["Change in price of the good", "Change in income", "Change in tastes", "Change in population"], answer: 0, diagnosis: ["Correct! Price change causes movement along the curve.", "Income change causes shift.", "Tastes change causes shift.", "Population change causes shift."], improveHint: "Movement along the curve = price change." },
+    { question: "Rightward shift in demand curve is caused by:", options: ["Increase in income", "Increase in price", "Decrease in income", "Decrease in demand"], answer: 0, diagnosis: ["Correct! Income increase shifts demand right.", "Price increase causes movement along curve.", "Income decrease shifts demand left.", "Decrease in demand is leftward shift."], improveHint: "Increase in income shifts demand rightward." },
+    { question: "Which is an exception to the law of demand?", options: ["Giffen goods", "Normal goods", "Substitute goods", "Complementary goods"], answer: 0, diagnosis: ["Correct! Giffen goods are an exception.", "Normal goods follow the law.", "Substitutes follow the law.", "Complements follow the law."], improveHint: "Giffen goods are an exception to the law of demand." }
+  ],
+  revision: [
+    "Demand: quantity willing and able to buy at a given price.",
+    "Law of demand: inverse relationship between price and quantity demanded.",
+    "Demand curve slopes downward.",
+    "Movement along curve: due to price change.",
+    "Shift of curve: due to non-price factors (income, tastes, related goods, population, expectations).",
+    "Substitutes: price of one ↑ → demand for the other ↑.",
+    "Complements: price of one ↑ → demand for the other ↓.",
+    "Exceptions: Giffen goods, status symbols, essential goods, expectations."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch4-exam.js ===== */
+window.class11EconomicsCh4Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Price elasticity measures:", options: ["Responsiveness of quantity demanded to price", "Change in income", "Change in supply", "Change in population"], correct: 0, explanation: "Responsiveness of quantity demanded to price." },
+    { question: "If 10% fall in price leads to 20% rise in demand, e is:", options: ["2", "0.5", "1", "0"], correct: 0, explanation: "e = 20/10 = 2." },
+    { question: "Perfectly inelastic demand curve:", options: ["Vertical", "Horizontal", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Vertical = perfectly inelastic." },
+    { question: "Perfectly elastic demand curve:", options: ["Horizontal", "Vertical", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Horizontal = perfectly elastic." },
+    { question: "e > 1 means:", options: ["Elastic demand", "Inelastic demand", "Unitary demand", "Zero demand"], correct: 0, explanation: "e > 1 = elastic demand." },
+    { question: "Inelastic demand good:", options: ["Salt", "Luxury car", "Diamond", "Perfume"], correct: 0, explanation: "Salt is a necessity with inelastic demand." },
+    { question: "e = 0 means:", options: ["Perfectly inelastic", "Perfectly elastic", "Unitary", "Elastic"], correct: 0, explanation: "e = 0 is perfectly inelastic." },
+    { question: "e = ∞ means:", options: ["Perfectly elastic", "Perfectly inelastic", "Unitary", "Inelastic"], correct: 0, explanation: "e = ∞ is perfectly elastic." }
+  ],
+  assertionReason: [
+    { assertion: "Price elasticity measures responsiveness of demand to price.", reason: "It is calculated as %ΔQ / %ΔP.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The formula %ΔQ/%ΔP measures responsiveness." },
+    { assertion: "Perfectly inelastic demand has a vertical demand curve.", reason: "Quantity demanded does not change with price.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "No change in quantity → vertical curve." },
+    { assertion: "Necessities have inelastic demand.", reason: "They have few or no substitutes and are required for daily use.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Necessities have inelastic demand due to lack of substitutes." }
+  ],
+  shortAnswers: [
+    { question: "Define price elasticity of demand.", answer: "Price elasticity of demand is the degree of responsiveness of quantity demanded to a change in price." },
+    { question: "Name the five degrees of price elasticity.", answer: "Perfectly elastic, perfectly inelastic, unitary elastic, relatively elastic, relatively inelastic." },
+    { question: "State two factors affecting elasticity of demand.", answer: "Nature of the good and availability of substitutes." }
+  ],
+  longAnswers: [
+    { question: "Explain the degrees of price elasticity of demand.", answer: "Degrees:\n1. Perfectly elastic (e = ∞): horizontal demand curve.\n2. Perfectly inelastic (e = 0): vertical demand curve.\n3. Unitary elastic (e = 1): %ΔQ = %ΔP.\n4. Relatively elastic (e > 1): %ΔQ > %ΔP.\n5. Relatively inelastic (e < 1): %ΔQ < %ΔP.", markingPoints: ["Lists all five degrees", "Explains each", "Mentions curves for perfectly elastic/inelastic", "Mentions e > 1 and e < 1"] },
+    { question: "Explain the factors affecting elasticity of demand.", answer: "Factors:\n1. Nature of the good: necessities inelastic; luxuries elastic.\n2. Availability of substitutes: more substitutes → more elastic.\n3. Uses of the good: multiple uses → more elastic.\n4. Proportion of income spent: larger share → more elastic.\n5. Time period: longer period → more elastic.\n6. Habits: habitual goods → inelastic.", markingPoints: ["Lists at least four factors", "Explains each briefly", "Mentions substitutes", "Mentions nature of good"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch4-exam2.js ===== */
+window.class11EconomicsCh4Exam2 = {
+  mcqs: [
+    { question: "Total expenditure method compares:", options: ["Total expenditure before and after price change", "Income and expenditure", "Price and supply", "Demand and supply"], correct: 0, explanation: "Compares expenditure before and after." },
+    { question: "Elasticity is greater when:", options: ["More substitutes", "No substitutes", "Necessity", "Habit"], correct: 0, explanation: "More substitutes → more elastic." },
+    { question: "Price elasticity measures:", options: ["Responsiveness of quantity demanded to price", "Change in income", "Change in supply", "Change in population"], correct: 0, explanation: "Responsiveness of quantity demanded to price." },
+    { question: "If 10% fall in price leads to 20% rise in demand, e is:", options: ["2", "0.5", "1", "0"], correct: 0, explanation: "e = 20/10 = 2." },
+    { question: "Perfectly inelastic demand curve:", options: ["Vertical", "Horizontal", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Vertical = perfectly inelastic." },
+    { question: "Perfectly elastic demand curve:", options: ["Horizontal", "Vertical", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Horizontal = perfectly elastic." },
+    { question: "e > 1 means:", options: ["Elastic demand", "Inelastic demand", "Unitary demand", "Zero demand"], correct: 0, explanation: "e > 1 = elastic demand." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch4-exam3.js ===== */
+window.class11EconomicsCh4Exam3 = {
+  assertionReason: [
+    { assertion: "Price elasticity measures responsiveness of demand to price.", reason: "It is calculated as %ΔQ / %ΔP.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The formula %ΔQ/%ΔP measures responsiveness." },
+    { assertion: "Perfectly inelastic demand has a vertical demand curve.", reason: "Quantity demanded does not change with price.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "No change in quantity → vertical curve." },
+    { assertion: "Necessities have inelastic demand.", reason: "They have few or no substitutes and are required for daily use.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Necessities have inelastic demand due to lack of substitutes." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch4-exam4.js ===== */
+window.class11EconomicsCh4Exam4 = {
+  shortAnswers: [
+    { question: "Define price elasticity of demand.", answer: "Price elasticity of demand is the degree of responsiveness of quantity demanded to a change in price." },
+    { question: "Name the five degrees of price elasticity.", answer: "Perfectly elastic, perfectly inelastic, unitary elastic, relatively elastic, relatively inelastic." },
+    { question: "State two factors affecting elasticity of demand.", answer: "Nature of the good and availability of substitutes." }
+  ],
+  longAnswers: [
+    { question: "Explain the degrees of price elasticity of demand.", answer: "Degrees:\n1. Perfectly elastic (e = ∞): horizontal demand curve.\n2. Perfectly inelastic (e = 0): vertical demand curve.\n3. Unitary elastic (e = 1): %ΔQ = %ΔP.\n4. Relatively elastic (e > 1): %ΔQ > %ΔP.\n5. Relatively inelastic (e < 1): %ΔQ < %ΔP.", markingPoints: ["Lists all five degrees", "Explains each", "Mentions curves for perfectly elastic/inelastic", "Mentions e > 1 and e < 1"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch4-mock.js ===== */
+window.class11EconomicsCh4Mock = {
+  title: "Mock Test — Elasticity of Demand",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Price elasticity measures:", options: ["Responsiveness of quantity demanded to price", "Change in income", "Change in supply", "Change in population"], correct: 0, explanation: "Responsiveness of quantity demanded to price." },
+    { question: "If 10% fall in price leads to 20% rise in demand, e is:", options: ["2", "0.5", "1", "0"], correct: 0, explanation: "e = 20/10 = 2." },
+    { question: "Perfectly inelastic demand curve:", options: ["Vertical", "Horizontal", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Vertical = perfectly inelastic." },
+    { question: "Perfectly elastic demand curve:", options: ["Horizontal", "Vertical", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Horizontal = perfectly elastic." },
+    { question: "e > 1 means:", options: ["Elastic demand", "Inelastic demand", "Unitary demand", "Zero demand"], correct: 0, explanation: "e > 1 = elastic demand." },
+    { question: "Inelastic demand good:", options: ["Salt", "Luxury car", "Diamond", "Perfume"], correct: 0, explanation: "Salt is a necessity with inelastic demand." },
+    { question: "e = 0 means:", options: ["Perfectly inelastic", "Perfectly elastic", "Unitary", "Elastic"], correct: 0, explanation: "e = 0 is perfectly inelastic." },
+    { question: "e = ∞ means:", options: ["Perfectly elastic", "Perfectly inelastic", "Unitary", "Inelastic"], correct: 0, explanation: "e = ∞ is perfectly elastic." },
+    { question: "Total expenditure method compares:", options: ["Total expenditure before and after price change", "Income and expenditure", "Price and supply", "Demand and supply"], correct: 0, explanation: "Compares total expenditure before and after." },
+    { question: "Elasticity is greater when:", options: ["More substitutes", "No substitutes", "Necessity", "Habit"], correct: 0, explanation: "More substitutes → more elastic." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch4.js ===== */
+window.class11EconomicsCh4 = {
+  chapter: "Elasticity of Demand",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Elasticity of Demand, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Price elasticity of demand measures:", options: ["Responsiveness of quantity demanded to a change in price", "Change in income", "Change in supply", "Change in population"], correct: 0, explanation: "Price elasticity of demand measures the responsiveness of quantity demanded to a change in price." },
+      { question: "If a 10% fall in price leads to a 20% rise in quantity demanded, elasticity is:", options: ["2", "0.5", "1", "0"], correct: 0, explanation: "e = %ΔQ / %ΔP = 20/10 = 2." },
+      { question: "When demand is perfectly inelastic, the demand curve is:", options: ["Vertical", "Horizontal", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Perfectly inelastic demand → vertical demand curve." },
+      { question: "When demand is perfectly elastic, the demand curve is:", options: ["Horizontal", "Vertical", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Perfectly elastic demand → horizontal demand curve." },
+      { question: "Elasticity of demand is greater than 1 when:", options: ["Demand is elastic", "Demand is inelastic", "Demand is unitary", "Demand is zero"], correct: 0, explanation: "e > 1 means elastic demand." }
+    ],
+    refreshers: [
+      { title: "Meaning of Elasticity of Demand", content: "Elasticity of demand measures the responsiveness of quantity demanded to a change in price, income, or prices of related goods.\nTypes:\n• Price elasticity: %ΔQ demanded / %ΔP.\n• Income elasticity: %ΔQ demanded / %ΔIncome.\n• Cross elasticity: %ΔQ demanded of good A / %ΔP of good B.\nPrice elasticity is the most commonly used." },
+      { title: "Degrees of Price Elasticity", content: "Five degrees:\n1. Perfectly elastic (e = ∞): horizontal demand curve.\n2. Perfectly inelastic (e = 0): vertical demand curve.\n3. Unitary elastic (e = 1): rectangular hyperbola.\n4. Relatively elastic (e > 1): flatter curve.\n5. Relatively inelastic (e < 1): steeper curve." },
+      { title: "Methods of Measuring Elasticity", content: "Methods:\n1. Percentage method: e = (%ΔQ) / (%ΔP).\n2. Total expenditure method: compare total expenditure before and after price change.\n3. Geometric method: elasticity at a point on the demand curve.\n4. Arc method: for large price changes.\nFactors affecting elasticity:\n• Nature of the good.\n• Availability of substitutes.\n• Uses of the good.\n• Proportion of income spent.\n• Time period." }
+    ]
+  },
+  understand: [
+    { title: "Meaning of Elasticity of Demand", content: "Elasticity of demand is the degree of responsiveness of quantity demanded to a change in price, income, or prices of related goods.\n• Price elasticity: e = %ΔQ / %ΔP.\n• Income elasticity: eᵧ = %ΔQ / %ΔIncome.\n• Cross elasticity: eₓᵧ = %ΔQ of X / %ΔP of Y.\nPrice elasticity is the most commonly used." },
+    { title: "Degrees of Price Elasticity of Demand", content: "1. Perfectly elastic (e = ∞): demand changes infinitely with a small price change; horizontal curve.\n2. Perfectly inelastic (e = 0): demand does not change with price; vertical curve.\n3. Unitary elastic (e = 1): %ΔQ = %ΔP; rectangular hyperbola.\n4. Relatively elastic (e > 1): %ΔQ > %ΔP; flatter curve.\n5. Relatively inelastic (e < 1): %ΔQ < %ΔP; steeper curve." },
+    { title: "Measurement of Price Elasticity", content: "1. Percentage method: e = (%ΔQ / %ΔP).\n   %ΔQ = (ΔQ / Q) × 100; %ΔP = (ΔP / P) × 100.\n2. Total expenditure method: compare total expenditure before and after price change.\n   • e > 1: expenditure moves opposite to price.\n   • e < 1: expenditure moves in same direction as price.\n   • e = 1: expenditure unchanged.\n3. Geometric method: elasticity at a point on the demand curve = lower segment / upper segment." },
+    { title: "Factors Affecting Elasticity of Demand", content: "1. Nature of the good: necessities → inelastic; luxuries → elastic.\n2. Availability of substitutes: more substitutes → more elastic.\n3. Uses of the good: multiple uses → more elastic.\n4. Proportion of income spent: larger proportion → more elastic.\n5. Time period: longer period → more elastic.\n6. Habits: habitual goods → inelastic.\n7. Income level: higher income → more elastic for luxury goods." },
+    { title: "Importance of Elasticity of Demand", content: "Importance:\n1. Pricing decisions: elastic demand → lower prices; inelastic → higher prices.\n2. Taxation: government taxes inelastic goods more.\n3. Monopoly: monopolist prices according to elasticity.\n4. Trade unions: wage demands based on elasticity.\n5. International trade: devaluation effects depend on elasticity.\n6. Production planning: elasticity helps forecast demand." }
+  ],
+  examples: [
+    { title: "Example 1: Calculate price elasticity", steps: ["Price falls from ₹10 to ₹8; quantity demanded rises from 100 to 120. Calculate e.", "%ΔQ = (20/100) × 100 = 20%.", "%ΔP = (2/10) × 100 = 20%.", "e = 20/20 = 1."], answer: "e = 1 (unitary elastic).", why: "e = %ΔQ / %ΔP." },
+    { title: "Example 2: Elastic vs inelastic", steps: ["A 10% price rise causes a 5% fall in quantity demanded. Is demand elastic or inelastic?", "e = 5/10 = 0.5 < 1 → inelastic."], answer: "Inelastic (e = 0.5).", why: "e < 1 means inelastic demand." },
+    { title: "Example 3: Perfectly inelastic", steps: ["Demand for salt remains unchanged when its price rises. What is the elasticity?", "e = 0 (perfectly inelastic)."], answer: "e = 0.", why: "Quantity demanded does not change with price." },
+    { title: "Example 4: Total expenditure method", steps: ["Price rises from ₹5 to ₹6; total expenditure rises from ₹100 to ₹120. What is elasticity?", "Expenditure rises with price → e < 1 (inelastic)."], answer: "Inelastic.", why: "When price and expenditure move in the same direction, demand is inelastic." },
+    { title: "Example 5: Factors affecting elasticity", steps: ["Why is the demand for salt inelastic?", "Salt is a necessity and has no close substitutes."], answer: "Necessity and no substitutes.", why: "Necessities with no substitutes have inelastic demand." },
+    { title: "Example 6: Importance in taxation", steps: ["Why does the government tax cigarettes heavily?", "Demand for cigarettes is inelastic; taxation raises revenue without much fall in demand."], answer: "Inelastic demand allows higher tax revenue.", why: "Taxing inelastic goods yields more revenue." }
+  ],
+  practice: [
+    { question: "Price elasticity of demand measures:", options: ["Responsiveness of quantity demanded to a change in price", "Change in income", "Change in supply", "Change in population"], answer: 0, diagnosis: ["Correct! Responsiveness of quantity demanded to price.", "Income elasticity is different.", "Supply elasticity is different.", "Population is not a measure."], improveHint: "Price elasticity = responsiveness of demand to price." },
+    { question: "If a 10% fall in price leads to a 20% rise in quantity demanded, elasticity is:", options: ["2", "0.5", "1", "0"], answer: 0, diagnosis: ["Correct! e = 20/10 = 2.", "That's 10/20.", "That's unitary.", "That's zero."], improveHint: "e = %ΔQ / %ΔP." },
+    { question: "Perfectly inelastic demand curve is:", options: ["Vertical", "Horizontal", "Downward sloping", "Upward sloping"], answer: 0, diagnosis: ["Correct! Vertical curve = perfectly inelastic.", "Horizontal = perfectly elastic.", "Downward is normal demand.", "Upward is supply."], improveHint: "Perfectly inelastic → vertical curve." },
+    { question: "Perfectly elastic demand curve is:", options: ["Horizontal", "Vertical", "Downward sloping", "Upward sloping"], answer: 0, diagnosis: ["Correct! Horizontal = perfectly elastic.", "Vertical = perfectly inelastic.", "Downward is normal demand.", "Upward is supply."], improveHint: "Perfectly elastic → horizontal curve." },
+    { question: "Elasticity greater than 1 means:", options: ["Elastic demand", "Inelastic demand", "Unitary demand", "Zero demand"], answer: 0, diagnosis: ["Correct! e > 1 = elastic.", "Inelastic is e < 1.", "Unitary is e = 1.", "Zero is perfectly inelastic."], improveHint: "e > 1 → elastic demand." },
+    { question: "Which good is likely to have inelastic demand?", options: ["Salt", "Luxury car", "Diamond", "Perfume"], answer: 0, diagnosis: ["Correct! Salt is a necessity with no substitutes.", "Luxury cars have elastic demand.", "Diamonds have elastic demand.", "Perfume has elastic demand."], improveHint: "Necessities have inelastic demand." }
+  ],
+  revision: [
+    "Elasticity of demand: responsiveness of quantity demanded to price changes.",
+    "Price elasticity: e = %ΔQ / %ΔP.",
+    "Degrees: perfectly elastic (e = ∞), perfectly inelastic (e = 0), unitary (e = 1), elastic (e > 1), inelastic (e < 1).",
+    "Perfectly elastic → horizontal curve; perfectly inelastic → vertical curve.",
+    "Methods: percentage, total expenditure, geometric.",
+    "Total expenditure: e > 1 → expenditure moves opposite to price; e < 1 → same direction.",
+    "Factors: nature of good, substitutes, uses, income share, time.",
+    "Importance: pricing, taxation, monopoly, trade unions, trade."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch5-exam.js ===== */
+window.class11EconomicsCh5Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Production is:", options: ["Creation of utility", "Only manufacturing", "Only selling", "Only storage"], correct: 0, explanation: "Production is the creation of utility." },
+    { question: "Fixed factor of production:", options: ["Land", "Raw material", "Labour", "Power"], correct: 0, explanation: "Land is a fixed factor." },
+    { question: "Total product is:", options: ["Total output produced by all units of variable factor", "Output per unit of labour", "Output of the last unit", "Output of fixed factor"], correct: 0, explanation: "TP is total output." },
+    { question: "Marginal product is:", options: ["Change in total product from one more unit of variable factor", "Total output", "Average output", "Fixed output"], correct: 0, explanation: "MP is change in TP." },
+    { question: "Average cost is:", options: ["Total cost divided by output", "Total cost times output", "Fixed cost divided by output", "Variable cost divided by output"], correct: 0, explanation: "AC = TC/Q." },
+    { question: "AFC falls continuously because:", options: ["Fixed cost is spread over more units", "Variable cost falls", "Output falls", "Fixed cost rises"], correct: 0, explanation: "Fixed cost is spread over more output." },
+    { question: "Stage 2 of law of variable proportions is:", options: ["Diminishing returns", "Increasing returns", "Negative returns", "Constant returns"], correct: 0, explanation: "Stage 2 is diminishing returns." },
+    { question: "MC cuts AC at:", options: ["Minimum AC", "Maximum AC", "Zero AC", "Constant AC"], correct: 0, explanation: "MC cuts AC at its minimum." }
+  ],
+  assertionReason: [
+    { assertion: "Law of variable proportions operates in the short run.", reason: "At least one factor of production is fixed in the short run.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fixed factors make the law applicable in the short run." },
+    { assertion: "MC cuts AC at its minimum point.", reason: "When MC is less than AC, AC falls; when MC is greater than AC, AC rises.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "MC determines the direction of AC." },
+    { assertion: "AFC falls continuously as output increases.", reason: "AFC = FC / Q, and FC is constant while Q increases.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fixed cost divided by larger output gives smaller AFC." }
+  ],
+  shortAnswers: [
+    { question: "Define production function.", answer: "Production function shows the relationship between inputs and output: Q = f(L, K)." },
+    { question: "State the law of variable proportions.", answer: "As more units of a variable factor are combined with fixed factors, total product increases at an increasing rate, then at a decreasing rate, and finally falls." },
+    { question: "What is marginal cost?", answer: "Marginal cost is the change in total cost from producing one more unit of output." }
+  ],
+  longAnswers: [
+    { question: "Explain the law of variable proportions with its three stages.", answer: "Law of variable proportions:\n1. Increasing returns: TP increases at an increasing rate; MP rises.\n2. Diminishing returns: TP increases at a decreasing rate; MP falls but remains positive.\n3. Negative returns: TP falls; MP becomes negative.\nA rational producer operates in Stage 2.", markingPoints: ["Mentions short run", "Lists three stages", "Explains each stage", "Mentions Stage 2 as rational"] },
+    { question: "Explain the relationship between cost curves.", answer: "Relationship between cost curves:\n1. TC = FC + VC; TC and VC are parallel.\n2. AFC falls continuously.\n3. AVC, AC, MC are U-shaped.\n4. MC cuts AC and AVC at their minimum points.\n5. AC = AFC + AVC.\n6. Gap between AC and AVC narrows as output increases.", markingPoints: ["Mentions TC = FC + VC", "Mentions AFC behaviour", "Mentions U-shapes", "Mentions MC cuts AC/AVC at minimum"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch5-exam2.js ===== */
+window.class11EconomicsCh5Exam2 = {
+  mcqs: [
+    { question: "TC = FC + VC. If FC = 50, VC = 30, TC is:", options: ["80", "20", "1500", "50"], correct: 0, explanation: "TC = 80." },
+    { question: "Increasing returns to scale means:", options: ["Output increases more than proportionately", "Output increases proportionately", "Output increases less than proportionately", "Output decreases"], correct: 0, explanation: "Output more than proportionately." },
+    { question: "Production is:", options: ["Creation of utility", "Only manufacturing", "Only selling", "Only storage"], correct: 0, explanation: "Production is the creation of utility." },
+    { question: "Fixed factor of production:", options: ["Land", "Raw material", "Labour", "Power"], correct: 0, explanation: "Land is a fixed factor." },
+    { question: "Total product is:", options: ["Total output produced by all units of variable factor", "Output per unit of labour", "Output of the last unit", "Output of fixed factor"], correct: 0, explanation: "TP is total output." },
+    { question: "Marginal product is:", options: ["Change in total product from one more unit of variable factor", "Total output", "Average output", "Fixed output"], correct: 0, explanation: "MP is change in TP." },
+    { question: "Average cost is:", options: ["Total cost divided by output", "Total cost times output", "Fixed cost divided by output", "Variable cost divided by output"], correct: 0, explanation: "AC = TC/Q." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch5-exam3.js ===== */
+window.class11EconomicsCh5Exam3 = {
+  assertionReason: [
+    { assertion: "Law of variable proportions operates in the short run.", reason: "At least one factor of production is fixed in the short run.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fixed factors make the law applicable in the short run." },
+    { assertion: "MC cuts AC at its minimum point.", reason: "When MC is less than AC, AC falls; when MC is greater than AC, AC rises.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "MC determines the direction of AC." },
+    { assertion: "AFC falls continuously as output increases.", reason: "AFC = FC / Q, and FC is constant while Q increases.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fixed cost divided by larger output gives smaller AFC." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch5-exam4.js ===== */
+window.class11EconomicsCh5Exam4 = {
+  shortAnswers: [
+    { question: "Define production function.", answer: "Production function shows the relationship between inputs and output: Q = f(L, K)." },
+    { question: "State the law of variable proportions.", answer: "As more units of a variable factor are combined with fixed factors, total product increases at an increasing rate, then at a decreasing rate, and finally falls." },
+    { question: "What is marginal cost?", answer: "Marginal cost is the change in total cost from producing one more unit of output." }
+  ],
+  longAnswers: [
+    { question: "Explain the law of variable proportions with its three stages.", answer: "Law of variable proportions:\n1. Increasing returns: TP increases at an increasing rate; MP rises.\n2. Diminishing returns: TP increases at a decreasing rate; MP falls but remains positive.\n3. Negative returns: TP falls; MP becomes negative.\nA rational producer operates in Stage 2.", markingPoints: ["Mentions short run", "Lists three stages", "Explains each stage", "Mentions Stage 2 as rational"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch5-mock.js ===== */
+window.class11EconomicsCh5Mock = {
+  title: "Mock Test — Production and Costs",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Production is:", options: ["Creation of utility", "Only manufacturing", "Only selling", "Only storage"], correct: 0, explanation: "Production is the creation of utility." },
+    { question: "Fixed factor of production:", options: ["Land", "Raw material", "Labour", "Power"], correct: 0, explanation: "Land is a fixed factor." },
+    { question: "Total product is:", options: ["Total output produced by all units of variable factor", "Output per unit of labour", "Output of the last unit", "Output of fixed factor"], correct: 0, explanation: "TP is total output." },
+    { question: "Marginal product is:", options: ["Change in total product from one more unit of variable factor", "Total output", "Average output", "Fixed output"], correct: 0, explanation: "MP is change in TP." },
+    { question: "Average cost is:", options: ["Total cost divided by output", "Total cost times output", "Fixed cost divided by output", "Variable cost divided by output"], correct: 0, explanation: "AC = TC/Q." },
+    { question: "AFC falls continuously because:", options: ["Fixed cost is spread over more units", "Variable cost falls", "Output falls", "Fixed cost rises"], correct: 0, explanation: "Fixed cost is spread over more output." },
+    { question: "Stage 2 of law of variable proportions is:", options: ["Diminishing returns", "Increasing returns", "Negative returns", "Constant returns"], correct: 0, explanation: "Stage 2 is diminishing returns." },
+    { question: "MC cuts AC at:", options: ["Minimum AC", "Maximum AC", "Zero AC", "Constant AC"], correct: 0, explanation: "MC cuts AC at its minimum." },
+    { question: "TC = FC + VC. If FC = 50, VC = 30, TC is:", options: ["80", "20", "1500", "50"], correct: 0, explanation: "TC = 80." },
+    { question: "Increasing returns to scale means:", options: ["Output increases more than proportionately", "Output increases proportionately", "Output increases less than proportionately", "Output decreases"], correct: 0, explanation: "Output more than proportionately." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch5.js ===== */
+window.class11EconomicsCh5 = {
+  chapter: "Production and Costs",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Production and Costs, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Production is:", options: ["Creation of utility", "Only manufacturing", "Only selling", "Only storage"], correct: 0, explanation: "Production is the creation of utility — converting inputs into outputs." },
+      { question: "Which is a fixed factor of production?", options: ["Land", "Raw material", "Labour", "Power"], correct: 0, explanation: "Land is a fixed factor; others can vary in the short run." },
+      { question: "Total product is:", options: ["Total output produced by all units of a variable factor", "Output per unit of labour", "Output of the last unit", "Output of fixed factor"], correct: 0, explanation: "Total product is the total output produced." },
+      { question: "Marginal product is:", options: ["Change in total product from one more unit of variable factor", "Total output", "Average output", "Fixed output"], correct: 0, explanation: "Marginal product is the change in total product." },
+      { question: "Average cost is:", options: ["Total cost divided by output", "Total cost times output", "Fixed cost divided by output", "Variable cost divided by output"], correct: 0, explanation: "Average cost = Total Cost / Output." }
+    ],
+    refreshers: [
+      { title: "Production: Meaning and Factors", content: "Production is the creation of utility — the process of converting inputs into outputs.\nFactors of production:\n• Fixed factors: remain constant in the short run (e.g., land, machinery).\n• Variable factors: change with output in the short run (e.g., labour, raw material).\nProduction function: relationship between inputs and output.\n• Short-run: at least one fixed factor.\n• Long-run: all factors variable." },
+      { title: "Law of Variable Proportions", content: "Law of Variable Proportions: In the short run, as more units of a variable factor are combined with fixed factors, total product increases at an increasing rate, then at a decreasing rate, and finally falls.\nThree stages:\n1. Increasing returns: TP increases at an increasing rate; MP rises.\n2. Diminishing returns: TP increases at a decreasing rate; MP falls but is positive.\n3. Negative returns: TP falls; MP is negative.\nA rational producer operates in Stage 2." },
+      { title: "Costs of Production", content: "Cost concepts:\n• Fixed cost (FC): constant in the short run.\n• Variable cost (VC): varies with output.\n• Total cost (TC) = FC + VC.\n• Average cost (AC) = TC / output.\n• Average fixed cost (AFC) = FC / output.\n• Average variable cost (AVC) = VC / output.\n• Marginal cost (MC) = change in TC from one more unit.\nShapes: AC, AVC, MC are U-shaped; AFC is a rectangular hyperbola." }
+    ]
+  },
+  understand: [
+    { title: "Production Function", content: "Production function shows the relationship between inputs and output: Q = f(L, K).\n• Short-run production function: at least one factor fixed.\n• Long-run production function: all factors variable.\n• Total Product (TP): total output.\n• Average Product (AP) = TP / units of variable factor.\n• Marginal Product (MP) = change in TP from one more unit of variable factor." },
+    { title: "Law of Variable Proportions", content: "In the short run, as more units of a variable factor are added to fixed factors:\nStage 1: Increasing returns — TP increases at an increasing rate; MP rises and reaches its maximum.\nStage 2: Diminishing returns — TP increases at a decreasing rate; MP falls but remains positive.\nStage 3: Negative returns — TP falls; MP becomes negative.\nA rational producer operates in Stage 2 (diminishing returns) where TP is maximum." },
+    { title: "Cost Concepts", content: "Fixed Cost (FC): cost of fixed factors; constant in the short run.\nVariable Cost (VC): cost of variable factors; varies with output.\nTotal Cost (TC) = FC + VC.\nAverage Cost (AC) = TC / Q.\nAverage Fixed Cost (AFC) = FC / Q; falls continuously.\nAverage Variable Cost (AVC) = VC / Q; U-shaped.\nMarginal Cost (MC) = ΔTC / ΔQ; U-shaped.\nMC cuts AC and AVC at their minimum points." },
+    { title: "Relationship Between Cost Curves", content: "• TC = FC + VC; TC and VC curves are parallel; the vertical distance is FC.\n• AFC falls continuously as output increases.\n• AVC, AC, and MC are U-shaped.\n• MC intersects AC and AVC at their minimum points.\n• AC = AFC + AVC.\n• As output increases, the gap between AC and AVC narrows." },
+    { title: "Law of Returns to Scale", content: "In the long run, when all factors are changed in the same proportion:\n• Increasing returns to scale: output increases more than proportionately.\n• Constant returns to scale: output increases proportionately.\n• Decreasing returns to scale: output increases less than proportionately.\nCauses: economies and diseconomies of scale." }
+  ],
+  examples: [
+    { title: "Example 1: Calculate TP, AP, MP", steps: ["Variable factor: 1, 2, 3; TP: 10, 22, 30. Find AP and MP for each.", "AP: 10, 11, 10; MP: 10, 12, 8."], answer: "AP = 10, 11, 10; MP = 10, 12, 8.", why: "AP = TP/L; MP = change in TP." },
+    { title: "Example 2: Law of variable proportions", steps: ["Identify the stage: TP increases at a decreasing rate and MP is positive.", "Stage 2: Diminishing returns."], answer: "Stage 2.", why: "TP increases at a decreasing rate → diminishing returns." },
+    { title: "Example 3: Total cost calculation", steps: ["FC = ₹50, VC = ₹30 when Q = 10. Find TC and AC.", "TC = FC + VC = ₹80; AC = TC/Q = ₹8."], answer: "TC = ₹80; AC = ₹8.", why: "TC = FC + VC; AC = TC/Q." },
+    { title: "Example 4: Marginal cost", steps: ["TC at 5 units = ₹200; TC at 6 units = ₹230. Find MC of the 6th unit.", "MC = 230 − 200 = ₹30."], answer: "MC = ₹30.", why: "MC = change in TC / change in output." },
+    { title: "Example 5: AFC behaviour", steps: ["Why does AFC fall continuously as output increases?", "AFC = FC / Q; fixed cost is spread over more units."], answer: "AFC falls continuously.", why: "Fixed cost is spread over increasing output." },
+    { title: "Example 6: Returns to scale", steps: ["If all inputs are doubled and output more than doubles, what is this called?", "Increasing returns to scale."], answer: "Increasing returns to scale.", why: "Output increases more than proportionately." }
+  ],
+  practice: [
+    { question: "Production is:", options: ["Creation of utility", "Only manufacturing", "Only selling", "Only storage"], answer: 0, diagnosis: ["Correct! Production is the creation of utility.", "Manufacturing is one part.", "Selling is not production.", "Storage is not production."], improveHint: "Production = creation of utility." },
+    { question: "Which is a fixed factor of production?", options: ["Land", "Raw material", "Labour", "Power"], answer: 0, diagnosis: ["Correct! Land is a fixed factor.", "Raw material is variable.", "Labour is variable.", "Power is variable."], improveHint: "Fixed factors remain constant in the short run." },
+    { question: "Total product is:", options: ["Total output produced by all units of variable factor", "Output per unit of labour", "Output of the last unit", "Output of fixed factor"], answer: 0, diagnosis: ["Correct! TP is total output.", "That's AP.", "That's MP.", "That's not TP."], improveHint: "TP = total output produced." },
+    { question: "Marginal product is:", options: ["Change in total product from one more unit of variable factor", "Total output", "Average output", "Fixed output"], answer: 0, diagnosis: ["Correct! MP is change in TP.", "That's TP.", "That's AP.", "That's FC."], improveHint: "MP = change in TP." },
+    { question: "Average cost is:", options: ["Total cost divided by output", "Total cost times output", "Fixed cost divided by output", "Variable cost divided by output"], answer: 0, diagnosis: ["Correct! AC = TC/Q.", "Not multiplication.", "AFC is FC/Q.", "AVC is VC/Q."], improveHint: "AC = TC/Q." },
+    { question: "AFC falls continuously because:", options: ["Fixed cost is spread over more units", "Variable cost falls", "Output falls", "Fixed cost rises"], answer: 0, diagnosis: ["Correct! Fixed cost is spread over more output.", "Variable cost is separate.", "Output increases.", "Fixed cost is constant."], improveHint: "AFC falls because FC is spread over more units." }
+  ],
+  revision: [
+    "Production: creation of utility; converting inputs into outputs.",
+    "Fixed factors: remain constant in the short run; variable factors: vary with output.",
+    "TP = total output; AP = TP/L; MP = change in TP.",
+    "Law of variable proportions: Stage 1 increasing returns; Stage 2 diminishing; Stage 3 negative.",
+    "Rational producer operates in Stage 2.",
+    "TC = FC + VC; AC = TC/Q; AFC = FC/Q; AVC = VC/Q; MC = ΔTC/ΔQ.",
+    "MC cuts AC and AVC at their minimum points.",
+    "Returns to scale: increasing, constant, decreasing."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch6-exam.js ===== */
+window.class11EconomicsCh6Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Market structure refers to:", options: ["Number of buyers and sellers and nature of competition", "Only price", "Only demand", "Only supply"], correct: 0, explanation: "Market structure refers to competition." },
+    { question: "In perfect competition, firm is:", options: ["Price taker", "Price maker", "Monopolist", "Oligopolist"], correct: 0, explanation: "Firm is a price taker." },
+    { question: "Monopoly has:", options: ["One seller", "Many sellers", "Few sellers", "Two sellers"], correct: 0, explanation: "Monopoly has one seller." },
+    { question: "Monopolistic competition products:", options: ["Differentiated", "Homogeneous", "Identical", "No products"], correct: 0, explanation: "Products are differentiated." },
+    { question: "Equilibrium price determined where:", options: ["Demand equals supply", "Demand exceeds supply", "Supply exceeds demand", "Price is zero"], correct: 0, explanation: "Demand = supply." },
+    { question: "Price rigidity is in:", options: ["Oligopoly", "Perfect competition", "Monopoly", "Monopolistic competition"], correct: 0, explanation: "Price rigidity in oligopoly." },
+    { question: "Perfect competition demand curve is:", options: ["Horizontal", "Vertical", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Horizontal = perfectly elastic." },
+    { question: "Monopoly demand curve is:", options: ["Downward sloping", "Horizontal", "Vertical", "Upward sloping"], correct: 0, explanation: "Downward sloping under monopoly." }
+  ],
+  assertionReason: [
+    { assertion: "Perfect competition firm is a price taker.", reason: "It sells a homogeneous product and has no power to influence price.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Homogeneous product and many sellers make the firm a price taker." },
+    { assertion: "Monopoly has barriers to entry.", reason: "Only one seller can operate due to legal, natural, or economic barriers.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Barriers keep other firms out." },
+    { assertion: "Equilibrium price is determined where demand equals supply.", reason: "At this price, the quantity demanded equals the quantity supplied.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equilibrium is where demand = supply." }
+  ],
+  shortAnswers: [
+    { question: "Define market structure.", answer: "Market structure refers to the number of buyers and sellers, nature of the product, degree of competition, and freedom of entry and exit." },
+    { question: "State two features of perfect competition.", answer: "Large number of buyers and sellers; homogeneous product." },
+    { question: "What is equilibrium price?", answer: "Equilibrium price is the price at which market demand equals market supply." }
+  ],
+  longAnswers: [
+    { question: "Explain the features of perfect competition.", answer: "Features of perfect competition:\n1. Large number of buyers and sellers.\n2. Homogeneous product.\n3. Free entry and exit.\n4. Perfect knowledge.\n5. Perfect mobility of factors.\n6. Firm is a price taker.\n7. Demand curve is perfectly elastic (horizontal).", markingPoints: ["Lists at least five features", "Explains each briefly", "Mentions price taker", "Mentions homogeneous product"] },
+    { question: "Explain price determination under perfect competition.", answer: "Equilibrium price is determined by the interaction of market demand and market supply.\n• If demand > supply → price rises.\n• If supply > demand → price falls.\n• Equilibrium: demand = supply.\nAt equilibrium, the market clears — no excess demand or supply.", markingPoints: ["Mentions demand-supply interaction", "Mentions excess demand and supply", "Mentions equilibrium condition", "Mentions market clearing"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch6-exam2.js ===== */
+window.class11EconomicsCh6Exam2 = {
+  mcqs: [
+    { question: "Excess demand leads to:", options: ["Price rise", "Price fall", "No change", "Zero price"], correct: 0, explanation: "Excess demand → price rises." },
+    { question: "Excess supply leads to:", options: ["Price fall", "Price rise", "No change", "Zero price"], correct: 0, explanation: "Excess supply → price falls." },
+    { question: "Market structure refers to:", options: ["Number of buyers and sellers and nature of competition", "Only price", "Only demand", "Only supply"], correct: 0, explanation: "Market structure refers to competition." },
+    { question: "In perfect competition, firm is:", options: ["Price taker", "Price maker", "Monopolist", "Oligopolist"], correct: 0, explanation: "Firm is a price taker." },
+    { question: "Monopoly has:", options: ["One seller", "Many sellers", "Few sellers", "Two sellers"], correct: 0, explanation: "Monopoly has one seller." },
+    { question: "Monopolistic competition products:", options: ["Differentiated", "Homogeneous", "Identical", "No products"], correct: 0, explanation: "Products are differentiated." },
+    { question: "Equilibrium price determined where:", options: ["Demand equals supply", "Demand exceeds supply", "Supply exceeds demand", "Price is zero"], correct: 0, explanation: "Demand = supply." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch6-exam3.js ===== */
+window.class11EconomicsCh6Exam3 = {
+  assertionReason: [
+    { assertion: "Perfect competition firm is a price taker.", reason: "It sells a homogeneous product and has no power to influence price.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Homogeneous product and many sellers make the firm a price taker." },
+    { assertion: "Monopoly has barriers to entry.", reason: "Only one seller can operate due to legal, natural, or economic barriers.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Barriers keep other firms out." },
+    { assertion: "Equilibrium price is determined where demand equals supply.", reason: "At this price, the quantity demanded equals the quantity supplied.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Equilibrium is where demand = supply." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch6-exam4.js ===== */
+window.class11EconomicsCh6Exam4 = {
+  shortAnswers: [
+    { question: "Define market structure.", answer: "Market structure refers to the number of buyers and sellers, nature of the product, degree of competition, and freedom of entry and exit." },
+    { question: "State two features of perfect competition.", answer: "Large number of buyers and sellers; homogeneous product." },
+    { question: "What is equilibrium price?", answer: "Equilibrium price is the price at which market demand equals market supply." }
+  ],
+  longAnswers: [
+    { question: "Explain the features of perfect competition.", answer: "Features of perfect competition:\n1. Large number of buyers and sellers.\n2. Homogeneous product.\n3. Free entry and exit.\n4. Perfect knowledge.\n5. Perfect mobility of factors.\n6. Firm is a price taker.\n7. Demand curve is perfectly elastic (horizontal).", markingPoints: ["Lists at least five features", "Explains each briefly", "Mentions price taker", "Mentions homogeneous product"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch6-mock.js ===== */
+window.class11EconomicsCh6Mock = {
+  title: "Mock Test — Forms of Market and Price Determination",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Market structure refers to:", options: ["Number of buyers and sellers and nature of competition", "Only price", "Only demand", "Only supply"], correct: 0, explanation: "Market structure refers to competition." },
+    { question: "In perfect competition, firm is:", options: ["Price taker", "Price maker", "Monopolist", "Oligopolist"], correct: 0, explanation: "Firm is a price taker." },
+    { question: "Monopoly has:", options: ["One seller", "Many sellers", "Few sellers", "Two sellers"], correct: 0, explanation: "Monopoly has one seller." },
+    { question: "Monopolistic competition products:", options: ["Differentiated", "Homogeneous", "Identical", "No products"], correct: 0, explanation: "Products are differentiated." },
+    { question: "Equilibrium price determined where:", options: ["Demand equals supply", "Demand exceeds supply", "Supply exceeds demand", "Price is zero"], correct: 0, explanation: "Demand = supply." },
+    { question: "Price rigidity is in:", options: ["Oligopoly", "Perfect competition", "Monopoly", "Monopolistic competition"], correct: 0, explanation: "Price rigidity in oligopoly." },
+    { question: "Perfect competition demand curve is:", options: ["Horizontal", "Vertical", "Downward sloping", "Upward sloping"], correct: 0, explanation: "Horizontal = perfectly elastic." },
+    { question: "Monopoly demand curve is:", options: ["Downward sloping", "Horizontal", "Vertical", "Upward sloping"], correct: 0, explanation: "Downward sloping under monopoly." },
+    { question: "Excess demand leads to:", options: ["Price rise", "Price fall", "No change", "Zero price"], correct: 0, explanation: "Excess demand → price rises." },
+    { question: "Excess supply leads to:", options: ["Price fall", "Price rise", "No change", "Zero price"], correct: 0, explanation: "Excess supply → price falls." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch6.js ===== */
+window.class11EconomicsCh6 = {
+  chapter: "Forms of Market and Price Determination",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Forms of Market and Price Determination, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Market structure refers to:", options: ["Number of buyers and sellers and nature of competition", "Only price", "Only demand", "Only supply"], correct: 0, explanation: "Market structure refers to the number of buyers and sellers and the nature of competition." },
+      { question: "In perfect competition, the firm is a:", options: ["Price taker", "Price maker", "Monopolist", "Oligopolist"], correct: 0, explanation: "In perfect competition, the firm is a price taker." },
+      { question: "In a monopoly, there is:", options: ["One seller", "Many sellers", "Few sellers", "Two sellers"], correct: 0, explanation: "Monopoly means a single seller." },
+      { question: "In monopolistic competition, products are:", options: ["Differentiated", "Homogeneous", "Identical", "No products"], correct: 0, explanation: "Monopolistic competition involves differentiated products." },
+      { question: "Equilibrium price is determined where:", options: ["Demand equals supply", "Demand exceeds supply", "Supply exceeds demand", "Price is zero"], correct: 0, explanation: "Equilibrium price is where market demand equals market supply." }
+    ],
+    refreshers: [
+      { title: "Market and Market Structure", content: "Market: a mechanism through which buyers and sellers interact to determine price and quantity.\nMarket structure refers to:\n• Number of buyers and sellers.\n• Nature of the product (homogeneous or differentiated).\n• Degree of competition.\n• Freedom of entry and exit.\nTypes: perfect competition, monopoly, monopolistic competition, oligopoly." },
+      { title: "Perfect Competition", content: "Features:\n• Large number of buyers and sellers.\n• Homogeneous product.\n• Free entry and exit.\n• Perfect knowledge.\n• Perfect mobility of factors.\n• Firm is a price taker; industry is price maker.\n• Demand curve is perfectly elastic (horizontal).\n• Price = AR = MR." },
+      { title: "Monopoly and Other Market Forms", content: "Monopoly:\n• Single seller, no close substitutes.\n• Barriers to entry.\n• Firm is price maker.\n• Demand curve slopes downward (AR > MR).\nMonopolistic competition:\n• Many sellers, differentiated products.\n• Free entry and exit.\n• Downward sloping demand curve.\nOligopoly:\n• Few large sellers.\n• Interdependence in decision-making.\n• Price rigidity." }
+    ]
+  },
+  understand: [
+    { title: "Market Structure", content: "Market structure refers to the number of buyers and sellers, nature of the product, degree of competition, and freedom of entry and exit.\nTypes:\n1. Perfect competition.\n2. Monopoly.\n3. Monopolistic competition.\n4. Oligopoly." },
+    { title: "Perfect Competition", content: "Features:\n• Large number of buyers and sellers.\n• Homogeneous product.\n• Free entry and exit.\n• Perfect knowledge.\n• Perfect mobility of factors.\n• Firm is a price taker; industry is price maker.\n• Demand curve is perfectly elastic (horizontal).\n• Price = AR = MR." },
+    { title: "Monopoly", content: "Features:\n• Single seller.\n• No close substitutes.\n• Barriers to entry.\n• Firm is price maker.\n• Demand curve slopes downward (AR > MR).\n• Price discrimination possible." },
+    { title: "Monopolistic Competition and Oligopoly", content: "Monopolistic competition:\n• Many sellers, differentiated products.\n• Free entry and exit.\n• Downward sloping demand curve.\n• Selling costs (advertising).\nOligopoly:\n• Few large sellers.\n• Interdependence in decision-making.\n• Price rigidity.\n• Non-price competition." },
+    { title: "Price Determination Under Perfect Competition", content: "Equilibrium price is determined where market demand equals market supply.\n• If demand > supply → price rises.\n• If supply > demand → price falls.\n• Equilibrium: demand = supply.\n• Excess demand → upward pressure on price.\n• Excess supply → downward pressure on price.\n• Market clears at equilibrium price." }
+  ],
+  examples: [
+    { title: "Example 1: Identify market structure", steps: ["A market has many sellers selling differentiated products. Which market structure is this?", "Answer: Monopolistic competition."], answer: "Monopolistic competition.", why: "Differentiated products with many sellers." },
+    { title: "Example 2: Perfect competition", steps: ["In perfect competition, what is the firm's demand curve?", "Horizontal (perfectly elastic)."], answer: "Horizontal.", why: "Firm is a price taker; demand is perfectly elastic." },
+    { title: "Example 3: Monopoly", steps: ["Why is a monopolist a price maker?", "Single seller with no close substitutes and barriers to entry."], answer: "Single seller and no substitutes.", why: "Monopolist controls supply and can set price." },
+    { title: "Example 4: Equilibrium price", steps: ["Demand = 100 at ₹10, supply = 100 at ₹10. What is the equilibrium price?", "₹10."], answer: "₹10.", why: "Equilibrium where demand equals supply." },
+    { title: "Example 5: Excess demand", steps: ["At ₹5, demand = 200 and supply = 100. What happens to price?", "Excess demand → price rises."], answer: "Price rises.", why: "Excess demand pushes price up." },
+    { title: "Example 6: Oligopoly", steps: ["Why is there price rigidity in oligopoly?", "Interdependence among few large sellers."], answer: "Interdependence.", why: "Firms avoid price changes due to rivals' reactions." }
+  ],
+  practice: [
+    { question: "Market structure refers to:", options: ["Number of buyers and sellers and nature of competition", "Only price", "Only demand", "Only supply"], answer: 0, diagnosis: ["Correct! Market structure refers to competition.", "Price is a result.", "Demand is a factor.", "Supply is a factor."], improveHint: "Market structure = competition and number of participants." },
+    { question: "In perfect competition, the firm is a:", options: ["Price taker", "Price maker", "Monopolist", "Oligopolist"], answer: 0, diagnosis: ["Correct! Firm is a price taker.", "Price maker is monopoly.", "Monopolist is a single seller.", "Oligopolist is one of few."], improveHint: "In perfect competition, firm is a price taker." },
+    { question: "In a monopoly, there is:", options: ["One seller", "Many sellers", "Few sellers", "Two sellers"], answer: 0, diagnosis: ["Correct! One seller.", "Many sellers is perfect competition.", "Few sellers is oligopoly.", "Two sellers is duopoly."], improveHint: "Monopoly = one seller." },
+    { question: "In monopolistic competition, products are:", options: ["Differentiated", "Homogeneous", "Identical", "No products"], answer: 0, diagnosis: ["Correct! Differentiated products.", "Homogeneous is perfect competition.", "Identical is perfect competition.", "Products exist."], improveHint: "Monopolistic competition = differentiated products." },
+    { question: "Equilibrium price is determined where:", options: ["Demand equals supply", "Demand exceeds supply", "Supply exceeds demand", "Price is zero"], answer: 0, diagnosis: ["Correct! Demand = supply.", "That's excess demand.", "That's excess supply.", "Price is not zero."], improveHint: "Equilibrium when demand = supply." },
+    { question: "Price rigidity is a feature of:", options: ["Oligopoly", "Perfect competition", "Monopoly", "Monopolistic competition"], answer: 0, diagnosis: ["Correct! Price rigidity is in oligopoly.", "Perfect competition has flexible price.", "Monopoly sets price.", "Monopolistic competition has flexible price."], improveHint: "Oligopoly → price rigidity." }
+  ],
+  revision: [
+    "Market structure: number of buyers/sellers, nature of product, competition.",
+    "Perfect competition: many sellers, homogeneous product, price taker, horizontal demand.",
+    "Monopoly: single seller, no substitutes, price maker, downward demand.",
+    "Monopolistic competition: many sellers, differentiated products.",
+    "Oligopoly: few sellers, interdependence, price rigidity.",
+    "Equilibrium price: demand = supply.",
+    "Excess demand → price rises; excess supply → price falls.",
+    "Perfect competition firm: P = AR = MR."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch7-exam.js ===== */
+window.class11EconomicsCh7Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "GDP stands for:", options: ["Gross Domestic Product", "Gross Development Product", "General Domestic Product", "Gross Domestic Price"], correct: 0, explanation: "GDP = Gross Domestic Product." },
+    { question: "National income is the sum of:", options: ["Factor incomes earned by normal residents", "Only wages", "Only profits", "Only rent"], correct: 0, explanation: "Sum of factor incomes." },
+    { question: "Method of measuring national income:", options: ["Product method", "Marketing method", "Production method only", "Sales method"], correct: 0, explanation: "Product method is one." },
+    { question: "GDP at market price includes:", options: ["Indirect taxes and subsidies", "Only factor costs", "Only depreciation", "Only net exports"], correct: 0, explanation: "Includes indirect taxes and subsidies." },
+    { question: "Real GDP is measured at:", options: ["Constant prices", "Current prices", "Market prices", "Factor cost"], correct: 0, explanation: "Real GDP is at constant prices." },
+    { question: "GDP deflator =:", options: ["(Nominal GDP / Real GDP) × 100", "Real GDP / Nominal GDP", "GDP / Population", "GNP / GDP"], correct: 0, explanation: "(Nominal/Real) × 100." },
+    { question: "GNP = GDP +:", options: ["NFIA", "Depreciation", "Indirect taxes", "Subsidies"], correct: 0, explanation: "GNP = GDP + NFIA." },
+    { question: "NNP = GNP −:", options: ["Depreciation", "NFIA", "Indirect taxes", "Subsidies"], correct: 0, explanation: "NNP = GNP − Depreciation." }
+  ],
+  assertionReason: [
+    { assertion: "National income is the sum of factor incomes earned by normal residents.", reason: "It includes rent, wages, interest, and profit earned within and outside the country.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Factor incomes include rent, wages, interest, and profit." },
+    { assertion: "Real GDP is measured at constant prices.", reason: "It reflects actual change in output, eliminating price effects.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Constant prices remove price effects." },
+    { assertion: "GDP deflator measures inflation.", reason: "It is the ratio of nominal GDP to real GDP multiplied by 100.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Deflator = (Nominal / Real) × 100 measures price changes." }
+  ],
+  shortAnswers: [
+    { question: "Define GDP.", answer: "GDP is the value of final goods and services produced within the domestic territory of a country during a given year." },
+    { question: "State the three methods of measuring national income.", answer: "Product (value-added) method, income method, and expenditure method." },
+    { question: "What is the GDP deflator?", answer: "GDP deflator = (Nominal GDP / Real GDP) × 100; it measures price changes in the economy." }
+  ],
+  longAnswers: [
+    { question: "Explain the methods of measuring national income.", answer: "Methods of measuring national income:\n1. Product (value-added) method: sum of value added by all producing units; value added = value of output − intermediate consumption.\n2. Income method: sum of factor incomes — rent + wages + interest + profit.\n3. Expenditure method: sum of final expenditures — C + I + G + (X − M).", markingPoints: ["Lists all three methods", "Explains each briefly", "Mentions value added", "Mentions factor incomes and C + I + G + (X − M)"] },
+    { question: "Explain the concepts of GDP, GNP, and NNP.", answer: "• GDP: value of final goods and services produced within domestic territory.\n• GNP = GDP + Net factor income from abroad (NFIA).\n• NNP = GNP − Depreciation.\n• NNP at factor cost = National Income.", markingPoints: ["Defines GDP", "Mentions GNP = GDP + NFIA", "Mentions NNP = GNP − Depreciation", "Mentions National Income = NNP at factor cost"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch7-exam2.js ===== */
+window.class11EconomicsCh7Exam2 = {
+  mcqs: [
+    { question: "GNP = GDP +:", options: ["NFIA", "Depreciation", "Indirect taxes", "Subsidies"], correct: 0, explanation: "GNP = GDP + NFIA." },
+    { question: "NNP = GNP −:", options: ["Depreciation", "NFIA", "Indirect taxes", "Subsidies"], correct: 0, explanation: "NNP = GNP − Depreciation." },
+    { question: "Expenditure method formula:", options: ["C + I + G + (X − M)", "C + I + G", "C + I", "C + G"], correct: 0, explanation: "C + I + G + (X − M)." },
+    { question: "Value added =:", options: ["Value of output − intermediate consumption", "Value of output + intermediate consumption", "Sales − profit", "Wages + rent"], correct: 0, explanation: "Value added = output − intermediate consumption." },
+    { question: "GDP stands for:", options: ["Gross Domestic Product", "Gross Development Product", "General Domestic Product", "Gross Domestic Price"], correct: 0, explanation: "Gross Domestic Product." },
+    { question: "National income is the sum of:", options: ["Factor incomes earned by normal residents", "Only wages", "Only profits", "Only rent"], correct: 0, explanation: "Sum of factor incomes." },
+    { question: "Method of measuring national income:", options: ["Product method", "Marketing method", "Production method only", "Sales method"], correct: 0, explanation: "Product method is one." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch7-exam3.js ===== */
+window.class11EconomicsCh7Exam3 = {
+  assertionReason: [
+    { assertion: "National income is the sum of factor incomes earned by normal residents.", reason: "It includes rent, wages, interest, and profit earned within and outside the country.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Factor incomes include rent, wages, interest, and profit." },
+    { assertion: "Real GDP is measured at constant prices.", reason: "It reflects actual change in output, eliminating price effects.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Constant prices remove price effects." },
+    { assertion: "GDP deflator measures inflation.", reason: "It is the ratio of nominal GDP to real GDP multiplied by 100.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Deflator = (Nominal / Real) × 100 measures price changes." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch7-exam4.js ===== */
+window.class11EconomicsCh7Exam4 = {
+  shortAnswers: [
+    { question: "Define GDP.", answer: "GDP is the value of final goods and services produced within the domestic territory of a country during a given year." },
+    { question: "State the three methods of measuring national income.", answer: "Product (value-added) method, income method, and expenditure method." },
+    { question: "What is the GDP deflator?", answer: "GDP deflator = (Nominal GDP / Real GDP) × 100; it measures price changes in the economy." }
+  ],
+  longAnswers: [
+    { question: "Explain the methods of measuring national income.", answer: "Methods of measuring national income:\n1. Product (value-added) method: sum of value added by all producing units; value added = value of output − intermediate consumption.\n2. Income method: sum of factor incomes — rent + wages + interest + profit.\n3. Expenditure method: sum of final expenditures — C + I + G + (X − M).", markingPoints: ["Lists all three methods", "Explains each briefly", "Mentions value added", "Mentions factor incomes and C + I + G + (X − M)"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch7-mock.js ===== */
+window.class11EconomicsCh7Mock = {
+  title: "Mock Test — National Income Accounting",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "GDP stands for:", options: ["Gross Domestic Product", "Gross Development Product", "General Domestic Product", "Gross Domestic Price"], correct: 0, explanation: "GDP = Gross Domestic Product." },
+    { question: "National income is the sum of:", options: ["Factor incomes earned by normal residents", "Only wages", "Only profits", "Only rent"], correct: 0, explanation: "Sum of factor incomes." },
+    { question: "Method of measuring national income:", options: ["Product method", "Marketing method", "Production method only", "Sales method"], correct: 0, explanation: "Product method is one." },
+    { question: "GDP at market price includes:", options: ["Indirect taxes and subsidies", "Only factor costs", "Only depreciation", "Only net exports"], correct: 0, explanation: "Includes indirect taxes and subsidies." },
+    { question: "Real GDP is measured at:", options: ["Constant prices", "Current prices", "Market prices", "Factor cost"], correct: 0, explanation: "Real GDP is at constant prices." },
+    { question: "GDP deflator =:", options: ["(Nominal GDP / Real GDP) × 100", "Real GDP / Nominal GDP", "GDP / Population", "GNP / GDP"], correct: 0, explanation: "(Nominal/Real) × 100." },
+    { question: "GNP = GDP +:", options: ["NFIA", "Depreciation", "Indirect taxes", "Subsidies"], correct: 0, explanation: "GNP = GDP + NFIA." },
+    { question: "NNP = GNP −:", options: ["Depreciation", "NFIA", "Indirect taxes", "Subsidies"], correct: 0, explanation: "NNP = GNP − Depreciation." },
+    { question: "Expenditure method formula:", options: ["C + I + G + (X − M)", "C + I + G", "C + I", "C + G"], correct: 0, explanation: "Expenditure method: C + I + G + (X − M)." },
+    { question: "Value added =:", options: ["Value of output − intermediate consumption", "Value of output + intermediate consumption", "Sales − profit", "Wages + rent"], correct: 0, explanation: "Value added = output − intermediate consumption." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch7.js ===== */
+window.class11EconomicsCh7 = {
+  chapter: "National Income Accounting",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting National Income Accounting, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "GDP stands for:", options: ["Gross Domestic Product", "Gross Development Product", "General Domestic Product", "Gross Domestic Price"], correct: 0, explanation: "GDP = Gross Domestic Product." },
+      { question: "National income is the sum of:", options: ["Factor incomes earned by normal residents", "Only wages", "Only profits", "Only rent"], correct: 0, explanation: "National income is the sum of factor incomes earned by normal residents of a country." },
+      { question: "Which is a method of measuring national income?", options: ["Product method", "Marketing method", "Production method only", "Sales method"], correct: 0, explanation: "Product (value-added) method, income method, and expenditure method are the three methods." },
+      { question: "GDP at market price includes:", options: ["Indirect taxes and subsidies", "Only factor costs", "Only depreciation", "Only net exports"], correct: 0, explanation: "GDP at market price = GDP at factor cost + indirect taxes − subsidies." },
+      { question: "Real GDP is measured at:", options: ["Constant prices", "Current prices", "Market prices", "Factor cost"], correct: 0, explanation: "Real GDP is measured at constant (base year) prices." }
+    ],
+    refreshers: [
+      { title: "Circular Flow of Income", content: "The circular flow of income shows the flow of goods, services, and money between households and firms.\n• Households supply factors of production and receive factor incomes (rent, wages, interest, profit).\n• Firms produce goods and services and receive payments.\n• Two-sector model: households and firms.\n• With government and foreign sector: three and four-sector models.\n• Leakages: savings, taxes, imports.\n• Injections: investment, government spending, exports." },
+      { title: "Concepts of National Income", content: "• GDP: Gross Domestic Product — value of final goods and services produced within the domestic territory.\n• GNP: Gross National Product = GDP + Net factor income from abroad.\n• NNP: Net National Product = GNP − Depreciation.\n• NNP at factor cost = National Income.\n• GDP at market price = GDP at factor cost + indirect taxes − subsidies.\n• Real GDP: at constant prices; Nominal GDP: at current prices.\n• GDP deflator = (Nominal GDP / Real GDP) × 100." },
+      { title: "Methods of Measuring National Income", content: "1. Product (value-added) method: sum of value added by all producing units.\n   • Avoid double counting.\n   • GDP at market price = sum of value added.\n2. Income method: sum of factor incomes (rent + wages + interest + profit).\n3. Expenditure method: sum of final expenditures (C + I + G + (X − M)).\nAll three methods give the same national income." }
+    ]
+  },
+  understand: [
+    { title: "Circular Flow of Income", content: "The circular flow of income shows the flow of goods, services, and money between different sectors of the economy.\nTwo-sector model:\n• Households supply factors → receive income.\n• Firms produce goods → receive revenue.\nThree-sector model: adds government (taxes, spending).\nFour-sector model: adds foreign sector (exports, imports).\nLeakages: savings, taxes, imports.\nInjections: investment, government spending, exports." },
+    { title: "National Income Concepts", content: "• GDP: value of final goods and services produced within domestic territory in a year.\n• GNP = GDP + Net factor income from abroad (NFIA).\n• NNP = GNP − Depreciation.\n• NNP at factor cost = National Income.\n• GDP at market price = GDP at factor cost + Indirect taxes − Subsidies.\n• Real GDP: at constant prices; Nominal GDP: at current prices.\n• GDP deflator = (Nominal GDP / Real GDP) × 100." },
+    { title: "Methods of Measuring National Income", content: "1. Product (value-added) method:\n   • Sum of value added by all producing units.\n   • Value added = value of output − intermediate consumption.\n   • Avoid double counting.\n2. Income method:\n   • Sum of factor incomes: rent + wages + interest + profit.\n   • Includes net factor income from abroad.\n3. Expenditure method:\n   • Sum of final expenditures: C + I + G + (X − M).\n   • Includes private consumption, investment, government spending, net exports." },
+    { title: "Nominal vs Real GDP", content: "• Nominal GDP: measured at current prices.\n• Real GDP: measured at constant (base year) prices.\n• Real GDP = (Nominal GDP / GDP deflator) × 100.\n• GDP deflator = (Nominal GDP / Real GDP) × 100.\n• Real GDP reflects actual change in output; nominal GDP includes price changes." },
+    { title: "Difficulties in Measuring National Income", content: "• Problem of double counting: counting the same output multiple times.\n• Non-monetary transactions: barter, self-consumption.\n• Underground economy: unrecorded transactions.\n• Imputed values: owner-occupied housing, self-owned services.\n• Price changes: inflation makes comparison difficult.\n• Statistical problems: inadequate data, illiteracy, non-response." }
+  ],
+  examples: [
+    { title: "Example 1: Calculate GNP", steps: ["GDP = ₹5,00,000; NFIA = ₹10,000. Find GNP.", "GNP = GDP + NFIA = ₹5,10,000."], answer: "GNP = ₹5,10,000.", why: "GNP = GDP + NFIA." },
+    { title: "Example 2: Calculate NNP", steps: ["GNP = ₹5,10,000; Depreciation = ₹20,000. Find NNP.", "NNP = GNP − Depreciation = ₹4,90,000."], answer: "NNP = ₹4,90,000.", why: "NNP = GNP − Depreciation." },
+    { title: "Example 3: GDP at factor cost", steps: ["GDP at market price = ₹6,00,000; Indirect taxes = ₹30,000; Subsidies = ₹10,000. Find GDP at factor cost.", "GDP at factor cost = 6,00,000 − 30,000 + 10,000 = ₹5,80,000."], answer: "₹5,80,000.", why: "GDP at factor cost = GDP at market price − Indirect taxes + Subsidies." },
+    { title: "Example 4: Expenditure method", steps: ["C = ₹3,00,000; I = ₹1,00,000; G = ₹50,000; X = ₹20,000; M = ₹10,000. Find GDP.", "GDP = C + I + G + (X − M) = 3,00,000 + 1,00,000 + 50,000 + 10,000 = ₹4,60,000."], answer: "GDP = ₹4,60,000.", why: "Expenditure method: C + I + G + (X − M)." },
+    { title: "Example 5: GDP deflator", steps: ["Nominal GDP = ₹5,00,000; Real GDP = ₹4,00,000. Find GDP deflator.", "GDP deflator = (5,00,000 / 4,00,000) × 100 = 125."], answer: "GDP deflator = 125.", why: "Deflator = (Nominal / Real) × 100." },
+    { title: "Example 6: Double counting", steps: ["A farmer sells wheat for ₹100; a miller sells flour for ₹150. What is the value added by the miller?", "Value added = ₹150 − ₹100 = ₹50."], answer: "₹50.", why: "Value added = value of output − intermediate consumption." }
+  ],
+  practice: [
+    { question: "GDP stands for:", options: ["Gross Domestic Product", "Gross Development Product", "General Domestic Product", "Gross Domestic Price"], answer: 0, diagnosis: ["Correct! Gross Domestic Product.", "Not correct.", "Not correct.", "Not correct."], improveHint: "GDP = Gross Domestic Product." },
+    { question: "National income is the sum of:", options: ["Factor incomes earned by normal residents", "Only wages", "Only profits", "Only rent"], answer: 0, diagnosis: ["Correct! Sum of factor incomes.", "Wages are one part.", "Profits are one part.", "Rent is one part."], improveHint: "National income = sum of factor incomes." },
+    { question: "Which is a method of measuring national income?", options: ["Product method", "Marketing method", "Production method only", "Sales method"], answer: 0, diagnosis: ["Correct! Product method.", "Not a method.", "Production method is one, but product is correct.", "Sales method is not standard."], improveHint: "Methods: product, income, expenditure." },
+    { question: "GDP at market price includes:", options: ["Indirect taxes and subsidies", "Only factor costs", "Only depreciation", "Only net exports"], answer: 0, diagnosis: ["Correct! Includes indirect taxes and subsidies.", "Factor cost is different.", "Depreciation is separate.", "Net exports is separate."], improveHint: "GDP at market price = GDP at factor cost + indirect taxes − subsidies." },
+    { question: "Real GDP is measured at:", options: ["Constant prices", "Current prices", "Market prices", "Factor cost"], answer: 0, diagnosis: ["Correct! Real GDP is at constant prices.", "Nominal GDP is at current prices.", "Market price is a valuation basis.", "Factor cost is different."], improveHint: "Real GDP = constant prices." },
+    { question: "GDP deflator =:", options: ["(Nominal GDP / Real GDP) × 100", "Real GDP / Nominal GDP", "GDP / Population", "GNP / GDP"], answer: 0, diagnosis: ["Correct! (Nominal / Real) × 100.", "Reciprocal.", "That's per capita.", "Not correct."], improveHint: "Deflator = (Nominal / Real) × 100." }
+  ],
+  revision: [
+    "Circular flow: households supply factors, firms produce goods.",
+    "GDP: value of final goods and services within domestic territory.",
+    "GNP = GDP + NFIA.",
+    "NNP = GNP − Depreciation.",
+    "National Income = NNP at factor cost.",
+    "GDP at market price = GDP at factor cost + indirect taxes − subsidies.",
+    "Methods: product, income, expenditure.",
+    "Real GDP at constant prices; Nominal GDP at current prices; GDP deflator = (Nominal / Real) × 100."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch8-exam.js ===== */
+window.class11EconomicsCh8Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Money is primarily:", options: ["Medium of exchange", "Store of value only", "Unit of account only", "Standard of deferred payment only"], correct: 0, explanation: "Medium of exchange." },
+    { question: "Function of money:", options: ["Medium of exchange", "Only saving", "Only investment", "Only tax"], correct: 0, explanation: "Medium of exchange is a function." },
+    { question: "Central bank of India:", options: ["RBI", "SBI", "PNB", "BOI"], correct: 0, explanation: "RBI is the central bank." },
+    { question: "Commercial bank:", options: ["SBI", "RBI", "Government of India", "SEBI"], correct: 0, explanation: "SBI is a commercial bank." },
+    { question: "Credit creation by:", options: ["Commercial banks", "Central bank", "Government", "Stock exchange"], correct: 0, explanation: "Commercial banks create credit." },
+    { question: "CRR stands for:", options: ["Cash Reserve Ratio", "Credit Reserve Ratio", "Central Reserve Ratio", "Cash Rate Ratio"], correct: 0, explanation: "Cash Reserve Ratio." },
+    { question: "CRR = 10% → credit multiplier is:", options: ["10", "5", "20", "100"], correct: 0, explanation: "1 / 0.10 = 10." },
+    { question: "RBI was established in:", options: ["1935", "1949", "1950", "1947"], correct: 0, explanation: "RBI established in 1935." }
+  ],
+  assertionReason: [
+    { assertion: "Money is a medium of exchange.", reason: "It is generally accepted in exchange for goods and services.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "General acceptance makes it a medium of exchange." },
+    { assertion: "RBI is the central bank of India.", reason: "It issues currency, regulates banks, and controls credit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "RBI's functions define it as the central bank." },
+    { assertion: "Commercial banks create credit.", reason: "They lend out deposits while keeping a fraction as reserves.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fractional reserve lending creates credit." }
+  ],
+  shortAnswers: [
+    { question: "Define money.", answer: "Money is anything generally accepted as a medium of exchange and for settlement of debts." },
+    { question: "Name any four functions of money.", answer: "Medium of exchange, unit of account, store of value, standard of deferred payment." },
+    { question: "What is CRR?", answer: "CRR (Cash Reserve Ratio) is the percentage of deposits that commercial banks must keep with the RBI." }
+  ],
+  longAnswers: [
+    { question: "Explain the functions of money.", answer: "Functions of money:\n1. Primary: medium of exchange, unit of account.\n2. Secondary: store of value, standard of deferred payment, transfer of value.\n3. Contingent: basis of credit, distribution of national income.", markingPoints: ["Lists primary functions", "Lists secondary functions", "Mentions medium of exchange", "Mentions store of value"] },
+    { question: "Explain the functions of the central bank.", answer: "Functions of central bank (RBI):\n1. Issue of currency.\n2. Banker to government.\n3. Banker's bank.\n4. Controller of credit.\n5. Custodian of foreign exchange.\n6. Lender of last resort.\n7. Clearing house.", markingPoints: ["Lists at least five functions", "Mentions currency issue", "Mentions banker to government", "Mentions credit control"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch8-exam2.js ===== */
+window.class11EconomicsCh8Exam2 = {
+  mcqs: [
+    { question: "Bank rate is:", options: ["Rate at which RBI lends to commercial banks", "Rate at which banks lend to customers", "Rate of interest on savings", "Rate of inflation"], correct: 0, explanation: "Bank rate is RBI's lending rate." },
+    { question: "Open market operations refer to:", options: ["Buying/selling of government securities by RBI", "Opening new banks", "Foreign exchange transactions", "Customer deposits"], correct: 0, explanation: "Buying/selling of government securities." },
+    { question: "Money is primarily:", options: ["Medium of exchange", "Store of value only", "Unit of account only", "Standard of deferred payment only"], correct: 0, explanation: "Medium of exchange." },
+    { question: "Function of money:", options: ["Medium of exchange", "Only saving", "Only investment", "Only tax"], correct: 0, explanation: "Medium of exchange is a function." },
+    { question: "Central bank of India:", options: ["RBI", "SBI", "PNB", "BOI"], correct: 0, explanation: "RBI is the central bank." },
+    { question: "Commercial bank:", options: ["SBI", "RBI", "Government of India", "SEBI"], correct: 0, explanation: "SBI is a commercial bank." },
+    { question: "Credit creation by:", options: ["Commercial banks", "Central bank", "Government", "Stock exchange"], correct: 0, explanation: "Commercial banks create credit." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch8-exam3.js ===== */
+window.class11EconomicsCh8Exam3 = {
+  assertionReason: [
+    { assertion: "Money is a medium of exchange.", reason: "It is generally accepted in exchange for goods and services.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "General acceptance makes it a medium of exchange." },
+    { assertion: "RBI is the central bank of India.", reason: "It issues currency, regulates banks, and controls credit.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "RBI's functions define it as the central bank." },
+    { assertion: "Commercial banks create credit.", reason: "They lend out deposits while keeping a fraction as reserves.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fractional reserve lending creates credit." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch8-exam4.js ===== */
+window.class11EconomicsCh8Exam4 = {
+  shortAnswers: [
+    { question: "Define money.", answer: "Money is anything generally accepted as a medium of exchange and for settlement of debts." },
+    { question: "Name any four functions of money.", answer: "Medium of exchange, unit of account, store of value, standard of deferred payment." },
+    { question: "What is CRR?", answer: "CRR (Cash Reserve Ratio) is the percentage of deposits that commercial banks must keep with the RBI." }
+  ],
+  longAnswers: [
+    { question: "Explain the functions of money.", answer: "Functions of money:\n1. Primary: medium of exchange, unit of account.\n2. Secondary: store of value, standard of deferred payment, transfer of value.\n3. Contingent: basis of credit, distribution of national income.", markingPoints: ["Lists primary functions", "Lists secondary functions", "Mentions medium of exchange", "Mentions store of value"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch8-mock.js ===== */
+window.class11EconomicsCh8Mock = {
+  title: "Mock Test — Money and Banking",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Money is primarily:", options: ["Medium of exchange", "Store of value only", "Unit of account only", "Standard of deferred payment only"], correct: 0, explanation: "Medium of exchange." },
+    { question: "Function of money:", options: ["Medium of exchange", "Only saving", "Only investment", "Only tax"], correct: 0, explanation: "Medium of exchange is a function." },
+    { question: "Central bank of India:", options: ["RBI", "SBI", "PNB", "BOI"], correct: 0, explanation: "RBI is the central bank." },
+    { question: "Commercial bank:", options: ["SBI", "RBI", "Government of India", "SEBI"], correct: 0, explanation: "SBI is a commercial bank." },
+    { question: "Credit creation by:", options: ["Commercial banks", "Central bank", "Government", "Stock exchange"], correct: 0, explanation: "Commercial banks create credit." },
+    { question: "CRR stands for:", options: ["Cash Reserve Ratio", "Credit Reserve Ratio", "Central Reserve Ratio", "Cash Rate Ratio"], correct: 0, explanation: "Cash Reserve Ratio." },
+    { question: "CRR = 10% → credit multiplier is:", options: ["10", "5", "20", "100"], correct: 0, explanation: "1 / 0.10 = 10." },
+    { question: "RBI was established in:", options: ["1935", "1949", "1950", "1947"], correct: 0, explanation: "RBI established in 1935." },
+    { question: "Bank rate is:", options: ["Rate at which RBI lends to commercial banks", "Rate at which banks lend to customers", "Rate of interest on savings", "Rate of inflation"], correct: 0, explanation: "Bank rate is RBI's lending rate." },
+    { question: "Open market operations refer to:", options: ["Buying/selling of government securities by RBI", "Opening new banks", "Foreign exchange transactions", "Customer deposits"], correct: 0, explanation: "Buying/selling of government securities." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch8.js ===== */
+window.class11EconomicsCh8 = {
+  chapter: "Money and Banking",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Money and Banking, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Money is primarily a:", options: ["Medium of exchange", "Store of value only", "Unit of account only", "Standard of deferred payment only"], correct: 0, explanation: "Money's primary function is as a medium of exchange." },
+      { question: "Which is a function of money?", options: ["Medium of exchange", "Only saving", "Only investment", "Only tax"], correct: 0, explanation: "Medium of exchange is a primary function of money." },
+      { question: "The central bank of India is:", options: ["Reserve Bank of India (RBI)", "State Bank of India", "Punjab National Bank", "Bank of India"], correct: 0, explanation: "The Reserve Bank of India is the central bank." },
+      { question: "Which is a commercial bank?", options: ["State Bank of India", "Reserve Bank of India", "Government of India", "SEBI"], correct: 0, explanation: "State Bank of India is a commercial bank." },
+      { question: "Credit creation is a function of:", options: ["Commercial banks", "Central bank", "Government", "Stock exchange"], correct: 0, explanation: "Credit creation is a function of commercial banks." }
+    ],
+    refreshers: [
+      { title: "Money: Meaning and Functions", content: "Money is anything generally accepted as a medium of exchange and for settlement of debts.\nFunctions:\n• Primary: medium of exchange, unit of account.\n• Secondary: store of value, standard of deferred payment, transfer of value.\n• Contingent: basis of credit, distribution of national income, etc.\nEvolution: commodity money → metallic money → paper money → credit money → digital money." },
+      { title: "Banking: Types and Functions", content: "Banks are financial institutions that accept deposits and lend money.\nTypes:\n• Central bank (RBI): issues currency, regulates banking, controls credit.\n• Commercial banks: accept deposits, lend, create credit.\n• Cooperative banks, development banks, etc.\nFunctions of commercial banks:\n• Accepting deposits.\n• Advancing loans.\n• Credit creation.\n• Agency functions (payments, collections).\n• General utility functions." },
+      { title: "Central Bank and Credit Control", content: "Reserve Bank of India (RBI) — central bank:\nFunctions:\n• Issue of currency.\n• Banker to government.\n• Banker's bank.\n• Controller of credit.\n• Custodian of foreign exchange.\nCredit control instruments:\n• Quantitative: bank rate, repo rate, reverse repo, CRR, SLR, open market operations.\n• Qualitative: margin requirements, moral suasion, selective credit control." }
+    ]
+  },
+  understand: [
+    { title: "Money: Meaning and Functions", content: "Money is anything generally accepted as a medium of exchange and for settlement of debts.\nFunctions:\n• Primary: medium of exchange, unit of account.\n• Secondary: store of value, standard of deferred payment, transfer of value.\n• Contingent: basis of credit, distribution of national income, etc.\nEvolution: commodity money → metallic money → paper money → credit money → digital money." },
+    { title: "Banking: Types of Banks", content: "Banks are financial institutions that accept deposits and lend money.\nTypes:\n• Central bank (RBI): issues currency, regulates banking, controls credit.\n• Commercial banks: accept deposits, lend, create credit.\n• Cooperative banks, development banks, etc.\nFunctions of commercial banks:\n• Accepting deposits.\n• Advancing loans.\n• Credit creation.\n• Agency functions.\n• General utility functions." },
+    { title: "Central Bank: Functions", content: "Reserve Bank of India (RBI) — central bank:\n1. Issue of currency.\n2. Banker to government.\n3. Banker's bank.\n4. Controller of credit.\n5. Custodian of foreign exchange.\n6. Lender of last resort.\n7. Clearing house.\nEstablished in 1935; nationalised in 1949." },
+    { title: "Credit Control by Central Bank", content: "Quantitative instruments:\n• Bank rate: rate at which RBI lends to commercial banks.\n• Repo rate: rate at which banks borrow from RBI.\n• Reverse repo rate: rate at which RBI borrows from banks.\n• CRR (Cash Reserve Ratio): percentage of deposits kept with RBI.\n• SLR (Statutory Liquidity Ratio): percentage of deposits kept with banks in liquid assets.\n• Open market operations: buying/selling of government securities.\nQualitative instruments:\n• Margin requirements, moral suasion, selective credit control." },
+    { title: "Credit Creation by Commercial Banks", content: "Credit creation: commercial banks create credit by lending out deposits.\n• Primary deposits: original deposits.\n• Secondary deposits: created through loans.\n• Credit multiplier = 1 / CRR.\n• Example: CRR = 20% → multiplier = 5.\n• Banks keep a fraction as reserves and lend the rest." }
+  ],
+  examples: [
+    { title: "Example 1: Identify money function", steps: ["A person uses money to buy groceries. Which function of money is this?", "Answer: Medium of exchange."], answer: "Medium of exchange.", why: "Money used to buy goods is a medium of exchange." },
+    { title: "Example 2: Central bank function", steps: ["Which institution issues currency notes in India?", "Answer: Reserve Bank of India."], answer: "Reserve Bank of India.", why: "RBI is the central bank that issues currency." },
+    { title: "Example 3: Credit creation", steps: ["If CRR = 10%, what is the credit multiplier?", "Credit multiplier = 1 / 0.10 = 10."], answer: "10.", why: "Multiplier = 1 / CRR." },
+    { title: "Example 4: CRR", steps: ["What is CRR?", "Cash Reserve Ratio — the percentage of deposits banks must keep with the RBI."], answer: "CRR = percentage of deposits kept with RBI.", why: "CRR is a quantitative credit control tool." },
+    { title: "Example 5: Commercial bank function", steps: ["A bank accepts a fixed deposit from a customer. Which function is this?", "Answer: Accepting deposits."], answer: "Accepting deposits.", why: "Accepting deposits is a primary function of commercial banks." },
+    { title: "Example 6: Bank rate", steps: ["What is bank rate?", "The rate at which the RBI lends long-term funds to commercial banks."], answer: "Bank rate.", why: "Bank rate is a quantitative credit control instrument." }
+  ],
+  practice: [
+    { question: "Money is primarily a:", options: ["Medium of exchange", "Store of value only", "Unit of account only", "Standard of deferred payment only"], answer: 0, diagnosis: ["Correct! Money's primary function is medium of exchange.", "Store of value is secondary.", "Unit of account is primary but not the only one.", "Standard of deferred payment is secondary."], improveHint: "Money's primary function is medium of exchange." },
+    { question: "Which is a function of money?", options: ["Medium of exchange", "Only saving", "Only investment", "Only tax"], answer: 0, diagnosis: ["Correct! Medium of exchange is a function.", "Saving is not a function.", "Investment is not a function.", "Tax is not a function."], improveHint: "Money functions: medium of exchange, unit of account, store of value." },
+    { question: "Central bank of India is:", options: ["Reserve Bank of India (RBI)", "State Bank of India", "Punjab National Bank", "Bank of India"], answer: 0, diagnosis: ["Correct! RBI is the central bank.", "SBI is a commercial bank.", "PNB is a commercial bank.", "BOI is a commercial bank."], improveHint: "RBI is India's central bank." },
+    { question: "Which is a commercial bank?", options: ["State Bank of India", "Reserve Bank of India", "Government of India", "SEBI"], answer: 0, diagnosis: ["Correct! SBI is a commercial bank.", "RBI is the central bank.", "Government is not a bank.", "SEBI is a market regulator."], improveHint: "SBI is a commercial bank." },
+    { question: "Credit creation is a function of:", options: ["Commercial banks", "Central bank", "Government", "Stock exchange"], answer: 0, diagnosis: ["Correct! Commercial banks create credit.", "Central bank controls credit.", "Government is not a bank.", "Stock exchange is a market."], improveHint: "Credit creation is by commercial banks." },
+    { question: "CRR stands for:", options: ["Cash Reserve Ratio", "Credit Reserve Ratio", "Central Reserve Ratio", "Cash Rate Ratio"], answer: 0, diagnosis: ["Correct! Cash Reserve Ratio.", "Not correct.", "Not correct.", "Not correct."], improveHint: "CRR = Cash Reserve Ratio." }
+  ],
+  revision: [
+    "Money: medium of exchange, unit of account, store of value, standard of deferred payment.",
+    "Central bank: RBI — issues currency, banker to government, banker's bank, credit control.",
+    "Commercial banks: accept deposits, lend, create credit.",
+    "Credit control: bank rate, repo, reverse repo, CRR, SLR, open market operations.",
+    "CRR = Cash Reserve Ratio; SLR = Statutory Liquidity Ratio.",
+    "Credit multiplier = 1 / CRR.",
+    "RBI established 1935; nationalised 1949.",
+    "Functions of money: primary, secondary, contingent."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch9-exam.js ===== */
+window.class11EconomicsCh9Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Aggregate demand is:", options: ["Total demand for goods and services", "Demand for one good", "Supply of one good", "Total supply"], correct: 0, explanation: "Total demand in the economy." },
+    { question: "Consumption function shows:", options: ["Relationship between income and consumption", "Relationship between price and demand", "Relationship between supply and price", "Relationship between saving and investment"], correct: 0, explanation: "Links income and consumption." },
+    { question: "MPC is:", options: ["Change in consumption / change in income", "Change in income / change in consumption", "Consumption / income", "Saving / income"], correct: 0, explanation: "MPC = ΔC/ΔY." },
+    { question: "Equilibrium income occurs when:", options: ["AD = AS", "AD > AS", "AD < AS", "Saving = 0"], correct: 0, explanation: "AD = AS." },
+    { question: "Investment multiplier is:", options: ["1 / (1 − MPC)", "1 / MPC", "MPC / MPS", "1 + MPC"], correct: 0, explanation: "k = 1/(1 − MPC)." },
+    { question: "If MPC = 0.75, MPS is:", options: ["0.25", "0.75", "1.75", "0"], correct: 0, explanation: "MPS = 0.25." },
+    { question: "Multiplier k = 5 means MPC is:", options: ["0.8", "0.2", "0.5", "0.75"], correct: 0, explanation: "k = 1/(1−MPC) = 5 → MPC = 0.8." },
+    { question: "If investment rises by ₹100 and k = 4, income rises by:", options: ["₹400", "₹100", "₹25", "₹500"], correct: 0, explanation: "ΔY = 4 × 100 = 400." }
+  ],
+  assertionReason: [
+    { assertion: "Equilibrium income occurs when AD = AS.", reason: "At this point, planned expenditure equals planned output.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "AD = AS means planned expenditure equals planned output." },
+    { assertion: "Investment multiplier is greater than 1.", reason: "A change in investment leads to a more than proportionate change in income.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Multiplier effect amplifies income changes." },
+    { assertion: "MPC + MPS = 1.", reason: "Every additional unit of income is either consumed or saved.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Income is divided between consumption and saving." }
+  ],
+  shortAnswers: [
+    { question: "Define aggregate demand.", answer: "Aggregate demand is the total demand for goods and services in the economy, expressed as C + I + G + (X − M)." },
+    { question: "State the consumption function.", answer: "C = a + bY, where a is autonomous consumption and b is MPC." },
+    { question: "What is the investment multiplier?", answer: "The investment multiplier k = 1 / (1 − MPC) measures the change in income resulting from a change in investment." }
+  ],
+  longAnswers: [
+    { question: "Explain the determination of equilibrium income.", answer: "Equilibrium income occurs when aggregate demand equals aggregate supply (AD = AS).\n• If AD > AS, excess demand leads to an increase in income.\n• If AD < AS, excess supply leads to a decrease in income.\n• Equilibrium is reached where AD = AS.", markingPoints: ["Mentions AD = AS", "Mentions excess demand", "Mentions excess supply", "Mentions equilibrium condition"] },
+    { question: "Explain the investment multiplier with an example.", answer: "Investment multiplier k = 1 / (1 − MPC).\nIt measures the total increase in income from an initial increase in investment.\nExample: MPC = 0.8 → k = 5. An investment of ₹100 crore increases income by ₹500 crore.", markingPoints: ["States formula k = 1/(1−MPC)", "Mentions multiplier effect", "Gives example", "Calculates change in income"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch9-exam2.js ===== */
+window.class11EconomicsCh9Exam2 = {
+  mcqs: [
+    { question: "APC = C/Y. If C = 800 and Y = 1,000, APC is:", options: ["0.8", "0.2", "1.25", "0.5"], correct: 0, explanation: "800/1,000 = 0.8." },
+    { question: "Saving function is:", options: ["S = Y − C", "S = C − Y", "S = Y + C", "S = C/Y"], correct: 0, explanation: "S = Y − C." },
+    { question: "Aggregate demand is:", options: ["Total demand for goods and services", "Demand for one good", "Supply of one good", "Total supply"], correct: 0, explanation: "Total demand in the economy." },
+    { question: "Consumption function shows:", options: ["Relationship between income and consumption", "Relationship between price and demand", "Relationship between supply and price", "Relationship between saving and investment"], correct: 0, explanation: "Links income and consumption." },
+    { question: "MPC is:", options: ["Change in consumption / change in income", "Change in income / change in consumption", "Consumption / income", "Saving / income"], correct: 0, explanation: "MPC = ΔC/ΔY." },
+    { question: "Equilibrium income occurs when:", options: ["AD = AS", "AD > AS", "AD < AS", "Saving = 0"], correct: 0, explanation: "AD = AS." },
+    { question: "Investment multiplier is:", options: ["1 / (1 − MPC)", "1 / MPC", "MPC / MPS", "1 + MPC"], correct: 0, explanation: "k = 1/(1 − MPC)." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch9-exam3.js ===== */
+window.class11EconomicsCh9Exam3 = {
+  assertionReason: [
+    { assertion: "Equilibrium income occurs when AD = AS.", reason: "At this point, planned expenditure equals planned output.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "AD = AS means planned expenditure equals planned output." },
+    { assertion: "Investment multiplier is greater than 1.", reason: "A change in investment leads to a more than proportionate change in income.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Multiplier effect amplifies income changes." },
+    { assertion: "MPC + MPS = 1.", reason: "Every additional unit of income is either consumed or saved.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Income is divided between consumption and saving." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch9-exam4.js ===== */
+window.class11EconomicsCh9Exam4 = {
+  shortAnswers: [
+    { question: "Define aggregate demand.", answer: "Aggregate demand is the total demand for goods and services in the economy, expressed as C + I + G + (X − M)." },
+    { question: "State the consumption function.", answer: "C = a + bY, where a is autonomous consumption and b is MPC." },
+    { question: "What is the investment multiplier?", answer: "The investment multiplier k = 1 / (1 − MPC) measures the change in income resulting from a change in investment." }
+  ],
+  longAnswers: [
+    { question: "Explain the determination of equilibrium income.", answer: "Equilibrium income occurs when aggregate demand equals aggregate supply (AD = AS).\n• If AD > AS, excess demand leads to an increase in income.\n• If AD < AS, excess supply leads to a decrease in income.\n• Equilibrium is reached where AD = AS.", markingPoints: ["Mentions AD = AS", "Mentions excess demand", "Mentions excess supply", "Mentions equilibrium condition"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch9-mock.js ===== */
+window.class11EconomicsCh9Mock = {
+  title: "Mock Test — Determination of Income and Employment",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "Aggregate demand is:", options: ["Total demand for goods and services", "Demand for one good", "Supply of one good", "Total supply"], correct: 0, explanation: "Total demand in the economy." },
+    { question: "Consumption function shows:", options: ["Relationship between income and consumption", "Relationship between price and demand", "Relationship between supply and price", "Relationship between saving and investment"], correct: 0, explanation: "Links income and consumption." },
+    { question: "MPC is:", options: ["Change in consumption / change in income", "Change in income / change in consumption", "Consumption / income", "Saving / income"], correct: 0, explanation: "MPC = ΔC/ΔY." },
+    { question: "Equilibrium income occurs when:", options: ["AD = AS", "AD > AS", "AD < AS", "Saving = 0"], correct: 0, explanation: "AD = AS." },
+    { question: "Investment multiplier is:", options: ["1 / (1 − MPC)", "1 / MPC", "MPC / MPS", "1 + MPC"], correct: 0, explanation: "k = 1/(1 − MPC)." },
+    { question: "If MPC = 0.75, MPS is:", options: ["0.25", "0.75", "1.75", "0"], correct: 0, explanation: "MPS = 0.25." },
+    { question: "Multiplier k = 5 means MPC is:", options: ["0.8", "0.2", "0.5", "0.75"], correct: 0, explanation: "k = 1/(1−MPC) = 5 → MPC = 0.8." },
+    { question: "If investment rises by ₹100 and k = 4, income rises by:", options: ["₹400", "₹100", "₹25", "₹500"], correct: 0, explanation: "ΔY = 4 × 100 = 400." },
+    { question: "APC = C/Y. If C = 800 and Y = 1,000, APC is:", options: ["0.8", "0.2", "1.25", "0.5"], correct: 0, explanation: "800/1,000 = 0.8." },
+    { question: "Saving function is:", options: ["S = Y − C", "S = C − Y", "S = Y + C", "S = C/Y"], correct: 0, explanation: "S = Y − C." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch9.js ===== */
+window.class11EconomicsCh9 = {
+  chapter: "Determination of Income and Employment",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Determination of Income and Employment, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "Aggregate demand is:", options: ["Total demand for goods and services in the economy", "Demand for one good", "Supply of one good", "Total supply"], correct: 0, explanation: "Aggregate demand is the total demand for goods and services in the economy." },
+      { question: "Consumption function shows:", options: ["Relationship between income and consumption", "Relationship between price and demand", "Relationship between supply and price", "Relationship between saving and investment"], correct: 0, explanation: "Consumption function shows the relationship between income and consumption." },
+      { question: "Marginal propensity to consume (MPC) is:", options: ["Change in consumption / change in income", "Change in income / change in consumption", "Consumption / income", "Saving / income"], correct: 0, explanation: "MPC = ΔC / ΔY." },
+      { question: "Equilibrium level of income occurs when:", options: ["AD = AS", "AD > AS", "AD < AS", "Saving = 0"], correct: 0, explanation: "Equilibrium occurs when aggregate demand equals aggregate supply." },
+      { question: "Investment multiplier is:", options: ["1 / (1 − MPC)", "1 / MPC", "MPC / MPS", "1 + MPC"], correct: 0, explanation: "Investment multiplier k = 1 / (1 − MPC) = 1 / MPS." }
+    ],
+    refreshers: [
+      { title: "Aggregate Demand and Aggregate Supply", content: "Aggregate Demand (AD): total demand for goods and services in the economy.\nAD = C + I + G + (X − M).\n• Consumption (C) depends on income.\n• Investment (I), government spending (G), net exports (X − M).\nAggregate Supply (AS): total output of goods and services.\n• AS = Y (national income).\nEquilibrium: AD = AS." },
+      { title: "Consumption Function and Saving Function", content: "Consumption function: C = a + bY.\n• a = autonomous consumption.\n• b = MPC (marginal propensity to consume).\n• MPC = ΔC / ΔY.\n• 0 < MPC < 1.\nSaving function: S = Y − C = −a + (1 − b)Y.\n• MPS = 1 − MPC.\n• APC = C / Y; APS = S / Y.\n• APC + APS = 1; MPC + MPS = 1." },
+      { title: "Equilibrium Income and Multiplier", content: "Equilibrium income: AD = AS, or S = I.\n• If AD > AS → income rises.\n• If AD < AS → income falls.\nInvestment multiplier: k = 1 / (1 − MPC) = 1 / MPS.\n• Change in income = k × change in investment.\nExample: MPC = 0.8 → k = 1 / 0.2 = 5." }
+    ]
+  },
+  understand: [
+    { title: "Aggregate Demand and Aggregate Supply", content: "Aggregate Demand (AD): total demand for goods and services in the economy.\nAD = C + I + G + (X − M).\nAggregate Supply (AS): total output of goods and services.\nAS = Y (national income).\nEquilibrium: AD = AS.\n• If AD > AS → income rises.\n• If AD < AS → income falls." },
+    { title: "Consumption Function", content: "Consumption function: C = a + bY.\n• a = autonomous consumption (consumption at zero income).\n• b = MPC (marginal propensity to consume).\n• MPC = ΔC / ΔY, 0 < MPC < 1.\n• APC = C / Y.\n• As income increases, consumption increases but by less than income." },
+    { title: "Saving Function", content: "Saving function: S = Y − C = −a + (1 − b)Y.\n• MPS = 1 − MPC.\n• APS = S / Y.\n• APC + APS = 1.\n• MPC + MPS = 1.\n• At low incomes, saving may be negative; at higher incomes, saving becomes positive." },
+    { title: "Equilibrium Income", content: "Equilibrium income occurs when AD = AS.\nAlternatively, S = I (saving equals investment).\n• If AD > AS: excess demand → income rises.\n• If AD < AS: excess supply → income falls.\n• Equilibrium is stable at AD = AS." },
+    { title: "Investment Multiplier", content: "Investment multiplier (k) = 1 / (1 − MPC) = 1 / MPS.\n• It measures the total increase in income from an initial increase in investment.\n• Change in income = k × change in investment.\n• Higher MPC → higher multiplier.\n• Example: MPC = 0.8 → k = 5; an investment of ₹100 crore increases income by ₹500 crore." }
+  ],
+  examples: [
+    { title: "Example 1: Calculate MPC", steps: ["Income rises from ₹1,000 to ₹1,200; consumption rises from ₹800 to ₹950. Find MPC.", "MPC = ΔC / ΔY = 150 / 200 = 0.75."], answer: "MPC = 0.75.", why: "MPC = change in consumption / change in income." },
+    { title: "Example 2: Calculate MPS", steps: ["If MPC = 0.75, find MPS.", "MPS = 1 − MPC = 0.25."], answer: "MPS = 0.25.", why: "MPC + MPS = 1." },
+    { title: "Example 3: Equilibrium income", steps: ["AD = 1,000 and AS = 1,000. Is the economy in equilibrium?", "Yes, AD = AS."], answer: "Yes, equilibrium.", why: "Equilibrium occurs when AD = AS." },
+    { title: "Example 4: Multiplier", steps: ["If MPC = 0.8, find the investment multiplier.", "k = 1 / (1 − 0.8) = 1 / 0.2 = 5."], answer: "k = 5.", why: "k = 1 / (1 − MPC)." },
+    { title: "Example 5: Change in income", steps: ["Investment increases by ₹100 crore; MPC = 0.8. Find the change in income.", "k = 5 → ΔY = 5 × 100 = ₹500 crore."], answer: "ΔY = ₹500 crore.", why: "ΔY = k × ΔI." },
+    { title: "Example 6: Saving function", steps: ["Autonomous consumption = ₹100, MPC = 0.8, income = ₹1,000. Find saving.", "C = 100 + 0.8 × 1,000 = 900; S = 1,000 − 900 = ₹100."], answer: "S = ₹100.", why: "S = Y − C." }
+  ],
+  practice: [
+    { question: "Aggregate demand is:", options: ["Total demand for goods and services in the economy", "Demand for one good", "Supply of one good", "Total supply"], answer: 0, diagnosis: ["Correct! Aggregate demand is total demand.", "That's individual demand.", "That's individual supply.", "That's aggregate supply."], improveHint: "Aggregate demand = total demand in the economy." },
+    { question: "Consumption function shows:", options: ["Relationship between income and consumption", "Relationship between price and demand", "Relationship between supply and price", "Relationship between saving and investment"], answer: 0, diagnosis: ["Correct! Consumption function links income and consumption.", "That's demand function.", "That's supply function.", "That's saving-investment relation."], improveHint: "Consumption function: C = a + bY." },
+    { question: "MPC is:", options: ["Change in consumption / change in income", "Change in income / change in consumption", "Consumption / income", "Saving / income"], answer: 0, diagnosis: ["Correct! MPC = ΔC / ΔY.", "That's reciprocal.", "That's APC.", "That's APS."], improveHint: "MPC = ΔC / ΔY." },
+    { question: "Equilibrium income occurs when:", options: ["AD = AS", "AD > AS", "AD < AS", "Saving = 0"], answer: 0, diagnosis: ["Correct! AD = AS.", "Excess demand.", "Excess supply.", "Saving is not necessarily zero."], improveHint: "Equilibrium: AD = AS." },
+    { question: "Investment multiplier is:", options: ["1 / (1 − MPC)", "1 / MPC", "MPC / MPS", "1 + MPC"], answer: 0, diagnosis: ["Correct! k = 1/(1 − MPC).", "Not correct.", "Not correct.", "Not correct."], improveHint: "k = 1 / (1 − MPC)." },
+    { question: "If MPC = 0.75, MPS is:", options: ["0.25", "0.75", "1.75", "0"], answer: 0, diagnosis: ["Correct! MPS = 1 − 0.75 = 0.25.", "That's MPC.", "Sum > 1.", "MPS is not zero."], improveHint: "MPS = 1 − MPC." }
+  ],
+  revision: [
+    "Aggregate demand: C + I + G + (X − M).",
+    "Aggregate supply: AS = Y.",
+    "Equilibrium: AD = AS.",
+    "Consumption function: C = a + bY.",
+    "MPC = ΔC / ΔY; MPS = 1 − MPC.",
+    "APC + APS = 1; MPC + MPS = 1.",
+    "Investment multiplier k = 1 / (1 − MPC).",
+    "Change in income = k × change in investment."
+  ]
+};
+
+
+/* ===== data/class11/economics-ch10-exam.js ===== */
+window.class11EconomicsCh10Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 Economics pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "A government budget is:", options: ["Annual financial statement of receipts and expenditures", "A bank statement", "A company balance sheet", "A trade agreement"], correct: 0, explanation: "Annual financial statement." },
+    { question: "Revenue receipts include:", options: ["Taxes", "Borrowings", "Disinvestment", "Loans"], correct: 0, explanation: "Taxes are revenue receipts." },
+    { question: "Capital expenditure is:", options: ["Expenditure on creation of assets", "Expenditure on salaries", "Expenditure on subsidies", "Expenditure on interest"], correct: 0, explanation: "Creates assets." },
+    { question: "Fiscal deficit is:", options: ["Total expenditure minus total receipts excluding borrowings", "Revenue expenditure minus revenue receipts", "Total receipts minus total expenditure", "Primary deficit plus interest"], correct: 0, explanation: "Fiscal deficit formula." },
+    { question: "Primary deficit is:", options: ["Fiscal deficit minus interest payments", "Fiscal deficit plus interest", "Revenue deficit minus interest", "Total deficit"], correct: 0, explanation: "Primary deficit formula." },
+    { question: "Capital receipt:", options: ["Borrowings", "Income tax", "Fees", "Fines"], correct: 0, explanation: "Borrowings are capital receipts." },
+    { question: "Revenue expenditure:", options: ["Salaries", "Road construction", "Machinery purchase", "Loans to states"], correct: 0, explanation: "Salaries are revenue expenditure." },
+    { question: "Revenue deficit =:", options: ["Revenue expenditure − Revenue receipts", "Total expenditure − Total receipts", "Fiscal deficit − Interest", "Total receipts − Total expenditure"], correct: 0, explanation: "Revenue deficit formula." }
+  ],
+  assertionReason: [
+    { assertion: "Fiscal deficit indicates government borrowing.", reason: "It is the excess of total expenditure over total receipts excluding borrowings.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fiscal deficit shows the borrowing requirement." },
+    { assertion: "Revenue receipts do not create liabilities.", reason: "They are earned through taxes, fees, and other sources without creating debt.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Revenue receipts do not create liabilities." },
+    { assertion: "Government budget aims at economic stability.", reason: "Fiscal policy can be used to control inflation and unemployment.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Budgetary policy helps stabilise the economy." }
+  ],
+  shortAnswers: [
+    { question: "Define government budget.", answer: "A government budget is an annual financial statement showing estimated receipts and expenditures of the government for a financial year." },
+    { question: "Name any four objectives of a government budget.", answer: "Reallocation of resources, redistribution of income, economic stability, economic growth." },
+    { question: "What is fiscal deficit?", answer: "Fiscal deficit = total expenditure − total receipts (excluding borrowings)." }
+  ],
+  longAnswers: [
+    { question: "Explain the objectives of a government budget.", answer: "Objectives:\n1. Reallocation of resources.\n2. Redistribution of income.\n3. Economic stability.\n4. Economic growth.\n5. Management of public enterprises.", markingPoints: ["Lists at least four objectives", "Explains each briefly", "Mentions reallocation and redistribution", "Mentions stability and growth"] },
+    { question: "Explain the types of budget receipts and expenditures.", answer: "Receipts:\n• Revenue receipts: taxes, fees, fines — do not create liabilities.\n• Capital receipts: borrowings, disinvestment, loan recovery — create liabilities or reduce assets.\nExpenditures:\n• Revenue expenditure: salaries, subsidies, interest — no asset creation.\n• Capital expenditure: infrastructure, machinery — creates assets.", markingPoints: ["Lists both receipt types", "Lists both expenditure types", "Mentions revenue vs capital", "Gives examples"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch10-exam2.js ===== */
+window.class11EconomicsCh10Exam2 = {
+  mcqs: [
+    { question: "Which is an objective of government budget?", options: ["Redistribution of income", "Profit maximisation", "Marketing", "Production"], correct: 0, explanation: "Redistribution is an objective." },
+    { question: "Fiscal policy deals with:", options: ["Taxation and government expenditure", "Money supply", "Foreign trade", "Industrial licensing"], correct: 0, explanation: "Fiscal policy = taxes and expenditure." },
+    { question: "A government budget is:", options: ["Annual financial statement of receipts and expenditures", "A bank statement", "A company balance sheet", "A trade agreement"], correct: 0, explanation: "Annual financial statement." },
+    { question: "Revenue receipts include:", options: ["Taxes", "Borrowings", "Disinvestment", "Loans"], correct: 0, explanation: "Taxes are revenue receipts." },
+    { question: "Capital expenditure is:", options: ["Expenditure on creation of assets", "Expenditure on salaries", "Expenditure on subsidies", "Expenditure on interest"], correct: 0, explanation: "Creates assets." },
+    { question: "Fiscal deficit is:", options: ["Total expenditure minus total receipts excluding borrowings", "Revenue expenditure minus revenue receipts", "Total receipts minus total expenditure", "Primary deficit plus interest"], correct: 0, explanation: "Fiscal deficit formula." },
+    { question: "Primary deficit is:", options: ["Fiscal deficit minus interest payments", "Fiscal deficit plus interest", "Revenue deficit minus interest", "Total deficit"], correct: 0, explanation: "Primary deficit formula." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch10-exam3.js ===== */
+window.class11EconomicsCh10Exam3 = {
+  assertionReason: [
+    { assertion: "Fiscal deficit indicates government borrowing.", reason: "It is the excess of total expenditure over total receipts excluding borrowings.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Fiscal deficit shows the borrowing requirement." },
+    { assertion: "Revenue receipts do not create liabilities.", reason: "They are earned through taxes, fees, and other sources without creating debt.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Revenue receipts do not create liabilities." },
+    { assertion: "Government budget aims at economic stability.", reason: "Fiscal policy can be used to control inflation and unemployment.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Budgetary policy helps stabilise the economy." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch10-exam4.js ===== */
+window.class11EconomicsCh10Exam4 = {
+  shortAnswers: [
+    { question: "Define government budget.", answer: "A government budget is an annual financial statement showing estimated receipts and expenditures of the government for a financial year." },
+    { question: "Name any four objectives of a government budget.", answer: "Reallocation of resources, redistribution of income, economic stability, economic growth." },
+    { question: "What is fiscal deficit?", answer: "Fiscal deficit = total expenditure − total receipts (excluding borrowings)." }
+  ],
+  longAnswers: [
+    { question: "Explain the objectives of a government budget.", answer: "Objectives:\n1. Reallocation of resources.\n2. Redistribution of income.\n3. Economic stability.\n4. Economic growth.\n5. Management of public enterprises.", markingPoints: ["Lists at least four objectives", "Explains each briefly", "Mentions reallocation and redistribution", "Mentions stability and growth"] }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch10-mock.js ===== */
+window.class11EconomicsCh10Mock = {
+  title: "Mock Test — Government Budget and the Economy",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "A government budget is:", options: ["Annual financial statement of receipts and expenditures", "A bank statement", "A company balance sheet", "A trade agreement"], correct: 0, explanation: "Annual financial statement." },
+    { question: "Revenue receipts include:", options: ["Taxes", "Borrowings", "Disinvestment", "Loans"], correct: 0, explanation: "Taxes are revenue receipts." },
+    { question: "Capital expenditure is:", options: ["Expenditure on creation of assets", "Expenditure on salaries", "Expenditure on subsidies", "Expenditure on interest"], correct: 0, explanation: "Creates assets." },
+    { question: "Fiscal deficit is:", options: ["Total expenditure minus total receipts excluding borrowings", "Revenue expenditure minus revenue receipts", "Total receipts minus total expenditure", "Primary deficit plus interest"], correct: 0, explanation: "Fiscal deficit formula." },
+    { question: "Primary deficit is:", options: ["Fiscal deficit minus interest payments", "Fiscal deficit plus interest", "Revenue deficit minus interest", "Total deficit"], correct: 0, explanation: "Primary deficit formula." },
+    { question: "Capital receipt:", options: ["Borrowings", "Income tax", "Fees", "Fines"], correct: 0, explanation: "Borrowings are capital receipts." },
+    { question: "Revenue expenditure:", options: ["Salaries", "Road construction", "Machinery purchase", "Loans to states"], correct: 0, explanation: "Salaries are revenue expenditure." },
+    { question: "Revenue deficit =:", options: ["Revenue expenditure − Revenue receipts", "Total expenditure − Total receipts", "Fiscal deficit − Interest", "Total receipts − Total expenditure"], correct: 0, explanation: "Revenue deficit formula." },
+    { question: "Which is an objective of government budget?", options: ["Redistribution of income", "Profit maximisation", "Marketing", "Production"], correct: 0, explanation: "Redistribution is an objective." },
+    { question: "Fiscal policy deals with:", options: ["Taxation and government expenditure", "Money supply", "Foreign trade", "Industrial licensing"], correct: 0, explanation: "Fiscal policy = taxes and expenditure." }
+  ]
+};
+
+
+/* ===== data/class11/economics-ch10.js ===== */
+window.class11EconomicsCh10 = {
+  chapter: "Government Budget and the Economy",
+  tagline: "Class 11 Economics — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Government Budget and the Economy, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "A government budget is:", options: ["Annual financial statement of receipts and expenditures", "A bank statement", "A company balance sheet", "A trade agreement"], correct: 0, explanation: "A government budget is the annual financial statement of receipts and expenditures." },
+      { question: "Revenue receipts include:", options: ["Taxes", "Borrowings", "Disinvestment", "Loans"], correct: 0, explanation: "Taxes are revenue receipts." },
+      { question: "Capital expenditure is:", options: ["Expenditure on creation of assets", "Expenditure on salaries", "Expenditure on subsidies", "Expenditure on interest"], correct: 0, explanation: "Capital expenditure is incurred on creation of assets." },
+      { question: "Fiscal deficit is:", options: ["Total expenditure minus total receipts excluding borrowings", "Revenue expenditure minus revenue receipts", "Total receipts minus total expenditure", "Primary deficit plus interest"], correct: 0, explanation: "Fiscal deficit = total expenditure − total receipts (excluding borrowings)." },
+      { question: "Primary deficit is:", options: ["Fiscal deficit minus interest payments", "Fiscal deficit plus interest", "Revenue deficit minus interest", "Total deficit"], correct: 0, explanation: "Primary deficit = fiscal deficit − interest payments." }
+    ],
+    refreshers: [
+      { title: "Government Budget: Meaning and Types", content: "Government budget: annual financial statement of estimated receipts and expenditures of the government.\nTypes:\n• Revenue budget: revenue receipts and revenue expenditure.\n• Capital budget: capital receipts and capital expenditure.\nObjectives:\n• Reallocation of resources.\n• Redistribution of income.\n• Economic stability.\n• Economic growth.\n• Management of public enterprises." },
+      { title: "Budget Receipts and Expenditures", content: "Receipts:\n• Revenue receipts: taxes, fees, fines, income from public enterprises (not creating liabilities).\n• Capital receipts: borrowings, disinvestment, loans recovery (creating liabilities or reducing assets).\nExpenditures:\n• Revenue expenditure: salaries, subsidies, interest, defense (no asset creation).\n• Capital expenditure: infrastructure, machinery, loans to states (asset creation)." },
+      { title: "Deficits and Their Implications", content: "Deficits:\n• Revenue deficit = Revenue expenditure − Revenue receipts.\n• Fiscal deficit = Total expenditure − Total receipts (excluding borrowings).\n• Primary deficit = Fiscal deficit − Interest payments.\nImplications:\n• Fiscal deficit → borrowing requirements.\n• Revenue deficit → dissaving.\n• Primary deficit → current fiscal stance." }
+    ]
+  },
+  understand: [
+    { title: "Meaning and Objectives of Government Budget", content: "A government budget is an annual financial statement showing estimated receipts and expenditures of the government for a financial year.\nObjectives:\n1. Reallocation of resources.\n2. Redistribution of income.\n3. Economic stability.\n4. Economic growth.\n5. Management of public enterprises.\n6. Balanced regional development." },
+    { title: "Budget Receipts", content: "Revenue receipts:\n• Tax revenue: income tax, GST, customs.\n• Non-tax revenue: fees, fines, interest, dividends.\n• Do not create liabilities.\nCapital receipts:\n• Borrowings.\n• Disinvestment.\n• Recovery of loans.\n• Create liabilities or reduce assets." },
+    { title: "Budget Expenditure", content: "Revenue expenditure:\n• Salaries, pensions, subsidies, interest payments, defense.\n• Does not create assets.\nCapital expenditure:\n• Infrastructure, machinery, buildings, loans to states.\n• Creates assets or reduces liabilities.\nPlan and non-plan expenditure (historical classification)." },
+    { title: "Deficits", content: "Revenue deficit = Revenue expenditure − Revenue receipts.\nFiscal deficit = Total expenditure − Total receipts (excluding borrowings).\nPrimary deficit = Fiscal deficit − Interest payments.\n• Fiscal deficit indicates government borrowing.\n• Revenue deficit indicates dissaving.\n• Primary deficit shows current fiscal stance." },
+    { title: "Fiscal Policy and Budgetary Policy", content: "Fiscal policy: government's policy regarding taxation and expenditure to influence the economy.\nObjectives:\n• Full employment.\n• Price stability.\n• Economic growth.\n• Balanced regional development.\nInstruments: taxes, government expenditure, public debt, deficit financing." }
+  ],
+  examples: [
+    { title: "Example 1: Identify receipt type", steps: ["Classify: income tax, borrowings, fees.", "Income tax → revenue receipt.", "Borrowings → capital receipt.", "Fees → revenue receipt."], answer: "Income tax and fees — revenue; borrowings — capital.", why: "Revenue receipts don't create liabilities; capital receipts do." },
+    { title: "Example 2: Identify expenditure type", steps: ["Classify: salaries, construction of roads, subsidies.", "Salaries → revenue expenditure.", "Construction of roads → capital expenditure.", "Subsidies → revenue expenditure."], answer: "Salaries and subsidies — revenue; roads — capital.", why: "Capital expenditure creates assets; revenue expenditure does not." },
+    { title: "Example 3: Calculate fiscal deficit", steps: ["Total expenditure = ₹10,000 crore; total receipts excluding borrowings = ₹8,000 crore. Find fiscal deficit.", "Fiscal deficit = 10,000 − 8,000 = ₹2,000 crore."], answer: "₹2,000 crore.", why: "Fiscal deficit = Total expenditure − Total receipts (excluding borrowings)." },
+    { title: "Example 4: Calculate revenue deficit", steps: ["Revenue expenditure = ₹6,000; revenue receipts = ₹5,000. Find revenue deficit.", "Revenue deficit = 6,000 − 5,000 = ₹1,000 crore."], answer: "₹1,000 crore.", why: "Revenue deficit = Revenue expenditure − Revenue receipts." },
+    { title: "Example 5: Primary deficit", steps: ["Fiscal deficit = ₹2,000; interest payments = ₹500. Find primary deficit.", "Primary deficit = 2,000 − 500 = ₹1,500 crore."], answer: "₹1,500 crore.", why: "Primary deficit = Fiscal deficit − Interest payments." },
+    { title: "Example 6: Budget objective", steps: ["Which objective is served by taxing the rich and subsidising the poor?", "Redistribution of income."], answer: "Redistribution of income.", why: "Taxing the rich and subsidising the poor redistributes income." }
+  ],
+  practice: [
+    { question: "A government budget is:", options: ["Annual financial statement of receipts and expenditures", "A bank statement", "A company balance sheet", "A trade agreement"], answer: 0, diagnosis: ["Correct! Annual financial statement.", "Bank statement is different.", "Company balance sheet is different.", "Trade agreement is different."], improveHint: "Government budget = annual financial statement." },
+    { question: "Revenue receipts include:", options: ["Taxes", "Borrowings", "Disinvestment", "Loans"], answer: 0, diagnosis: ["Correct! Taxes are revenue receipts.", "Borrowings are capital receipts.", "Disinvestment is a capital receipt.", "Loans are capital receipts."], improveHint: "Revenue receipts include taxes, fees, fines." },
+    { question: "Capital expenditure is:", options: ["Expenditure on creation of assets", "Expenditure on salaries", "Expenditure on subsidies", "Expenditure on interest"], answer: 0, diagnosis: ["Correct! Capital expenditure creates assets.", "Salaries are revenue expenditure.", "Subsidies are revenue expenditure.", "Interest is revenue expenditure."], improveHint: "Capital expenditure creates assets." },
+    { question: "Fiscal deficit is:", options: ["Total expenditure minus total receipts excluding borrowings", "Revenue expenditure minus revenue receipts", "Total receipts minus total expenditure", "Primary deficit plus interest"], answer: 0, diagnosis: ["Correct! Fiscal deficit = total expenditure − total receipts excluding borrowings.", "That's revenue deficit.", "Reverse.", "That's another relation."], improveHint: "Fiscal deficit = total expenditure − total receipts (excluding borrowings)." },
+    { question: "Primary deficit is:", options: ["Fiscal deficit minus interest payments", "Fiscal deficit plus interest", "Revenue deficit minus interest", "Total deficit"], answer: 0, diagnosis: ["Correct! Primary deficit = fiscal deficit − interest payments.", "Should be minus.", "Not revenue deficit.", "Not total deficit."], improveHint: "Primary deficit = fiscal deficit − interest payments." },
+    { question: "Which is a capital receipt?", options: ["Borrowings", "Income tax", "Fees", "Fines"], answer: 0, diagnosis: ["Correct! Borrowings are capital receipts.", "Income tax is revenue receipt.", "Fees are revenue receipts.", "Fines are revenue receipts."], improveHint: "Borrowings are capital receipts." }
+  ],
+  revision: [
+    "Government budget: annual financial statement of receipts and expenditures.",
+    "Objectives: reallocation, redistribution, stability, growth, management of public enterprises.",
+    "Revenue receipts: taxes, fees, fines; do not create liabilities.",
+    "Capital receipts: borrowings, disinvestment, loan recovery.",
+    "Revenue expenditure: salaries, subsidies, interest; no asset creation.",
+    "Capital expenditure: infrastructure, machinery; creates assets.",
+    "Revenue deficit = Revenue expenditure − Revenue receipts.",
+    "Fiscal deficit = Total expenditure − Total receipts (excluding borrowings); Primary deficit = Fiscal deficit − Interest payments."
+  ]
+};
+
+
+/* ===== data/class11/history-ch1-exam.js ===== */
+window.class11HistoryCh1Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 History pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "Which of the following is the earliest known hominid?", options: ["Homo sapiens", "Homo erectus", "Australopithecus", "Homo habilis"], correct: 2, explanation: "Australopithecus (about 3–4 million years ago) is among the earliest known hominids." },
+    { question: "The first hominid to make stone tools was:", options: ["Australopithecus", "Homo habilis", "Homo erectus", "Neanderthal"], correct: 1, explanation: "Homo habilis is known as the first tool-maker." },
+    { question: "Which period is characterised by microliths?", options: ["Lower Palaeolithic", "Upper Palaeolithic", "Mesolithic", "Neolithic"], correct: 2, explanation: "Microliths (small stone blades) are typical of the Mesolithic." },
+    { question: "The Neolithic Revolution began approximately in:", options: ["100,000 BCE", "50,000 BCE", "10,000 BCE", "1,000 BCE"], correct: 2, explanation: "The Neolithic Revolution began around 10,000 BCE (about 8,000 BCE in the Near East)." },
+    { question: "Cave paintings of Bhimbetka are located in:", options: ["France", "Spain", "India", "South Africa"], correct: 2, explanation: "Bhimbetka is in Madhya Pradesh, India." },
+    { question: "Which hominid species was the first to bury its dead?", options: ["Homo habilis", "Homo erectus", "Neanderthal", "Homo sapiens sapiens"], correct: 2, explanation: "Neanderthals practiced burial of the dead." },
+    { question: "Radiocarbon dating is useful for dating materials up to about:", options: ["1 million years", "500,000 years", "50,000 years", "10,000 years"], correct: 2, explanation: "C-14 dating is useful for organic material up to about 50,000–60,000 years old." },
+    { question: "The Fertile Crescent, where early agriculture developed, is located in:", options: ["East Africa", "the Near East (West Asia)", "South Asia", "Europe"], correct: 1, explanation: "The Fertile Crescent (Near East, between the Tigris and Euphrates) is where early agriculture developed." }
+  ],
+  assertionReason: [
+    { assertion: "Africa is called the cradle of mankind.", reason: "The earliest hominid fossils have been discovered in East Africa.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The East African Rift Valley has yielded the earliest hominid fossils, supporting Africa as the cradle of mankind." },
+    { assertion: "The Neolithic Revolution was a turning point in human history.", reason: "It marked the shift from food-gathering to food production (agriculture and domestication).", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Agriculture and domestication led to settled life, villages and civilisation." },
+    { assertion: "Homo erectus was more advanced than Homo habilis.", reason: "Homo erectus had a larger brain, used fire and migrated out of Africa.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Homo erectus (about 1.5 mya) was more advanced than Homo habilis in brain size, tools and fire use." }
+  ],
+  shortAnswers: [
+    { question: "Define the term 'hominid'.", answer: "Hominids are the family of primates that includes modern humans and their extinct ancestors, characterised by bipedalism and larger brains." },
+    { question: "What is the Palaeolithic period?", answer: "The Palaeolithic (Old Stone Age) period lasted from about 2.6 million years ago to 10,000 years ago. It is characterised by rough stone tools and a hunting-gathering economy." },
+    { question: "What were the key features of the Neolithic Revolution?", answer: "The Neolithic Revolution (about 10,000 BCE) marked the shift from hunting-gathering to agriculture and animal domestication, along with settled life, pottery, polished stone tools and the growth of villages." }
+  ],
+  longAnswers: [
+    { question: "Explain the stages of human evolution from Australopithecus to Homo sapiens.", answer: "1. Australopithecus (3–4 million years ago): walked upright, small brain (~500 cc).\n2. Homo habilis (about 2 million years ago): first tool-maker, larger brain.\n3. Homo erectus (about 1.5 million years ago): used fire, larger brain (~900–1100 cc), migrated out of Africa to Asia and Europe.\n4. Homo neanderthalensis (200,000–30,000 years ago): lived in Europe and western Asia, buried their dead, made more advanced tools.\n5. Homo sapiens sapiens (modern humans, about 160,000–195,000 years ago): appeared in Africa, spread worldwide, developed art, language and complex societies.", markingPoints: ["Australopithecus features", "Homo habilis tool-maker", "Homo erectus fire and migration", "Neanderthals and Homo sapiens sapiens"] },
+    { question: "What are the main sources for reconstructing the history of early humans? Explain.", answer: "Main sources:\n1. Fossils: remains of early humans and animals — skulls, bones — found in Africa, Asia, Europe; they show evolutionary stages.\n2. Stone tools and artefacts: hand axes, microliths, scrapers — show technology and culture.\n3. Cave paintings and rock art: (Lascaux, Chauvet, Bhimbetka) depict hunting, rituals and daily life.\n4. Archaeological sites: Olduvai Gorge, Hadar, Bhimbetka — give context of habitation.\n5. Dating methods: radiocarbon (C-14) dating, stratigraphy, potassium-argon dating — help establish chronology.\nThese sources together help historians and archaeologists reconstruct the lives of early humans.", markingPoints: ["Fossils as evidence", "Stone tools and technology", "Cave paintings and rock art", "Dating methods and archaeological sites"] }
+  ]
+};
+
+
+/* ===== data/class11/history-ch1-exam2.js ===== */
+window.class11HistoryCh1Exam2 = {
+  mcqs: [
+    { question: "Which hominid is associated with the earliest evidence of controlled use of fire?", options: ["Homo habilis", "Homo erectus", "Neanderthal", "Homo sapiens"], correct: 1, explanation: "Homo erectus (about 1.5 mya) used fire." },
+    { question: "The Mesolithic period is characterised by:", options: ["hand axes", "microliths", "polished stone axes", "iron tools"], correct: 1, explanation: "Microliths are typical Mesolithic tools." },
+    { question: "The earliest evidence of agriculture comes from:", options: ["East Africa", "the Fertile Crescent (Near East)", "the Indus Valley", "China"], correct: 1, explanation: "Agriculture began in the Fertile Crescent (Near East) around 8,000 BCE." },
+    { question: "Bhimbetka rock shelters are located in:", options: ["Maharashtra", "Madhya Pradesh", "Rajasthan", "Gujarat"], correct: 1, explanation: "Bhimbetka is in Raisen district, Madhya Pradesh." },
+    { question: "Neanderthal fossils are mainly found in:", options: ["Africa and Australia", "Europe and western Asia", "East Asia and America", "South Asia and Europe"], correct: 1, explanation: "Neanderthal remains are found in Europe and western Asia." },
+    { question: "Cave paintings at Lascaux are located in:", options: ["Spain", "France", "Italy", "Germany"], correct: 1, explanation: "Lascaux cave is in southwestern France." },
+    { question: "Which of the following is NOT a feature of the Palaeolithic age?", options: ["hunting and gathering", "rough stone tools", "agriculture", "cave paintings"], correct: 2, explanation: "Agriculture began in the Neolithic period, not the Palaeolithic." }
+  ]
+};
+
+
+/* ===== data/class11/history-ch1-exam3.js ===== */
+window.class11HistoryCh1Exam3 = {
+  assertionReason: [
+    { assertion: "Homo habilis is called the 'handy man'.", reason: "Homo habilis was the first hominid to make and use stone tools.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Homo habilis made stone tools — hence 'handy man'." },
+    { assertion: "Neolithic people lived in permanent settlements.", reason: "Agriculture and domestication of animals allowed people to stay in one place.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Farming produces food that can be stored, so people settled permanently." },
+    { assertion: "Cave paintings provide valuable information about early human life.", reason: "They depict hunting scenes, animals and rituals of early humans.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Cave art shows hunting, animals, rituals and daily life — the reason explains the assertion." }
+  ]
+};
+
+
+/* ===== data/class11/history-ch1-exam4.js ===== */
+window.class11HistoryCh1Exam4 = {
+  shortAnswers: [
+    { question: "What is the difference between Palaeolithic and Neolithic tools?", answer: "Palaeolithic tools were rough, heavy stone tools (hand axes, choppers) used for hunting and gathering. Neolithic tools were polished, ground stone tools used for farming, cutting and domestic purposes." },
+    { question: "Why is the discovery of fire important for early humans?", answer: "Fire provided warmth, light, protection from animals, and was used for cooking food. It also helped in hunting and in clearing forests." },
+    { question: "What is radiocarbon dating?", answer: "Radiocarbon dating is a method used to determine the age of organic remains (like charcoal, bone, wood) by measuring the amount of radioactive carbon-14 remaining in the sample. It works up to about 50,000–60,000 years." }
+  ],
+  longAnswers: [
+    { question: "Describe the life of early hunter-gatherers during the Palaeolithic period.", answer: "Palaeolithic hunter-gatherers lived in small groups (bands) and were nomadic, moving in search of food.\nThey hunted animals (using stone tools like hand axes and spears) and gathered wild plants, fruits, nuts and roots.\nThey lived in caves and rock shelters, used fire for warmth and protection, and made rough stone tools.\nCave paintings (e.g. Lascaux, Bhimbetka) show hunting scenes and animals, reflecting their daily life and beliefs.\nThey had no permanent settlements, no agriculture, and depended entirely on their environment.", markingPoints: ["Small bands and nomadic life", "Hunting and gathering economy", "Use of fire and stone tools", "Cave shelters and rock art"] },
+    { question: "Explain the Neolithic Revolution and its significance in human history.", answer: "The Neolithic Revolution (beginning around 10,000 BCE in the Fertile Crescent) was the shift from food-gathering to food production.\nKey features: agriculture (farming), domestication of animals, polished stone tools, pottery, permanent settlements, and the growth of villages.\nSignificance: (1) Food supply became more reliable, (2) Permanent settlements led to social organisation and population growth, (3) Surplus production allowed for specialisation of labour, (4) Laid the foundation for early civilisations and urban life.", markingPoints: ["Definition of Neolithic Revolution", "Agriculture and animal domestication", "Permanent settlements and villages", "Significance: surplus, specialisation, civilisation"] }
+  ]
+};
+
+
+/* ===== data/class11/history-ch1-mock.js ===== */
+window.class11HistoryCh1Mock = {
+  title: "Mock Test — From the Beginning of Time",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The earliest hominid fossils are found in:", options: ["Europe", "Asia", "Africa", "Australia"], correct: 2, explanation: "Africa, especially East Africa, has the earliest hominid fossils." },
+    { question: "Homo habilis is known for:", options: ["using fire", "making the first stone tools", "burying the dead", "cave paintings"], correct: 1, explanation: "Homo habilis was the first tool-maker." },
+    { question: "The Palaeolithic age is also known as:", options: ["New Stone Age", "Old Stone Age", "Middle Stone Age", "Iron Age"], correct: 1, explanation: "Palaeolithic = Old Stone Age." },
+    { question: "The Neolithic Revolution is associated with:", options: ["hunting and gathering", "agriculture and domestication", "use of iron", "invention of writing"], correct: 1, explanation: "Neolithic Revolution = farming + animal domestication + settlements." },
+    { question: "Which of the following is a Mesolithic tool?", options: ["hand axe", "microlith", "polished stone axe", "iron plough"], correct: 1, explanation: "Microliths (small stone blades) are typical of the Mesolithic." },
+    { question: "Cave paintings at Lascaux belong to the:", options: ["Neolithic", "Mesolithic", "Upper Palaeolithic", "Chalcolithic"], correct: 2, explanation: "Lascaux (France) paintings are Upper Palaeolithic." },
+    { question: "The 'cradle of mankind' refers to:", options: ["the Nile valley", "East African Rift Valley", "the Indus valley", "Mesopotamia"], correct: 1, explanation: "The East African Rift Valley has yielded the earliest hominid fossils." },
+    { question: "Which hominid species is associated with the controlled use of fire?", options: ["Australopithecus", "Homo habilis", "Homo erectus", "Homo sapiens sapiens"], correct: 2, explanation: "Homo erectus (about 1.5 mya) used fire." },
+    { question: "Radiocarbon dating is used for:", options: ["stone tools", "organic remains", "metal objects", "pottery"], correct: 1, explanation: "C-14 dating applies to organic remains (charcoal, bone, wood)." },
+    { question: "Bhimbetka is famous for:", options: ["fossils of Homo habilis", "prehistoric rock shelters and paintings", "Neolithic farming tools", "early cities"], correct: 1, explanation: "Bhimbetka (Madhya Pradesh, India) has prehistoric rock shelters and paintings." }
+  ]
+};
+
+
+/* ===== data/class11/history-ch1.js ===== */
+window.class11HistoryCh1 = {
+  chapter: "From the Beginning of Time",
+  tagline: "Class 11 History — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting From the Beginning of Time, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The earliest evidence of human ancestors dates back to approximately:", options: ["1 million years ago", "2.5–3 million years ago", "10,000 years ago", "500,000 years ago"], correct: 1, explanation: "The earliest hominid fossils (like Australopithecus) date to about 2.5–3 million years ago in Africa." },
+      { question: "Which of the following was the first tool-making hominid?", options: ["Homo sapiens", "Homo habilis", "Homo erectus", "Neanderthal"], correct: 1, explanation: "Homo habilis ('handy man') was the first tool-maker, about 2 million years ago." },
+      { question: "The term 'Neanderthal' refers to:", options: ["a type of tool", "an early human species", "a cave painting style", "a region in Africa"], correct: 1, explanation: "Neanderthals were an early human species (Homo neanderthalensis) who lived in Europe and western Asia." },
+      { question: "The earliest evidence of controlled use of fire is associated with:", options: ["Homo habilis", "Homo erectus", "Homo sapiens sapiens", "Australopithecus"], correct: 1, explanation: "Homo erectus (about 1.5 million years ago) is associated with the controlled use of fire." },
+      { question: "The Great Rift Valley in East Africa is significant because:", options: ["it is the site of early agriculture", "it has yielded the earliest hominid fossils", "it contains the earliest cities", "it was the birthplace of writing"], correct: 1, explanation: "The East African Rift Valley has yielded the earliest hominid fossils and is called the 'cradle of mankind'." }
+    ],
+    refreshers: [
+      { title: "Human Evolution and Hominids", content: "Humans are part of the hominid family, which includes modern humans and their extinct ancestors.\n• Hominids evolved in Africa about 5–6 million years ago.\n• Key species: Australopithecus (3–4 mya), Homo habilis (2 mya, tool maker), Homo erectus (1.5 mya, fire user), Homo neanderthalensis (200,000–30,000 years ago), Homo sapiens (modern humans).\n• Fossil evidence is found mainly in East Africa (Ethiopia, Tanzania, Kenya).\n• Bipedalism (walking on two legs) was a key development." },
+      { title: "Stone Age and Tool Technology", content: "The Stone Age is divided into:\n• Palaeolithic (Old Stone Age): 2.6 million – 10,000 years ago; tools were rough and heavy (hand axes, choppers).\n• Mesolithic (Middle Stone Age): 10,000 – 8,000 years ago; smaller tools (microliths).\n• Neolithic (New Stone Age): 8,000 – 4,000 BCE; polished tools, agriculture, pottery, permanent settlements.\n• Stone tools were used for hunting, cutting, scraping and digging.\n• Tool technology helps archaeologists understand early human life." },
+      { title: "Early Humans and Hunter-Gatherers", content: "Early humans were hunter-gatherers — they hunted animals and gathered wild plants, fruits and nuts.\n• They lived in small groups (bands) and moved from place to place in search of food.\n• They used fire for warmth, cooking and protection.\n• They made tools from stone, bone and wood.\n• Rock paintings and cave art (e.g. Bhimbetka in India, Lascaux in France) show their life and beliefs." }
+    ]
+  },
+  understand: [
+    { title: "Evolution of Humans and Hominids", content: "Human evolution began in Africa about 5–6 million years ago.\n• Hominids: family of primates including modern humans and their ancestors.\n• Australopithecus (3–4 mya): walked upright, small brain.\n• Homo habilis (2 mya): first tool-maker.\n• Homo erectus (1.5 mya): used fire, larger brain, migrated out of Africa.\n• Homo neanderthalensis (200,000–30,000 years ago): lived in Europe and western Asia, buried their dead.\n• Homo sapiens sapiens (modern humans): appeared about 160,000–195,000 years ago in Africa, spread worldwide." },
+    { title: "Hunting-Gathering and Early Lifestyle", content: "Early humans were hunter-gatherers — they survived by hunting animals and gathering wild plants.\n• They lived in small groups (bands) and were nomadic (moved from place to place).\n• They used stone tools for cutting, scraping and hunting.\n• They used fire for warmth, cooking, protection and hunting.\n• They lived in caves and rock shelters; evidence found at Bhimbetka (India), Lascaux and Chauvet caves (France).\n• Rock art and cave paintings reflect their beliefs and daily life." },
+    { title: "Palaeolithic and Mesolithic Cultures", content: "Palaeolithic (Old Stone Age): 2.6 million – 10,000 years ago.\n• Divided into Lower, Middle and Upper Palaeolithic.\n• Tools: hand axes, cleavers, choppers, scrapers.\n• Economy: hunting and gathering.\n• Mesolithic (Middle Stone Age): 10,000 – 8,000 years ago.\n• Tools: microliths (small stone blades) — used in composite tools.\n• Evidence of early domestication of animals and beginnings of settled life." },
+    { title: "Neolithic Revolution", content: "Neolithic (New Stone Age): began about 8,000 BCE in the Near East (Fertile Crescent) and spread to other regions.\n• Key changes: agriculture (farming), domestication of animals, pottery, permanent settlements, polished stone tools.\n• Shift from food-gathering to food-producing.\n• Villages and early towns developed (e.g. Jericho, Çatal Hüyük).\n• Neolithic Revolution laid the foundation for civilisation." },
+    { title: "Sources for Early Human History", content: "Archaeology is the main source for prehistoric times.\n• Fossils: preserved remains of early humans and animals.\n• Stone tools and artefacts: help date and understand cultures.\n• Cave paintings and rock art: show life, beliefs and rituals.\n• Sites: Olduvai Gorge (Tanzania), Hadar (Ethiopia), Bhimbetka (India), Lascaux (France).\n• Carbon dating (C-14) and other dating methods determine the age of fossils and artefacts." }
+  ],
+  examples: [
+    { title: "Example 1: Identify the hominid from features", steps: ["A fossil has a small brain (about 500 cc), walked upright, and is associated with the earliest stone tools.", "That fits Homo habilis (about 2 million years ago), the first tool-maker."], answer: "Homo habilis.", why: "Homo habilis had a larger brain than Australopithecus and is associated with the earliest stone tools." },
+    { title: "Example 2: Analyse a stone tool", steps: ["A tool is a small, sharp-edged stone blade made for composite tools (arrows/spears).", "This is a microlith, characteristic of the Mesolithic period."], answer: "Mesolithic microlith.", why: "Microliths are small stone tools used in composite tools, typical of Mesolithic cultures." },
+    { title: "Example 3: Source-based interpretation", steps: ["A cave painting shows a group of people hunting a large animal.", "Interpretation: early humans hunted in groups and depicted their daily life and rituals on cave walls."], answer: "The painting shows group hunting practices of Upper Palaeolithic humans.", why: "Cave art (e.g. Lascaux, Bhimbetka) reflects hunting, rituals and social life of early humans." },
+    { title: "Example 4: Compare Palaeolithic and Neolithic tools", steps: ["Palaeolithic tools: rough, heavy hand axes and choppers.", "Neolithic tools: polished, ground stone tools for farming and domestic use."], answer: "Palaeolithic tools were rough and heavy; Neolithic tools were polished and used for agriculture.", why: "Tool technology changed with the shift from hunting-gathering to farming." },
+    { title: "Example 5: Why is the Rift Valley called the cradle of mankind?", steps: ["East African Rift Valley has yielded the oldest hominid fossils (e.g. 'Lucy' — Australopithecus afarensis, Ethiopia).", "Fossil evidence shows human evolution began in Africa."], answer: "Because the earliest hominid fossils are found there, showing Africa as the origin of humans.", why: "The Rift Valley provides rich fossil deposits that document early human evolution." },
+    { title: "Example 6: Dating methods in archaeology", steps: ["A sample of charcoal from a cave gives a radiocarbon age of ~30,000 years.", "Radiocarbon (C-14) dating is used for organic material up to about 50,000–60,000 years old."], answer: "Radiocarbon dating is used for organic remains (charcoal, bone) up to ~50,000 years.", why: "C-14 decays at a known rate; measuring remaining C-14 gives the age of organic material." }
+  ],
+  practice: [
+    { question: "The earliest hominid fossils are found in:", options: ["Europe", "Asia", "Africa", "Australia"], answer: 2, diagnosis: ["Europe has later hominid fossils (e.g. Neanderthals).", "Asia has Homo erectus fossils, but not the earliest.", "Correct! Africa, especially East Africa, has the earliest hominid fossils.", "Australia had no early hominids."], improveHint: "Africa (East African Rift Valley) is the 'cradle of mankind'." },
+    { question: "Which hominid is known as the first tool-maker?", options: ["Australopithecus", "Homo habilis", "Homo erectus", "Homo sapiens"], answer: 1, diagnosis: ["Australopithecus did not make tools.", "Correct! Homo habilis ('handy man') was the first tool-maker.", "Homo erectus used more advanced tools and fire.", "Homo sapiens came much later."], improveHint: "Homo habilis = 'handy man' → first stone tools." },
+    { question: "The Palaeolithic age is also called the:", options: ["New Stone Age", "Old Stone Age", "Middle Stone Age", "Iron Age"], answer: 1, diagnosis: ["New Stone Age is Neolithic.", "Correct! Palaeolithic = Old Stone Age.", "Middle Stone Age is Mesolithic.", "Iron Age came much later."], improveHint: "Palaeolithic = Old Stone Age (rough stone tools)." },
+    { question: "Which of the following is a characteristic of the Neolithic Revolution?", options: ["Hunting and gathering", "Agriculture and domestication of animals", "Use of iron tools", "Writing and city life"], answer: 1, diagnosis: ["Hunting-gathering is Palaeolithic.", "Correct! Neolithic Revolution = agriculture + domestication + settlements.", "Iron tools came much later (Iron Age).", "Writing came with early civilisations."], improveHint: "Neolithic = food production (farming + animals) + settled life." },
+    { question: "Cave paintings such as those at Lascaux and Bhimbetka belong to:", options: ["Neolithic age", "Palaeolithic age", "Mesolithic age", "Bronze age"], answer: 1, diagnosis: ["Neolithic art includes pottery designs.", "Correct! Lascaux and Bhimbetka paintings are Upper Palaeolithic.", "Mesolithic art is rare.", "Bronze Age has different art forms."], improveHint: "Cave paintings → Upper Palaeolithic (Old Stone Age)." },
+    { question: "Radiocarbon dating is used to determine the age of:", options: ["stone tools", "organic remains like charcoal and bone", "metal objects", "pottery"], answer: 1, diagnosis: ["Stone tools are dated by stratigraphy and typology.", "Correct! C-14 dating is used for organic material.", "Metal objects are dated by other methods.", "Pottery can be dated by thermoluminescence."], improveHint: "C-14 dating is used for organic remains (bone, charcoal, wood)." }
+  ],
+  revision: [
+    "Human evolution began in Africa about 5–6 million years ago.",
+    "Key hominids: Australopithecus, Homo habilis (first tool-maker), Homo erectus (fire), Neanderthals, Homo sapiens.",
+    "Palaeolithic (Old Stone Age): rough stone tools, hunting-gathering.",
+    "Mesolithic (Middle Stone Age): microliths, early domestication.",
+    "Neolithic Revolution: agriculture, domestication, polished tools, settlements.",
+    "Sources: fossils, stone tools, cave paintings, archaeological sites.",
+    "Important sites: Olduvai Gorge (Tanzania), Hadar (Ethiopia), Bhimbetka (India), Lascaux (France).",
+    "Radiocarbon (C-14) dating is used for organic remains up to ~50,000 years."
+  ]
+};
+
+
+/* ===== data/class11/history-ch2-exam.js ===== */
+window.class11HistoryCh2Exam = {
+  disclaimer: "Original exam-style practice based on CBSE Class 11 History pattern. Not official CBSE papers.",
+  mcqs: [
+    { question: "The Roman Empire surrounded which sea?", options: ["Black Sea", "Mediterranean Sea", "Red Sea", "Caspian Sea"], correct: 1, explanation: "The Mediterranean Sea was the heart of Rome's empire." },
+    { question: "The first emperor of Rome was:", options: ["Julius Caesar", "Augustus", "Constantine", "Trajan"], correct: 1, explanation: "Augustus became the first emperor in 27 BCE." },
+    { question: "The Roman army was:", options: ["conscripted", "paid professional", "mercenary", "volunteer"], correct: 1, explanation: "Rome had a paid professional army." },
+    { question: "The main language of administration in the west was:", options: ["Greek", "Latin", "Arabic", "Persian"], correct: 1, explanation: "Latin was the administrative language of the west." },
+    { question: "The western Roman Empire collapsed in the:", options: ["3rd century CE", "4th century CE", "5th century CE", "7th century CE"], correct: 2, explanation: "The western empire collapsed by the 5th century CE." },
+    { question: "The eastern Roman Empire was centred on:", options: ["Rome", "Constantinople", "Alexandria", "Damascus"], correct: 1, explanation: "The eastern empire was centred on Constantinople." },
+    { question: "The two superpowers of the ancient world around the early centuries CE were:", options: ["Rome and China", "Rome and Iran", "Greece and Egypt", "Macedon and Carthage"], correct: 1, explanation: "Rome and Iran were the two rival superpowers." },
+    { question: "The Principate was established in:", options: ["509 BCE", "27 BCE", "27 CE", "313 CE"], correct: 1, explanation: "Augustus established the Principate in 27 BCE." }
+  ],
+  assertionReason: [
+    { assertion: "The Mediterranean Sea was the heart of the Roman Empire.", reason: "Rome dominated the Mediterranean and all the regions around it.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Rome controlled the Mediterranean and surrounding lands, making it the heart of the empire." },
+    { assertion: "The Roman army could determine the fate of emperors.", reason: "The army was the largest organised body in the empire and soldiers often agitated for better conditions.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The army's size and power gave it political influence." },
+    { assertion: "The eastern Roman Empire survived after the fall of the west.", reason: "The eastern empire was richer and more urbanised, with its capital at Constantinople.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The eastern empire's wealth and strong capital helped it survive." }
+  ],
+  shortAnswers: [
+    { question: "What was the Principate?", answer: "The Principate was the system of government established by Augustus in 27 BCE, in which the emperor was the sole ruler but was presented as the 'leading citizen' (Princeps), respecting the Senate's traditional role." },
+    { question: "Describe the Roman army.", answer: "The Roman army was a paid professional army. Soldiers served for a minimum of 25 years. It was the largest organised body in the empire (about 600,000 by the 4th century CE) and could influence the fate of emperors." },
+    { question: "What were the main sources of Roman history?", answer: "Roman history is reconstructed from: (1) texts (annals, histories, letters, laws), (2) documents (inscriptions, papyri), and (3) material remains (monuments, pottery, coins, mosaics)." }
+  ],
+  longAnswers: [
+    { question: "Explain the political structure of the Roman Empire during the Early Empire.", answer: "During the Early Empire (until the 3rd century CE), the Roman Empire was ruled by an emperor who was the sole source of authority. Augustus (27 BCE) established the Principate, presenting himself as 'Princeps' (leading citizen) while respecting the Senate. The Senate represented the aristocracy, mainly wealthy landowners. Emperors were judged by their relationship with the Senate. The army was the other key institution — a paid professional army of 25-year service. It was the largest organised body in the empire and could determine the fate of emperors.", markingPoints: ["Principate established by Augustus in 27 BCE", "Emperor as sole ruler with Senate fiction", "Senate represented aristocracy", "Army as key institution, paid professional"] },
+    { question: "Describe the factors that led to the fall of the western Roman Empire.", answer: "The western Roman Empire collapsed in the 5th century CE due to several factors: (1) breakdown of arrangements with frontier tribes (Goths, Visigoths, Vandals) regarding trade, recruitment and settlement; (2) increasing attacks by these tribes; (3) internal dissensions and political instability; (4) conflicts increased in scale, coinciding with internal problems. These factors together led to the collapse of the western empire, while the eastern empire (centred on Constantinople) survived and prospered.", markingPoints: ["Breakdown of frontier arrangements", "Tribal invasions (Goths, Vandals)", "Internal dissensions", "Collapse in 5th century CE, eastern empire survived"] }
+  ]
+};
+
+
+/* ===== data/class11/history-ch2-exam2.js ===== */
+window.class11HistoryCh2Exam2 = {
+  mcqs: [
+    { question: "The Roman Empire was culturally more diverse than:", options: ["the Greek empire", "the Iranian empire", "the Chinese empire", "the Egyptian empire"], correct: 1, explanation: "The Roman Empire was a mosaic of many cultures, unlike the more homogeneous Iranian empire." },
+    { question: "The Parthians and Sasanians ruled:", options: ["Rome", "Iran", "Egypt", "Greece"], correct: 1, explanation: "The Parthians and later the Sasanians ruled Iran." },
+    { question: "The boundary between Latin- and Greek-speaking areas ran between:", options: ["Rome and Carthage", "Tripolitania and Cyrenaica", "Alexandria and Antioch", "Athens and Sparta"], correct: 1, explanation: "The language boundary ran between Tripolitania (Latin) and Cyrenaica (Greek) in North Africa." },
+    { question: "The Roman army had a minimum service period of:", options: ["10 years", "15 years", "25 years", "30 years"], correct: 2, explanation: "Soldiers had to serve a minimum of 25 years." },
+    { question: "The Roman army numbered about ____ by the 4th century CE:", options: ["100,000", "300,000", "600,000", "1,000,000"], correct: 2, explanation: "By the 4th century CE the Roman army had about 600,000 soldiers." },
+    { question: "Who founded the faith of Islam in the 7th century CE?", options: ["Prophet Muhammad", "Constantine", "Augustus", "Alexander"], correct: 0, explanation: "Prophet Muhammad founded Islam in the 7th century CE." },
+    { question: "The Arab empire was initially centred on:", options: ["Baghdad", "Damascus", "Cairo", "Mecca"], correct: 1, explanation: "The Arab empire was initially centred on Damascus." }
+  ]
+};
+
+
+/* ===== data/class11/history-ch2-exam3.js ===== */
+window.class11HistoryCh2Exam3 = {
+  assertionReason: [
+    { assertion: "The Roman Empire was culturally diverse.", reason: "Many languages and cultures existed within the empire, bound together by a common system of government.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The empire's many cultures were united by a shared government, making it diverse." },
+    { assertion: "The Senate was an important institution in the Roman Empire.", reason: "The Senate represented the aristocracy and emperors were judged by their treatment of it.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The Senate's aristocratic status made it a key institution." },
+    { assertion: "Slave labour was important in the Roman economy.", reason: "Much of the economy, including agriculture and mining, ran on slave labour.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Slaves worked in agriculture, mines and households, driving the economy." }
+  ]
+};
+
+
+/* ===== data/class11/history-ch2-exam4.js ===== */
+window.class11HistoryCh2Exam4 = {
+  shortAnswers: [
+    { question: "What were the two phases of the Roman Empire?", answer: "The Early Empire (down to the 3rd century CE) and the Late Empire (after the 3rd century CE)." },
+    { question: "What was the significance of the Mediterranean Sea for Rome?", answer: "The Mediterranean was the heart of the Roman Empire. Rome dominated the sea and all the regions around it, which facilitated trade and communication." },
+    { question: "What happened to the eastern Roman Empire after the fall of the west?", answer: "The eastern empire, centred on Constantinople, survived and remained prosperous. From the 7th century CE, Arab armies took over much of its territory, but the empire continued in various forms for centuries." }
+  ],
+  longAnswers: [
+    { question: "Explain the cultural diversity of the Roman Empire.", answer: "The Roman Empire was a mosaic of territories and cultures bound together by a common system of government. Many languages were spoken, but Latin and Greek were the main administrative languages. The upper classes of the west spoke Latin; those of the east spoke Greek. The boundary ran between Tripolitania (Latin) and Cyrenaica (Greek). All people in the empire were subjects of a single ruler — the emperor — regardless of language or culture. Local cultures, religions and languages flourished under Roman rule.", markingPoints: ["Mosaic of cultures", "Latin in west, Greek in east", "Language boundary: Tripolitania/Cyrenaica", "All subjects of one emperor"] }
+  ]
+};
+
+
+/* ===== data/class11/history-ch2-mock.js ===== */
+window.class11HistoryCh2Mock = {
+  title: "Mock Test — An Empire Across Three Continents",
+  durationMinutes: 30,
+  totalMarks: 10,
+  questions: [
+    { question: "The Roman Empire was centred on which sea?", options: ["Black Sea", "Mediterranean Sea", "Red Sea", "Caspian Sea"], correct: 1, explanation: "The Mediterranean Sea was the heart of the Roman Empire." },
+    { question: "The first Roman emperor was:", options: ["Julius Caesar", "Augustus", "Constantine", "Nero"], correct: 1, explanation: "Augustus established the Principate in 27 BCE." },
+    { question: "The Roman army was:", options: ["conscripted", "paid professional", "mercenary", "militia"], correct: 1, explanation: "Rome had a paid professional army." },
+    { question: "The main language of administration in the western Roman Empire was:", options: ["Greek", "Latin", "Arabic", "Persian"], correct: 1, explanation: "Latin was used in the west; Greek in the east." },
+    { question: "The empire was divided into eastern and western halves in the:", options: ["2nd century CE", "3rd century CE", "4th century CE", "5th century CE"], correct: 2, explanation: "Division occurred in the 4th century CE." },
+    { question: "The western Roman Empire collapsed in the:", options: ["3rd century CE", "4th century CE", "5th century CE", "7th century CE"], correct: 2, explanation: "Collapse of the west: 5th century CE." },
+    { question: "The capital of the eastern Roman Empire was:", options: ["Rome", "Constantinople", "Alexandria", "Damascus"], correct: 1, explanation: "The eastern empire was centred on Constantinople." },
+    { question: "The two superpowers of the ancient world around the early centuries CE were:", options: ["Rome and China", "Rome and Iran", "Greece and Egypt", "Macedon and Carthage"], correct: 1, explanation: "Rome and Iran were the two rival superpowers." },
+    { question: "The Principate was established by:", options: ["Julius Caesar", "Augustus", "Constantine", "Trajan"], correct: 1, explanation: "Augustus established the Principate." },
+    { question: "The eastern Roman Empire later faced the expansion of:", options: ["the Chinese", "the Arabs", "the Vikings", "the Japanese"], correct: 1, explanation: "From the 7th century CE, Arab armies expanded into eastern Roman lands." }
+  ]
+};
+
+
+/* ===== data/class11/history-ch2.js ===== */
+window.class11HistoryCh2 = {
+  chapter: "An Empire Across Three Continents",
+  tagline: "Class 11 History — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting An Empire Across Three Continents, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The Roman Empire was centred on which sea?", options: ["Black Sea", "Mediterranean Sea", "Red Sea", "Caspian Sea"], correct: 1, explanation: "The Mediterranean Sea was the heart of the Roman Empire." },
+      { question: "The two superpowers of the ancient world around the early centuries CE were:", options: ["Rome and China", "Rome and Iran", "Greece and Egypt", "Macedon and Carthage"], correct: 1, explanation: "Rome and Iran (Parthians/Sasanians) were the two rival superpowers." },
+      { question: "The first Roman emperor who established the Principate was:", options: ["Julius Caesar", "Augustus", "Constantine", "Nero"], correct: 1, explanation: "Augustus established the Principate in 27 BCE." },
+      { question: "The main language of administration in the western Roman Empire was:", options: ["Greek", "Latin", "Arabic", "Persian"], correct: 1, explanation: "Latin was the main language in the west; Greek in the east." },
+      { question: "The Roman Empire was divided into eastern and western halves in the:", options: ["first century BCE", "second century CE", "fourth century CE", "seventh century CE"], correct: 2, explanation: "The empire was divided into east and west in the fourth century CE." }
+    ],
+    refreshers: [
+      { title: "Rome and Iran: Two Superpowers", content: "Between the birth of Christ and the 630s CE, two powerful empires ruled most of Europe, North Africa and the Middle East: Rome and Iran.\n• They were rivals separated by the Euphrates river.\n• The Roman Empire surrounded the Mediterranean Sea.\n• Iran was ruled first by the Parthians and later by the Sasanians." },
+      { title: "The Roman Empire: Extent and Phases", content: "The Roman Empire covered most of Europe, the Fertile Crescent and North Africa.\n• Boundaries: Rhine and Danube rivers in the north; Sahara desert in the south.\n• Two phases: Early Empire (down to the 3rd century CE) and Late Empire (after the 3rd century).\n• In the 4th century CE the empire was divided into western and eastern halves." },
+      { title: "Sources of Roman History", content: "Roman historians used three types of sources:\n• Texts: annals, histories, letters, speeches, laws.\n• Documents: inscriptions (on stone) and papyri (from Egypt).\n• Material remains: buildings, monuments, pottery, coins, mosaics, landscapes.\n• Combining these sources helps reconstruct the past." }
+    ]
+  },
+  understand: [
+    { title: "The Early Empire and the Principate", content: "The Early Empire lasted until the third century CE.\n• Augustus (27 BCE) established the Principate: he was the sole ruler but kept the fiction of being only the 'leading citizen' (Princeps).\n• The Senate represented the aristocracy (wealthy landowners).\n• Emperors were judged by their behaviour towards the Senate.\n• The Roman army was a paid professional army — soldiers served a minimum of 25 years.\n• By the 4th century the army had about 600,000 soldiers." },
+    { title: "The Roman Army and the Senate", content: "The Senate was the body of the aristocracy; it had controlled Rome during the Republic.\n• Emperors who respected the Senate were considered good; those hostile to it were considered bad.\n• The army was the largest organised body in the empire and could determine the fate of emperors.\n• Soldiers often agitated for better wages and conditions.\n• The army was paid and professional (unlike the conscripted army of Iran)." },
+    { title: "Economic Life: Slavery and Trade", content: "Much of the Roman economy ran on slave labour.\n• Slaves worked in agriculture, mines, households and workshops.\n• Trade networks connected the empire with India, China and Arabia.\n• The empire was prosperous in its eastern half even after the west fell.\n• Taxes and tribute from provinces supported the army and administration." },
+    { title: "The Late Empire and the Fall of the West", content: "In the 4th century CE the empire was divided into eastern and western halves.\n• In the west, relations with frontier tribes (Goths, Visigoths, Vandals) broke down.\n• Tribes attacked Roman territory; internal conflicts increased.\n• By the 5th century CE the western empire collapsed, and tribes set up their own kingdoms.\n• The eastern empire (centred on Constantinople) survived and prospered." },
+    { title: "The Eastern Empire and the Rise of Islam", content: "The eastern Roman Empire was centred on Constantinople.\n• Between the 7th and 15th centuries, Arab armies took over most of the eastern Roman lands.\n• The Arab empire was founded by followers of Prophet Muhammad (7th century CE).\n• It was centred first on Damascus and later on Baghdad.\n• Greek and Islamic traditions interacted closely in the region.\n• Turkic and Mongol invasions further shaped the region." }
+  ],
+  examples: [
+    { title: "Example 1: The Principate", steps: ["Augustus established the Principate in 27 BCE.", "He was the sole ruler but presented himself as 'Princeps' (leading citizen).", "This maintained respect for the Senate's traditional role."], answer: "Principate = Augustus's system of rule as 'leading citizen'.", why: "It was a political compromise between monarchy and republican tradition." },
+    { title: "Example 2: Roman army vs Iranian army", steps: ["Roman army: paid, professional, 25 years of service.", "Iranian army: conscripted (forced recruitment)."], answer: "The Roman army was professional and paid; the Iranian army was conscripted.", why: "A paid professional army was a distinctive feature of the Roman Empire." },
+    { title: "Example 3: Languages of administration", steps: ["Western provinces: Latin-speaking upper classes.", "Eastern provinces: Greek-speaking upper classes.", "Boundary ran between Tripolitania (Latin) and Cyrenaica (Greek) in North Africa."], answer: "Latin in the west, Greek in the east.", why: "The empire was culturally diverse; administration used both languages." },
+    { title: "Example 4: Fall of the western empire", steps: ["Western empire faced attacks from Goths, Visigoths, Vandals.", "Internal conflicts weakened the administration.", "By the 5th century CE the western empire had collapsed."], answer: "The western empire fell in the 5th century CE due to tribal invasions and internal conflict.", why: "Breakdown of frontier arrangements and internal dissensions led to collapse." },
+    { title: "Example 5: Sources of Roman history", steps: ["Texts: annals, histories, letters, laws.", "Documents: inscriptions, papyri.", "Material remains: monuments, pottery, coins, mosaics."], answer: "Three types of sources: texts, documents, material remains.", why: "Combining these sources gives a fuller picture of the past." },
+    { title: "Example 6: The eastern empire's survival", steps: ["Eastern empire centred on Constantinople.", "It remained intact and prosperous even after the west fell.", "From the 7th century it faced Arab expansion, but survived for centuries."], answer: "The eastern empire survived because it was richer and better defended.", why: "Its prosperity and urban traditions continued into the medieval period." }
+  ],
+  practice: [
+    { question: "The Roman Empire was centred on which sea?", options: ["Black Sea", "Mediterranean Sea", "Red Sea", "Caspian Sea"], answer: 1, diagnosis: ["The Black Sea was north of the empire.", "Correct! The Mediterranean was the heart of the empire.", "The Red Sea was on the eastern edge.", "The Caspian Sea was far to the north-east."], improveHint: "Rome surrounded the Mediterranean Sea." },
+    { question: "The first Roman emperor was:", options: ["Julius Caesar", "Augustus", "Constantine", "Trajan"], answer: 1, diagnosis: ["Julius Caesar was a dictator, not emperor.", "Correct! Augustus established the Principate in 27 BCE.", "Constantine was a later emperor (4th century CE).", "Trajan was a later emperor."], improveHint: "Augustus = first emperor (27 BCE)." },
+    { question: "The Roman army was:", options: ["a conscripted army", "a paid professional army", "a mercenary army", "a volunteer militia"], answer: 1, diagnosis: ["Iran had a conscripted army.", "Correct! Rome had a paid professional army (25 years of service).", "Mercenaries were not the main force.", "It was not a militia."], improveHint: "Paid professional army was a distinctive Roman feature." },
+    { question: "The main language of administration in the western Roman Empire was:", options: ["Greek", "Latin", "Arabic", "Persian"], answer: 1, diagnosis: ["Greek was used in the east.", "Correct! Latin was used in the west.", "Arabic came later with Islam.", "Persian was used in Iran."], improveHint: "Latin in the west; Greek in the east." },
+    { question: "The western Roman Empire collapsed in the:", options: ["3rd century CE", "4th century CE", "5th century CE", "7th century CE"], answer: 2, diagnosis: ["The 3rd century was a crisis period, not collapse.", "The 4th century saw division, not collapse.", "Correct! The western empire collapsed in the 5th century CE.", "The 7th century was after the west had fallen."], improveHint: "Western empire collapsed by the 5th century CE." },
+    { question: "Which of the following was a source of Roman history?", options: ["papyri", "inscriptions", "monuments", "All of these"], answer: 3, diagnosis: ["Papyri were documentary sources.", "Inscriptions were documentary sources.", "Monuments were material remains.", "Correct! Texts, documents and material remains are all sources."], improveHint: "Texts, documents, material remains — all are sources." }
+  ],
+  revision: [
+    "Rome and Iran were the two superpowers of the ancient world (up to the 630s CE).",
+    "The Mediterranean Sea was the heart of the Roman Empire.",
+    "Augustus established the Principate in 27 BCE.",
+    "The Senate represented the aristocracy; emperors were judged by their treatment of it.",
+    "The Roman army was paid and professional (25 years of service).",
+    "Latin was used in the west; Greek in the east.",
+    "The empire was divided into east and west in the 4th century CE.",
+    "The western empire fell in the 5th century CE; the east (Constantinople) survived and prospered."
   ]
 };
 

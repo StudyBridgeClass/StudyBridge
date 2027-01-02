@@ -1,0 +1,52 @@
+window.class11HistoryCh2 = {
+  chapter: "An Empire Across Three Continents",
+  tagline: "Class 11 History — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting An Empire Across Three Continents, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "The Roman Empire was centred on which sea?", options: ["Black Sea", "Mediterranean Sea", "Red Sea", "Caspian Sea"], correct: 1, explanation: "The Mediterranean Sea was the heart of the Roman Empire." },
+      { question: "The two superpowers of the ancient world around the early centuries CE were:", options: ["Rome and China", "Rome and Iran", "Greece and Egypt", "Macedon and Carthage"], correct: 1, explanation: "Rome and Iran (Parthians/Sasanians) were the two rival superpowers." },
+      { question: "The first Roman emperor who established the Principate was:", options: ["Julius Caesar", "Augustus", "Constantine", "Nero"], correct: 1, explanation: "Augustus established the Principate in 27 BCE." },
+      { question: "The main language of administration in the western Roman Empire was:", options: ["Greek", "Latin", "Arabic", "Persian"], correct: 1, explanation: "Latin was the main language in the west; Greek in the east." },
+      { question: "The Roman Empire was divided into eastern and western halves in the:", options: ["first century BCE", "second century CE", "fourth century CE", "seventh century CE"], correct: 2, explanation: "The empire was divided into east and west in the fourth century CE." }
+    ],
+    refreshers: [
+      { title: "Rome and Iran: Two Superpowers", content: "Between the birth of Christ and the 630s CE, two powerful empires ruled most of Europe, North Africa and the Middle East: Rome and Iran.\n• They were rivals separated by the Euphrates river.\n• The Roman Empire surrounded the Mediterranean Sea.\n• Iran was ruled first by the Parthians and later by the Sasanians." },
+      { title: "The Roman Empire: Extent and Phases", content: "The Roman Empire covered most of Europe, the Fertile Crescent and North Africa.\n• Boundaries: Rhine and Danube rivers in the north; Sahara desert in the south.\n• Two phases: Early Empire (down to the 3rd century CE) and Late Empire (after the 3rd century).\n• In the 4th century CE the empire was divided into western and eastern halves." },
+      { title: "Sources of Roman History", content: "Roman historians used three types of sources:\n• Texts: annals, histories, letters, speeches, laws.\n• Documents: inscriptions (on stone) and papyri (from Egypt).\n• Material remains: buildings, monuments, pottery, coins, mosaics, landscapes.\n• Combining these sources helps reconstruct the past." }
+    ]
+  },
+  understand: [
+    { title: "The Early Empire and the Principate", content: "The Early Empire lasted until the third century CE.\n• Augustus (27 BCE) established the Principate: he was the sole ruler but kept the fiction of being only the 'leading citizen' (Princeps).\n• The Senate represented the aristocracy (wealthy landowners).\n• Emperors were judged by their behaviour towards the Senate.\n• The Roman army was a paid professional army — soldiers served a minimum of 25 years.\n• By the 4th century the army had about 600,000 soldiers." },
+    { title: "The Roman Army and the Senate", content: "The Senate was the body of the aristocracy; it had controlled Rome during the Republic.\n• Emperors who respected the Senate were considered good; those hostile to it were considered bad.\n• The army was the largest organised body in the empire and could determine the fate of emperors.\n• Soldiers often agitated for better wages and conditions.\n• The army was paid and professional (unlike the conscripted army of Iran)." },
+    { title: "Economic Life: Slavery and Trade", content: "Much of the Roman economy ran on slave labour.\n• Slaves worked in agriculture, mines, households and workshops.\n• Trade networks connected the empire with India, China and Arabia.\n• The empire was prosperous in its eastern half even after the west fell.\n• Taxes and tribute from provinces supported the army and administration." },
+    { title: "The Late Empire and the Fall of the West", content: "In the 4th century CE the empire was divided into eastern and western halves.\n• In the west, relations with frontier tribes (Goths, Visigoths, Vandals) broke down.\n• Tribes attacked Roman territory; internal conflicts increased.\n• By the 5th century CE the western empire collapsed, and tribes set up their own kingdoms.\n• The eastern empire (centred on Constantinople) survived and prospered." },
+    { title: "The Eastern Empire and the Rise of Islam", content: "The eastern Roman Empire was centred on Constantinople.\n• Between the 7th and 15th centuries, Arab armies took over most of the eastern Roman lands.\n• The Arab empire was founded by followers of Prophet Muhammad (7th century CE).\n• It was centred first on Damascus and later on Baghdad.\n• Greek and Islamic traditions interacted closely in the region.\n• Turkic and Mongol invasions further shaped the region." }
+  ],
+  examples: [
+    { title: "Example 1: The Principate", steps: ["Augustus established the Principate in 27 BCE.", "He was the sole ruler but presented himself as 'Princeps' (leading citizen).", "This maintained respect for the Senate's traditional role."], answer: "Principate = Augustus's system of rule as 'leading citizen'.", why: "It was a political compromise between monarchy and republican tradition." },
+    { title: "Example 2: Roman army vs Iranian army", steps: ["Roman army: paid, professional, 25 years of service.", "Iranian army: conscripted (forced recruitment)."], answer: "The Roman army was professional and paid; the Iranian army was conscripted.", why: "A paid professional army was a distinctive feature of the Roman Empire." },
+    { title: "Example 3: Languages of administration", steps: ["Western provinces: Latin-speaking upper classes.", "Eastern provinces: Greek-speaking upper classes.", "Boundary ran between Tripolitania (Latin) and Cyrenaica (Greek) in North Africa."], answer: "Latin in the west, Greek in the east.", why: "The empire was culturally diverse; administration used both languages." },
+    { title: "Example 4: Fall of the western empire", steps: ["Western empire faced attacks from Goths, Visigoths, Vandals.", "Internal conflicts weakened the administration.", "By the 5th century CE the western empire had collapsed."], answer: "The western empire fell in the 5th century CE due to tribal invasions and internal conflict.", why: "Breakdown of frontier arrangements and internal dissensions led to collapse." },
+    { title: "Example 5: Sources of Roman history", steps: ["Texts: annals, histories, letters, laws.", "Documents: inscriptions, papyri.", "Material remains: monuments, pottery, coins, mosaics."], answer: "Three types of sources: texts, documents, material remains.", why: "Combining these sources gives a fuller picture of the past." },
+    { title: "Example 6: The eastern empire's survival", steps: ["Eastern empire centred on Constantinople.", "It remained intact and prosperous even after the west fell.", "From the 7th century it faced Arab expansion, but survived for centuries."], answer: "The eastern empire survived because it was richer and better defended.", why: "Its prosperity and urban traditions continued into the medieval period." }
+  ],
+  practice: [
+    { question: "The Roman Empire was centred on which sea?", options: ["Black Sea", "Mediterranean Sea", "Red Sea", "Caspian Sea"], answer: 1, diagnosis: ["The Black Sea was north of the empire.", "Correct! The Mediterranean was the heart of the empire.", "The Red Sea was on the eastern edge.", "The Caspian Sea was far to the north-east."], improveHint: "Rome surrounded the Mediterranean Sea." },
+    { question: "The first Roman emperor was:", options: ["Julius Caesar", "Augustus", "Constantine", "Trajan"], answer: 1, diagnosis: ["Julius Caesar was a dictator, not emperor.", "Correct! Augustus established the Principate in 27 BCE.", "Constantine was a later emperor (4th century CE).", "Trajan was a later emperor."], improveHint: "Augustus = first emperor (27 BCE)." },
+    { question: "The Roman army was:", options: ["a conscripted army", "a paid professional army", "a mercenary army", "a volunteer militia"], answer: 1, diagnosis: ["Iran had a conscripted army.", "Correct! Rome had a paid professional army (25 years of service).", "Mercenaries were not the main force.", "It was not a militia."], improveHint: "Paid professional army was a distinctive Roman feature." },
+    { question: "The main language of administration in the western Roman Empire was:", options: ["Greek", "Latin", "Arabic", "Persian"], answer: 1, diagnosis: ["Greek was used in the east.", "Correct! Latin was used in the west.", "Arabic came later with Islam.", "Persian was used in Iran."], improveHint: "Latin in the west; Greek in the east." },
+    { question: "The western Roman Empire collapsed in the:", options: ["3rd century CE", "4th century CE", "5th century CE", "7th century CE"], answer: 2, diagnosis: ["The 3rd century was a crisis period, not collapse.", "The 4th century saw division, not collapse.", "Correct! The western empire collapsed in the 5th century CE.", "The 7th century was after the west had fallen."], improveHint: "Western empire collapsed by the 5th century CE." },
+    { question: "Which of the following was a source of Roman history?", options: ["papyri", "inscriptions", "monuments", "All of these"], answer: 3, diagnosis: ["Papyri were documentary sources.", "Inscriptions were documentary sources.", "Monuments were material remains.", "Correct! Texts, documents and material remains are all sources."], improveHint: "Texts, documents, material remains — all are sources." }
+  ],
+  revision: [
+    "Rome and Iran were the two superpowers of the ancient world (up to the 630s CE).",
+    "The Mediterranean Sea was the heart of the Roman Empire.",
+    "Augustus established the Principate in 27 BCE.",
+    "The Senate represented the aristocracy; emperors were judged by their treatment of it.",
+    "The Roman army was paid and professional (25 years of service).",
+    "Latin was used in the west; Greek in the east.",
+    "The empire was divided into east and west in the 4th century CE.",
+    "The western empire fell in the 5th century CE; the east (Constantinople) survived and prospered."
+  ]
+};

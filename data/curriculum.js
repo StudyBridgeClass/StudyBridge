@@ -654,7 +654,12 @@ const curriculum = {
             { id: 'class11-accountancy-ch2', name: 'Ch 2: Theory Base of Accounting', dataFile: 'data/class11/accountancy-ch2.js', dataRef: 'class11AccountancyCh2', available: true },
             { id: 'class11-accountancy-ch3', name: 'Ch 3: Recording of Transactions — I', dataFile: 'data/class11/accountancy-ch3.js', dataRef: 'class11AccountancyCh3', available: true },
             { id: 'class11-accountancy-ch4', name: 'Ch 4: Recording of Transactions — II', dataFile: 'data/class11/accountancy-ch4.js', dataRef: 'class11AccountancyCh4', available: true },
-            { id: 'class11-accountancy-ch5', name: 'Ch 5: Bank Reconciliation Statement', dataFile: 'data/class11/accountancy-ch5.js', dataRef: 'class11AccountancyCh5', available: true }
+            { id: 'class11-accountancy-ch5', name: 'Ch 5: Bank Reconciliation Statement', dataFile: 'data/class11/accountancy-ch5.js', dataRef: 'class11AccountancyCh5', available: true },
+            { id: 'class11-accountancy-ch6', name: 'Ch 6: Trial Balance and Rectification of Errors', dataFile: 'data/class11/accountancy-ch6.js', dataRef: 'class11AccountancyCh6', available: true },
+            { id: 'class11-accountancy-ch7', name: 'Ch 7: Depreciation, Provisions and Reserves', dataFile: 'data/class11/accountancy-ch7.js', dataRef: 'class11AccountancyCh7', available: true },
+            { id: 'class11-accountancy-ch8', name: 'Ch 8: Bills of Exchange', dataFile: 'data/class11/accountancy-ch8.js', dataRef: 'class11AccountancyCh8', available: true },
+            { id: 'class11-accountancy-ch9', name: 'Ch 9: Financial Statements — I', dataFile: 'data/class11/accountancy-ch9.js', dataRef: 'class11AccountancyCh9', available: true },
+            { id: 'class11-accountancy-ch10', name: 'Ch 10: Financial Statements — II', dataFile: 'data/class11/accountancy-ch10.js', dataRef: 'class11AccountancyCh10', available: true }
           ],
           tabs: [
             { id: 'startfromzero', label: 'Start From Zero' },
@@ -666,9 +671,81 @@ const curriculum = {
             { id: 'mymistakes', label: 'My Mistakes' }
           ]
         },
-        { id: 'business11', name: 'Business Studies', emoji: '📊', available: false, units: [] },
-        { id: 'economics11', name: 'Economics', emoji: '💹', available: false, units: [] },
-        { id: 'history11', name: 'History', emoji: '🏛️', available: false, units: [] },
+                {
+          id: 'business11',
+          name: 'Business Studies',
+          emoji: '📊',
+          available: true,
+          units: [
+            { id: 'class11-business-ch1', name: 'Ch 1: Nature and Significance of Management', dataFile: 'data/class11/business-ch1.js', dataRef: 'class11BusinessCh1', available: true },
+            { id: 'class11-business-ch2', name: 'Ch 2: Principles of Management', dataFile: 'data/class11/business-ch2.js', dataRef: 'class11BusinessCh2', available: true },
+            { id: 'class11-business-ch3', name: 'Ch 3: Business Environment', dataFile: 'data/class11/business-ch3.js', dataRef: 'class11BusinessCh3', available: true },
+            { id: 'class11-business-ch4', name: 'Ch 4: Planning', dataFile: 'data/class11/business-ch4.js', dataRef: 'class11BusinessCh4', available: true },
+            { id: 'class11-business-ch5', name: 'Ch 5: Organising', dataFile: 'data/class11/business-ch5.js', dataRef: 'class11BusinessCh5', available: true },
+            { id: 'class11-business-ch6', name: 'Ch 6: Staffing', dataFile: 'data/class11/business-ch6.js', dataRef: 'class11BusinessCh6', available: true },
+            { id: 'class11-business-ch7', name: 'Ch 7: Directing', dataFile: 'data/class11/business-ch7.js', dataRef: 'class11BusinessCh7', available: true },
+            { id: 'class11-business-ch8', name: 'Ch 8: Controlling', dataFile: 'data/class11/business-ch8.js', dataRef: 'class11BusinessCh8', available: true },
+            { id: 'class11-business-ch9', name: 'Ch 9: Financial Management', dataFile: 'data/class11/business-ch9.js', dataRef: 'class11BusinessCh9', available: true },
+            { id: 'class11-business-ch10', name: 'Ch 10: Financial Markets', dataFile: 'data/class11/business-ch10.js', dataRef: 'class11BusinessCh10', available: true },
+            { id: 'class11-business-ch11', name: 'Ch 11: Marketing', dataFile: 'data/class11/business-ch11.js', dataRef: 'class11BusinessCh11', available: true },
+            { id: 'class11-business-ch12', name: 'Ch 12: Consumer Protection', dataFile: 'data/class11/business-ch12.js', dataRef: 'class11BusinessCh12', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+                {
+          id: 'economics11',
+          name: 'Economics',
+          emoji: '💹',
+          available: true,
+          units: [
+            { id: 'class11-economics-ch1', name: 'Ch 1: Introduction to Economics', dataFile: 'data/class11/economics-ch1.js', dataRef: 'class11EconomicsCh1', available: true },
+            { id: 'class11-economics-ch2', name: "Ch 2: Consumer's Equilibrium", dataFile: 'data/class11/economics-ch2.js', dataRef: 'class11EconomicsCh2', available: true },
+            { id: 'class11-economics-ch3', name: 'Ch 3: Demand', dataFile: 'data/class11/economics-ch3.js', dataRef: 'class11EconomicsCh3', available: true },
+            { id: 'class11-economics-ch4', name: 'Ch 4: Elasticity of Demand', dataFile: 'data/class11/economics-ch4.js', dataRef: 'class11EconomicsCh4', available: true },
+            { id: 'class11-economics-ch5', name: 'Ch 5: Production and Costs', dataFile: 'data/class11/economics-ch5.js', dataRef: 'class11EconomicsCh5', available: true },
+            { id: 'class11-economics-ch6', name: 'Ch 6: Forms of Market and Price Determination', dataFile: 'data/class11/economics-ch6.js', dataRef: 'class11EconomicsCh6', available: true },
+            { id: 'class11-economics-ch7', name: 'Ch 7: National Income Accounting', dataFile: 'data/class11/economics-ch7.js', dataRef: 'class11EconomicsCh7', available: true },
+            { id: 'class11-economics-ch8', name: 'Ch 8: Money and Banking', dataFile: 'data/class11/economics-ch8.js', dataRef: 'class11EconomicsCh8', available: true },
+            { id: 'class11-economics-ch9', name: 'Ch 9: Determination of Income and Employment', dataFile: 'data/class11/economics-ch9.js', dataRef: 'class11EconomicsCh9', available: true },
+            { id: 'class11-economics-ch10', name: 'Ch 10: Government Budget and the Economy', dataFile: 'data/class11/economics-ch10.js', dataRef: 'class11EconomicsCh10', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
+        {
+          id: 'history11',
+          name: 'History',
+          emoji: '🏛️',
+          available: true,
+          units: [
+            { id: 'class11-history-ch1', name: 'Ch 1: From the Beginning of Time', dataFile: 'data/class11/history-ch1.js', dataRef: 'class11HistoryCh1', available: true },
+            { id: 'class11-history-ch2', name: 'Ch 2: An Empire Across Three Continents', dataFile: 'data/class11/history-ch2.js', dataRef: 'class11HistoryCh2', available: true }
+          ],
+          tabs: [
+            { id: 'startfromzero', label: 'Start From Zero' },
+            { id: 'understand', label: 'Understand' },
+            { id: 'examples', label: 'Examples' },
+            { id: 'practice', label: 'Practice' },
+            { id: 'exam', label: 'Exam-Style Qs' },
+            { id: 'revision', label: 'Revision' },
+            { id: 'mymistakes', label: 'My Mistakes' }
+          ]
+        },
         { id: 'political11', name: 'Political Science', emoji: '🗳️', available: false, units: [] },
         { id: 'geography11', name: 'Geography', emoji: '🌍', available: false, units: [] },
         { id: 'psychology11', name: 'Psychology', emoji: '🧠', available: false, units: [] }
@@ -684,6 +761,37 @@ const curriculum = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = curriculum;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

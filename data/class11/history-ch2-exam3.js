@@ -1,0 +1,7 @@
+window.class11HistoryCh2Exam3 = {
+  assertionReason: [
+    { assertion: "The Roman Empire was culturally diverse.", reason: "Many languages and cultures existed within the empire, bound together by a common system of government.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The empire's many cultures were united by a shared government, making it diverse." },
+    { assertion: "The Senate was an important institution in the Roman Empire.", reason: "The Senate represented the aristocracy and emperors were judged by their treatment of it.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "The Senate's aristocratic status made it a key institution." },
+    { assertion: "Slave labour was important in the Roman economy.", reason: "Much of the economy, including agriculture and mining, ran on slave labour.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Slaves worked in agriculture, mines and households, driving the economy." }
+  ]
+};

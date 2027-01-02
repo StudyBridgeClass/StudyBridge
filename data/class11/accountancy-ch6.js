@@ -1,0 +1,52 @@
+window.class11AccountancyCh6 = {
+  chapter: "Trial Balance and Rectification of Errors",
+  tagline: "Class 11 Accountancy — build the base right from zero",
+  startFromZero: {
+    intro: "Before starting Trial Balance and Rectification of Errors, let's check your basics. Try these 5 quick questions. If you get any wrong, read the refresher below.",
+    diagnostic: [
+      { question: "A trial balance is prepared to check:", options: ["Profit", "Arithmetical accuracy", "Financial position", "Cash balance"], correct: 1, explanation: "A trial balance checks the arithmetical accuracy of ledger accounts." },
+      { question: "Which of these errors is NOT disclosed by a trial balance?", options: ["Casting error", "Error of principle", "Wrong side posting", "Wrong totalling"], correct: 1, explanation: "Error of principle is not disclosed by the trial balance." },
+      { question: "Suspense Account is opened when:", options: ["Trial balance agrees", "Trial balance does not agree", "No errors exist", "Profit is calculated"], correct: 1, explanation: "Suspense Account is opened when the trial balance does not agree." },
+      { question: "An error of commission occurs when:", options: ["A transaction is completely omitted", "Wrong amount is recorded", "Wrong account of the same class is used", "Wrong principle is applied"], correct: 2, explanation: "Error of commission: wrong account of the same class is used (e.g., wrong customer)." },
+      { question: "An error of omission is:", options: ["Completely omitting a transaction", "Wrong totalling", "Wrong principle", "Compensating error"], correct: 0, explanation: "Error of omission: a transaction is completely omitted from the books." }
+    ],
+    refreshers: [
+      { title: "Trial Balance: Meaning and Objectives", content: "Trial Balance is a statement of debit and credit balances of all ledger accounts.\n• Prepared to check arithmetical accuracy.\n• Total of debit column = total of credit column.\n• Prepared at the end of an accounting period.\n• Basis for preparing financial statements.\n• If totals agree, it does not guarantee absence of errors." },
+      { title: "Types of Errors", content: "Errors of omission:\n• Complete omission: transaction not recorded at all.\n• Partial omission: recorded in one account but not the other.\nErrors of commission:\n• Wrong amount, wrong account, wrong side.\nErrors of principle:\n• Wrong application of accounting principles (e.g., capital expenditure treated as revenue).\nCompensating errors:\n• Errors that cancel each other out." },
+      { title: "Suspense Account and Rectification", content: "Suspense Account:\n• Opened when trial balance does not agree.\n• Difference is placed in Suspense Account.\n• Rectified when errors are located.\nRectification of errors:\n• One-sided errors: corrected through Suspense Account.\n• Two-sided errors: corrected by journal entries.\n• Timing of rectification: before or after preparing trial balance." }
+    ]
+  },
+  understand: [
+    { title: "Trial Balance: Meaning and Objectives", content: "Trial Balance: a statement of debit and credit balances of all ledger accounts.\nObjectives:\n• Check arithmetical accuracy of ledger posting.\n• Basis for preparing Trading and Profit & Loss Account and Balance Sheet.\n• Helps locate errors.\n• Summarises ledger balances.\nPreparation: take balances from all ledger accounts; debit balances in debit column, credit balances in credit column." },
+    { title: "Errors Not Disclosed by Trial Balance", content: "1. Errors of complete omission: transaction not recorded at all.\n2. Errors of commission: wrong amount, wrong account (same class), wrong side.\n3. Errors of principle: wrong application of accounting principles (e.g., capital expenditure treated as revenue).\n4. Compensating errors: errors that cancel each other.\n5. Errors of valuation: wrong valuation of stock, depreciation, etc." },
+    { title: "Suspense Account", content: "Suspense Account:\n• Opened when the trial balance does not agree.\n• The difference between debit and credit totals is placed in Suspense Account.\n• It is a temporary account.\n• When errors are located and rectified, the Suspense Account is closed.\n• One-sided errors are corrected through Suspense Account." },
+    { title: "Rectification of Errors", content: "Errors are rectified:\n1. Before preparing trial balance:\n   • One-sided errors: corrected directly in the affected account.\n   • Two-sided errors: corrected by journal entry.\n2. After preparing trial balance but before final accounts:\n   • One-sided errors: corrected through Suspense Account.\n   • Two-sided errors: corrected by journal entry.\n3. After preparing final accounts:\n   • Errors affecting nominal accounts: corrected through Profit & Loss Adjustment Account.\n   • Errors affecting real/personal accounts: corrected through Balance Sheet." },
+    { title: "Types of Errors in Detail", content: "• Error of omission: complete (transaction omitted) or partial (one account omitted).\n• Error of commission: wrong amount, wrong account, wrong side, wrong totalling.\n• Error of principle: capital vs revenue misclassification.\n• Compensating errors: two or more errors cancel out.\n• Errors of duplication: transaction recorded twice.\n• Errors in posting: wrong posting from journal to ledger." }
+  ],
+  examples: [
+    { title: "Example 1: Trial balance agreement", steps: ["List ledger balances: Cash ₹50,000 Dr; Purchases ₹30,000 Dr; Sales ₹20,000 Cr; Capital ₹60,000 Cr.", "Total debit = 50,000 + 30,000 = ₹80,000.", "Total credit = 20,000 + 60,000 = ₹80,000."], answer: "Trial balance agrees (Dr = Cr = ₹80,000).", why: "Equality of debit and credit totals indicates arithmetical accuracy." },
+    { title: "Example 2: Identify error type", steps: ["A transaction of ₹5,000 is completely omitted from books. What type of error is this?", "Answer: Error of complete omission."], answer: "Error of complete omission.", why: "Complete omission means the transaction is not recorded at all." },
+    { title: "Example 3: Error of principle", steps: ["Purchase of machinery ₹50,000 is recorded as repairs expense. What type of error?", "Answer: Error of principle."], answer: "Error of principle.", why: "Capital expenditure treated as revenue expenditure is an error of principle." },
+    { title: "Example 4: Suspense Account", steps: ["Trial balance debit total ₹1,00,000; credit total ₹98,000. How is the difference treated?", "Suspense Account is debited with ₹2,000 (or credited depending on side)."], answer: "Difference of ₹2,000 is placed in Suspense Account.", why: "Suspense Account is opened when the trial balance does not agree." },
+    { title: "Example 5: Rectification before trial balance", steps: ["Goods sold to Ram ₹5,000 recorded in Shyam's account. Rectify.", "Wrong account (Shyam) credited; correct account (Ram) should be credited.", "Rectification: Debit Shyam ₹5,000; Credit Ram ₹5,000."], answer: "Debit Shyam; Credit Ram (₹5,000).", why: "Error of commission rectified by journal entry." },
+    { title: "Example 6: Rectification after trial balance", steps: ["Bank charges ₹200 not recorded in cash book. Rectify through Suspense Account.", "Debit Suspense Account ₹200; Credit Bank Account ₹200."], answer: "Debit Suspense; Credit Bank (₹200).", why: "One-sided error corrected through Suspense Account after trial balance." }
+  ],
+  practice: [
+    { question: "Trial balance is prepared to check:", options: ["Profit", "Arithmetical accuracy", "Financial position", "Cash balance"], answer: 1, diagnosis: ["Profit is in P&L.", "Correct! Trial balance checks arithmetical accuracy.", "Financial position is in balance sheet.", "Cash balance is in cash book."], improveHint: "Trial balance checks arithmetical accuracy." },
+    { question: "Which error is NOT disclosed by trial balance?", options: ["Casting error", "Error of principle", "Wrong side posting", "Wrong totalling"], answer: 1, diagnosis: ["Casting error affects totals.", "Correct! Error of principle is not disclosed.", "Wrong side posting affects totals.", "Wrong totalling affects totals."], improveHint: "Error of principle is not disclosed by trial balance." },
+    { question: "Suspense Account is opened when:", options: ["Trial balance agrees", "Trial balance does not agree", "No errors exist", "Profit is calculated"], answer: 1, diagnosis: ["No need if it agrees.", "Correct! Suspense Account is opened when trial balance does not agree.", "Errors exist when it doesn't agree.", "Profit calculation is separate."], improveHint: "Suspense Account when trial balance doesn't agree." },
+    { question: "Error of commission occurs when:", options: ["A transaction is completely omitted", "Wrong amount is recorded", "Wrong account of same class is used", "Wrong principle is applied"], answer: 2, diagnosis: ["That's complete omission.", "That's error of commission too (wrong amount).", "Correct! Wrong account of same class is error of commission.", "That's error of principle."], improveHint: "Wrong account of same class = error of commission." },
+    { question: "Error of omission is:", options: ["Completely omitting a transaction", "Wrong totalling", "Wrong principle", "Compensating error"], answer: 0, diagnosis: ["Correct! Complete omission.", "That's casting error.", "That's principle error.", "That's compensating error."], improveHint: "Omission = transaction not recorded." },
+    { question: "Which of the following is an error of principle?", options: ["Wrong totalling", "Capital expenditure treated as revenue", "Wrong account of same class", "Transaction omitted"], answer: 1, diagnosis: ["Casting error.", "Correct! Capital vs revenue misclassification.", "Error of commission.", "Error of omission."], improveHint: "Capital expenditure treated as revenue = error of principle." }
+  ],
+  revision: [
+    "Trial balance: statement of debit and credit balances; checks arithmetical accuracy.",
+    "Errors not disclosed: omission, commission, principle, compensating errors, valuation errors.",
+    "Suspense Account: opened when trial balance does not agree.",
+    "Error of omission: complete or partial.",
+    "Error of commission: wrong amount, wrong account, wrong side.",
+    "Error of principle: capital vs revenue misclassification.",
+    "Compensating errors: errors that cancel each other.",
+    "Rectification: before/after trial balance; one-sided (Suspense) vs two-sided (journal entry)."
+  ]
+};

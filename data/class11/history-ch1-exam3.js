@@ -1,0 +1,7 @@
+window.class11HistoryCh1Exam3 = {
+  assertionReason: [
+    { assertion: "Homo habilis is called the 'handy man'.", reason: "Homo habilis was the first hominid to make and use stone tools.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Homo habilis made stone tools — hence 'handy man'." },
+    { assertion: "Neolithic people lived in permanent settlements.", reason: "Agriculture and domestication of animals allowed people to stay in one place.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Farming produces food that can be stored, so people settled permanently." },
+    { assertion: "Cave paintings provide valuable information about early human life.", reason: "They depict hunting scenes, animals and rituals of early humans.", options: ["Both A and R are true and R is the correct explanation of A", "Both A and R are true but R is not the correct explanation of A", "A is true but R is false", "A is false but R is true"], correct: 0, explanation: "Cave art shows hunting, animals, rituals and daily life — the reason explains the assertion." }
+  ]
+};
